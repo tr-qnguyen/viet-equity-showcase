@@ -10,6 +10,7 @@
 Only GET answers with status 200 are kept; the file name rule matches frontend/src/staticDemo.ts.
 """
 import argparse
+import json
 import shutil
 import subprocess
 import sys
@@ -31,6 +32,22 @@ def key(raw_path: str) -> str:
     return "".join(c if c.isascii() and (c.isalnum() or c in "._-") else f"_{ord(c):x}" for c in rest)
 
 
+def only_demo_companies(body: bytes) -> bytes:
+    """A list of per-company rows (companies, coverage, readiness) keeps the demo companies only: the other 45 have no data
+    in the demo database and would show as empty rows everywhere."""
+    try:
+        envelope = json.loads(body)
+    except ValueError:
+        return body
+    data = envelope.get("data") if isinstance(envelope, dict) else None
+    if not (isinstance(data, list) and data and all(isinstance(r, dict) and "ticker" in r for r in data)):
+        return body
+    envelope["data"] = [r for r in data if r["ticker"] in TICKERS]
+    if isinstance(envelope.get("meta"), dict) and "total" in envelope["meta"]:
+        envelope["meta"]["total"] = len(envelope["data"])
+    return json.dumps(envelope, ensure_ascii=False).encode("utf-8")
+
+
 def make_handler(upstream: str, out: Path, seen: set):
     class Recorder(BaseHTTPRequestHandler):
         def do_GET(self):
@@ -40,6 +57,7 @@ def make_handler(upstream: str, out: Path, seen: set):
             except urllib.error.HTTPError as e:
                 status, body, ctype = e.code, e.read(), e.headers.get("Content-Type", "application/json")
             if status == 200 and self.path.startswith("/api/v1/"):
+                body = only_demo_companies(body)
                 (out / f"{key(self.path)}.json").write_bytes(body)
                 seen.add(self.path)
             self.send_response(status)

@@ -22,6 +22,16 @@ class StaticDemoKey(unittest.TestCase):
         self.assertIn('replace(/^\/api\/v1\//, "")', ts)
         self.assertIn('replace(/[^A-Za-z0-9._-]/g, (c) => "_" + c.charCodeAt(0).toString(16))', ts)
 
+    def test_company_lists_keep_only_the_demo_companies(self):
+        import json
+        rows = [{"ticker": t} for t in ("ACB", "VNM", "HPG", "FPT")]
+        out = json.loads(recorder.only_demo_companies(json.dumps({"status": "OK", "data": rows, "meta": {"total": 4}}).encode()))
+        self.assertEqual([r["ticker"] for r in out["data"]], ["VNM", "FPT"])
+        self.assertEqual(out["meta"]["total"], 2)
+        one_company = json.dumps({"status": "OK", "data": {"ticker": "ACB"}, "meta": {}}).encode()
+        self.assertEqual(recorder.only_demo_companies(one_company), one_company)      # not a list: untouched
+        self.assertEqual(recorder.only_demo_companies(b"not json"), b"not json")
+
 
 if __name__ == "__main__":
     unittest.main()

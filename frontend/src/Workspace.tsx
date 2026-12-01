@@ -55,7 +55,8 @@ export default function Workspace({ companies, ticker, onTicker }: { companies: 
   if (roa) lineSeries.push({ name: metricLabel(roa.metric), color: "#fb923c", values: vals(roa) });
 
   const ranked = rows.filter((r) => r.growth !== null).sort((a, b) => (b.growth as number) - (a.growth as number));
-  const rankItems = [...ranked.slice(0, 8), ...ranked.slice(-4)].map((r) => ({ label: r.c.ticker, value: r.growth as number }));
+  // Top 8 + bottom 4; with 12 or fewer companies (online demo) each one once, or the two ends overlap and repeat.
+  const rankItems = (ranked.length > 12 ? [...ranked.slice(0, 8), ...ranked.slice(-4)] : ranked).map((r) => ({ label: r.c.ticker, value: r.growth as number }));
   const dots = rows
     .filter((r) => r.roa !== null && r.legacyRoe !== null)
     .map((r) => ({ id: r.c.ticker, label: r.c.ticker, title: `${r.c.ticker} · ${frameworkShort(r.c.framework)}`, x: r.roa as number, y: r.legacyRoe as number, color: frameworkColor(r.c.framework) }));

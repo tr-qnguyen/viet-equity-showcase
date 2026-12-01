@@ -22,7 +22,7 @@ export default function Companies() {
       <div className="pagehead">
         <div>
           <h1>Companies</h1>
-          <p className="sub">The 50 tracked companies. Open one for statements, ratios, peers, developments and the AI draft.</p>
+          <p className="sub">The {companies.env?.data.length ?? 50} tracked companies. Open one for statements, ratios, peers, developments and the AI draft.</p>
         </div>
       </div>
       <Async state={companies} rows={8}>
