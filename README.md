@@ -1,10 +1,15 @@
 # Viet Equity
 
-Financial data pipeline and research workspace for 50 Vietnamese listed companies, built around one question:
-**can this number be trusted, and if not, why?**
+A research web app for 50 Vietnamese listed companies. With it you can:
 
-Every metric carries a status (`PASS / FAIL / NOT_EVALUABLE / NOT_APPLICABLE`) and a reason. Data that cannot be
-verified is flagged, never silently used. Screening output is research material, not investment advice.
+- **Read the financials**: statements, ratios (ROE, ROA, margins, Altman Z'', Piotroski) and bank / broker metrics.
+- **Screen and compare** companies against your own limits.
+- **Follow company developments**: projects, contracts and capacity changes quoted from official annual reports.
+- **Value a company** with an FCFF or residual-income model and export the live Excel model.
+
+What makes it different: every number shows whether it was checked against the audited annual report, and a metric
+that cannot be computed reliably says why (`NOT_EVALUABLE` + reason) instead of showing a guess.
+Research material, not investment advice.
 
 ![Dashboard](docs/images/dashboard.png)
 

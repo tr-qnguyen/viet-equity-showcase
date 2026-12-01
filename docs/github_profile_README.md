@@ -7,8 +7,9 @@ Finance student building data tools for Vietnamese equities, interested in FinTe
 
 ## Featured project: Viet Equity
 
-A financial-data pipeline and research web app for 50 Vietnamese listed companies, built around one question:
-**can this number be trusted, and if not, why?**
+A research web app for 50 Vietnamese listed companies: financial statements and ratios, a screener, side-by-side
+comparison, company developments from official reports and a valuation calculator with Excel export. Every number shows
+whether it was checked against the audited annual report.
 
 - **Data pipeline** (Python, SQLite): annual statements with period and scope checks; a year that cannot be proven
   annual is flagged, never guessed.
