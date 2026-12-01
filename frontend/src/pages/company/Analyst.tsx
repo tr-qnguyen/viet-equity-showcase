@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useApi } from "../../api";
-import { Async, Notes, SignalMark, StatusChip } from "../../ui";
+import { Async, SignalMark, StatusChip } from "../../ui";
 import AnalysisSections from "./AnalysisSections";
 
 interface Finding {
@@ -68,12 +68,8 @@ export default function Analyst({ ticker }: { ticker: string }) {
         return (
           <>
             <p className="small muted" style={{ margin: "0 0 12px" }}>
-              Rule-based findings from the stored statements · click a paragraph to see the figures it uses · not investment advice.{" "}
-              {meta.generated_at && <span className="faint">
-                Generated {meta.generated_at.slice(0, 10)} · validator {meta.validator} ·{" "}
-                {meta.freshness?.fact_sheet_current ? "matches current data" : "differs from current data"}
-                {meta.freshness?.inputs_not_in_fact_sheet?.length ? ` · not yet seen: ${meta.freshness.inputs_not_in_fact_sheet.join(", ")}` : ""}
-              </span>}
+              Rule-based findings from the annual statements · click a paragraph to see the figures it uses.
+              {meta.generated_at && meta.freshness && !meta.freshness.fact_sheet_current && <span className="faint"> Written on older data ({meta.generated_at.slice(0, 10)}).</span>}
             </p>
 
             <section className="card">
@@ -90,11 +86,7 @@ export default function Analyst({ ticker }: { ticker: string }) {
                     const f = d.fact_sheet.findings[id];
                     if (!f) return null;
                     const home = primaryOf(id, key);
-                    if (home !== key) return (
-                      <p key={id} className="para link small muted" title="Show the figures this rule used" {...clickable(() => setPick(f))}>
-                        <SignalMark signal={f.signal} /> Also relevant here: {id}, explained under “{TITLES[home] ?? home}”.
-                      </p>
-                    );
+                    if (home !== key) return null;                                  // written out once, under its primary topic
                     return (
                       <p key={id} className="para link" title="Show the figures this rule used" {...clickable(() => setPick(f))}>
                         <SignalMark signal={f.signal} /> {text(f)} <span className="micro faint">{id}</span>
@@ -106,15 +98,12 @@ export default function Analyst({ ticker }: { ticker: string }) {
                       <StatusChip value="AI" label="AI · reviewed" /> {x.statement} <span className="micro faint">{x.evidence_ids.join(", ")}</span>
                     </p>
                   ))}
-                  {dim.ai_items_held_back > 0 && <p className="para micro faint">{dim.ai_items_held_back} AI comment(s) held back until reviewed.</p>}
                 </div>
               ))}
-              <div className="prose-topic">
-                <div className="head"><strong>Limitations</strong></div>
-                {(d.limitations_en ?? d.limitations).map((l, i) => <p key={i} className="para small muted">{l}</p>)}
-              </div>
+              <p className="para micro faint" style={{ marginTop: 12 }}>
+                Thresholds are rules of thumb, not industry standards. AI-written commentary is shown only after a person reviews it.
+              </p>
             </section>
-            <Notes notes={env.notes} />
             {d.sections && <AnalysisSections data={d.sections} />}
 
             {pick && (

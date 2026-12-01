@@ -31,14 +31,16 @@ function Refs({ ids, open }: { ids: string[]; open: (id: string) => void }) {
 }
 
 function Para({ item, open }: { item: Item; open: (id: string) => void }) {
-  const tag = item.kind === "observed" ? `observed · ${item.severity}` : item.kind === "potential" ? "potential · not rated" : item.kind?.replace(/_/g, " ");
-  return <p className="para small">{tag && <span className="micro faint tag">{tag}</span>}{item.text}<Refs ids={item.evidence} open={open} /></p>;
+  // Only the severity of a risk seen in the figures; the long status vocabulary stays in the API, not on screen.
+  const tag = item.kind === "observed" ? item.severity : item.kind === "potential" ? "possible" : null;
+  const colour = tag === "high" ? "var(--dn)" : tag === "medium" ? "var(--ref)" : undefined;   // theme colours (contrast-tested)
+  return <p className="para small">{tag && <span className={colour ? "micro tag" : "micro faint tag"} style={colour ? { color: colour, fontWeight: 600 } : undefined}>{tag}</span>}{item.text}<Refs ids={item.evidence} open={open} /></p>;
 }
 
-function Block({ title, status, children }: { title: string; status: string; children: React.ReactNode }) {
+function Block({ title, children }: { title: string; status?: string; children: React.ReactNode }) {
   return (
     <section className="card" style={{ marginTop: 16 }}>
-      <div className="row" style={{ justifyContent: "space-between", marginBottom: 8 }}><h3 style={{ margin: 0 }}>{title}</h3><Chip s={status} /></div>
+      <h3 style={{ margin: "0 0 8px" }}>{title}</h3>
       {children}
     </section>
   );
@@ -47,7 +49,6 @@ function Block({ title, status, children }: { title: string; status: string; chi
 const List = ({ items, open, empty }: { items: Item[]; open: (id: string) => void; empty?: string }) =>
   items.length ? <>{items.map((x, i) => <Para key={i} item={x} open={open} />)}</> : <p className="para small faint">{empty ?? "No verified source."}</p>;
 
-const Limits = ({ notes }: { notes: string[] }) => <div style={{ marginTop: 10 }}>{notes.map((n, i) => <p key={i} className="para micro faint">{n}</p>)}</div>;
 
 function Topic({ title, status, children }: { title: string; status?: string; children: React.ReactNode }) {
   return <div className="prose-topic"><div className="head"><strong className="small">{title}</strong>{status && <Chip s={status} />}</div>{children}</div>;
@@ -55,7 +56,7 @@ function Topic({ title, status, children }: { title: string; status?: string; ch
 
 function Groups({ groups, open }: { groups: Record<string, Group>; open: (id: string) => void }) {
   return <>{Object.entries(groups).map(([key, g]) => (
-    <Topic key={key} title={g.title} status={g.status}>{g.items.length ? <List items={g.items} open={open} /> : <p className="para small faint">{g.note}</p>}</Topic>
+    <Topic key={key} title={g.title}>{g.items.length ? <List items={g.items} open={open} /> : <p className="para small faint">{g.status === "NO_SIGNAL" ? "No warning sign in the figures." : g.note}</p>}</Topic>
   ))}</>;
 }
 
@@ -105,20 +106,16 @@ export default function AnalysisSections({ data }: { data: Sections }) {
   return (
     <>
       <Block title="Risk analysis" status={s.risks.status}>
-        <p className="para micro faint">{s.risks.severity_rule}</p>
         <Groups groups={s.risks.categories} open={open} />
-        <Limits notes={s.risks.limitations} />
       </Block>
 
       <Block title="Multi-year trends" status={s.trends.status}>
         {s.trends.series.map((t) => <p key={t.metric} className="para small">{t.text}<Refs ids={t.evidence} open={open} /></p>)}
-        <Limits notes={s.trends.limitations} />
       </Block>
 
       <Block title="Competitive position" status={s.competitive_position.status}>
         <div className="callout small" style={{ marginBottom: 8 }}>{s.competitive_position.note}</div>
         <Groups groups={s.competitive_position.dimensions} open={open} />
-        <Limits notes={s.competitive_position.limitations} />
       </Block>
 
       <Block title="Business analysis" status={b.status}>
@@ -130,14 +127,12 @@ export default function AnalysisSections({ data }: { data: Sections }) {
         <Topic title="Developments and same-year financials"><List items={b.links_to_financials} open={open} empty="No development with a same-year figure." /></Topic>
         <Topic title="Announced growth drivers (not yet realised)"><List items={b.growth_drivers} open={open} empty="None recorded." /></Topic>
         <Topic title="Structural weaknesses (rule findings)"><List items={b.structural_weaknesses} open={open} empty="No negative rule finding on growth, margins or returns." /></Topic>
-        <Limits notes={b.limitations} />
       </Block>
 
       <Block title="Peer context" status={s.peer_context.status}>
-        <p className="para micro faint">{s.peer_context.basis}. Confidence LOW.</p>
         <List items={s.peer_context.items} open={open} empty={s.peer_context.reason ?? "Not evaluable."} />
       </Block>
-      <div className="micro faint" style={{ marginTop: 8 }}>Deterministic rules, no model: the same data always gives the same text · signature {data.signature.slice(0, 12)} · not investment advice.</div>
+      <div className="micro faint" style={{ marginTop: 8 }}>Fixed rules on the annual statements: the same data always gives the same text. Share prices and news are not covered. Not investment advice.</div>
 
       {pick && (
         <>
