@@ -159,7 +159,7 @@ errors below, and the limits listed under Status.
 | Read-only API, frontend (company, financials, ratios, screener, compare) | Done |
 | AI commentary | **Not shown to users.** Drafts were written through Claude Code (no API service) and pass a fail-closed validator (`financial_analysis.py`): every number must be copied from a cited fact, no advice / forecast wording. A sentence is shown only after a human review verdict; none exists yet. |
 | Prices / valuation | Not available (no licensed source) |
-| Developments | Projects, contracts and capacity changes from official FY2025 reports, every quote checked on the cited PDF page (48 of 50 companies). Updated once a year with the new annual reports. |
+| Developments | Projects, contracts and capacity changes from official FY2025 reports, every quote checked on the cited PDF page (all 50 companies). Updated once a year with the new annual reports. |
 | News, corporate calendar | Removed from the app (2026-12-01): too few reviewed items and no source licensed for display. The collection code and stored data are kept; the daily job is disabled. |
 | Supply-chain map, Vietnam map, quarterly data, multi-user beta gateway | Built partially, not developed further |
 
