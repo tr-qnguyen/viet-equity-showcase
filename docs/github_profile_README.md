@@ -24,7 +24,7 @@ A financial-data pipeline and research web app for 50 Vietnamese listed companie
 - **Engineering**: 1,000+ unit tests on temporary databases, verified backups, health checks, migrations built as a new
   file and swapped manually.
 
-Repository: [Viet-Equity](https://github.com/tr-qnguyen/Viet-Equity) (private for now: access on request)
+Repository: [viet-equity-showcase](https://github.com/tr-qnguyen/viet-equity-showcase) (code, tests, docs; the working repository with data stays private)
 
 ## Skills
 

@@ -15,7 +15,7 @@ no history) that leaves out the files below.
 |---|---|---|
 | `reports/integrated/`, `reports/review/packets/`, `reports/review_package*/`, `reports/*.json` | 469 | Generated reports with VCI-derived figures and AI drafts |
 | `analysis_answers/` | 188 | AI answer files quoting VCI-derived figures (fact sheets) |
-| `demo/viet_equity_demo.db` | 1 | VCI statement lines for 17 audit-verified company-years |
+| `demo/viet_equity_demo.db` | 1 | VCI statement lines for 17 audit-verified company-years. **Owner decision 2026-12-01: included in the public copy** so the app can be run; removed if the data owner objects. |
 | `docs/api/samples/` | 16 | API responses with figures |
 | `docs/archive/*.csv`, `docs/archive/*.json` | 13 | Review queues (VnExpress headlines), coverage inventories, AI audit sheets |
 | `docs/images/*.png` | 8 | Screenshots that show figures (low risk; owner's decision) |
@@ -30,8 +30,7 @@ The figures in `evidence/` are quotes from companies' own published annual repor
 - `finance_src.txt` is git-ignored (it exists in old commits: a vnstock source excerpt, not a secret).
 - Author email `quocnguyentran09@gmail.com` appears in every commit (owner chose to show it).
 
-## Decisions still needed from the owner
+## Owner decisions (2026-12-01)
 
-1. Separate public snapshot repository (recommended) or keep private and invite reviewers.
-2. Whether the screenshots stay in the public copy.
-3. A licence for the code (for example MIT) if the public copy should allow reuse.
+- Public snapshot repository `tr-qnguyen/viet-equity-showcase`; this working repository stays private.
+- Code under the MIT licence; screenshots and the demo database included; everything else in the table above left out.

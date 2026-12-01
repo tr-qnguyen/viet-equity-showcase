@@ -1,7 +1,9 @@
 """Build demo/viet_equity_demo.db: a small, shareable copy of the database for readers of the repository.
 
 Only company-years whose statements matched an audited annual report (data_readiness status VERIFIED_AUDIT) are kept,
-so every number in it is also printed in a public, audited document. No news, no AI text, no raw provider payloads.
+i.e. the material lines of all three statements matched the audited report (the other lines were not checked one by
+one). Bank NPL / CAR rows come from official documents (quote verified on the page). No news, no AI text, no raw
+provider payloads.
 Reads the production and foundation databases read-only; writes only the demo file (replaced each run).
 
     .venv/Scripts/python.exe scripts/build_demo_db.py [--tickers HPG VNM FPT TCB ACB]
@@ -20,7 +22,7 @@ import config            # noqa: E402
 import data_readiness    # noqa: E402
 
 TABLES_BY_YEAR = ("balance_sheet", "income_statement", "cash_flow", "financial_ratios")
-TABLES_BY_TICKER = ("company_profile",)
+TABLES_BY_TICKER = ("company_profile", "bank_quality_metrics")     # the API reads both
 DEFAULT_TICKERS = ("HPG", "VNM", "FPT", "TCB", "ACB")
 
 

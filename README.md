@@ -18,10 +18,14 @@ verified is flagged, never silently used. Screening output is research material,
 
 ## About this repository
 
-This is a public snapshot of a private working repository (one commit, no history). Code, tests, documentation and
-screenshots are included. Data files are **left out** because the provider's redistribution terms are not confirmed:
-generated reports, AI answer files, API samples and the demo database (17 audit-verified company-years, available on
-request). What was left out and why: [`docs/public_release_checklist.md`](docs/public_release_checklist.md).
+A public snapshot of a private working repository: code, tests, documentation, screenshots and a small demo database.
+Generated reports, AI answer files and API samples are left out because the data provider's redistribution terms are
+not confirmed ([`docs/public_release_checklist.md`](docs/public_release_checklist.md)).
+
+**Demo data.** [`demo/viet_equity_demo.db`](demo/) (0.7 MB SQLite) holds 17 company-years (ACB, FPT, HPG, TCB, VNM)
+whose **material statement lines matched the audited annual report** (115 checks; the other lines come from the same
+statements but were not checked one by one). Open it with [DB Browser for SQLite](https://sqlitebrowser.org/) or run
+the web app on it (below).
 
 ## What it does
 
@@ -55,8 +59,7 @@ flowchart LR
 
 - 50 tickers, FY2022-2025 annual statements; 21 financial institutions handled separately.
 - Audit reconciliation of 200 company-years: **129 VERIFIED_AUDIT, 21 PARTIAL, 1 INVALID, 49 UNRECONCILED**.
-- Last recorded test run (2026-12-01): 1145 tests OK (4 skipped) with the local databases; in this copy, without them,
-  1145 OK (82 skipped: tests that need the databases or the PDFs). Python `unittest`, plus frontend type check, build and
+- Last recorded test run (2026-12-01): 1145 tests OK (4 skipped), Python `unittest`, plus frontend type check, build and
   `node --test`. Tests use temporary databases and no network; a few read-only integration tests hash the local
   databases and fail if anything (including the hourly news job) writes them during the run.
 
@@ -70,21 +73,75 @@ Lesson: "newer" is not "correct"; accept a change only against the primary docum
 787,857,267 million. Cause unknown, so nothing was "corrected": the year is marked `INVALID` and every screen that needs
 it returns `NOT_EVALUABLE (AUDIT_MISMATCH)`.
 
-## Run it
+## Run the web app
 
-Requirements: Windows, Python 3.13, Node.js (LTS). The databases are **not** in the repository (`*.db` is git-ignored).
+Requirements: Python 3.13 and Node.js 22 LTS (Vite 8 needs 20.19+ or 22.12+). Tested on Windows 11; macOS / Linux
+should work (paths are portable) but were not tested. About 10 minutes the first time.
+
+**1. Get the code and the Python packages**
 
 ```powershell
+git clone https://github.com/tr-qnguyen/viet-equity-showcase.git
+cd viet-equity-showcase
 python -m venv .venv
-.venv\Scripts\pip install pandas numpy -r requirements-api.txt
-.venv\Scripts\python.exe -B -m unittest discover -s tests        # about 7 minutes, no network
-
-# with a local data/financial_data.db:
-.venv\Scripts\python.exe -m uvicorn viet_api:app --host 127.0.0.1 --port 8000
-cd frontend; npm install; npm run dev                             # http://127.0.0.1:5173
+.venv\Scripts\python.exe -m pip install -r requirements-api.txt      # macOS / Linux: .venv/bin/python
 ```
 
-`main.py` fetches from VCI and writes the production database: do not run it to try the project (see Legal).
+**2. Load the demo data** (copies `demo/viet_equity_demo.db` to `data/financial_data.db` and creates an empty
+`data/foundation/pilot.db`; an existing file is never overwritten)
+
+```powershell
+.venv\Scripts\python.exe scripts/setup_demo.py
+```
+
+**3. Start the API** (leave this window open)
+
+```powershell
+.venv\Scripts\python.exe -m uvicorn viet_api:app --host 127.0.0.1 --port 8000
+```
+
+Check: http://127.0.0.1:8000/api/v1/health answers `"status": "OK"`; the API documentation is at
+http://127.0.0.1:8000/docs.
+
+**4. Start the web app** (a second window)
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+Open http://127.0.0.1:5173 and pick **HPG**, **VNM**, **FPT**, **TCB** or **ACB** (the five demo companies).
+
+**What works on the demo data:** company pages, financial statements, ratios (ROE, ROA, margins, Altman Z'',
+Piotroski), the rule-based stock analysis, the valuation calculator with Excel export, the screener and compare pages
+for these five companies. **Empty by design:** news, developments, peers, prices, the other 45 companies and the AI
+commentary (none of it is in the demo database). The pages say so instead of showing made-up content.
+
+**Tests** (no network, temporary databases; about 2 minutes without the full databases):
+
+```powershell
+.venv\Scripts\python.exe -B -m unittest discover -s tests
+```
+
+`main.py` fetches data from VCI and writes the database: do not run it to try the project (see Legal).
+
+## My role
+
+I designed and directed this project; I did not write most of the code by hand. The code was written by AI coding
+assistants (Claude Code, Codex) working from my instructions (`CLAUDE.md`, `AGENTS.md`). My part:
+
+- **Design and direction:** what the tool must answer ("can this number be trusted?"), the architecture (separate
+  stores, read-only API, statuses instead of guesses) and the order of the work.
+- **Data and legal checks:** choosing and checking the data sources, comparing stored numbers with audited annual
+  reports, deciding what may be published (vnstock licence, Decree 363/2026, news display rights).
+- **Financial definitions:** ROE on parent equity, how banks are treated, the screening limits, when a metric must be
+  `NOT_EVALUABLE`.
+- **Reading and reviewing:** I read the code to follow how each file works and where a problem comes from, check what
+  the assistant changed or added, and decide whether a change is accepted.
+
+What I can explain in an interview: the data flow from source to screen, why each status exists, the two provider
+errors below, and the limits listed under Status.
 
 ## Status
 
@@ -102,7 +159,8 @@ cd frontend; npm install; npm run dev                             # http://127.0
 
 - Financial data comes from VCI through vnstock 4.0.5, whose licence is personal / non-commercial. Rights to the
   underlying data are not covered by that licence; Decree 363/2026 restricts collecting data through APIs without
-  permission. This project is for personal research only and does not redistribute data publicly.
+  permission. This project is for personal research only. The only data published here is the small demo database
+  (5 companies, 17 company-years), kept so the app can be tried; it will be removed if the data owner objects.
 - Nothing here is investment advice.
 - Code: MIT licence ([`LICENSE`](LICENSE)). The licence does not cover data from VCI or other providers, quotes from
   company documents in `evidence/`, the Inter font (SIL OFL, `frontend/public/fonts/`) or the province map
