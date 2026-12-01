@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useApi } from "../../api";
+import { STATIC } from "../../staticDemo";
 import { DASH, fmtBn } from "../../format";
 import { Async, StatusChip } from "../../ui";
 
@@ -74,6 +75,10 @@ function Calculator({ inputs }: { inputs: Inputs }) {
   }, [inputs, price, priceDate, shares, sharesAsOf, years, midYear, sti, override, scen, active, weights, adjust, rows]);
 
   useEffect(() => {
+    if (STATIC) {
+      setProblems([{ field: "", message: "The calculator runs in the Python API, which the online demo does not include. Clone the repository and run it locally (README, 4 steps)." }]);
+      return;
+    }
     const t = window.setTimeout(async () => {
       setBusy(true);
       try {

@@ -1,6 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { createBrowserRouter, Navigate, RouterProvider } from "react-router-dom";
+import { createBrowserRouter, createHashRouter, Navigate, RouterProvider } from "react-router-dom";
+import { STATIC } from "./staticDemo";
 import "./styles.css";
 import Layout from "./Layout";
 import Dashboard from "./pages/Dashboard";
@@ -11,7 +12,8 @@ import Compare from "./pages/Compare";
 import MapPage from "./pages/MapPage";
 import { Settings, Help, Account, NotFound } from "./pages/Misc";
 
-const router = createBrowserRouter([
+// GitHub Pages has no server-side routing: the online demo keeps the route after "#".
+const router = (STATIC ? createHashRouter : createBrowserRouter)([
   {
     element: <Layout />,
     children: [

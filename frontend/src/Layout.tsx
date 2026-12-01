@@ -3,6 +3,7 @@ import { NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { useApi, type Company } from "./api";
 import TickerTape from "./TickerTape";
 import { Icons } from "./ui";
+import { STATIC } from "./staticDemo";
 
 const NAV: { to: string; label: string; soon?: boolean }[] = [
   { to: "/", label: "Dashboard" },
@@ -120,7 +121,7 @@ export default function Layout() {
           {theme === "dark" ? Icons.sun : Icons.moon}
         </button>
         <NavLink to="/account" data-tip="Account" aria-label="Account">{Icons.user}</NavLink>
-        <button className="railbtn" data-tip="Sign out" aria-label="Sign out" onClick={signOut}>{Icons.logout}</button>
+        {!STATIC && <button className="railbtn" data-tip="Sign out" aria-label="Sign out" onClick={signOut}>{Icons.logout}</button>}
       </aside>
 
       <div className="main">
@@ -141,6 +142,12 @@ export default function Layout() {
             <span className="kbd">Ctrl K</span>
           </button>
         </header>
+        {STATIC && (
+          <div className="demobar" role="note">
+            Online demo: a read-only snapshot. Full data for <b>HPG, VNM, FPT, TCB, ACB</b> (statements checked against the audited reports); other companies show what the demo data lacks. The valuation calculator needs the local Python API.{" "}
+            <a href="https://github.com/tr-qnguyen/viet-equity-showcase">Source code</a>
+          </div>
+        )}
         <TickerTape />
         <div key={loc.pathname} className="page">
           <Outlet />

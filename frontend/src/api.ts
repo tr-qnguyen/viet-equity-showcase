@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { STATIC, STATIC_MISSING, staticUrl } from "./staticDemo";
 
 export type Status = "OK" | "PARTIAL" | "MISSING" | "NOT_AVAILABLE" | "BLOCKED";
 
@@ -50,7 +51,8 @@ const cache = new Map<string, Promise<Envelope<any>>>();
 export function get<T>(path: string): Promise<Envelope<T>> {
   let hit = cache.get(path);
   if (!hit) {
-    hit = fetch(BASE + path).then(async (r) => {
+    hit = fetch(STATIC ? staticUrl(path) : BASE + path).then(async (r) => {
+      if (STATIC && !r.ok) throw new Error(STATIC_MISSING);
       if (r.status === 401 && r.headers.get("content-type")?.includes("json")) {
         // the beta gateway answers 401 when the session ended: back to sign-in, then return to this page
         location.assign("/welcome?next=" + encodeURIComponent(location.pathname + location.search));

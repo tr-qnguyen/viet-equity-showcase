@@ -26,7 +26,7 @@ function rewind(g: Geometry): Geometry {
 
 let cache: Promise<FeatureCollection<Geometry, RegionProps>> | null = null;
 export function loadRegions() {
-  cache ??= fetch("/data/vn-provinces.json")
+  cache ??= fetch(`${import.meta.env.BASE_URL}data/vn-provinces.json`)
     .then((r) => {
       if (!r.ok) throw new Error(`map data HTTP ${r.status}`);
       return r.json() as Promise<FeatureCollection<Geometry, RegionProps>>;

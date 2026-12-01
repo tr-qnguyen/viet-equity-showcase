@@ -53,3 +53,6 @@ Thumbs.db
 /reports/company_analysis/
 # The shareable demo database IS tracked (scripts/build_demo_db.py; audited company-years only)
 !/demo/*.db
+
+# Online demo: API answers recorded by scripts/record_static_demo.py
+frontend/dist-demo-api/
