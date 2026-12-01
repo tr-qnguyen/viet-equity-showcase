@@ -1,0 +1,133 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-25",
+ "method": "BCM consolidated FS (pdf pages 14-18, image-only): OCR candidates, each page viewed. FY2025 matches on all six lines. The FY2024 comparatives printed in the FY2025 statements DIFFER from the stored FY2024 values on five lines (cash flow equal): the stored FY2024 is probably the original FY2024 statement and the comparatives were restated; the original FY2024 statement is not available locally, so no MISMATCH is recorded and FY2024 stays unreconciled except operating cash flow.",
+ "line_checks": [
+  {
+   "id": "BCM-2025-balance_sheet-total_assets-ocr-visual",
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "BCM_AFS2025_r3",
+   "pdf_page": 14,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125h.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND; printed number equals the stored value"
+  },
+  {
+   "id": "BCM-2025-balance_sheet-liabilities-ocr-visual",
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "BCM_AFS2025_r3",
+   "pdf_page": 15,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125h.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND; printed number equals the stored value"
+  },
+  {
+   "id": "BCM-2025-balance_sheet-owners_equity-ocr-visual",
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "BCM_AFS2025_r3",
+   "pdf_page": 16,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125h.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND; printed number equals the stored value"
+  },
+  {
+   "id": "BCM-2025-income_statement-net_sales-ocr-visual",
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "BCM_AFS2025_r3",
+   "pdf_page": 17,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125h.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND; printed number equals the stored value"
+  },
+  {
+   "id": "BCM-2025-income_statement-net_profit_loss_after_tax-ocr-visual",
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "BCM_AFS2025_r3",
+   "pdf_page": 17,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125h.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND; printed number equals the stored value"
+  },
+  {
+   "id": "BCM-2025-cash_flow-net_cash_inflows_outflows_from_operating_activities-ocr-visual",
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "BCM_AFS2025_r3",
+   "pdf_page": 18,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125h.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND; printed number equals the stored value"
+  },
+  {
+   "id": "BCM-2024-cash_flow-net_cash_inflows_outflows_from_operating_activities-ocr-visual",
+   "ticker": "BCM",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "BCM_AFS2025_r3",
+   "pdf_page": 18,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125h.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND; printed number equals the stored value; prior-year column"
+  }
+ ],
+ "comparative_differences_not_recorded_as_mismatch": [
+  {
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "fiscal_year": 2024,
+   "stored_vnd": 58780757768275.0,
+   "printed_comparative_vnd": 58801487262820,
+   "difference_vnd": -20729494545
+  },
+  {
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "fiscal_year": 2024,
+   "stored_vnd": 38101557432910.0,
+   "printed_comparative_vnd": 38061564756316,
+   "difference_vnd": 39992676594
+  },
+  {
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "fiscal_year": 2024,
+   "stored_vnd": 20679200335365.0,
+   "printed_comparative_vnd": 20739922506504,
+   "difference_vnd": -60722171139
+  },
+  {
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "fiscal_year": 2024,
+   "stored_vnd": 5239236560627.0,
+   "printed_comparative_vnd": 5259966055172,
+   "difference_vnd": -20729494545
+  },
+  {
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "fiscal_year": 2024,
+   "stored_vnd": 2395046491307.0,
+   "printed_comparative_vnd": 2401192424545,
+   "difference_vnd": -6145933238
+  }
+ ]
+}

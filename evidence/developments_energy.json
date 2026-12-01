@@ -1,0 +1,955 @@
+{
+ "pack_id": "developments_energy_v1",
+ "prepared_at": "2026-11-22",
+ "prepared_by": "research agent energy (owner review pending)",
+ "scope_note": "Energy batch (GAS, PLX, BSR, POW, NT2, REE, BWE). Searched: see each review note. FY2025 annual reports were downloaded from the Vietstock document mirror (static2.vietstock.vn, copies of the reports the companies disclosed) when no company-site copy was found; several of them (POW, GAS, NT2) are scanned images without a text layer and could not be searched, so company IR / AGM documents were used instead. Statuses are as of each document's date. Page numbers are PDF page indexes.",
+ "documents": [
+  {
+   "id": "POW_IR_PR2025",
+   "ticker": "POW",
+   "fiscal_year": 2025,
+   "document_type": "investor_presentation",
+   "language": "vi",
+   "title": "PV Power - Thông cáo nhà đầu tư năm 2025 (tình hình kinh doanh năm 2025, kế hoạch 2026)",
+   "source_url": "https://pvpower.vn/pow-media/to-ir/v--thong-cao-ndt-2025---15-1-26.pdf",
+   "source_page_url": "https://pvpower.vn/",
+   "publication_date": "2026-01-15",
+   "publication_date_basis": "date in the file name on the company site ('15 1 26'); not printed in the document",
+   "file_name": "POW_IR_PR2025.pdf",
+   "sha256": "0a28c46e36703360ae32350629a7b18f61a076ca836d0b13f5693516733047d2"
+  },
+  {
+   "id": "POW_AGM2026_BOARD_EN",
+   "ticker": "POW",
+   "fiscal_year": 2025,
+   "document_type": "agm_document",
+   "language": "en",
+   "title": "PV Power AGM 2026 - Proposal 1080/TTR-DLDK: Board of Directors' report 2025 and orientation 2026 (English version, OCR text layer)",
+   "source_url": "https://pvpower.vn/pow-media/to-ir/1080---En---To-trinh-Bao-cao-cua-HDQT-ve-quan-tri-va-ket-qua-hoat-dong-cua-HDQT-va-tung-thanh-vien-HDQT-nam-2025-phuong-huong-hoat-dong-nam-2026.pdf",
+   "source_page_url": "https://pvpower.vn/",
+   "publication_date": "2026-05-19",
+   "publication_date_basis": "issue date stamped on every page ('Ngày ban hành: 19/05/2026')",
+   "file_name": "POW_AGM2026_BoardReport.pdf",
+   "sha256": "5c6729b2fd9a70b359e4076a645884ed65e8b88af38472507174aa97e9269600"
+  },
+  {
+   "id": "BSR_AR2025",
+   "ticker": "BSR",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "Công ty cổ phần Lọc hóa dầu Bình Sơn - Báo cáo thường niên 2025",
+   "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/BSR_Baocaothuongnien_2025.pdf",
+   "source_page_url": "https://finance.vietstock.vn/BSR/tai-tai-lieu.htm",
+   "publication_date": "2026-04-16",
+   "publication_date_basis": "digital signature date on page 1 ('Ký ngày: 16/04/2026'); copy from the Vietstock document mirror, not the company site",
+   "file_name": "BSR_AR2025.pdf",
+   "sha256": "72589dbb10cb4fb93e3d3af2f8b880ce6308db76fd2da7f3a11c63768310f0f5"
+  },
+  {
+   "id": "PLX_AR2025",
+   "ticker": "PLX",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "Tập đoàn Xăng dầu Việt Nam (Petrolimex) - Báo cáo thường niên 2025 (kèm công bố thông tin 0859/PLX-TCKT)",
+   "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/PLX_Baocaothuongnien_2025.pdf",
+   "source_page_url": "https://finance.vietstock.vn/PLX/tai-tai-lieu.htm",
+   "publication_date": "2026-04-20",
+   "publication_date_basis": "date of the disclosure letter on page 1 ('ngày 20 tháng 04 năm 2026'); copy from the Vietstock document mirror, not the company site",
+   "file_name": "PLX_AR2025.pdf",
+   "sha256": "0dabb3c2bb3124d89cfa5a72e3497e51caf6d972300099493d0600e1d6894344"
+  },
+  {
+   "id": "REE_AR2025",
+   "ticker": "REE",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "Công ty Cổ phần Cơ Điện Lạnh (REE) - Báo cáo thường niên 2025",
+   "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/REE_Baocaothuongnien_2025.pdf",
+   "source_page_url": "https://finance.vietstock.vn/REE/tai-tai-lieu.htm",
+   "publication_date": "2026-03-16",
+   "publication_date_basis": "digital signature date on page 1 ('Ký ngày: 16/3/2026'); copy from the Vietstock document mirror, not the company site",
+   "file_name": "REE_AR2025.pdf",
+   "sha256": "f5968a088daf57eaa3d0503c8a1a7a88da9e637709c813ee2a6b1c3bf18be49d"
+  },
+  {
+   "id": "BWE_PROSPECTUS2026_EN",
+   "ticker": "BWE",
+   "fiscal_year": 2025,
+   "document_type": "prospectus",
+   "language": "en",
+   "title": "Binh Duong Water - Environment Corporation JSC (BIWASE) - Prospectus, public offering of additional shares (English version, signed)",
+   "source_url": "https://biwase.com.vn/Data/Sites/1/media/quan-he-co-dong/bat-thuong/bao-cao-khac/2026/20260703-bwe-prospectus-of-binh-duong-water-evironment-corp.-jsc_signed.pdf",
+   "source_page_url": "https://biwase.com.vn/en-US/shareholder/information-disclosure",
+   "publication_date": "2026-07-03",
+   "publication_date_basis": "digital signature date on page 1 (2026-07-03) and the file name on the company site",
+   "file_name": "BWE_PROSPECTUS2026.pdf",
+   "sha256": "54ebb1eb0dc31a990f05bf37a325cbcdc866be37ee7e3a7ac2c50a3713908275"
+  }
+ ],
+ "developments": [
+  {
+   "development_id": "POW-NHON-TRACH-3-4-LNG",
+   "ticker": "POW",
+   "name": "Nhà máy điện khí LNG Nhơn Trạch 3 & Nhơn Trạch 4",
+   "kind": "energy_mining_asset",
+   "location": "Nhơn Trạch (Đồng Nai)",
+   "priority": "CRITICAL",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Hai nhà máy điện chạy bằng khí LNG tái hóa (khí thiên nhiên hóa lỏng nhập khẩu) của PV Power. Nhơn Trạch 3 được công nhận vận hành thương mại (COD) ngày 21/11/2025 và Nhơn Trạch 4 ngày 17/12/2025.",
+   "why_it_matters_vi": "Đây là hai nhà máy lớn mới của PV Power; từ khi vận hành thương mại, sản lượng điện bán ra của công ty có thêm nguồn mới, nhưng chi phí nhiên liệu LNG, khấu hao và lãi vay của dự án cũng bắt đầu được ghi nhận.",
+   "affected_factors": [
+    "revenue",
+    "costs",
+    "capacity",
+    "debt",
+    "cash_flow"
+   ],
+   "effect_vi": "Doanh thu tăng theo sản lượng điện được huy động; lợi nhuận phụ thuộc vào giá bán điện trong hợp đồng mua bán điện (PPA) so với giá LNG đầu vào, cùng chi phí khấu hao và lãi vay của khoản đầu tư.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "NT3 COD 21/11/2025; NT4 COD 17/12/2025",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "21/11/2025: Nhơn Trạch 3 COD (S1, S2)",
+    "17/12/2025: Nhơn Trạch 4 COD (S1, S2)",
+    "Sau COD: rà soát tồn tại, quyết toán hợp đồng EPC và quyết toán dự án (S2)"
+   ],
+   "risks_vi": [
+    "Giá LNG nhập khẩu cao làm giá thành điện cao, nhà máy có thể ít được huy động",
+    "Điều khoản hợp đồng mua bán điện (PPA) và cam kết sản lượng chưa được công bố trong tài liệu",
+    "Chi phí khấu hao và lãi vay của khoản vay 200 triệu USD và các khoản tài trợ khác"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu đã tìm không nêu tổng vốn đầu tư và công suất của hai nhà máy (ghi UNAVAILABLE).",
+    "Quyết toán hợp đồng EPC và quyết toán vốn đầu tư dự án chưa hoàn tất tại thời điểm báo cáo."
+   ],
+   "explanation": {
+    "what_happened": "PV Power hoàn thành hai nhà máy điện LNG Nhơn Trạch 3 và Nhơn Trạch 4; hai nhà máy được công nhận vận hành thương mại lần lượt ngày 21/11/2025 và 17/12/2025.",
+    "meaning": "Vận hành thương mại (COD) nghĩa là nhà máy chính thức bán điện theo hợp đồng, không còn ở giai đoạn chạy thử.",
+    "why_it_matters": "Thêm nhà máy nghĩa là thêm sản lượng điện có thể bán; vì đây là khoản đầu tư rất lớn, kết quả kinh doanh những năm tới phụ thuộc nhiều vào việc hai nhà máy được huy động bao nhiêu.",
+    "affected_factor": "Sản lượng và doanh thu bán điện; chi phí nhiên liệu LNG; khấu hao; lãi vay.",
+    "when": "Ảnh hưởng chủ yếu bắt đầu từ năm đầu tiên vận hành đủ năm sau COD.",
+    "confirmed": "Ngày COD của hai nhà máy do chính PV Power công bố trong thông cáo nhà đầu tư và báo cáo của Hội đồng quản trị.",
+    "uncertain": "Mức huy động thực tế, giá bán điện trong PPA, tổng vốn đầu tư cuối cùng sau quyết toán.",
+    "risks": "Giá LNG cao khiến điện từ hai nhà máy kém cạnh tranh; chi phí lãi vay và khấu hao lớn."
+   },
+   "status_history": [
+    {
+     "status": "OPERATIONAL",
+     "effective_date": "2025-11-21",
+     "source_ref": "S1",
+     "note": "Nhon Trach 3 COD; Nhon Trach 4 COD 2025-12-17"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "POW_IR_PR2025",
+     "page": 6,
+     "quote": "NMĐ NT3 được công nhận COD ngày 21/11/2025. • NMĐ NT4 được công nhận COD ngày 17/12/2025"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "POW_AGM2026_BOARD_EN",
+     "page": 9,
+     "quote": "Results achieved: The project has been completed and put into operation. Nhon Trach 3 Power Plant commenced commercial operation on November 21, 2025, and Nhon Trach 4 Power Plant on December 17,2025."
+    },
+    {
+     "source_ref": "S3",
+     "document_id": "POW_AGM2026_BOARD_EN",
+     "page": 7,
+     "quote": "the BOD approved the conditions for collateral for the 200 million USD loan financing the Nhon Trach 3 and Nhon Trach 4 Power Plant project"
+    },
+    {
+     "source_ref": "S4",
+     "document_id": "POW_AGM2026_BOARD_EN",
+     "page": 8,
+     "quote": "approved the transaction between PetroVietnam Power Corporation - JSC and PetroVietnam Gas Joint Stock Corporation regarding the Gas Sales Agreement (GSA) for regasified LNG for the Nhon Trach 3 & Nhon Trach 4 Power Plants."
+    }
+   ]
+  },
+  {
+   "development_id": "POW-LNG-PIPELINE-QN-QL-VA3",
+   "ticker": "POW",
+   "name": "Chuỗi dự án điện LNG mới: Quảng Ninh, Quỳnh Lập, Vũng Áng 3",
+   "kind": "energy_mining_asset",
+   "location": "Quảng Ninh; Quỳnh Lập (Nghệ An); Vũng Áng (Hà Tĩnh)",
+   "priority": "HIGH",
+   "horizon": "LONG_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "PV Power cùng đối tác được UBND tỉnh Nghệ An giao làm nhà đầu tư dự án điện LNG Quỳnh Lập (1.500 MW) và dự kiến được UBND tỉnh Hà Tĩnh giao dự án LNG Vũng Áng 3 (1.500 MW). Công ty cho biết sẽ ưu tiên ba dự án điện LNG Quảng Ninh, Quỳnh Lập và Vũng Áng 3; Hội đồng quản trị đã phê duyệt báo cáo nghiên cứu khả thi của dự án LNG Quảng Ninh.",
+   "why_it_matters_vi": "Đây là nguồn tăng công suất dài hạn của PV Power sau hai nhà máy Nhơn Trạch mới, nhưng cũng là nhu cầu vốn rất lớn trong nhiều năm.",
+   "affected_factors": [
+    "capacity",
+    "capex",
+    "debt",
+    "revenue"
+   ],
+   "effect_vi": "Trong giai đoạn chuẩn bị và xây dựng, các dự án cần vốn góp và vay nợ; doanh thu chỉ đến khi nhà máy vận hành.",
+   "investment": null,
+   "capacity": {
+    "value_text": "Quynh Lap LNG 1,500 MW; Vung Ang 3 LNG 1,500 MW",
+    "source_ref": "S1"
+   },
+   "timeline": null,
+   "milestones": [
+    "Quảng Ninh LNG: HĐQT phê duyệt báo cáo nghiên cứu khả thi (S2)",
+    "Quỳnh Lập LNG: được giao làm nhà đầu tư; thủ tục thành lập công ty cổ phần dự án (S1, S3)",
+    "Vũng Áng 3 LNG: dự kiến được giao làm nhà đầu tư (S1)"
+   ],
+   "risks_vi": [
+    "Thu xếp vốn dài hạn cho nhiều dự án cùng lúc",
+    "Thủ tục phê duyệt và đàm phán hợp đồng mua bán điện kéo dài",
+    "Giá LNG và mức huy động của điện khí trong hệ thống"
+   ],
+   "uncertainties_vi": [
+    "Chưa có tổng vốn đầu tư, tỷ lệ sở hữu của PV Power và tiến độ xây dựng trong tài liệu.",
+    "Vũng Áng 3 mới ở mức 'dự kiến' được giao làm nhà đầu tư.",
+    "Dự án Quảng Ninh do công ty liên kết Quang Ninh LNG Power JSC thực hiện, không phải PV Power trực tiếp."
+   ],
+   "explanation": {
+    "what_happened": "PV Power cho biết sẽ tập trung ưu tiên ba dự án điện LNG: Quảng Ninh, Quỳnh Lập (đã được giao làm nhà đầu tư, 1.500 MW) và Vũng Áng 3 (dự kiến được giao, 1.500 MW).",
+    "meaning": "Công ty đang chuẩn bị thế hệ nhà máy điện khí tiếp theo; hiện các dự án mới ở giai đoạn chuẩn bị đầu tư.",
+    "why_it_matters": "Nếu triển khai được, công suất phát điện của PV Power sẽ tăng thêm nhiều trong dài hạn; ngược lại, công ty phải bỏ ra lượng vốn lớn trước khi có doanh thu.",
+    "affected_factor": "Công suất trong dài hạn; chi đầu tư; nợ vay.",
+    "when": "Dài hạn; tài liệu chưa nêu thời điểm khởi công hay vận hành.",
+    "confirmed": "Việc được giao nhà đầu tư Quỳnh Lập và phê duyệt nghiên cứu khả thi Quảng Ninh do Hội đồng quản trị PV Power báo cáo trước Đại hội cổ đông.",
+    "uncertain": "Vốn đầu tư, tiến độ, cơ cấu sở hữu; việc giao Vũng Áng 3 chưa chính thức.",
+    "risks": "Thiếu vốn, chậm phê duyệt, giá LNG cao làm nhà máy ít được huy động."
+   },
+   "status_history": [
+    {
+     "status": "APPROVED",
+     "effective_date": "2026-05-19",
+     "source_ref": "S1",
+     "note": "as of the AGM document date: investor assigned for Quynh Lap; Quang Ninh FS approved by the BOD; Vung Ang 3 only expected"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "POW_AGM2026_BOARD_EN",
+     "page": 29,
+     "quote": "PV Power, together with its partners, has been assigned by the Nghe An Provincial People's i Committee as the investor for the Quynh Lap LNG project (1,500 MW). It is also ( expected that, along with its partners, PV Power will be assigned by the Ha Tinh I Provincial People's Committee as the investor for the Vung Ang 3 LNG project (1,500 MW)."
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "POW_AGM2026_BOARD_EN",
+     "page": 9,
+     "quote": "Quang Ninh LNG Project: The BOD approved the Feasibility Study Repoft for the construction of the Quang Ninh LNG Power Plant project"
+    },
+    {
+     "source_ref": "S3",
+     "document_id": "POW_AGM2026_BOARD_EN",
+     "page": 21,
+     "quote": "to carry out the necessary procedures for the establishment ofQuynh Lap LNG Power Joint Stock Company in order to implement the investment in the Quynh Lap LNG Power Plant Project"
+    }
+   ]
+  },
+  {
+   "development_id": "BSR-DUNG-QUAT-UPGRADE-EXPANSION",
+   "ticker": "BSR",
+   "name": "Dự án Nâng cấp, mở rộng Nhà máy lọc dầu Dung Quất (NCMR)",
+   "kind": "factory_capacity",
+   "location": "Dung Quất (Quảng Ngãi)",
+   "priority": "CRITICAL",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BSR chuẩn bị đầu tư dự án nâng cấp, mở rộng Nhà máy lọc dầu Dung Quất, nâng công suất chế biến từ 148.000 lên 171.000 thùng/ngày. Trong năm 2025, công ty làm các bước chuẩn bị: thiết kế kỹ thuật tổng thể điều chỉnh (FEED), gói thầu EPC, san lấp mặt bằng và thu xếp vốn.",
+   "why_it_matters_vi": "Nhà máy lọc dầu Dung Quất là tài sản sản xuất gần như duy nhất của BSR. Công suất chế biến lớn hơn nghĩa là có thể lọc nhiều dầu thô hơn và bán nhiều xăng dầu hơn; nâng cấp cũng giúp nhà máy chế biến được nhiều loại dầu thô hơn.",
+   "affected_factors": [
+    "capacity",
+    "capex",
+    "debt",
+    "revenue",
+    "competitive_position"
+   ],
+   "effect_vi": "Trong thời gian xây dựng, dự án cần vốn đầu tư lớn (vốn chủ và vay); sau khi hoàn thành, sản lượng tăng có thể làm tăng doanh thu, còn lợi nhuận phụ thuộc vào chênh lệch giữa giá sản phẩm và giá dầu thô (biên lọc dầu).",
+   "investment": null,
+   "capacity": {
+    "value_text": "từ 148.000 lên 171.000 thùng/ngày",
+    "source_ref": "S1"
+   },
+   "timeline": null,
+   "milestones": [
+    "2025: chuẩn bị đầu tư - FEED, gói thầu EPC, san lấp mặt bằng, thu xếp vốn (S2)",
+    "Giai đoạn 2025-2030: mục tiêu tối thiểu 33,5 triệu tấn sản phẩm (S3)"
+   ],
+   "risks_vi": [
+    "Chậm tiến độ thu xếp vốn hoặc xây dựng",
+    "Chi phí đầu tư tăng so với dự kiến",
+    "Biên lọc dầu thấp làm giảm hiệu quả của công suất mới",
+    "Nhà máy hiện hữu có thể phải dừng một phần khi đấu nối hạng mục mới"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo thường niên 2025 không nêu tổng mức đầu tư và thời điểm hoàn thành (ghi UNAVAILABLE).",
+    "Báo chí đưa tin hợp đồng EPC được ký vào tháng Bảy năm 2026 và BSR mời tài trợ vốn sau đó; chưa có tài liệu gốc của công ty trong gói này nên trạng thái chỉ ghi theo báo cáo thường niên."
+   ],
+   "explanation": {
+    "what_happened": "BSR cho biết sẽ triển khai dự án nâng cấp, mở rộng Nhà máy lọc dầu Dung Quất, nâng công suất chế biến từ 148.000 lên 171.000 thùng/ngày; năm 2025 là giai đoạn chuẩn bị đầu tư.",
+    "meaning": "Công suất chế biến là lượng dầu thô nhà máy có thể lọc mỗi ngày. Mở rộng nghĩa là nhà máy sẽ lọc được nhiều dầu hơn và làm ra nhiều xăng, dầu, nhựa hơn.",
+    "why_it_matters": "Doanh thu của BSR gần như đến hết từ nhà máy này, nên công suất của nhà máy quyết định quy mô kinh doanh dài hạn.",
+    "affected_factor": "Công suất và sản lượng; chi đầu tư và nợ vay trong thời gian xây dựng.",
+    "when": "Trung hạn; báo cáo chưa nêu năm hoàn thành.",
+    "confirmed": "Mục tiêu công suất và các bước chuẩn bị đầu tư do BSR công bố trong báo cáo thường niên 2025.",
+    "uncertain": "Tổng vốn đầu tư, nguồn vốn vay và thời điểm vận hành.",
+    "risks": "Chậm tiến độ, đội vốn, biên lọc dầu thấp."
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2026-04-16",
+     "source_ref": "S1",
+     "note": "as of the annual report: investment preparation (FEED, EPC package, site levelling, financing); construction not yet reported"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BSR_AR2025",
+     "page": 14,
+     "quote": "Để hiện thực hóa mục tiêu này, Công ty sẽ triển khai dự án NCMR NMLD Dung Quất, nâng công suất chế biến từ 148.000 lên 171.000 thùng/ngày, qua đó tạo nền tảng cho sự hình thành Trung tâm Lọc hóa dầu và Năng lượng quốc gia tại Dung Quất - Quảng Ngãi."
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "BSR_AR2025",
+     "page": 28,
+     "quote": "Công tác chuẩn bị đầu tư và hoàn thiện thủ tục cho Dự án Nâng cấp, mở rộng Nhà máy lọc dầu Dung Quất (NCMR), bao gồm thiết kế kỹ thuật tổng thể điều chỉnh (FEED), gói thầu EPC, san lấp mặt bằng, thu xếp vốn"
+    },
+    {
+     "source_ref": "S3",
+     "document_id": "BSR_AR2025",
+     "page": 14,
+     "quote": "Giai đoạn 2025 - 2030, BSR đặt mục tiêu sản xuất tối thiểu 33,5 triệu tấn sản phẩm, tăng trưởng sản lượng trung bình 3,5% so với giai đoạn trước."
+    }
+   ]
+  },
+  {
+   "development_id": "PLX-EXPRESSWAY-REST-STOPS",
+   "ticker": "PLX",
+   "name": "Trạm dừng nghỉ trên cao tốc Bắc - Nam phía Đông (09 cặp trạm)",
+   "kind": "infrastructure_project",
+   "location": "Tuyến cao tốc Bắc - Nam phía Đông",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Petrolimex đầu tư xây dựng và vận hành 09 cặp trạm dừng nghỉ trên tuyến cao tốc Bắc - Nam phía Đông. Năm 2025 công ty tập trung thi công để sớm đưa vào khai thác; kế hoạch đầu tư tiếp theo vẫn tiếp tục triển khai dự án này.",
+   "why_it_matters_vi": "Cao tốc là nơi lưu lượng xe lớn và ít điểm bán xăng dầu; có vị trí trạm dừng nghỉ giúp Petrolimex bán thêm xăng dầu và dịch vụ (ăn uống, nghỉ ngơi) tại các điểm mà đối thủ khó tiếp cận.",
+   "affected_factors": [
+    "revenue",
+    "capex",
+    "competitive_position"
+   ],
+   "effect_vi": "Chi đầu tư tăng trong thời gian xây dựng; khi trạm hoạt động, sản lượng bán lẻ và doanh thu dịch vụ có thể tăng.",
+   "investment": null,
+   "capacity": {
+    "value_text": "09 cặp trạm dừng nghỉ",
+    "source_ref": "S1"
+   },
+   "timeline": null,
+   "milestones": [
+    "2025: tập trung thi công, phấn đấu sớm đưa vào khai thác (S1)",
+    "2026: tiếp tục triển khai dự án (S2)"
+   ],
+   "risks_vi": [
+    "Chậm tiến độ thi công hoặc thủ tục",
+    "Lưu lượng xe trên cao tốc thấp hơn kỳ vọng",
+    "Chi phí xây dựng tăng"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu riêng tổng vốn đầu tư và ngày đưa vào khai thác của các trạm (bảng chi phí xây dựng dở dang trang 95 bị xen cột nên không trích).",
+    "Chưa rõ bao nhiêu cặp trạm đã hoạt động tại thời điểm báo cáo."
+   ],
+   "explanation": {
+    "what_happened": "Petrolimex đang xây dựng 09 cặp trạm dừng nghỉ trên cao tốc Bắc - Nam phía Đông và tiếp tục đưa dự án vào kế hoạch đầu tư.",
+    "meaning": "Một cặp trạm gồm hai trạm ở hai chiều đường. Trạm dừng nghỉ là nơi xe dừng đổ xăng, ăn uống và nghỉ ngơi.",
+    "why_it_matters": "Vị trí trên cao tốc giúp bán được nhiều xăng dầu mỗi trạm và tạo thêm nguồn thu dịch vụ ngoài xăng dầu.",
+    "affected_factor": "Sản lượng bán lẻ, doanh thu dịch vụ, chi đầu tư.",
+    "when": "Khi các trạm lần lượt được đưa vào khai thác; báo cáo chưa nêu ngày cụ thể.",
+    "confirmed": "Số cặp trạm và việc triển khai do Petrolimex công bố trong báo cáo thường niên 2025.",
+    "uncertain": "Tổng vốn đầu tư, ngày vận hành từng trạm.",
+    "risks": "Chậm tiến độ, lưu lượng xe thấp, chi phí tăng."
+   },
+   "status_history": [
+    {
+     "status": "UNDER_CONSTRUCTION",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "2025: construction pushed to bring the stops into operation early"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "PLX_AR2025",
+     "page": 50,
+     "quote": "Trong năm 2025, Petrolimex tập trung huy động nhân lực, vật tư và thiết bị thi công nhằm đẩy nhanh tiến độ triển khai, phấn đấu sớm hoàn thành và đưa vào khai thác 09 cặp trạm dừng nghỉ trên tuyến đường bộ cao tốc Bắc – Nam phía Đông"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "PLX_AR2025",
+     "page": 44,
+     "quote": "Triển khai Dự án đầu tư trạm dừng nghỉ trên tuyến đường bộ cao tốc Bắc-Nam phía Đông với 09 cặp trạm dừng nghỉ."
+    }
+   ]
+  },
+  {
+   "development_id": "PLX-RETAIL-NETWORK-CAPEX-2026",
+   "ticker": "PLX",
+   "name": "Mở rộng mạng lưới cửa hàng xăng dầu và kế hoạch đầu tư cơ sở vật chất năm 2026",
+   "kind": "infrastructure_project",
+   "location": "Toàn quốc",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Năm 2025 Petrolimex đưa vào hoạt động 76 cửa hàng xăng dầu mới, 19 cửa hàng dừng hoạt động, tăng ròng 57 cửa hàng, và cải tạo khoảng 280 cửa hàng. Kế hoạch đầu tư cơ sở vật chất khối xăng dầu là 3.143 tỷ đồng (công ty mẹ 1.738 tỷ đồng, các công ty xăng dầu thành viên 1.405 tỷ đồng).",
+   "why_it_matters_vi": "Bán lẻ xăng dầu là mảng chính của Petrolimex; số cửa hàng và chất lượng cửa hàng quyết định sản lượng bán và thị phần.",
+   "affected_factors": [
+    "revenue",
+    "capex",
+    "competitive_position"
+   ],
+   "effect_vi": "Thêm cửa hàng giúp tăng sản lượng bán lẻ; đổi lại là chi đầu tư hằng năm.",
+   "investment": {
+    "value_text": "3.143 tỷ đồng (công ty mẹ 1.738 tỷ đồng; công ty thành viên 1.405 tỷ đồng), kế hoạch năm sau",
+    "source_ref": "S3"
+   },
+   "capacity": {
+    "value_text": "76 CHXD mới năm 2025, tăng ròng 57 CHXD",
+    "source_ref": "S1"
+   },
+   "timeline": null,
+   "milestones": [
+    "2025: thêm 76 cửa hàng, tăng ròng 57 (S1)",
+    "2026: kế hoạch đầu tư cơ sở vật chất khối xăng dầu (S2, S3)"
+   ],
+   "risks_vi": [
+    "Cạnh tranh từ các đầu mối xăng dầu khác",
+    "Giá bán lẻ do Nhà nước điều hành làm biên lợi nhuận biến động",
+    "Cửa hàng phải đóng do hết hợp đồng thuê hoặc thu hồi đất"
+   ],
+   "uncertainties_vi": [
+    "Số lượng cửa hàng xây mới trong kế hoạch 2026 nằm trong bảng bị xen cột, không trích.",
+    "Kế hoạch đầu tư là kế hoạch, chưa phải số thực hiện."
+   ],
+   "explanation": {
+    "what_happened": "Năm 2025 Petrolimex mở mới 76 cửa hàng xăng dầu, tăng ròng 57 cửa hàng, và lập kế hoạch đầu tư cơ sở vật chất 3.143 tỷ đồng cho năm 2026.",
+    "meaning": "Công ty tiếp tục mở rộng và hiện đại hóa hệ thống bán lẻ, kho và tuyến ống.",
+    "why_it_matters": "Sản lượng bán lẻ phụ thuộc vào số cửa hàng; mạng lưới lớn là lợi thế cạnh tranh chính của Petrolimex.",
+    "affected_factor": "Sản lượng bán lẻ, thị phần, chi đầu tư.",
+    "when": "Trong năm 2026 theo kế hoạch.",
+    "confirmed": "Số cửa hàng năm 2025 và kế hoạch đầu tư 2026 do Petrolimex công bố.",
+    "uncertain": "Mức thực hiện kế hoạch 2026 và hiệu quả của cửa hàng mới.",
+    "risks": "Cạnh tranh, cơ chế giá điều hành, mất mặt bằng."
+   },
+   "status_history": [
+    {
+     "status": "UNDER_CONSTRUCTION",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "ongoing network programme; 76 new stations opened in 2025"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "PLX_AR2025",
+     "page": 50,
+     "quote": "Năm 2025, Petrolimex đưa vào hoạt động 76 CHXD, 19 CHXD dừng hoạt động (do hết hạn hợp đồng, yêu cầu của Quân đội, giải tỏa và thu hồi đất), tăng ròng 57 CHXD. Đồng thời cải tạo, nâng cấp khoảng 280 CHXD"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "PLX_AR2025",
+     "page": 44,
+     "quote": "Kế hoạch đầu tư cơ sở vật chất kỹ thuật của khối xăng dầu năm 2026"
+    },
+    {
+     "source_ref": "S3",
+     "document_id": "PLX_AR2025",
+     "page": 44,
+     "quote": "TỔNG GIÁ TRỊ KẾ HOẠCH ĐẦU TƯ CƠ SỞ VẬT CHẤT CỦA KHỐI XĂNG DẦU LÀ 3.143tỷ đồng (CÔNG TY MẸ: 1.738 TỶ ĐỒNG KHỐI CÔNG TY XĂNG DẦU THÀNH VIÊN: 1.405 TỶ ĐỒNG)"
+    }
+   ]
+  },
+  {
+   "development_id": "PLX-EV-CHARGING-GREEN-ENERGY",
+   "ticker": "PLX",
+   "name": "Trạm sạc điện, đổi pin xe điện và nhiên liệu xanh tại cửa hàng xăng dầu",
+   "kind": "new_segment",
+   "location": "Hệ thống cửa hàng Petrolimex",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Petrolimex mở rộng hợp tác với V-Green, ENEOS, JCCP để triển khai trạm sạc điện, SAF, hydro, điện mặt trời, đổi pin xe điện, thí điểm tại 10 cửa hàng xăng dầu; HĐQT chỉ đạo từng bước triển khai trạm sạc và trạm đổi pin tại hệ thống cửa hàng.",
+   "why_it_matters_vi": "Khi xe điện tăng, nhu cầu xăng dầu có thể giảm dần; dịch vụ sạc và đổi pin giúp Petrolimex giữ khách tại cửa hàng và tạo nguồn thu mới từ mạng lưới sẵn có.",
+   "affected_factors": [
+    "revenue",
+    "competitive_position",
+    "capex"
+   ],
+   "effect_vi": "Hiện mới ở mức thí điểm nên ảnh hưởng lên doanh thu còn nhỏ; về dài hạn giúp đa dạng hóa nguồn thu ngoài xăng dầu.",
+   "investment": null,
+   "capacity": {
+    "value_text": "thí điểm tại 10 CHXD",
+    "source_ref": "S1"
+   },
+   "timeline": null,
+   "milestones": [
+    "Thí điểm tại 10 cửa hàng (S1)",
+    "Từng bước triển khai mô hình kinh doanh mới (S2)"
+   ],
+   "risks_vi": [
+    "Tốc độ phổ biến xe điện khác dự kiến",
+    "Cạnh tranh từ mạng lưới sạc riêng của các hãng xe",
+    "Hiệu quả kinh tế của trạm sạc chưa rõ"
+   ],
+   "uncertainties_vi": [
+    "Chưa có số vốn, số trạm mục tiêu và thời điểm mở rộng ngoài giai đoạn thí điểm."
+   ],
+   "explanation": {
+    "what_happened": "Petrolimex hợp tác với V-Green, ENEOS, JCCP và thí điểm trạm sạc điện, đổi pin xe điện cùng các nhiên liệu xanh tại 10 cửa hàng xăng dầu.",
+    "meaning": "Cửa hàng xăng dầu bắt đầu bán thêm dịch vụ năng lượng cho xe điện, không chỉ bán xăng dầu.",
+    "why_it_matters": "Đây là cách để mạng lưới cửa hàng vẫn có khách khi xe điện thay thế dần xe xăng.",
+    "affected_factor": "Doanh thu dịch vụ mới, vị thế cạnh tranh dài hạn.",
+    "when": "Trung hạn; hiện ở giai đoạn thí điểm.",
+    "confirmed": "Việc hợp tác và thí điểm do Petrolimex công bố trong báo cáo thường niên.",
+    "uncertain": "Quy mô mở rộng và hiệu quả kinh tế.",
+    "risks": "Xe điện phát triển khác dự kiến, cạnh tranh từ các hãng xe."
+   },
+   "status_history": [
+    {
+     "status": "OPERATIONAL",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "pilot only (10 stations)"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "PLX_AR2025",
+     "page": 35,
+     "quote": "mở rộng hợp tác V-Green, ENEOS, JCCP, triển khai trạm sạc điện, SAF, hydro, điện mặt trời, đổi pin xe điện, thí điểm tại 10 CHXD"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "PLX_AR2025",
+     "page": 34,
+     "quote": "Chỉ đạo nghiên cứu, xây dựng và từng bước triển khai các mô hình kinh doanh mới tại hệ thống cửa hàng xăng dầu, như trạm sạc điện cho phương tiện giao thông sử dụng năng lượng điện, trạm đổi pin cho xe điện"
+    }
+   ]
+  },
+  {
+   "development_id": "REE-THU-DUC-4-WATER-PLANT",
+   "ticker": "REE",
+   "name": "Nhà máy nước Thủ Đức 4 (Công ty CP Đầu tư Kinh doanh nước sạch Sài Gòn - SWIC)",
+   "kind": "infrastructure_project",
+   "location": "TP. Hồ Chí Minh",
+   "priority": "HIGH",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Trong năm 2025, Công ty cổ phần Đầu tư Kinh doanh nước sạch Sài Gòn (SWIC, công ty REE góp vốn cùng SAWACO) được cấp phép đầu tư nhà máy nước Thủ Đức 4, công suất thêm 300.000 m3/ngày đêm. Dự kiến khởi công cuối năm 2026 và vận hành từ năm 2028.",
+   "why_it_matters_vi": "Nước sạch là mảng có doanh thu ổn định của REE; thêm công suất nghĩa là bán thêm nước theo hợp đồng bán sỉ dài hạn khi nhà máy hoạt động.",
+   "affected_factors": [
+    "capacity",
+    "capex",
+    "revenue",
+    "profit"
+   ],
+   "effect_vi": "Trước năm vận hành, dự án chủ yếu cần vốn đầu tư; sau đó sản lượng nước bán tăng, phần lợi nhuận REE nhận theo tỷ lệ sở hữu tại SWIC.",
+   "investment": null,
+   "capacity": {
+    "value_text": "thêm 300.000 m3/ngày đêm",
+    "source_ref": "S1"
+   },
+   "timeline": {
+    "value_text": "khởi công cuối năm 2026, vận hành từ năm 2028 (dự kiến)",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "2025: được cấp phép đầu tư (S1)",
+    "Cuối năm 2026: dự kiến khởi công (S1)",
+    "Từ năm 2028: dự kiến vận hành (S1, S2)"
+   ],
+   "risks_vi": [
+    "Chậm tiến độ chuẩn bị đầu tư và thi công",
+    "Giá bán sỉ nước sạch chậm được điều chỉnh",
+    "Nhu cầu tiêu thụ thấp hơn công suất mới"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu tổng vốn đầu tư và tỷ lệ sở hữu của REE tại SWIC trên trang trích dẫn.",
+    "Ngày khởi công và vận hành là dự kiến."
+   ],
+   "explanation": {
+    "what_happened": "SWIC, công ty REE đầu tư cùng SAWACO, được cấp phép đầu tư nhà máy nước Thủ Đức 4 với công suất thêm 300.000 m3/ngày đêm.",
+    "meaning": "Đây là nhà máy xử lý nước sông thành nước sạch để bán sỉ cho hệ thống cấp nước TP. Hồ Chí Minh.",
+    "why_it_matters": "Công suất nước tăng giúp mảng nước của REE có thêm nguồn thu ổn định trong dài hạn.",
+    "affected_factor": "Công suất và sản lượng nước bán; chi đầu tư; lợi nhuận từ công ty liên kết.",
+    "when": "Dự kiến khởi công cuối năm 2026 và vận hành từ năm 2028.",
+    "confirmed": "Giấy phép đầu tư năm 2025 và công suất do REE công bố trong báo cáo thường niên.",
+    "uncertain": "Tổng vốn đầu tư, cơ cấu vốn và tiến độ thực tế.",
+    "risks": "Chậm tiến độ, giá nước bán sỉ, nhu cầu tiêu thụ."
+   },
+   "status_history": [
+    {
+     "status": "APPROVED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "investment licence granted in 2025; construction expected end of 2026"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "REE_AR2025",
+     "page": 22,
+     "quote": "Trong năm 2025, Công ty cổ phần Đầu tư Kinh doanh nước sạch Sài Gòn đã được cấp phép đầu tư dự án nhà máy nước Thủ Đức 4 để nâng cao năng lực sản xuất và công suất khai thác thêm 300.000 m3/ngày đêm. Công tác chuẩn bị đầu tư đang được triển khai tuần tự theo quy định. Dự kiến, công trình sẽ được khởi công vào cuối năm 2026 và đưa vào vận hành từ năm 2028."
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "REE_AR2025",
+     "page": 26,
+     "quote": "Thúc đẩy để hoàn tất công tác chuẩn bị đầu tư nhà máy nước Thủ Đức 4, để chuẩn bị cho phương án kinh doanh từ năm 2028."
+    }
+   ]
+  },
+  {
+   "development_id": "REE-ETOWN-6-OFFICE",
+   "ticker": "REE",
+   "name": "Tòa nhà văn phòng e.town 6 (nguồn cung mới, đang lấp đầy)",
+   "kind": "real_estate_project",
+   "location": "364 Cộng Hòa, TP. Hồ Chí Minh",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "e.town 6 là tòa văn phòng mới của REE đạt chứng nhận LEED Platinum. Đến cuối năm 2025, tỷ lệ diện tích đã cho thuê của tòa nhà là 53%; nguồn cung mới này góp phần làm danh mục văn phòng có khoảng 39.800 m² diện tích trống.",
+   "why_it_matters_vi": "Cho thuê văn phòng mang lại dòng tiền đều cho REE. Khi e.town 6 được lấp đầy thêm, doanh thu cho thuê tăng mà chi phí vận hành tăng ít.",
+   "affected_factors": [
+    "revenue",
+    "profit",
+    "cash_flow"
+   ],
+   "effect_vi": "Tỷ lệ lấp đầy tăng làm tăng doanh thu cho thuê; trong thời gian còn trống, khấu hao và chi phí vận hành của tòa nhà làm giảm biên lợi nhuận của mảng.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Cuối 2025: 53% diện tích đã cho thuê (S1)"
+   ],
+   "risks_vi": [
+    "Cạnh tranh nguồn cung văn phòng mới tại TP. Hồ Chí Minh",
+    "Lấp đầy chậm hoặc phải giảm giá thuê"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu diện tích và vốn đầu tư riêng của e.town 6 trên các trang trích dẫn."
+   ],
+   "explanation": {
+    "what_happened": "REE đưa tòa văn phòng e.town 6 vào khai thác; đến cuối năm 2025 đã cho thuê 53% diện tích.",
+    "meaning": "Tòa nhà mới cần thời gian để tìm khách thuê; phần trống chưa tạo ra doanh thu.",
+    "why_it_matters": "Mỗi phần diện tích được thuê thêm làm tăng doanh thu cho thuê văn phòng của REE.",
+    "affected_factor": "Doanh thu và lợi nhuận mảng cho thuê văn phòng.",
+    "when": "Trong những năm tới, theo tốc độ lấp đầy.",
+    "confirmed": "Tỷ lệ cho thuê cuối 2025 do REE công bố.",
+    "uncertain": "Tốc độ lấp đầy và giá thuê đạt được.",
+    "risks": "Cạnh tranh văn phòng, lấp đầy chậm."
+   },
+   "status_history": [
+    {
+     "status": "OPERATIONAL",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "in lease-up: 53% leased at end of 2025"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "REE_AR2025",
+     "page": 3,
+     "quote": "Tỉ lệ diện tích thuê cuối 2025 của E-town 6 53%"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "REE_AR2025",
+     "page": 15,
+     "quote": "Phân khúc văn phòng cho thuê hoạt động trong môi trường cạnh tranh, với khoảng 39.800 m² diện tích trống trong danh mục, bao gồm nguồn cung mới từ tòa nhà e.town 6 và sự thay đổi khách thuê tại các tài sản cũ."
+    }
+   ]
+  },
+  {
+   "development_id": "BWE-WASTE-TO-ENERGY-24MW",
+   "ticker": "BWE",
+   "name": "Nhà máy điện rác BIWASE (24 MW, giai đoạn 1: 12 MW)",
+   "kind": "energy_mining_asset",
+   "location": "Bình Dương (nay thuộc TP. Hồ Chí Minh)",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BIWASE khởi công nhà máy điện rác công suất 24 MW, tổng vốn đầu tư 45 triệu USD, tương đương 1.150 tỷ đồng; giai đoạn 1 có công suất 12 MW. Theo bản cáo bạch, tiến độ dự án đạt khoảng 35%.",
+   "why_it_matters_vi": "Nhà máy đốt rác phát điện giúp BIWASE xử lý thêm rác thải và có thêm doanh thu bán điện bên cạnh phí xử lý rác, thay cho chôn lấp.",
+   "affected_factors": [
+    "capex",
+    "revenue",
+    "capacity",
+    "debt"
+   ],
+   "effect_vi": "Trong thời gian xây dựng, dự án làm tăng chi đầu tư; khi vận hành, doanh thu đến từ phí xử lý rác và bán điện, chi phí gồm khấu hao và vận hành lò đốt.",
+   "investment": {
+    "value_text": "45 million USD, equivalent to 1,150 billion VND",
+    "source_ref": "S1"
+   },
+   "capacity": {
+    "value_text": "24 MW (Phase 1: 12 MW)",
+    "source_ref": "S2"
+   },
+   "timeline": {
+    "value_text": "progress about 35%",
+    "source_ref": "S3"
+   },
+   "milestones": [
+    "Khởi công (S1)",
+    "Tiến độ khoảng 35% tại thời điểm bản cáo bạch (S3)"
+   ],
+   "risks_vi": [
+    "Chậm tiến độ lắp đặt thiết bị lò đốt, lò hơi, tua bin",
+    "Giá bán điện từ rác và cơ chế đấu nối",
+    "Khối lượng rác đầu vào và phí xử lý"
+   ],
+   "uncertainties_vi": [
+    "Bản cáo bạch không nêu ngày dự kiến vận hành.",
+    "Bản tiếng Anh dịch sai 'nhà máy nước' thành 'Nuclear Power Plant' ở nhiều chỗ; các trích dẫn dùng ở đây tránh những câu đó."
+   ],
+   "explanation": {
+    "what_happened": "BIWASE khởi công nhà máy điện rác 24 MW (giai đoạn 1: 12 MW), tổng vốn 45 triệu USD, khoảng 1.150 tỷ đồng; tiến độ đạt khoảng 35%.",
+    "meaning": "Nhà máy đốt rác sinh hoạt để tạo hơi nước chạy tua bin phát điện, thay vì chôn lấp rác.",
+    "why_it_matters": "Công ty có thêm nguồn thu từ bán điện và tăng năng lực xử lý rác, một mảng đang có nhu cầu tăng.",
+    "affected_factor": "Chi đầu tư, nợ vay; doanh thu xử lý rác và bán điện khi vận hành.",
+    "when": "Khi giai đoạn 1 hoàn thành; tài liệu chưa nêu ngày cụ thể.",
+    "confirmed": "Công suất, tổng vốn và tiến độ do BIWASE công bố trong bản cáo bạch đã ký.",
+    "uncertain": "Ngày vận hành và giá bán điện.",
+    "risks": "Chậm tiến độ, giá điện, lượng rác đầu vào."
+   },
+   "status_history": [
+    {
+     "status": "UNDER_CONSTRUCTION",
+     "effective_date": "2025-06",
+     "source_ref": "S1",
+     "note": "kick-off ceremony listed under 06/2025 in the prospectus timeline; about 35% progress per the prospectus"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BWE_PROSPECTUS2026_EN",
+     "page": 30,
+     "quote": "The Kick-off Ceremony of the BIWASE Waste-to-Energy Plant project with a capacity of 24MW, with a total investment of 45 million USD, equivalent to 1,150 billion VND."
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "BWE_PROSPECTUS2026_EN",
+     "page": 72,
+     "quote": "now BIWASE Waste-to-Energy Plant project with a capacity of 24 MW Phase 1 with a capacity of 12 MW"
+    },
+    {
+     "source_ref": "S3",
+     "document_id": "BWE_PROSPECTUS2026_EN",
+     "page": 72,
+     "quote": "The project implementation progress so far has reached about 35%."
+    }
+   ]
+  },
+  {
+   "development_id": "BWE-PHU-QUOC-APEC-PROJECTS",
+   "ticker": "BWE",
+   "name": "Dự án tại Phú Quốc phục vụ APEC 2027: nhà máy nước hồ Cửa Cạn và khu xử lý rác Bãi Bổn",
+   "kind": "infrastructure_project",
+   "location": "Đặc khu Phú Quốc (An Giang)",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Ngày 24 tháng Chín năm 2025, BIWASE dự lễ khởi công chuỗi dự án hạ tầng phục vụ Tuần lễ Cấp cao APEC 2027 tại Phú Quốc, trong đó công ty được chọn thực hiện nhà máy nước hồ Cửa Cạn công suất 50.000 m3/ngày và khu xử lý rác Bãi Bổn công suất 250 tấn/ngày.",
+   "why_it_matters_vi": "Đây là bước mở rộng địa bàn hoạt động của BIWASE ra ngoài khu vực Bình Dương cũ, ở cả hai mảng nước sạch và xử lý rác.",
+   "affected_factors": [
+    "capacity",
+    "capex",
+    "revenue",
+    "competitive_position"
+   ],
+   "effect_vi": "Chi đầu tư tăng khi xây dựng; khi vận hành, sản lượng nước bán và phí xử lý rác tăng.",
+   "investment": null,
+   "capacity": {
+    "value_text": "Cua Can Lake Water Plant 50,000 m3/day; Bai Bon Waste Treatment Area 250 tons/day",
+    "source_ref": "S1"
+   },
+   "timeline": null,
+   "milestones": [
+    "24/9/2025: lễ khởi công (S1)"
+   ],
+   "risks_vi": [
+    "Áp lực tiến độ gắn với sự kiện APEC 2027",
+    "Giá nước và phí xử lý rác tại địa phương mới"
+   ],
+   "uncertainties_vi": [
+    "Bản cáo bạch không nêu vốn đầu tư và ngày vận hành của hai dự án trên trang trích dẫn."
+   ],
+   "explanation": {
+    "what_happened": "BIWASE được chọn thực hiện nhà máy nước hồ Cửa Cạn (50.000 m3/ngày) và khu xử lý rác Bãi Bổn (250 tấn/ngày) tại Phú Quốc; lễ khởi công ngày 24 tháng Chín năm 2025.",
+    "meaning": "Công ty xây thêm nhà máy nước và khu xử lý rác ở một địa phương mới.",
+    "why_it_matters": "Thêm công suất ở địa bàn mới giúp tăng quy mô hai mảng chính là nước sạch và môi trường.",
+    "affected_factor": "Công suất, chi đầu tư, doanh thu nước và xử lý rác.",
+    "when": "Gắn với Tuần lễ Cấp cao APEC 2027.",
+    "confirmed": "Việc được chọn và lễ khởi công do BIWASE công bố trong bản cáo bạch.",
+    "uncertain": "Vốn đầu tư, hình thức hợp đồng và ngày vận hành.",
+    "risks": "Tiến độ gấp, cơ chế giá tại địa phương."
+   },
+   "status_history": [
+    {
+     "status": "UNDER_CONSTRUCTION",
+     "effective_date": "2025-09-24",
+     "source_ref": "S1",
+     "note": "groundbreaking ceremony"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BWE_PROSPECTUS2026_EN",
+     "page": 30,
+     "quote": "On September 24, 2025, the Company attended the groundbreaking ceremony of a series of infrastructure projects for the APEC Summit Week 2027 in Phu Quoc Special Economic Zone - An Giang Province, in which, BIWASE was selected to implement two key projects, namely Cua Can Lake Water Plant, CS 50,000m3/day and Bai Bon Waste Treatment Area, CS 250 tons/day."
+    }
+   ]
+  },
+  {
+   "development_id": "BWE-PUBLIC-OFFERING-2026",
+   "ticker": "BWE",
+   "name": "Chào bán thêm cổ phiếu ra công chúng năm 2026",
+   "kind": "other",
+   "location": null,
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BIWASE chào bán 31.418.377 cổ phiếu với giá 37.000 đồng/cổ phiếu; số tiền dự kiến thu được là 1.162.479.949.000 đồng, dùng để tăng vốn chủ sở hữu và nâng cao năng lực tài chính.",
+   "why_it_matters_vi": "Công ty đang đầu tư nhiều dự án nước và môi trường; vốn chủ tăng giúp giảm nhu cầu vay, nhưng số cổ phiếu tăng làm lợi nhuận trên mỗi cổ phiếu bị pha loãng.",
+   "affected_factors": [
+    "debt",
+    "cash_flow",
+    "capex"
+   ],
+   "effect_vi": "Tiền thu về làm tăng tiền mặt và vốn chủ; số cổ phiếu lưu hành tăng.",
+   "investment": {
+    "value_text": "VND 1,162,479,949,000 (expected proceeds)",
+    "source_ref": "S2"
+   },
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Bản cáo bạch ký ngày 2026-07-03 (S1)"
+   ],
+   "risks_vi": [
+    "Đợt chào bán không bán hết",
+    "Pha loãng lợi nhuận trên mỗi cổ phiếu"
+   ],
+   "uncertainties_vi": [
+    "Kết quả đợt chào bán chưa được kiểm tra trong gói này.",
+    "Bản cáo bạch nói tiền thu được không dùng cho một dự án cụ thể."
+   ],
+   "explanation": {
+    "what_happened": "BIWASE công bố bản cáo bạch chào bán 31.418.377 cổ phiếu, giá 37.000 đồng, dự kiến thu 1.162.479.949.000 đồng.",
+    "meaning": "Công ty huy động thêm tiền từ cổ đông thay vì vay ngân hàng.",
+    "why_it_matters": "Vốn chủ lớn hơn giúp công ty có tiền cho các dự án và giảm áp lực nợ vay.",
+    "affected_factor": "Nợ vay, dòng tiền tài chính, số cổ phiếu lưu hành.",
+    "when": "Sau khi đợt chào bán hoàn tất.",
+    "confirmed": "Số cổ phiếu, giá chào bán và số tiền dự kiến do công ty công bố trong bản cáo bạch.",
+    "uncertain": "Kết quả thực tế của đợt chào bán.",
+    "risks": "Không bán hết cổ phiếu, pha loãng."
+   },
+   "status_history": [
+    {
+     "status": "APPROVED",
+     "effective_date": "2026-07-03",
+     "source_ref": "S1",
+     "note": "prospectus published for an SSC-registered public offering; offering result not checked"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BWE_PROSPECTUS2026_EN",
+     "page": 3,
+     "quote": "VND 37,000 per share : 31,418,377 shares"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "BWE_PROSPECTUS2026_EN",
+     "page": 149,
+     "quote": "The amount of proceeds from the stock offering is expected to be: VND 1,162,479,949,000."
+    },
+    {
+     "source_ref": "S3",
+     "document_id": "BWE_PROSPECTUS2026_EN",
+     "page": 149,
+     "quote": "The Company issues more shares to the public to raise capital to increase equity and improve the Company's financial capacity."
+    }
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "ticker": "POW",
+   "outcome": "FOUND",
+   "documents": [
+    "POW_IR_PR2025",
+    "POW_AGM2026_BOARD_EN"
+   ],
+   "note": "FY2025 annual report (Vietstock mirror copy, POW_AR2025.pdf) is a scanned image without text: not searchable. Searched instead: investor press release FY2025 (all 12 pages) and the English AGM 2026 Board report (OCR text; searched for LNG, MW, project, Nhon Trach, Quynh Lap, Vung Ang). The AGM business report 1079 (English, OCR) was read but its text is too garbled to quote; it also lists Lam Son pumped storage (1,440 MW), Nam Sum 3 (Laos) and a Xekong coal project as research tasks, not included."
+  },
+  {
+   "ticker": "BSR",
+   "outcome": "FOUND",
+   "documents": [
+    "BSR_AR2025"
+   ],
+   "note": "FY2025 annual report (45 pages, text layer) searched for dự án, NCMR, nâng cấp, mở rộng, đầu tư, kế hoạch 2026, USD, SAF. AGM 2026 documents not obtained. Also noted but not included: 2025 stock dividend / bonus issue raising charter capital from 31,004.99 to 50,072.99 VND billion (p34, corporate action), SAF / E10 product trials (p8, p25)."
+  },
+  {
+   "ticker": "PLX",
+   "outcome": "FOUND",
+   "documents": [
+    "PLX_AR2025"
+   ],
+   "note": "FY2025 annual report (114 pages, text layer) searched for dự án, đầu tư, kế hoạch 2026, cửa hàng, kho, trạm sạc, V-Green, thoái vốn. Not included: planned divestment from associate PJICO (p90, no timing); 2026 store counts (interleaved table columns). AGM 2026 documents not searched."
+  },
+  {
+   "ticker": "REE",
+   "outcome": "FOUND",
+   "documents": [
+    "REE_AR2025"
+   ],
+   "note": "FY2025 annual report (81 pages, text layer) searched for khởi công, MW, nước sạch, đưa vào vận hành, e.town, M&A. Not included: Thac Ba 2 hydropower 18.9 MW COD April 2025 (associate, 35.60%, p16); divestment from Ninh Binh thermal power early 2025 (p6). AGM 2026 documents not searched."
+  },
+  {
+   "ticker": "BWE",
+   "outcome": "FOUND",
+   "documents": [
+    "BWE_PROSPECTUS2026_EN"
+   ],
+   "note": "No FY2025 annual report PDF found (not on the Vietstock mirror; company site not searched further). Searched the signed English prospectus of 2026-07-03 (190 pages): company history 2025 (p29-30), projects (p72), offering purpose and use of proceeds (p149). Also seen, not included: Long An D1200 pipeline (p72), divestments of BIWELCO / Vinh Long Water / Phu Hung Long (p30), 43% stake in Tan Hiep Water Investment JSC (p30)."
+  }
+ ],
+ "not_completed": [
+  {
+   "ticker": "GAS",
+   "reason": "FY2025 annual report (Vietstock mirror copy GAS_AR2025.pdf) is a scanned image without text; pvgas.com.vn refused automated access (HTTP 403), AGM 2026 documents not obtained."
+  },
+  {
+   "ticker": "NT2",
+   "reason": "FY2025 annual report (Vietstock mirror copy NT2_AR2025.pdf) is a scanned image without text (only the stamp line is extractable); AGM 2026 documents not searched within the time budget."
+  }
+ ]
+}

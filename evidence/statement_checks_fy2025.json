@@ -1,0 +1,58 @@
+{
+ "schema": "statement-checks-1",
+ "purpose": "Reconcile the VCI statement values used by the calculation engine (incl. the parent-attributable inputs of decision D4) with the audited consolidated statements of the official evidence pack. Values copied from the PDF pages cited; printed_value in the document unit, negative for numbers printed in brackets.",
+ "curated": "2026-11-22 (Pass 13) from pdftotext output of the checksummed local PDFs; not yet reviewed by the owner",
+ "not_covered": {
+  "VNM": "VNM_CFS2025_audited.pdf has no text layer (scanned)",
+  "HPG": "HPG_CFS2025_audited.pdf has no text layer (scanned)",
+  "SSI": "SSI_AR2025_en.pdf does not contain the financial statements (only a charter capital / equity figure on page 6)",
+  "VCB": "no VCB document in the project (VCB FY2025 balance sheet remains UNRESOLVED)"
+ },
+ "documents": [
+  {"document_id": "TCB_VAS_CFS2025_EN", "unit": "VND million", "statement_scope": "CONSOLIDATED"},
+  {"document_id": "FPT_AR2025_EN", "unit": "VND", "statement_scope": "CONSOLIDATED"}
+ ],
+ "line_checks": [
+  {"id": "TCB-2025-bs-total-assets", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 8, "label": "TOTAL ASSETS", "printed_value": 1192344137, "table": "balance_sheet", "item_id": "total_assets", "fiscal_year": 2025},
+  {"id": "TCB-2024-bs-total-assets", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 8, "label": "TOTAL ASSETS", "printed_value": 978798549, "table": "balance_sheet", "item_id": "total_assets", "fiscal_year": 2024},
+  {"id": "TCB-2025-bs-total-liabilities", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 9, "label": "TOTAL LIABILITIES", "printed_value": 1012842695, "table": "balance_sheet", "item_id": "total_liabilities", "fiscal_year": 2025},
+  {"id": "TCB-2024-bs-total-liabilities", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 9, "label": "TOTAL LIABILITIES", "printed_value": 830858928, "table": "balance_sheet", "item_id": "total_liabilities", "fiscal_year": 2024},
+  {"id": "TCB-2025-bs-total-equity", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 9, "label": "TOTAL SHAREHOLDERS’ EQUITY", "printed_value": 179501442, "table": "balance_sheet", "item_id": "owners_equity", "fiscal_year": 2025},
+  {"id": "TCB-2024-bs-total-equity", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 9, "label": "TOTAL SHAREHOLDERS’ EQUITY", "printed_value": 147939621, "table": "balance_sheet", "item_id": "owners_equity", "fiscal_year": 2024},
+  {"id": "TCB-2025-bs-nci", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 9, "label": "Non-controlling interests", "printed_value": 9456938, "table": "balance_sheet", "item_id": "minority_interest", "fiscal_year": 2025},
+  {"id": "TCB-2024-bs-nci", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 9, "label": "Non-controlling interests", "printed_value": 2520466, "table": "balance_sheet", "item_id": "minority_interest", "fiscal_year": 2024},
+  {"id": "TCB-2025-is-profit-after-tax", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 11, "label": "Profit after tax", "printed_value": 25954472, "table": "income_statement", "item_id": "net_profit_loss_after_tax", "fiscal_year": 2025},
+  {"id": "TCB-2024-is-profit-after-tax", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 11, "label": "Profit after tax", "printed_value": 21760104, "table": "income_statement", "item_id": "net_profit_loss_after_tax", "fiscal_year": 2024},
+  {"id": "TCB-2025-is-nci", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 11, "label": "Non-controlling interests", "printed_value": -664242, "table": "income_statement", "item_id": "minority_interest", "fiscal_year": 2025},
+  {"id": "TCB-2024-is-nci", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 11, "label": "Non-controlling interests", "printed_value": -237176, "table": "income_statement", "item_id": "minority_interest", "fiscal_year": 2024},
+  {"id": "TCB-2025-is-parent-profit", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 11, "label": "Net profit contributed to the Bank’s", "printed_value": 25290230, "table": "income_statement", "item_id": "attributable_to_parent_company", "fiscal_year": 2025},
+  {"id": "TCB-2024-is-parent-profit", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 11, "label": "Net profit contributed to the Bank’s", "printed_value": 21522928, "table": "income_statement", "item_id": "attributable_to_parent_company", "fiscal_year": 2024},
+
+  {"id": "FPT-2025-bs-total-assets", "document_id": "FPT_AR2025_EN", "pdf_page": 167, "label": "TOTAL ASSETS", "printed_value": 88141991634625, "table": "balance_sheet", "item_id": "total_assets", "fiscal_year": 2025},
+  {"id": "FPT-2024-bs-total-assets", "document_id": "FPT_AR2025_EN", "pdf_page": 167, "label": "TOTAL ASSETS", "printed_value": 71999995678620, "table": "balance_sheet", "item_id": "total_assets", "fiscal_year": 2024},
+  {"id": "FPT-2025-bs-liabilities", "document_id": "FPT_AR2025_EN", "pdf_page": 168, "label": "LIABILITIES", "printed_value": 44393950887086, "table": "balance_sheet", "item_id": "liabilities", "fiscal_year": 2025},
+  {"id": "FPT-2024-bs-liabilities", "document_id": "FPT_AR2025_EN", "pdf_page": 168, "label": "LIABILITIES", "printed_value": 36272455573820, "table": "balance_sheet", "item_id": "liabilities", "fiscal_year": 2024},
+  {"id": "FPT-2025-bs-owners-equity", "document_id": "FPT_AR2025_EN", "pdf_page": 169, "label": "OWNERS’ EQUITY", "printed_value": 43748040747539, "table": "balance_sheet", "item_id": "owners_equity", "fiscal_year": 2025},
+  {"id": "FPT-2024-bs-owners-equity", "document_id": "FPT_AR2025_EN", "pdf_page": 169, "label": "OWNERS’ EQUITY", "printed_value": 35727540104800, "table": "balance_sheet", "item_id": "owners_equity", "fiscal_year": 2024},
+  {"id": "FPT-2025-bs-nci", "document_id": "FPT_AR2025_EN", "pdf_page": 169, "label": "Non-controlling interests", "printed_value": 7265096802767, "table": "balance_sheet", "item_id": "minority_interests", "fiscal_year": 2025},
+  {"id": "FPT-2024-bs-nci", "document_id": "FPT_AR2025_EN", "pdf_page": 169, "label": "Non-controlling interests", "printed_value": 5933309621004, "table": "balance_sheet", "item_id": "minority_interests", "fiscal_year": 2024},
+  {"id": "FPT-2025-is-profit-after-tax", "document_id": "FPT_AR2025_EN", "pdf_page": 171, "label": "Profit after tax", "printed_value": 11232339450734, "table": "income_statement", "item_id": "net_profit_loss_after_tax", "fiscal_year": 2025},
+  {"id": "FPT-2024-is-profit-after-tax", "document_id": "FPT_AR2025_EN", "pdf_page": 171, "label": "Profit after tax", "printed_value": 9427422530444, "table": "income_statement", "item_id": "net_profit_loss_after_tax", "fiscal_year": 2024},
+  {"id": "FPT-2025-is-parent-profit", "document_id": "FPT_AR2025_EN", "pdf_page": 171, "label": "Shareholders of parent company", "printed_value": 9376127629501, "table": "income_statement", "item_id": "attributable_to_parent_company", "fiscal_year": 2025},
+  {"id": "FPT-2024-is-parent-profit", "document_id": "FPT_AR2025_EN", "pdf_page": 171, "label": "Shareholders of parent company", "printed_value": 7856767812178, "table": "income_statement", "item_id": "attributable_to_parent_company", "fiscal_year": 2024},
+  {"id": "FPT-2025-is-nci", "document_id": "FPT_AR2025_EN", "pdf_page": 171, "label": "Non-controlling interests", "printed_value": 1856211821233, "table": "income_statement", "item_id": "minority_interests", "fiscal_year": 2025},
+  {"id": "FPT-2024-is-nci", "document_id": "FPT_AR2025_EN", "pdf_page": 171, "label": "Non-controlling interests", "printed_value": 1570654718266, "table": "income_statement", "item_id": "minority_interests", "fiscal_year": 2024}
+ ],
+ "composition_checks": [
+  {"id": "TCB-2025-equity-includes-nci", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 9,
+   "meaning": "TCB total shareholders' equity (VCI owners_equity) includes non-controlling interests, so parent equity = owners_equity - minority_interest",
+   "total": {"label": "TOTAL SHAREHOLDERS’ EQUITY", "value": 179501442},
+   "parts": [{"label": "Share capital", "value": 78626366}, {"label": "Reserves", "value": 28644562},
+             {"label": "Retained earnings", "value": 62773576}, {"label": "Non-controlling interests", "value": 9456938}]},
+  {"id": "TCB-2024-equity-includes-nci", "document_id": "TCB_VAS_CFS2025_EN", "pdf_page": 9,
+   "meaning": "same composition at 31 December 2024 (opening balance of the FY2025 averages)",
+   "total": {"label": "TOTAL SHAREHOLDERS’ EQUITY", "value": 147939621},
+   "parts": [{"label": "Share capital", "value": 78412544}, {"label": "Reserves", "value": 24787305},
+             {"label": "Retained earnings", "value": 42219306}, {"label": "Non-controlling interests", "value": 2520466}]}
+ ]
+}

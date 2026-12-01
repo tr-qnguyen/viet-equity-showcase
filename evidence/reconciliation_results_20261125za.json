@@ -1,0 +1,153 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-25",
+ "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced",
+ "line_checks": [
+  {
+   "id": "VCK-2025-balance_sheet-total_assets-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 46,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2024-balance_sheet-total_assets-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 46,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2025-balance_sheet-liabilities-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 46,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2024-balance_sheet-liabilities-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 46,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2025-balance_sheet-owners_equity-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 46,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2024-balance_sheet-owners_equity-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 46,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2025-income_statement-net_sales-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 48,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2024-income_statement-net_sales-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 48,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2025-income_statement-net_profit_loss_after_tax-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 48,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2024-income_statement-net_profit_loss_after_tax-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 48,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2025-cash_flow-net_cash_inflows_outflows_from_operating_activities-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 49,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced"
+  },
+  {
+   "id": "VCK-2024-cash_flow-net_cash_inflows_outflows_from_operating_activities-s8",
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VCK_AR2025_en_r3",
+   "pdf_page": 49,
+   "status": "MISMATCH",
+   "checks_file": "reconciliation_results_20261125za.json",
+   "method": "page-spread image viewed (scanned, image-only pages): VPS Securities JSC annual report 2025 (English), pdf pp.46-49 (printed pp.90-97), statement of financial position B01-CTCK / income statement B02-CTCK / cash flow B03-CTCK, unit VND; the statements are NOT titled consolidated or separate (scope not stated on the page); OCR candidates checked against the image; 2024 = the 31 December 2024 and 2024 comparative columns. The printed 2024 operating cash flow (6,220,354,107,990 outflow) differs from the stored value by 954,250,000 VND: recorded as MISMATCH, not forced",
+   "stored": -6219399857990.0,
+   "printed_in_vnd": -6220354107990
+  }
+ ]
+}

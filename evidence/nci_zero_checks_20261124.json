@@ -1,0 +1,15 @@
+{
+ "schema": "nci-zero-checks-1",
+ "checked": "2026-11-24",
+ "rule": "A stored non-controlling interest of 0 is accepted only when an audited document shows it (every subsidiary 100 % owned, or an explicit zero line).",
+ "confirmed": [
+  {"ticker": "ACB", "years": [2024, 2025], "document": "data/company_documents/ACB_FS2025_Consol_VN_r2.pdf", "page": 14,
+   "evidence": "subsidiary table at 31/12/2025 and 31/12/2024: ACBS, ACBA, ACBL 100 % / 100 %, ACBC 100 % indirect through ACBS"}
+ ],
+ "not_confirmed": [
+  {"ticker": "STB", "note": "AFS2025 page 83: six directly owned subsidiaries; the four rows read show 100 % on both dates, two rows not verified"},
+  {"ticker": "MSB", "note": "AR2025 names one subsidiary (TNEX Finance) at 100 %, not read from the audited statement note"},
+  {"ticker": "SHB", "note": "AFS2025 shows at least one subsidiary at 100 %; the full table was not verified"},
+  {"ticker": "LPB, NVB, SSB, VIB, TCX, VCK, VPX", "note": "no ownership table or explicit zero line found in the local official documents"}
+ ]
+}

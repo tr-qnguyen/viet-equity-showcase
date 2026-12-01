@@ -1,0 +1,58 @@
+{
+ "schema": "relationship-candidates-1",
+ "prepared": "2026-11-25",
+ "method": "scratch_work/rel_scan.py: sentences of the 50 tickers' FY2025 annual-report text layers that name another tracked company and a customer / supplier keyword (17 sentences)",
+ "status": "CANDIDATES ONLY: not loaded into the API, no semantic review by the owner",
+ "candidates": [
+  {
+   "from": "VHM",
+   "counterparty": "VIC",
+   "type": "SUPPLIER (related party)",
+   "doc": "VHM_AR2025_EN.pdf",
+   "page": 123,
+   "quote": "Vingroup JSC Parent company Payables for goods purchased and services rendered 468,856 18,220",
+   "judgement": "SUPPORTED as a related-party payable for goods and services; amounts, products and unit are not stated in the quote"
+  },
+  {
+   "from": "SSB",
+   "counterparty": "PLX",
+   "type": "CUSTOMER (bank client, not a supply chain edge)",
+   "doc": "SSB_AR2025.pdf",
+   "page": 21,
+   "quote": "Large, long-standing customers in the energy sector (EVN, Petrolimex).",
+   "judgement": "SUPPORTED as a banking customer; Petrolimex is read as PLX (alias), not a product supply chain"
+  }
+ ],
+ "rejected": [
+  {
+   "from": "VIC",
+   "counterparty": "VHM / VPL",
+   "reason": "sentences describe the subsidiary's own customers, not a link between the two companies"
+  },
+  {
+   "from": "MCH",
+   "counterparty": "MSN",
+   "reason": "supplier categorisation policy of the group, not a supplier relationship"
+  },
+  {
+   "from": "HDB",
+   "counterparty": "VJC",
+   "reason": "strategic partnership for distribution; no supplier / customer wording"
+  },
+  {
+   "from": "NVB",
+   "counterparty": "FPT",
+   "reason": "card promotion partner (FPT Shop discount): marketing, not supply chain"
+  },
+  {
+   "from": "VCB / TCB",
+   "counterparty": "HVN",
+   "reason": "share purchase / customer base wording: ownership or banking relation, not supply chain"
+  },
+  {
+   "from": "MSR",
+   "counterparty": "MSN / TCB",
+   "reason": "related-party service purchase from the parent (ownership link) / description of a bank"
+  }
+ ]
+}

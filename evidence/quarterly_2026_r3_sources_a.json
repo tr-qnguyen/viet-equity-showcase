@@ -1,0 +1,230 @@
+{
+ "schema": "quarterly-sources-1",
+ "agent": "A",
+ "checked_at": "2026-11-24",
+ "tickers": {
+  "TCX": {
+   "status": "FOUND",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "UNKNOWN",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-10-23",
+     "source_url": "https://www.tcbs.com.vn/wp-content/uploads/2026/10/Financial-Statements-for-the-Third-Quarter-of-2026.pdf",
+     "local_file": "data/company_documents/TCX_Q3-2026_r3.pdf",
+     "sha256": "275a98e3b0089c43b6085ceb28ed6f7f116145d00bc88b0d50cbcd0b689fde11",
+     "text_layer": "text",
+     "pages": 65,
+     "statement_pages": {
+      "balance_sheet": 5,
+      "income_statement": 9,
+      "cash_flow": 12
+     },
+     "note": "English; forms B01A/B02A/B03A-CTCK; no 'consolidated'/'separate' wording found in text (scope not stated); no review wording, so UNAUDITED is inferred; published_date is the HTTP last-modified header, not a printed date; balance sheet continues on PDF pages 6-8, income statement 10-11, cash flow 13-14"
+    }
+   ],
+   "checked": [
+    "https://www.tcbs.com.vn/en/investor-relations 200 (lists the Q3 2026 PDF)",
+    "https://www.tcbs.com.vn/wp-content/uploads/2026/10/Financial-Statements-for-the-Third-Quarter-of-2026.pdf 200 application/pdf",
+    "https://www.tcbs.com.vn/en/investors/financial-information/financial-statements/ 404"
+   ],
+   "blocker": null
+  },
+  "VPL": {
+   "status": "BLOCKED",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-10-29",
+     "source_url": "https://statics.vinpearl.com/20261029 _VPL_ BCTC_hop_nhat QIII.2026 1.pdf",
+     "local_file": "data/company_documents/VPL_Q3-2026_consol_r3.pdf",
+     "sha256": "d7985823e71ade972db7645ca736b988b4cb319744d583308da6bd09ef2ffd1b",
+     "text_layer": "image_only",
+     "pages": 53,
+     "statement_pages": {
+      "balance_sheet": null,
+      "income_statement": null,
+      "cash_flow": null
+     },
+     "note": "downloaded, no text layer (pdftotext returns nothing); date from filename; URL has spaces, fetch with %20"
+    }
+   ],
+   "checked": [
+    "https://www.vinpearl.com/vi/quan-he-co-dong 200 (lists Q3 2026 consolidated + separate)",
+    "https://www.vinpearl.com/vi/bao-cao-tai-chinh 200 (lists Q1, Q2, Q3 2026)",
+    "https://statics.vinpearl.com/20261029 _VPL_ BCTC_hop_nhat QIII.2026 1.pdf 200, image_only",
+    "https://statics.vinpearl.com/20261029 - VPL - BCTC_rieng Quy III 2026 1.pdf 200, image_only (separate, not saved)",
+    "https://statics.vinpearl.com/20260428 - VPL - BCTC hop nhat Quy I 2026 VIE_1777365744.pdf 200, image_only (not saved)",
+    "https://statics.vinpearl.com/20260730 - VPL - BCTC hop nhat Quy 2 2026.pdf 200, image_only (not saved)",
+    "https://statics.vinpearl.com/20260827 - VPL - BCTC hop nhat Quy 2 2026.pdf 200, image_only (not saved)",
+    "https://www.vinpearl.com/en/investor-relations 404; https://ir.vinpearl.com 000",
+    "https://www.hsx.vn 200 but SPA; HOSE API probe was denied by the permission system, not retried"
+   ],
+   "blocker": "Every Vinpearl statements PDF (Q1, Q2, Q2 later version, Q3, consolidated and separate) is a scanned image with no text layer; no XBRL/Excel/English text version offered on the official page."
+  },
+  "BVH": {
+   "status": "BLOCKED",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "REVIEWED",
+     "published_date": "2026-11-13",
+     "source_url": "https://baoviet.com.vn/sites/default/files/2026-11/20261113 - BCTCHN quy 3 nam 2026 sau soat xet da ky.pdf",
+     "local_file": "data/company_documents/BVH_Q3-2026_consol_reviewed_r3.pdf",
+     "sha256": "6da0133e8c8f1c978575b3d5e000be07c2ccb914b3752c3cbcb44cd56bd0ac26",
+     "text_layer": "image_only",
+     "pages": 105,
+     "statement_pages": {
+      "balance_sheet": null,
+      "income_statement": null,
+      "cash_flow": null
+     },
+     "note": "Vietnamese reviewed 9M statements; text layer is only about 350 characters in 105 pages (stamp/cover), no statement text"
+    },
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "REVIEWED",
+     "published_date": "2026-11-13",
+     "source_url": "https://baoviet.com.vn/sites/default/files/2026-11/20261113 - BVH - Consolidate Financial Statements nine-month period 2026 (reviewed) signed.pdf",
+     "local_file": "data/company_documents/BVH_Q3-2026_consol_reviewed_EN_r3.pdf",
+     "sha256": "89e04275dab48f9f2f2d09a57fad821687b6d3538deea0ef1382fc62dac49e1e",
+     "text_layer": "image_only",
+     "pages": 105,
+     "statement_pages": {
+      "balance_sheet": null,
+      "income_statement": null,
+      "cash_flow": null
+     },
+     "note": "English reviewed version, same problem"
+    }
+   ],
+   "checked": [
+    "https://baoviet.com.vn/vi/bao-cao-tai-chinh 200 (titles only up to Q2/2026, no file links rendered)",
+    "https://baoviet.com.vn/vi/quan-he-co-dong?field_doc_year=60 200 (year filter 2026 lists every 2026 disclosure file, incl. Q3 unreviewed 2026-10-30, reviewed 2026-11-13, H1 reviewed 2026-08-28)",
+    "VN reviewed Q3 consolidated PDF 200 image_only",
+    "EN reviewed Q3 consolidated PDF 200 image_only",
+    "https://baoviet.com.vn/sites/default/files/2026-10/20261030 - BVH - BCTC hop nhat quy 3 nam 2026 (truoc soat xet).pdf 200 image_only (not saved)",
+    "https://baoviet.com.vn/sites/default/files/2026-10/20261030 - BVH - Consolidated Financial Statements nine-month period 2026 (unreviewed).pdf 200 image_only (not saved)",
+    "H1 2026 reviewed files (2026-09/20260828 ...) listed, not downloaded",
+    "https://www.bvh.com.vn 000"
+   ],
+   "blocker": "The BVH Q3 2026 consolidated statements tested (reviewed VN + EN, unreviewed VN + EN) are scanned images (about 350 characters of text in 105 pages). Untested: the H1 and Q1 2026 filings."
+  },
+  "VIC": {
+   "status": "BLOCKED",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-10-30",
+     "source_url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam 2026/Q3/Interim consolidated financial statements_Q3.2026.pdf",
+     "local_file": "data/company_documents/VIC_Q3-2026_consol_r3.pdf",
+     "sha256": "4a56bcbeb2ca423810ad494107c1e75bbd9f2bf28203509159536d8ac69dfbb6",
+     "text_layer": "image_only",
+     "pages": 73,
+     "statement_pages": {
+      "balance_sheet": null,
+      "income_statement": null,
+      "cash_flow": null
+     },
+     "note": "English; no text layer"
+    },
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-10-30",
+     "source_url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam 2026/Q3/Bao cao tai chinh hop nhat giua nien do_Q3.2026.pdf",
+     "local_file": "data/company_documents/VIC_Q3-2026_consol_vi_r3.pdf",
+     "sha256": "6f5cc35374d525fbae0a6bd901c7c220102aa29a91de94e1923d905b12f5e264",
+     "text_layer": "image_only",
+     "pages": 73,
+     "statement_pages": {
+      "balance_sheet": null,
+      "income_statement": null,
+      "cash_flow": null
+     },
+     "note": "Vietnamese; no text layer"
+    }
+   ],
+   "checked": [
+    "vingroup.net pages: Cloudflare 'Just a moment' 403 on most requests, intermittently 200 for www.vingroup.net/en/investor-relations/financial-statement and vingroup.net/quan-he-co-dong/bao-cao-tai-chinh (plain requests, no bypass)",
+    "https://www.vingroup.net/en/investor-relations/financial-statement/2026 200 (lists CDN links)",
+    "https://ircdn.vingroup.net/... Q3 English consolidated 200 image_only",
+    "https://ircdn.vingroup.net/... Q3 Vietnamese consolidated 200 image_only",
+    "Q2 2026 reviewed consolidated also listed on the same page (not downloaded)",
+    "https://ir.vingroup.net 000"
+   ],
+   "blocker": "Official Q3 2026 consolidated statements (Vietnamese and English) downloaded but both are image-only PDFs."
+  },
+  "VIB": {
+   "status": "BLOCKED",
+   "documents": [],
+   "checked": [
+    "https://www.vib.com.vn/vn/nha-dau-tu 200 but 1850-byte proof-of-work 'Challenge Validation' page",
+    "vib.com.vn /en/nha-dau-tu/ket-qua-kinh-doanh, /vn/nha-dau-tu/bao-cao-tai-chinh, /en/nha-dau-tu/bao-cao-tai-chinh, cong-bo-thong-tin?uri=..., /sitemap.xml, /sitemap_index.xml: all the same challenge page",
+    "https://www.vib.com.vn/wps/wcm/connect/.../VIB+FY2025+performance+-+ENG.pdf returned HTML, not a PDF",
+    "WebFetch of the vib.com.vn ket-qua-kinh-doanh URL: 403",
+    "https://ir.vib.com.vn 000",
+    "https://www.hsx.vn 200 SPA; HOSE API probe denied by the permission system, not retried",
+    "https://hnx.vn 200 (VIB is HOSE-listed, not useful); https://congbothongtin.ssc.gov.vn and https://www.vsd.vn 000",
+    "WebSearch restricted to vib.com.vn / hsx.vn / hnx.vn / ssc.gov.vn found no Q3 2026 statement file (only a 30/06/2026 Pillar 3 PDF and press pages)"
+   ],
+   "blocker": "vib.com.vn serves a proof-of-work challenge to non-browser clients; not bypassed. No other official route found yielding the document."
+  },
+  "MCH": {
+   "status": "BLOCKED",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-10",
+     "source_url": "https://masanconsumer.com/wp-content/uploads/2026/10/110.-MSC-Consol-CBTT-Q3-2026-EN.pdf",
+     "local_file": "data/company_documents/MCH_Q3-2026_consol_r3.pdf",
+     "sha256": "5bbc672048930b6f29d30cc2776ab3ac9f998d75cd56b661b1d34f8108b88c2a",
+     "text_layer": "image_only",
+     "pages": 59,
+     "statement_pages": {
+      "balance_sheet": null,
+      "income_statement": null,
+      "cash_flow": null
+     },
+     "note": "English; month from URL path, exact date not known; no text layer"
+    },
+    {
+     "period": "H1-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "AUDITED",
+     "published_date": "2026-08",
+     "source_url": "https://masanconsumer.com/wp-content/uploads/2026/08/110.-MSC-Consol-Audited-1H2026-EN.pdf",
+     "local_file": "data/company_documents/MCH_H1-2026_consol_audited_r3.pdf",
+     "sha256": "b29e3e74cfc32b137da1284adb4139b66ba9d208c3d12956780360faefa7c3aa",
+     "text_layer": "image_only",
+     "pages": 70,
+     "statement_pages": {
+      "balance_sheet": null,
+      "income_statement": null,
+      "cash_flow": null
+     },
+     "note": "named audited 1H2026 on the site (review vs audit not checked); no text layer"
+    }
+   ],
+   "checked": [
+    "https://masanconsumer.com/en/financial-information/ 200 (lists Q3 and 1H 2026 statements)",
+    "Q3 2026 consolidated EN PDF 200 image_only",
+    "1H2026 consolidated EN PDF 200 image_only",
+    "https://masanconsumer.com/vi/thong-tin-tai-chinh/ 200 but no 2026 file links in the page",
+    "Separate Q3 and 1H PDFs listed, not downloaded",
+    "https://ir.masanconsumer.com 000; /investor-relations 404"
+   ],
+   "blocker": "Both consolidated statement PDFs are image-only; the MCH Q3 earnings release / presentation on the site have text but are not the statements."
+  }
+ }
+}

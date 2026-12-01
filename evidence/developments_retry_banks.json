@@ -1,0 +1,394 @@
+{
+  "pack_id": "developments_retry_banks_v1",
+  "prepared_at": "2026-11-22",
+  "prepared_by": "research agent retry_banks (owner review pending)",
+  "scope_note": "Retry for VCB, ACB, LPB, VIB, SHB after a first attempt failed. Searched text-layer official documents only (no OCR): SHB Board resolution 40/2025/NQ-HDQT on the 2025 share offering (shb.com.vn, English); LPBank 2026 AGM documents in English (signed company filing, copy hosted by Vietstock); ACB audited consolidated FY2025 financial statements (acb.com.vn, searchable PDF, notes 1 and 21). ACB annual report and AGM notice, VIB annual report: image-only. VCB and VIB: no text official document obtainable (see not_completed).",
+  "documents": [
+    {
+      "id": "SHB_RES_SHARE_OFFERING_2025",
+      "ticker": "SHB",
+      "fiscal_year": 2025,
+      "document_type": "board_resolution_disclosure",
+      "language": "en",
+      "title": "SHB ad hoc information disclosure No. 7845/2025/CV-SHB with Board of Directors Resolution No. 40/2025/NQ-HDQT on the implementation of the share offering/issuance plan to increase charter capital in 2025",
+      "source_url": "https://www.shb.com.vn/wp-content/uploads/2025/12/Resolution-regarding-the-implementation-of-the-share-offering-and-issuance-plan.pdf",
+      "source_page_url": "https://www.shb.com.vn/category/nha-dau-tu/cong-bo-thong-tin/",
+      "publication_date": "2025-12-12",
+      "publication_date_basis": "The disclosure letter states it was published on the SHB website on 12 December 2025; the resolution itself is dated 11 December 2025.",
+      "file_name": "SHB_RES_SHARE_OFFERING_2025.pdf",
+      "sha256": "f795639af5d4a31fbe7ca5014bc3d9b84c3f2340eb892917dbc99debe097d16b"
+    },
+    {
+      "id": "LPB_AGM2026_DOCS_EN",
+      "ticker": "LPB",
+      "fiscal_year": 2025,
+      "document_type": "agm_document",
+      "language": "en",
+      "title": "LPBank (Fortune Vietnam JSCB) 2026 Annual General Meeting of Shareholders documents (English)",
+      "source_url": "https://static2.vietstock.vn/vietstock/2026/4/9/1_lpb123016_2026_4_9_48610ef_en__agm2026documentsca.pdf",
+      "source_page_url": "https://lpbank.com.vn/nha-dau-tu/dai-hoi-co-dong",
+      "publication_date": "2026-04-09",
+      "publication_date_basis": "Documents issued 6 April 2026 (dates on the notice and reports); the digitally signed company filing was posted on Vietstock on 9 April 2026 (date in the file URL). Copy hosted by Vietstock, not by lpbank.com.vn (its investor page loads documents by script).",
+      "file_name": "LPB_AGM2026_DOCS_EN.pdf",
+      "sha256": "55f94d5e32614082853147498a4d62c4ab01917fcfe9a34e73a537557fa45c76"
+    },
+    {
+      "id": "ACB_CFS2025",
+      "ticker": "ACB",
+      "fiscal_year": 2025,
+      "document_type": "audited_consolidated_financial_statements",
+      "language": "vi",
+      "title": "ACB - Báo cáo tài chính hợp nhất đã kiểm toán cho năm tài chính kết thúc ngày 31/12/2025",
+      "source_url": "https://acb.com.vn/acbwebsite/files/ACB-FS2025-Consol-VN_searchable.pdf",
+      "source_page_url": "https://acb.com.vn/nha-dau-tu/bao-cao-tai-chinh",
+      "publication_date": null,
+      "publication_date_basis": "Exact publication date not stated in the file; approved for issue by the Board of Management on 24 February 2026 (auditor's report page). Local copy verified byte-identical (SHA-256) to the acb.com.vn file on 2026-11-22.",
+      "file_name": "ACB_CFS2025.pdf",
+      "sha256": "fb60616ec02e1b4d967100f8370efd4d7b34b1f0fa44da1063bf9075f3498f9a"
+    }
+  ],
+  "developments": [
+    {
+      "development_id": "SHB-2025-CAPITAL-RAISE",
+      "ticker": "SHB",
+      "name": "Tăng vốn điều lệ năm 2025: chào bán 750 triệu cổ phiếu (cổ đông hiện hữu, riêng lẻ, ESOP)",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "SHB thực hiện phương án chào bán / phát hành 750.000.000 cổ phiếu để tăng vốn điều lệ năm 2025, gồm 459.370.384 cổ phiếu chào bán cho cổ đông hiện hữu, 200.000.000 cổ phiếu chào bán riêng lẻ cho nhà đầu tư chứng khoán chuyên nghiệp và 90.629.616 cổ phiếu ESOP cho người lao động. Phương án đã được Đại hội đồng cổ đông thông qua (lấy ý kiến bằng văn bản) và Hội đồng quản trị ra nghị quyết triển khai. Vốn điều lệ dự kiến sau đợt tăng vốn là 53.442.000.240.000 đồng.",
+      "why_it_matters_vi": "Ngân hàng cho vay dựa trên vốn chủ sở hữu: vốn lớn hơn giúp đáp ứng tỷ lệ an toàn vốn và mở rộng dư nợ. Tiền thu từ cổ đông hiện hữu (dự kiến 5.742.129.800.000 đồng) và từ ESOP (dự kiến 906.296.160.000 đồng) được phân bổ vào hoạt động cấp tín dụng, tức là tạo thêm tài sản sinh lãi.",
+      "affected_factors": ["revenue", "profit", "competitive_position"],
+      "effect_vi": "Thêm vốn cho phép tăng dư nợ cho vay, từ đó tăng thu nhập lãi nếu ngân hàng giữ được biên lãi. Số cổ phiếu tăng thêm làm lợi nhuận được chia trên nhiều cổ phiếu hơn (pha loãng) trong ngắn hạn.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "Tờ trình HĐQT 07/2025 ngày 16/10/2025 (S4)",
+        "ĐHĐCĐ thông qua bằng văn bản, Nghị quyết 02/2025 ngày 18/11/2025 (S4)",
+        "HĐQT ra Nghị quyết 40/2025 triển khai ngày 11/12/2025 (S4)",
+        "Bước tiếp theo: hồ sơ đăng ký chào bán với UBCKNN, chốt danh sách cổ đông, phân phối cổ phiếu"
+      ],
+      "risks_vi": [
+        "Cổ đông hiện hữu hoặc nhà đầu tư riêng lẻ có thể không mua hết số cổ phiếu chào bán",
+        "Giá chào bán riêng lẻ phụ thuộc giá thị trường của cổ phiếu SHB trước khi triển khai",
+        "Pha loãng lợi nhuận trên mỗi cổ phiếu nếu tín dụng không tăng tương ứng với vốn mới",
+        "Rủi ro tín dụng tăng khi mở rộng cho vay doanh nghiệp và tài trợ dự án"
+      ],
+      "uncertainties_vi": [
+        "Tài liệu chưa cho biết kết quả chào bán thực tế và ngày hoàn thành.",
+        "Giá chào bán riêng lẻ chưa được xác định trong nghị quyết; danh sách nhà đầu tư chỉ là các bên tiềm năng để đàm phán.",
+        "Tài liệu không nêu tỷ lệ an toàn vốn trước và sau khi tăng vốn."
+      ],
+      "explanation": {
+        "what_happened": "SHB quyết định triển khai đồng thời ba đợt phát hành cổ phiếu với tổng cộng 750.000.000 cổ phiếu để tăng vốn điều lệ năm 2025.",
+        "meaning": "Ngân hàng nhận thêm tiền từ cổ đông hiện hữu, nhà đầu tư chuyên nghiệp và người lao động; đổi lại, số cổ phiếu lưu hành tăng lên. Vốn điều lệ dự kiến sau đợt tăng vốn là 53.442.000.240.000 đồng.",
+        "why_it_matters": "Vốn chủ sở hữu là 'đệm' bắt buộc cho mỗi khoản cho vay. Có thêm vốn, SHB có thể cho vay nhiều hơn mà vẫn giữ tỷ lệ an toàn vốn, nên thu nhập lãi có thể tăng.",
+        "affected_factor": "Quy mô dư nợ cho vay và thu nhập lãi; lợi nhuận trên mỗi cổ phiếu (bị pha loãng tạm thời); vị thế cạnh tranh về quy mô vốn.",
+        "when": "Phương án được thông qua và có nghị quyết triển khai trong năm 2025; việc phân phối cổ phiếu diễn ra sau khi Ủy ban Chứng khoán Nhà nước chấp thuận hồ sơ.",
+        "confirmed": "Số lượng cổ phiếu từng đợt, số tiền dự kiến thu từ cổ đông hiện hữu và ESOP, và vốn điều lệ dự kiến do SHB công bố trong nghị quyết Hội đồng quản trị.",
+        "uncertain": "Kết quả chào bán thực tế, giá chào bán riêng lẻ và thời điểm hoàn thành.",
+        "risks": "Không bán hết cổ phiếu, giá chào bán thấp hơn kỳ vọng, hoặc tăng tín dụng kéo theo nợ xấu cao hơn."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025-11-18",
+          "source_ref": "S4",
+          "note": "Plan approved by the General Meeting of Shareholders (written opinions), Resolution 02/2025, 18 November 2025"
+        },
+        {
+          "status": "APPROVED",
+          "effective_date": "2025-12-11",
+          "source_ref": "S4",
+          "note": "Board of Directors Resolution 40/2025 of 11 December 2025 approves implementation; SSC registration and distribution still pending in this document"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "SHB_RES_SHARE_OFFERING_2025",
+          "page": 2,
+          "quote": "Number of shares expected to be offered/issued: 750,000,000, of which: + Public offering of shares to existing shareholders: 459,370,384; + Private placement of shares to investors: 200,000,000; + Employee Stock Ownership Plan (ESOP) share offering in 2025: 90,629,616."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "SHB_RES_SHARE_OFFERING_2025",
+          "page": 3,
+          "quote": "The total amount of VND 5,742,129,800,000 raised from the offering will be distributed across SHB’s business segments in a reasonable and efficient manner to ensure safety, effective capital utilization, and maximized shareholder value."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "SHB_RES_SHARE_OFFERING_2025",
+          "page": 5,
+          "quote": "A total of 200,000,000 shares will be offered to professional securities investors, representing 3.74% of SHB’s projected charter capital after the 2025 capital increase (VND 53,442,000,240,000)."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "SHB_RES_SHARE_OFFERING_2025",
+          "page": 2,
+          "quote": "Approve the implementation of the share offering/issuance plan to increase charter capital in 2025, as outlined in Proposal No. 07/2025/TTr-HĐQT dated October 16, 2025, which was approved by the General Meeting of Shareholders (GMS) in Resolution No. 02/2025/NQ-ĐHĐCĐ dated November 18, 2025 as follows"
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "SHB_RES_SHARE_OFFERING_2025",
+          "page": 5,
+          "quote": "The expected proceeds from the offering, VND 906,296,160,000, will be used for credit extension activities to satisfy capital needs of the economy as follows"
+        },
+        {
+          "source_ref": "S6",
+          "document_id": "SHB_RES_SHARE_OFFERING_2025",
+          "page": 4,
+          "quote": "The Chief Executive Officer is authorized to negotiate with the following potential investors expressing interest in purchasing shares through the private placement: - Vietnam Enterprise Investments Limited;"
+        }
+      ]
+    },
+    {
+      "development_id": "LPB-FOREIGN-OWNERSHIP-ROOM",
+      "ticker": "LPB",
+      "name": "Điều chỉnh tỷ lệ sở hữu tối đa của nhà đầu tư nước ngoài và tìm nhà đầu tư phù hợp",
+      "kind": "regulatory_milestone",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Đại hội đồng cổ đông bất thường của LPBank ngày 23/12/2025 đã có nội dung điều chỉnh tỷ lệ sở hữu tối đa của nhà đầu tư nước ngoài tại ngân hàng. Tại Đại hội thường niên, Hội đồng quản trị trình cổ đông chấp thuận về nguyên tắc tiếp tục thực hiện: nghiên cứu phương án, tìm nhà đầu tư phù hợp và tính toán tỷ lệ sở hữu hợp lý theo từng thời điểm.",
+      "why_it_matters_vi": "Mở thêm 'room' cho nhà đầu tư nước ngoài là bước cần trước khi ngân hàng có thể bán cổ phần cho nhà đầu tư chiến lược hoặc tổ chức nước ngoài. Việc này có thể mang lại vốn mới (tăng khả năng cho vay) và kinh nghiệm quản trị, nhưng chưa có nhà đầu tư hay tỷ lệ cụ thể.",
+      "affected_factors": ["competitive_position", "profit"],
+      "effect_vi": "Nếu có giao dịch bán cổ phần mới, vốn chủ sở hữu tăng giúp mở rộng dư nợ; nếu chỉ chuyển nhượng cổ phần cũ thì ngân hàng không nhận thêm tiền. Tài liệu chưa nêu hình thức.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "ĐHĐCĐ bất thường 23/12/2025 thông qua nội dung điều chỉnh tỷ lệ sở hữu nước ngoài tối đa (S1)",
+        "ĐHĐCĐ thường niên tháng 4/2026: HĐQT xin chấp thuận về nguyên tắc tiếp tục thực hiện (S1)",
+        "Chưa công bố nhà đầu tư, tỷ lệ hay thời điểm"
+      ],
+      "risks_vi": [
+        "Có thể không tìm được nhà đầu tư phù hợp hoặc mức giá chấp nhận được",
+        "Việc điều chỉnh tỷ lệ sở hữu nước ngoài phải phù hợp quy định pháp luật và có thể cần sự chấp thuận của cơ quan quản lý",
+        "Nếu phát hành cổ phiếu mới, lợi nhuận trên mỗi cổ phiếu bị pha loãng"
+      ],
+      "uncertainties_vi": [
+        "Tài liệu không nêu tỷ lệ sở hữu nước ngoài tối đa mới, tên nhà đầu tư hay hình thức giao dịch.",
+        "Đây là tài liệu trình Đại hội; nghị quyết thông qua chính thức không có trong tài liệu đã tải."
+      ],
+      "explanation": {
+        "what_happened": "LPBank đã có nội dung điều chỉnh tỷ lệ sở hữu tối đa của nhà đầu tư nước ngoài (Đại hội bất thường ngày 23/12/2025) và trình Đại hội thường niên cho phép tiếp tục tìm nhà đầu tư phù hợp.",
+        "meaning": "Ngân hàng muốn có chỗ cho nhà đầu tư nước ngoài mua cổ phần, nhưng chưa chốt ai mua, mua bao nhiêu và khi nào.",
+        "why_it_matters": "Một nhà đầu tư nước ngoài lớn có thể góp vốn mới (giúp cho vay nhiều hơn mà vẫn giữ tỷ lệ an toàn vốn) và đưa vào kinh nghiệm quản trị rủi ro, công nghệ.",
+        "affected_factor": "Vốn chủ sở hữu và khả năng mở rộng tín dụng; cơ cấu cổ đông và quản trị.",
+        "when": "Nội dung có từ cuối năm 2025; thời điểm thực hiện phụ thuộc vào việc tìm được nhà đầu tư.",
+        "confirmed": "Tài liệu Đại hội của LPBank xác nhận nội dung điều chỉnh tỷ lệ sở hữu nước ngoài và đề xuất tiếp tục thực hiện.",
+        "uncertain": "Tỷ lệ mới, nhà đầu tư, giá và hình thức (phát hành mới hay chuyển nhượng).",
+        "risks": "Không có nhà đầu tư, giá thấp, hoặc pha loãng cổ đông hiện hữu nếu phát hành cổ phiếu mới."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025-12-23",
+          "source_ref": "S1",
+          "note": "Adjustment of the maximum foreign ownership ratio in Article 2 of the 2025 Extraordinary GSM resolution of 23/12/2025; implementation (investors, ratio) still open, BOD asks the 2026 AGM for in-principle continuation"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "LPB_AGM2026_DOCS_EN",
+          "page": 23,
+          "quote": "Regarding the content on adjustment of the maximum ownership ratio by foreign investors at LPBank (according to Article 2 of the Resolution from the 2025 Extraordinary GSM dated 23/12/2025), the Board of Directors respectfully submits for GSM's in-principal approval on continuous implementation, accordingly assign the Board of Directors to study the implementation plan, find suitable investors, calculate a reasonable ownership ratio at each time and organise the implementation in accordance with the provisions of law, in accordance with LPBank's development strategy."
+        }
+      ]
+    },
+    {
+      "development_id": "LPB-AI-FIRST-MOBILE-BANKING",
+      "ticker": "LPB",
+      "name": "Chiến lược \"AI-First\" và ứng dụng Mobile Banking thế hệ mới",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Trong kế hoạch kinh doanh năm 2026, LPBank đặt mục tiêu thực hiện chiến lược \"AI-First\", ra mắt ứng dụng Mobile Banking thế hệ mới tích hợp AI vào tháng Ba năm 2026, và đẩy mạnh tự động hóa (RPA, AI) để giảm 30-50% khối lượng công việc thủ công ở bộ phận hỗ trợ (back-office).",
+      "why_it_matters_vi": "Chi phí nhân sự và vận hành là khoản chi lớn nhất của ngân hàng ngoài dự phòng. Tự động hóa giúp giảm chi phí trên mỗi giao dịch; ứng dụng di động tốt hơn giúp thu hút tiền gửi và khách hàng cá nhân với chi phí thấp hơn kênh chi nhánh. Năm 2025, tỷ lệ chi phí trên thu nhập (CIR) của LPBank là 28,3%.",
+      "affected_factors": ["costs", "margin", "competitive_position"],
+      "effect_vi": "Nếu thành công, chi phí hoạt động tăng chậm hơn thu nhập (CIR giảm hoặc giữ thấp), giúp lợi nhuận trước dự phòng cao hơn. Ngược lại, chi phí đầu tư công nghệ tăng trước khi lợi ích xuất hiện.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "launch a next-generation Mobile Banking application in March 2026",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Năm 2025: năng suất lao động bình quân tăng 30% so với 2024 (S3)",
+        "Tháng 3/2026: kế hoạch ra mắt ứng dụng Mobile Banking thế hệ mới (S1)",
+        "Mục tiêu giảm 30-50% khối lượng công việc thủ công back-office (S2)"
+      ],
+      "risks_vi": [
+        "Chi phí đầu tư công nghệ có thể vượt lợi ích tiết kiệm trong ngắn hạn",
+        "Rủi ro an ninh mạng và lỗi hệ thống khi đưa AI vào giao dịch với khách hàng",
+        "Cạnh tranh mạnh từ ứng dụng của các ngân hàng khác"
+      ],
+      "uncertainties_vi": [
+        "Tài liệu không nêu số tiền đầu tư công nghệ.",
+        "Tài liệu (phát hành tháng Tư) không xác nhận ứng dụng đã thực sự ra mắt đúng kế hoạch.",
+        "Mức giảm 30-50% là mục tiêu, chưa phải kết quả."
+      ],
+      "explanation": {
+        "what_happened": "LPBank công bố trong báo cáo của Tổng Giám đốc tại Đại hội cổ đông kế hoạch chiến lược \"AI-First\": ứng dụng Mobile Banking mới tích hợp AI và tự động hóa quy trình nội bộ.",
+        "meaning": "Ngân hàng muốn chuyển nhiều giao dịch và công việc giấy tờ sang máy làm, để phục vụ nhiều khách hơn với ít chi phí hơn.",
+        "why_it_matters": "Lợi nhuận ngân hàng = thu nhập trừ chi phí hoạt động trừ dự phòng. Giảm 30-50% việc thủ công ở back-office (mục tiêu) có thể giữ chi phí thấp; năm 2025 CIR đã ở mức 28,3%.",
+        "affected_factor": "Chi phí hoạt động, tỷ lệ chi phí trên thu nhập, khả năng thu hút khách hàng và tiền gửi qua kênh số.",
+        "when": "Ứng dụng mới dự kiến ra mắt vào tháng Ba năm 2026; tự động hóa triển khai trong năm 2026.",
+        "confirmed": "Kế hoạch và mục tiêu do LPBank công bố trong tài liệu Đại hội; kết quả năng suất năm 2025 (tăng 30% so với 2024) do ngân hàng báo cáo.",
+        "uncertain": "Chi phí đầu tư, ngày ra mắt thực tế và mức tiết kiệm chi phí đạt được.",
+        "risks": "Sự cố công nghệ, an ninh mạng, hoặc chi phí đầu tư cao hơn lợi ích."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2026-04-06",
+          "source_ref": "S1",
+          "note": "Plan in the CEO report dated 6/4/2026 for the 2026 AGM; launch not confirmed in this document"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "LPB_AGM2026_DOCS_EN",
+          "page": 40,
+          "quote": "Implement an \"AI-First\" strategy; launch a next-generation Mobile Banking application based on the 3S philosophy (Simple - Smart - Safe) in March 2026, integrating AI to personalize services, enhance customer experience, and automate digital touchpoints."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "LPB_AGM2026_DOCS_EN",
+          "page": 40,
+          "quote": "Accelerate Hyper-automation through RPA, AI, and digital workflow to reduce manual backoffice workload by 30-50%, boost productivity, and minimize operational errors."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "LPB_AGM2026_DOCS_EN",
+          "page": 39,
+          "quote": "Centralization and operational improvements shortened processing times and enhanced efficiency, with average labor productivity in 2025 increasing 30% compared to 2024."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "LPB_AGM2026_DOCS_EN",
+          "page": 39,
+          "quote": "Cost efficiency remained well controlled, with the cost-to-income ratio (CIR) at 28.3%, placing LPBank among the more operationally efficient banks in the industry."
+        }
+      ]
+    },
+    {
+      "development_id": "ACB-2025-STOCK-DIVIDEND-CAPITAL",
+      "ticker": "ACB",
+      "name": "Tăng vốn điều lệ năm 2025 qua chia cổ tức bằng cổ phiếu 15%",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Đại hội đồng cổ đông ACB ngày 8 tháng Tư năm 2025 quyết định chia cổ tức 15% bằng cổ phiếu và 10% bằng tiền mặt từ lợi nhuận chưa phân phối; ngân hàng đã hoàn thành phát hành cổ phiếu chia cổ tức. Vốn điều lệ tăng từ 44.666.579.120.000 đồng (31.12.2024) lên 51.366.565.990.000 đồng (cuối năm 2025); số cổ phiếu phổ thông tăng từ 4.466.657.912 lên 5.136.656.599.",
+      "why_it_matters_vi": "Chia cổ tức bằng cổ phiếu chuyển lợi nhuận giữ lại thành vốn điều lệ: ngân hàng không nhận thêm tiền mặt và tổng vốn chủ sở hữu không đổi vì việc này. Tác động chính là số cổ phiếu tăng (lợi nhuận trên mỗi cổ phiếu giảm tương ứng) và vốn điều lệ lớn hơn, là cơ sở cho một số giới hạn theo quy định.",
+      "affected_factors": ["competitive_position"],
+      "effect_vi": "Không làm tăng khả năng cho vay như phát hành cổ phiếu lấy tiền mới; lợi nhuận được chia cho nhiều cổ phiếu hơn.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "ĐHĐCĐ ngày 8/4/2025 thông qua cổ tức 15% cổ phiếu và 10% tiền mặt (S2)",
+        "Hoàn thành phát hành cổ phiếu chia cổ tức trong năm 2025 (S3)",
+        "Vốn điều lệ 51.366.565.990.000 đồng tại 31/12/2025 (S1)"
+      ],
+      "risks_vi": [
+        "Số cổ phiếu tăng làm loãng lợi nhuận trên mỗi cổ phiếu nếu lợi nhuận không tăng tương ứng",
+        "Đây là tăng vốn kế toán, không bổ sung tiền mặt cho ngân hàng"
+      ],
+      "uncertainties_vi": [
+        "Ngày hoàn thành phát hành không có trong trích dẫn.",
+        "Báo cáo thường niên và tài liệu Đại hội của ACB là bản ảnh (không có lớp chữ) nên không tìm được các kế hoạch khác của ngân hàng (ví dụ công ty con mới) trong tài liệu chính thức."
+      ],
+      "explanation": {
+        "what_happened": "ACB chia cổ tức 15% bằng cổ phiếu (và 10% tiền mặt) trong năm 2025, nên vốn điều lệ tăng lên 51.366.565.990.000 đồng vào cuối năm 2025.",
+        "meaning": "Một phần lợi nhuận tích lũy được chuyển thành cổ phiếu mới tặng cho cổ đông; ngân hàng không thu thêm tiền.",
+        "why_it_matters": "Số cổ phiếu tăng từ 4.466.657.912 lên 5.136.656.599, nên cùng một mức lợi nhuận sẽ chia ra lợi nhuận trên mỗi cổ phiếu thấp hơn. Vốn điều lệ lớn hơn là cơ sở tính một số giới hạn theo quy định.",
+        "affected_factor": "Số cổ phiếu lưu hành, lợi nhuận trên mỗi cổ phiếu, cơ cấu vốn chủ sở hữu (lợi nhuận chưa phân phối giảm, vốn điều lệ tăng).",
+        "when": "Đã hoàn thành trong năm 2025.",
+        "confirmed": "Tỷ lệ cổ tức, việc hoàn thành phát hành, vốn điều lệ và số cổ phiếu được nêu trong thuyết minh báo cáo tài chính hợp nhất đã kiểm toán năm 2025.",
+        "uncertain": "Ngày phát hành chính xác.",
+        "risks": "Pha loãng lợi nhuận trên mỗi cổ phiếu nếu lợi nhuận không tăng."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025-04-08",
+          "source_ref": "S2",
+          "note": "AGM of 8 April 2025 decided the 15% stock and 10% cash dividend"
+        },
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-12-31",
+          "source_ref": "S3",
+          "note": "Issuance completed in 2025 (stated in FY2025 audited notes; exact date not given, year-end used as the latest supported date)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "ACB_CFS2025",
+          "page": 13,
+          "quote": "Tại ngày 31 tháng 12 năm 2025, vốn điều lệ của Ngân hàng là 51.366.565.990.000 Đồng Việt Nam (31.12.2024: 44.666.579.120.000 Đồng Việt Nam)."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "ACB_CFS2025",
+          "page": 66,
+          "quote": "Tại cuộc họp ngày 8 tháng 4 năm 2025, Đại hội đồng Cổ đông của Ngân hàng đã quyết định phân phối khoản cổ tức bằng cổ phiếu và tiền mặt với tỷ lệ chi trả cổ tức lần lượt là 15% và 10% (2024: lần lượt là 15% và 10%) từ 11.166.645 triệu VND lợi nhuận chưa phân phối của năm 2024 trở về trước (2024: 9.710.126 triệu VND lợi nhuận chưa phân phối của năm 2023 trở về trước)."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "ACB_CFS2025",
+          "page": 66,
+          "quote": "Ngân hàng đã hoàn thành việc phát hành cổ phiếu để chia cổ tức này."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "ACB_CFS2025",
+          "page": 13,
+          "quote": "Tại ngày 31 tháng 12 năm 2025, Ngân hàng đã phát hành 5.136.656.599 cổ phiếu phổ thông (31.12.2024: 4.466.657.912 cổ phiếu phổ thông) với mệnh giá của một cổ phiếu là 10.000 Đồng Việt Nam."
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "ticker": "SHB",
+      "outcome": "FOUND",
+      "documents": ["SHB_RES_SHARE_OFFERING_2025"],
+      "note": "shb.com.vn HTML pages (investor, BCTN2025) return 403 to automated requests; direct wp-content PDF links work. Used the Board resolution on the 2025 capital raise. FY2025 annual report and 2026 AGM resolution not obtained (no direct PDF link found); press-reported 2026 items (VIFC subsidiary, 2026 stock dividend, new brand identity) not included."
+    },
+    {
+      "ticker": "LPB",
+      "outcome": "FOUND",
+      "documents": ["LPB_AGM2026_DOCS_EN"],
+      "note": "Annual report font garbled; used the English 2026 AGM documents (BOD, Supervisory Board and CEO reports, proposals, draft resolution). Not included: head office relocation approved by SBV Decision 292/QD-NHNN (02/03/2026, minor), bond issuance results (routine). The press-reported VIFC subsidiary plan is not in this document set (likely a later supplementary proposal) and was not used."
+    },
+    {
+      "ticker": "ACB",
+      "outcome": "FOUND",
+      "documents": ["ACB_CFS2025"],
+      "note": "Annual report 2025 and the 5-page AGM 2026 notice have no usable text layer (OCR garbage); ESG 2025 report has text but no source URL recorded and only strategy statements. Searched the audited FY2025 consolidated statements (notes 1, 21; no post-balance-sheet events note found). Press-reported 2026 AGM items (life insurance subsidiary, financial-group model) could not be confirmed from a text official document and were not included."
+    }
+  ],
+  "not_completed": [
+    {
+      "ticker": "VCB",
+      "reason": "No official text document obtainable. vietcombank.com.vn investor page lists documents only through a script-loaded data endpoint (not used); /vi-VN/Nha-dau-tu/Dai-hoi-dong-co-dong and /Bao-cao-thuong-nien and /en/Investors redirect to Error-404. Web searches found only the FY2024 annual report (Vietstock) and press articles on the 24/04/2026 AGM (about 1 billion new shares, charter capital to about VND 94,238 billion, subsidiary bank at VIFC, subordinated bonds up to VND 10,000 billion); these need the official AGM resolution or FY2025 annual report PDF."
+    },
+    {
+      "ticker": "VIB",
+      "reason": "Annual report 2025 (VIB_AR2025.pdf) is image-only. vib.com.vn investor pages (/vn/nha-dau-tu, /vn/nha-dau-tu/dai-hoi-dong-co-dong, /en/nha-dau-tu/bao-cao-thuong-nien) return a bot 'Challenge Validation' page (not bypassed). The one vib.com.vn/storage PDF found (disclosure 31/07/2026) is a scan with OCR-quality text. No English annual report or 2026 AGM document PDF found by search; press reports (AGM 08/04/2026: nearly 19% dividend incl. bonus shares, Basel III) not usable without a primary text document."
+    }
+  ]
+}

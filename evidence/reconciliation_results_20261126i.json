@@ -1,0 +1,47 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-26",
+ "document_sha256": "476d0ccbcec63ca22f7e7ce0bb0c49c9ddc58eaf3d10e1583a17d56c4fb453e3",
+ "method": "scanned PDF (English interim statements of Fortune Vietnam JSC Bank = LPBank): RapidOCR then page images of pdf pp.3-4 VIEWED: statement of financial position as at 30 September 2026, form B02a/TCTD, unit VND million, column 31/12/2025: total assets 605,584,514, total liabilities 558,392,040, total shareholders' equity 47,192,474 (million) equal the stored values / 1,000,000 digit for digit. Scope: the form number has no '-HN' suffix (B02a/TCTD, the consolidated form is B02a/TCTD-HN), so these look like the separate statements; the stored production scope is UNKNOWN. Comparative column of a reviewed interim report, NOT the audited annual statement. Balance sheet only",
+ "line_checks": [
+  {
+   "id": "LPB-2025-balance_sheet-total_assets-s13",
+   "ticker": "LPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "LPB_Q3_2026",
+   "pdf_page": 3,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126i.json",
+   "stored": 605584514000000.0,
+   "printed_in_vnd": 605584514000000
+  },
+  {
+   "id": "LPB-2025-balance_sheet-total_liabilities-s13",
+   "ticker": "LPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "document_id": "LPB_Q3_2026",
+   "pdf_page": 4,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126i.json",
+   "stored": 558392040000000.0,
+   "printed_in_vnd": 558392040000000
+  },
+  {
+   "id": "LPB-2025-balance_sheet-owners_equity-s13",
+   "ticker": "LPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "LPB_Q3_2026",
+   "pdf_page": 4,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126i.json",
+   "stored": 47192474000000.0,
+   "printed_in_vnd": 47192474000000
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "round": "r5",
+ "created": "2026-11-24",
+ "tickers": [
+  {
+   "ticker": "VHM",
+   "status": "PARTIAL",
+   "documents": [
+    {
+     "file": "data/company_documents/VHM_consolidated_audited_FY2025_r5.pdf",
+     "url": "https://cdn.24hmoney.vn/upload/file/2026-1/2026-03-25/no-name-1774379607.pdf",
+     "sha256": "f7b633284bd2ed666649ee54431111ffef98dbf5f8112944db758df79cbb301c",
+     "pages": 220,
+     "text_layer": "image-only (pdftotext returns only the digital-signature stamp, ~700 bytes)",
+     "period": "FY2025 (31/12/2025)",
+     "scope": "CONSOLIDATED",
+     "audit_status": "audited",
+     "published_date": "2026-03-25 (signed 2026-03-23)",
+     "source_label": "RESEARCH_ONLY",
+     "label_reason": "obtained through a public CDN link listed on 24hmoney.vn; owner decision 2026-11-24: internal research and reconciliation only, never publishable, not a source with reuse rights; look for the original on the company or exchange site"
+    },
+    {
+     "file": "data/company_documents/VHM_consolidated_Q1_2026_r5.pdf",
+     "url": "https://cdn.24hmoney.vn/upload/file/2026-2/2026-04-30/no-name-1777488354.pdf",
+     "sha256": "4a0929ed9565c637272ee852e47c476dd3586a4d837cf9220f904900a8af3b7c",
+     "pages": 68,
+     "text_layer": "image-only (pdftotext returns only the digital-signature stamp, ~700 bytes)",
+     "period": "Q1 2026",
+     "scope": "CONSOLIDATED (per portal label)",
+     "audit_status": "unaudited",
+     "published_date": "2026-04-30",
+     "source_label": "RESEARCH_ONLY",
+     "label_reason": "obtained through a public CDN link listed on 24hmoney.vn; owner decision 2026-11-24: internal research and reconciliation only, never publishable, not a source with reuse rights; look for the original on the company or exchange site"
+    },
+    {
+     "file": "data/company_documents/VHM_consolidated_audited_H1_2026_r5.pdf",
+     "url": "https://cdn.24hmoney.vn/upload/file/2026-3/2026-09-04/no-name-1788462262.pdf",
+     "sha256": "c7097e9b1857fae76bf90b9f0e3b7e177a06e9ea9fe7d39a922dfd57a2fccd96",
+     "pages": 121,
+     "text_layer": "image-only (pdftotext returns only the digital-signature stamp, ~700 bytes)",
+     "period": "H1 2026",
+     "scope": "CONSOLIDATED (per portal label)",
+     "audit_status": "reviewed/audited per portal label",
+     "published_date": "2026-09-04",
+     "source_label": "RESEARCH_ONLY",
+     "label_reason": "obtained through a public CDN link listed on 24hmoney.vn; owner decision 2026-11-24: internal research and reconciliation only, never publishable, not a source with reuse rights; look for the original on the company or exchange site"
+    }
+   ],
+   "findings": [],
+   "blockers": [
+    "All 3 PDFs are scans: no text layer, so no printed values were extracted; OCR needed (isolated venv) to reach codes 270/300/400 and restatement notes.",
+    "Q3 2026 consolidated (https://cdn.24hmoney.vn/upload/file/2026-4/2026-10-31/no-name-1793387559.pdf) returned HTTP 504 twice; retry later.",
+    "24hmoney events list 'VHM: Dinh chinh BCTC rieng va hop nhat soat xet ban nien 2026 kem giai trinh' (2026-09-07): a correction of H1 2026 statements; its document URL was not found. Relevant to the 6,847,044 million question only if it touches the 31/12/2025 column.",
+    "vinhomes.vn / ir.vinhomes.vn not retried (earlier 403 / no connection)."
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "status": "PARTIAL",
+   "documents": [
+    {
+     "file": "data/company_documents/VIB_consolidated_audited_FY2025_r5.pdf",
+     "url": "https://cdn.24hmoney.vn/upload/file/2026-1/2026-03-07/no-name-1772875472.pdf",
+     "sha256": "e3ee94d4a21ca7c49c0a29280abcea1d74cec771c0f483d62f4f739c03dff1b4",
+     "pages": 78,
+     "text_layer": "image-only (pdftotext returns only the digital-signature stamp, ~700 bytes)",
+     "period": "FY2025 (31/12/2025)",
+     "scope": "CONSOLIDATED (per portal label)",
+     "audit_status": "audited",
+     "published_date": "2026-03-07",
+     "source_label": "RESEARCH_ONLY",
+     "label_reason": "obtained through a public CDN link listed on 24hmoney.vn; owner decision 2026-11-24: internal research and reconciliation only, never publishable, not a source with reuse rights; look for the original on the company or exchange site"
+    },
+    {
+     "file": "data/company_documents/VIB_consolidated_audited_H1_2026_r5.pdf",
+     "url": "https://cdn.24hmoney.vn/upload/file/2026-3/2026-08-07/no-name-1786041814.pdf",
+     "sha256": "35544e18432c66711b6cb1ac20d99a280ca2347418014b6b7060bd4d720494e3",
+     "pages": 75,
+     "text_layer": "image-only (pdftotext returns only the digital-signature stamp, ~700 bytes)",
+     "period": "H1 2026",
+     "scope": "CONSOLIDATED (per portal label)",
+     "audit_status": "reviewed/audited per portal label",
+     "published_date": "2026-08-07",
+     "source_label": "RESEARCH_ONLY",
+     "label_reason": "obtained through a public CDN link listed on 24hmoney.vn; owner decision 2026-11-24: internal research and reconciliation only, never publishable, not a source with reuse rights; look for the original on the company or exchange site"
+    }
+   ],
+   "findings": [],
+   "blockers": [
+    "Both PDFs are scans (no text layer); OCR needed.",
+    "Q3 2026 consolidated: not listed on 24hmoney (page showed Q2 2026 as latest; Q2 consolidated: https://cdn.24hmoney.vn/upload/file/2026-3/2026-07-29/no-name-1785263973.pdf, not downloaded). Press says Q3 results published 2026-10-28; PDF not found.",
+    "vib.com.vn proof-of-work challenge not bypassed."
+   ]
+  },
+  {
+   "ticker": "VPX",
+   "status": "PARTIAL",
+   "documents": [
+    {
+     "file": "data/company_documents/VPX_annual_report_2025_r5.pdf",
+     "url": "https://static2.vietstock.vn/vietstock/2026/4/6/20260404___vpx___bao_cao_thuong_nien_2025.pdf",
+     "sha256": "bf63ff2cb74c00d72503bd0f15fe060ef8e71891753176bd065ea2db0936d846",
+     "pages": 104,
+     "text_layer": "text layer present (two-page spreads, layout columns interleaved)",
+     "period": "FY2025 (31/12/2025, comparative 31/12/2024)",
+     "scope": "Company has no subsidiaries (note 1), so single set of statements",
+     "audit_status": "audited (independent audit report on annual-report pp. 120-121, EY per annual report text)",
+     "published_date": "2026-04-06 (signed)",
+     "source_label": "RESEARCH_ONLY",
+     "label_reason": "vietstock static mirror of the annual report: research / reconciliation only until the original company file is found"
+    }
+   ],
+   "findings": [
+    "PDF page 65: 'TỔNG CỘNG NỢ PHẢI TRẢ VÀ VỐN CHỦ SỞ HỮU (code 440)  73.017.077.466.072' (VND); balance sheet B01-CTCK spans PDF pages 64-65 (layout interleaves columns; verify before loading).",
+    "PDF page 73 note 1: 'tổng vốn điều lệ ... 18.750.000.000.000 VND'; 'Công ty không có công ty con, công ty liên kết'."
+   ],
+   "blockers": [
+    "No standalone FY2025 audited statement file and no Q3/H1 2026 statements found; only the annual report containing them."
+   ]
+  }
+ ],
+ "licence_status": "RESEARCH_ONLY"
+}

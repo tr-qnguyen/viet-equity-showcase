@@ -1,0 +1,461 @@
+{
+ "schema": "scope-verification-pack-1",
+ "prepared": "2026-11-24",
+ "items": [
+  {
+   "ticker": "ACB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "ACB_CFS2025.pdf",
+   "page": 8,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "BÁO CÁO TÌNH HÌNH TÀI CHÍNH HỢP NHẤT"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "BCM",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "BCM_AR2025.pdf",
+   "page": 87,
+   "evidence": "production FY2025 liabilities, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT (tiếp theo)                                                       ĐVT: đồng    BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT ("
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "BID",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "BID_AR2025.pdf",
+   "page": 81,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "Báo cáo tài chính hợp nhất                                                                                                                  "
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "BSR",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "BSR_AR2025.pdf",
+   "page": 42,
+   "evidence": "production FY2025 liabilities, owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "HỢP NHẤT"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "CTG",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "CTG_AR2025_EN.pdf",
+   "page": 138,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "PART 7 AUDITED CONSOLIDATED FINANCIAL STATEMENTS                                                                                     4 - CON"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "FPT",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "FPT_AR2025.pdf",
+   "page": 169,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "MASTERING                        CONSOLIDATED BALANCE SHEET (Continued)                                                       Form B 01 – DN"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "GEE",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "GEE_AR2025.pdf",
+   "page": 98,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "3. Bảng cân đối kế toán hợp nhất (Tiếp theo)"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "GMD",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "GMD_AR2025.pdf",
+   "page": 84,
+   "evidence": "production FY2025 liabilities, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "GEMADEPT - GẮN KẾT ĐỂ VƯƠN XA                                                                              Bảng cân đối kế toán hợp nhất (ti"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "GVR",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "GVR_AR2025.pdf",
+   "page": 79,
+   "evidence": "production FY2025 liabilities, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "BÁO CÁO TÀI CHÍNH KIỂM TOÁN NĂM 2025                                               BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "HDB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "HDB_AFS2025_r3.pdf",
+   "page": 104,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "CHAPTER 7. CONSOLIDATED FINANCIAL STATEMENTS  CONSOLIDATED STATEMENT OF FINANCIAL POSITION                                                 F"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "MSB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "MSB_AR2025_r3.pdf",
+   "page": 74,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "BÁO CÁO TÌNH HÌNH TÀI CHÍNH HỢP NHẤT                                                                                                     BÁO"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "MSN",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "MSN_AR2025.pdf",
+   "page": 68,
+   "evidence": "production FY2025 liabilities, owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "Bảng cân đối kế toán hợp nhất                                           Các thuyết minh đính kèm là bộ phận hợp thành                       "
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "MSR",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "MSR_AR2025_EN.pdf",
+   "page": 107,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "Consolidated balance sheet as at 31 December 2025                           (Issued under Circular No. 202/2014/TT-BTC         Consolidated "
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "NVB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "NVB_AR2025.pdf",
+   "page": 52,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "AUDITED CONSOLIDATED                                                                                                                        "
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "PLX",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "PLX_AR2025.pdf",
+   "page": 84,
+   "evidence": "production FY2025 liabilities, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "Bảng cân đối kế toán hợp nhất tại ngày 31 tháng 12 năm 2025"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "SAB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "SAB_AR2025.pdf",
+   "page": 68,
+   "evidence": "production FY2025 liabilities, owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "132 BÁO CÁO TÀI CHÍNH HỢP NHẤT KIỂM TOÁN                                                                                                    "
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "SHB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "SHB_AFS2025_r3.pdf",
+   "page": 188,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "Báo cáo tình hình tài chính hợp nhất (tiếp theo)"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "SSB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "SSB_AR2025.pdf",
+   "page": 147,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "292 ANNUAL REPORT 2025 I SEABANK                                                                                                            "
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "STB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "STB_AFS2025_r3.pdf",
+   "page": 92,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "BÁO CÁO TÌNH HÌNH TÀI CHÍNH HỢP NHẤT                                                                                                        "
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "TCB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "TCB_AR2025_EN.pdf",
+   "page": 150,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "298 Annual report 2025                                                                        B02/TCTD-HN               CONSOLIDATED STATEME"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "VCB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "VCB_AR2025_en_r3.pdf",
+   "page": 77,
+   "evidence": "production FY2025 owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "CONSOLIDATED STATEMENT                                                             Form B02/TCTD-HN                      No. Items          "
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "VGI",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "VGI_AR2025_EN.pdf",
+   "page": 52,
+   "evidence": "production FY2025 liabilities, owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "CONSOLIDATED BALANCE SHEET (Continued)"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "VIC",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "VIC_AR2025_EN.pdf",
+   "page": 108,
+   "evidence": "production FY2025 liabilities, owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "Consolidated Balance Sheet (continued)                                                                             Consolidated Balance Shee"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "VJC",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "VJC_AR2025.pdf",
+   "page": 89,
+   "evidence": "production FY2025 liabilities, owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT (tiếp theo)                                                                           BẢNG CÂN ĐỐI KẾ TOÁN HỢP"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "VPL",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "VPL_AR2025.pdf",
+   "page": 68,
+   "evidence": "production FY2025 liabilities, owners_equity, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "Bảng cân đối kế toán hợp nhất                                                                                                               "
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "VRE",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "VRE_AR2025.pdf",
+   "page": 278,
+   "evidence": "production FY2025 liabilities, total_assets printed digit for digit on a page titled consolidated",
+   "page_header": [
+    "Thuyết minh báo cáo tài chính hợp nhất                                                                                                      "
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; earlier years assumed from the same source, not proven"
+  },
+  {
+   "ticker": "ACV",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "OPENING_COLUMN_MATCH",
+   "document": "ACV_Q3-2026_vi_r4.pdf",
+   "page": 4,
+   "evidence": "the 31/12/2025 column of the consolidated Q3 2026 balance sheet equals production FY2025 total assets, liabilities and equity exactly",
+   "page_header": [],
+   "limits": "a restated comparative could differ from production; equality here shows production holds the consolidated figures"
+  },
+  {
+   "ticker": "BVH",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "OPENING_COLUMN_MATCH",
+   "document": "BVH_Q3-2026_consol_reviewed_r3.pdf",
+   "page": 14,
+   "evidence": "the 31/12/2025 column of the consolidated Q3 2026 balance sheet equals production FY2025 total assets, liabilities and equity exactly",
+   "page_header": [],
+   "limits": "a restated comparative could differ from production; equality here shows production holds the consolidated figures"
+  },
+  {
+   "ticker": "FOX",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "OPENING_COLUMN_MATCH",
+   "document": "FOX_Q3-2026_vi_r4.pdf",
+   "page": 4,
+   "evidence": "the 31/12/2025 column of the consolidated Q3 2026 balance sheet equals production FY2025 total assets, liabilities and equity exactly",
+   "page_header": [],
+   "limits": "a restated comparative could differ from production; equality here shows production holds the consolidated figures"
+  },
+  {
+   "ticker": "THD",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "OPENING_COLUMN_MATCH",
+   "document": "THD_Q3-2026_vi_r3.pdf",
+   "page": 7,
+   "evidence": "the 31/12/2025 column of the consolidated Q3 2026 balance sheet equals production FY2025 total assets, liabilities and equity exactly",
+   "page_header": [],
+   "limits": "a restated comparative could differ from production; equality here shows production holds the consolidated figures"
+  },
+  {
+   "ticker": "VEA",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "OPENING_COLUMN_MATCH",
+   "document": "VEA_Q3-2026_vi_r3.pdf",
+   "page": 4,
+   "evidence": "the 31/12/2025 column of the consolidated Q3 2026 balance sheet equals production FY2025 total assets, liabilities and equity exactly",
+   "page_header": [],
+   "limits": "a restated comparative could differ from production; equality here shows production holds the consolidated figures"
+  }
+ ]
+}

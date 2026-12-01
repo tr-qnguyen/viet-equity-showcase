@@ -1,0 +1,122 @@
+{
+ "checked_at": "2026-11-22",
+ "note": "Sources the news pipeline may read (foundation_news.py). A source whose automated_collection does not start with YES is refused. public_display = YES is required before a curated item may be shown on a public site (display_permitted). Storage of headline + link + the feed's own short summary only; article bodies are never fetched. Permission values: YES, YES_PERSONAL_NONPROFIT, YES_MANUAL (a person copies the item), NO, UNVERIFIED, REQUIRES_WRITTEN_CONFIRMATION, REQUIRES_CONTRACT, NOT_APPLICABLE.",
+ "sources": [
+  {
+   "source_id": "vnexpress_kinh_doanh",
+   "provider_id": "VNEXPRESS_RSS",
+   "kind": "rss",
+   "url": "https://vnexpress.net/rss/kinh-doanh.rss",
+   "publisher": "VnExpress",
+   "source_type": "PRESS",
+   "min_interval_minutes": 60,
+   "permissions": {
+    "access": "YES",
+    "automated_collection": "YES_PERSONAL_NONPROFIT",
+    "local_storage": "UNVERIFIED",
+    "derived_metrics": "NOT_APPLICABLE",
+    "public_display": "YES",
+    "redistribution": "NO"
+   },
+   "terms_evidence": "https://vnexpress.net/rss: 'Các nguồn kênh tin được cung cấp miễn phí cho các cá nhân và các tổ chức phi lợi nhuận.' / attribution requested / 'VnExpress có quyền yêu cầu bạn ngừng cung cấp và phân tán thông tin dưới dạng này ở bất kỳ thời điểm nào' (read 2026-11-22). Commercial or public use is not covered.",
+   "license_status": "NONPROFIT_BETA_OWNER_ACCEPTED",
+   "license_review": "evidence/news_license_review_r6.json (2026-11-24): no source reaches PERMITTED_WITH_CONDITIONS; a public URL or RSS feed is not a licence",
+   "owner_decision": "2026-11-25: owner accepts display of headline + link + attribution only, inside a free closed non-profit beta (5-8 named testers). Not a licence from VnExpress; written confirmation was NOT obtained; must stop for any public or commercial use."
+  },
+  {
+   "source_id": "vietstock_companies",
+   "provider_id": "VIETSTOCK_RSS",
+   "kind": "rss",
+   "url": "https://en.vietstock.vn/52011/vietnam-companies.rss",
+   "publisher": "Vietstock",
+   "source_type": "PRESS",
+   "min_interval_minutes": 60,
+   "permissions": {
+    "access": "YES",
+    "automated_collection": "UNVERIFIED",
+    "local_storage": "UNVERIFIED",
+    "derived_metrics": "NOT_APPLICABLE",
+    "public_display": "UNVERIFIED",
+    "redistribution": "UNVERIFIED"
+   },
+   "terms_evidence": "https://en.vietstock.vn/rss describes RSS as 'a utility for readers'; no terms of use found (read 2026-11-22). Refused until terms are confirmed.",
+   "license_status": "LICENSE_REVIEW_REQUIRED",
+   "license_review": "evidence/news_license_review_r6.json (2026-11-24): no source reaches PERMITTED_WITH_CONDITIONS; a public URL or RSS feed is not a licence"
+  },
+  {
+   "source_id": "curated_exchange_disclosure",
+   "provider_id": "EXCHANGE_HOSE_HNX",
+   "kind": "curated",
+   "publisher": "HOSE / HNX disclosure (copied by a person)",
+   "source_type": "EXCHANGE",
+   "permissions": {
+    "access": "YES",
+    "automated_collection": "YES_MANUAL",
+    "local_storage": "UNVERIFIED",
+    "derived_metrics": "NOT_APPLICABLE",
+    "public_display": "UNVERIFIED",
+    "redistribution": "UNVERIFIED"
+   },
+   "terms_evidence": "hsx.vn returned only a script shell and hnx.vn failed TLS verification (2026-11-22): exchange terms not read.",
+   "license_status": "LICENSE_REVIEW_REQUIRED",
+   "license_review": "evidence/news_license_review_r6.json (2026-11-24): no source reaches PERMITTED_WITH_CONDITIONS; a public URL or RSS feed is not a licence"
+  },
+  {
+   "source_id": "curated_company_ir",
+   "provider_id": "COMPANY_FILINGS",
+   "kind": "curated",
+   "publisher": "Company investor relations (copied by a person)",
+   "source_type": "COMPANY",
+   "permissions": {
+    "access": "YES",
+    "automated_collection": "YES_MANUAL",
+    "local_storage": "YES",
+    "derived_metrics": "YES",
+    "public_display": "UNVERIFIED",
+    "redistribution": "UNVERIFIED",
+    "public_display_note": "was YES on the strength of mandatory disclosure; owner decision 2026-11-24: public availability is not a display licence"
+   },
+   "terms_evidence": "Mandatory public disclosure by the issuer (Circular 96/2020/TT-BTC); headline + link only.",
+   "license_status": "LICENSE_REVIEW_REQUIRED",
+   "license_review": "evidence/news_license_review_r6.json (2026-11-24): no source reaches PERMITTED_WITH_CONDITIONS; a public URL or RSS feed is not a licence"
+  },
+  {
+   "source_id": "curated_regulator",
+   "provider_id": "SBV_GSO",
+   "kind": "curated",
+   "publisher": "Government / SBV / GSO announcement (copied by a person)",
+   "source_type": "REGULATOR",
+   "permissions": {
+    "access": "YES",
+    "automated_collection": "YES_MANUAL",
+    "local_storage": "YES",
+    "derived_metrics": "YES",
+    "public_display": "UNVERIFIED",
+    "redistribution": "UNVERIFIED",
+    "public_display_note": "was YES on the strength of mandatory disclosure; owner decision 2026-11-24: public availability is not a display licence"
+   },
+   "terms_evidence": "Official public announcements; sbv.gov.vn shows no reuse terms (2026-11-22); gso.gov.vn failed TLS verification.",
+   "license_status": "LICENSE_REVIEW_REQUIRED",
+   "license_review": "evidence/news_license_review_r6.json (2026-11-24): no source reaches PERMITTED_WITH_CONDITIONS; a public URL or RSS feed is not a licence"
+  },
+  {
+   "source_id": "curated_press",
+   "provider_id": "PRESS",
+   "kind": "curated",
+   "publisher": "Press article (headline + link copied by a person)",
+   "source_type": "PRESS",
+   "permissions": {
+    "access": "YES",
+    "automated_collection": "YES_MANUAL",
+    "local_storage": "UNVERIFIED",
+    "derived_metrics": "NOT_APPLICABLE",
+    "public_display": "UNVERIFIED",
+    "redistribution": "NO"
+   },
+   "terms_evidence": "Per-publisher terms not reviewed; headline + link only, never article text.",
+   "license_status": "LICENSE_REVIEW_REQUIRED",
+   "license_review": "evidence/news_license_review_r6.json (2026-11-24): no source reaches PERMITTED_WITH_CONDITIONS; a public URL or RSS feed is not a licence"
+  }
+ ],
+ "license_decision": "2026-11-24: no current source may be displayed; RESEARCH_ONLY and LICENSE_REVIEW_REQUIRED sources are never published"
+}

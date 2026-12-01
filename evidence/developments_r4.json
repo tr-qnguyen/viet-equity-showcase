@@ -1,0 +1,547 @@
+{
+ "pack_id": "developments_r4_v1",
+ "prepared_at": "2026-11-24",
+ "prepared_by": "research agent r4 (owner review pending)",
+ "scope_note": "Fourth attempt for GAS and THD. GAS: the company's 2025 corporate-governance report (text layer, filed with SSC / HOSE) lists 2025 board resolutions by title only. THD: FY2024 annual report (published 2025-04-02, text layer); the FY2025 annual report, AGM board report and Q3 2026 files on thaiholdings.com.vn remain image-only. Statuses are as of each document; items are decisions or plans by the company, not results. Page numbers are PDF page indexes.",
+ "documents": [
+  {
+   "id": "GAS_GOV2025_R4",
+   "ticker": "GAS",
+   "fiscal_year": 2025,
+   "document_type": "other",
+   "language": "vi",
+   "title": "PV GAS - Báo cáo tình hình quản trị công ty năm 2025 (gửi UBCKNN và HOSE)",
+   "source_url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1857394",
+   "source_page_url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1857394",
+   "publication_date": "2026-01-30",
+   "publication_date_basis": "PDF creation timestamp 2026-01-30 (D:20260130094145); the signature text on page 1 is partly overprinted; the company's own verification code KVN.26.0356 (cks.pvgas.com.vn); the file is hosted by the news site fireant.vn as an attachment of PV GAS's disclosure, pvgas.com.vn itself answers with a Cloudflare challenge and was not bypassed",
+   "file_name": "GAS_governance2025_r4.pdf",
+   "sha256": "22252f57560aff62c68d82399ffed9e4c3414e0849fa980e495a94577c50cd94"
+  },
+  {
+   "id": "THD_AR2024_R4",
+   "ticker": "THD",
+   "fiscal_year": 2024,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "Thaiholdings - Báo cáo thường niên 2024",
+   "source_url": "https://thaiholdings.com.vn/wp-content/uploads/2025/04/2025-04-02-VI-BaoCaoThuongNien-2024-signed.pdf",
+   "source_page_url": "https://thaiholdings.com.vn/quan-he-co-dong/",
+   "publication_date": "2025-04-02",
+   "publication_date_basis": "file name date 2025-04-02 and PDF creation timestamp D:20250402165245",
+   "file_name": "THD_AR2024_vi_r4.pdf",
+   "sha256": "0aea806c2d625059a62000a5255744f88b705f52041c0eb8d5b07e888bc0931e"
+  }
+ ],
+ "developments": [
+  {
+   "development_id": "GAS-KHO-LNG-BAC-BO",
+   "ticker": "GAS",
+   "name": "Đầu tư Kho LNG Bắc Bộ (nghị quyết HĐQT)",
+   "kind": "infrastructure_project",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Hội đồng quản trị PV GAS ban hành Nghị quyết số 17/NQ-KVN ngày 28/02/2025 với trích yếu \"Đầu tư Kho LNG Bắc Bộ\".",
+   "why_it_matters_vi": "Kho LNG là hạ tầng nhập và lưu trữ khí hóa lỏng; tiến triển của dự án ảnh hưởng đến khả năng cung cấp khí và vốn đầu tư của PV GAS.",
+   "affected_factors": [
+    "capex",
+    "capacity",
+    "revenue"
+   ],
+   "effect_vi": "Hội đồng quản trị PV GAS đã ban hành nghị quyết hoặc quyết định về nội dung này trong năm báo cáo; tác động tài chính chưa được nêu.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "HĐQT ban hành nghị quyết về đầu tư Kho LNG Bắc Bộ"
+   ],
+   "risks_vi": [
+    "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành."
+   ],
+   "explanation": {
+    "what_happened": "Hội đồng quản trị PV GAS ban hành Nghị quyết số 17/NQ-KVN ngày 28/02/2025 với trích yếu \"Đầu tư Kho LNG Bắc Bộ\".",
+    "meaning": "Đây là đầu mục trong danh mục nghị quyết của HĐQT, chưa phải kết quả đầu tư.",
+    "why_it_matters": "Kho LNG là hạ tầng nhập và lưu trữ khí hóa lỏng; tiến triển của dự án ảnh hưởng đến khả năng cung cấp khí và vốn đầu tư của PV GAS.",
+    "affected_factor": "capex, capacity, revenue",
+    "when": "Theo ngày nghị quyết nêu trong tài liệu.",
+    "confirmed": "Việc HĐQT ban hành nghị quyết hoặc quyết định có tiêu đề này, theo báo cáo quản trị công ty của PV GAS.",
+    "uncertain": "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành.",
+    "risks": "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025-02-28",
+     "source_ref": "S1",
+     "note": "HĐQT ban hành nghị quyết về đầu tư Kho LNG Bắc Bộ"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 8,
+     "quote": "17/NQ-KVN 28/02/2025 Đầu tư Kho LNG Bắc Bộ"
+    }
+   ]
+  },
+  {
+   "development_id": "GAS-KHO-LNG-BAC-TRUNG-BO",
+   "ticker": "GAS",
+   "name": "Đầu tư Kho LNG Bắc Trung Bộ (hai nghị quyết HĐQT)",
+   "kind": "infrastructure_project",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Hội đồng quản trị PV GAS ban hành Nghị quyết số 18/NQ-KVN ngày 28/02/2025 \"Đầu tư Kho LNG Bắc Trung Bộ\" và Nghị quyết số 69/NQ-KVN ngày 04/07/2025 \"Dự án đầu tư Kho LNG Bắc Trung Bộ\".",
+   "why_it_matters_vi": "Kho LNG mới có thể mở rộng năng lực nhập khí của PV GAS; báo cáo chưa nêu vốn hay thời điểm vận hành.",
+   "affected_factors": [
+    "capex",
+    "capacity",
+    "revenue"
+   ],
+   "effect_vi": "Hội đồng quản trị PV GAS đã ban hành nghị quyết hoặc quyết định về nội dung này trong năm báo cáo; tác động tài chính chưa được nêu.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "HĐQT ban hành nghị quyết đầu tư Kho LNG Bắc Trung Bộ"
+   ],
+   "risks_vi": [
+    "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành."
+   ],
+   "explanation": {
+    "what_happened": "Hội đồng quản trị PV GAS ban hành Nghị quyết số 18/NQ-KVN ngày 28/02/2025 \"Đầu tư Kho LNG Bắc Trung Bộ\" và Nghị quyết số 69/NQ-KVN ngày 04/07/2025 \"Dự án đầu tư Kho LNG Bắc Trung Bộ\".",
+    "meaning": "Đây là đầu mục trong danh mục nghị quyết của HĐQT, chưa phải kết quả đầu tư.",
+    "why_it_matters": "Kho LNG mới có thể mở rộng năng lực nhập khí của PV GAS; báo cáo chưa nêu vốn hay thời điểm vận hành.",
+    "affected_factor": "capex, capacity, revenue",
+    "when": "Theo ngày nghị quyết nêu trong tài liệu.",
+    "confirmed": "Việc HĐQT ban hành nghị quyết hoặc quyết định có tiêu đề này, theo báo cáo quản trị công ty của PV GAS.",
+    "uncertain": "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành.",
+    "risks": "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025-02-28",
+     "source_ref": "S1",
+     "note": "HĐQT ban hành nghị quyết đầu tư Kho LNG Bắc Trung Bộ"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 8,
+     "quote": "18/NQ-KVN 28/02/2025 Đầu tư Kho LNG Bắc Trung Bộ"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 10,
+     "quote": "69/NQ-KVN 04/07/2025 Dự án đầu tư Kho LNG Bắc Trung Bộ"
+    }
+   ]
+  },
+  {
+   "development_id": "GAS-THI-VAI-3-TRIEU-TAN",
+   "ticker": "GAS",
+   "name": "Mở rộng Kho chứa LNG Thị Vải từ 1 lên 3 triệu tấn/năm",
+   "kind": "factory_capacity",
+   "location": "Việt Nam",
+   "priority": "CRITICAL",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "HĐQT PV GAS ban hành các quyết định số 411/QĐ-KVN (10/04/2025), 555/QĐ-KVN (19/05/2025) và 579/QĐ-KVN (28/05/2025) về dự án mở rộng, nâng công suất Kho chứa LNG 1 triệu tấn/năm tại Thị Vải lên 3 triệu tấn/năm.",
+   "why_it_matters_vi": "Nâng công suất kho LNG Thị Vải tăng năng lực tiếp nhận LNG nhập khẩu của PV GAS; báo cáo này chưa nêu vốn hay tiến độ.",
+   "affected_factors": [
+    "capex",
+    "capacity",
+    "revenue"
+   ],
+   "effect_vi": "Hội đồng quản trị PV GAS đã ban hành nghị quyết hoặc quyết định về nội dung này trong năm báo cáo; tác động tài chính chưa được nêu.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "HĐQT ban hành quyết định về dự án mở rộng Kho LNG Thị Vải"
+   ],
+   "risks_vi": [
+    "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành."
+   ],
+   "explanation": {
+    "what_happened": "HĐQT PV GAS ban hành các quyết định số 411/QĐ-KVN (10/04/2025), 555/QĐ-KVN (19/05/2025) và 579/QĐ-KVN (28/05/2025) về dự án mở rộng, nâng công suất Kho chứa LNG 1 triệu tấn/năm tại Thị Vải lên 3 triệu tấn/năm.",
+    "meaning": "Đây là đầu mục trong danh mục nghị quyết của HĐQT, chưa phải kết quả đầu tư.",
+    "why_it_matters": "Nâng công suất kho LNG Thị Vải tăng năng lực tiếp nhận LNG nhập khẩu của PV GAS; báo cáo này chưa nêu vốn hay tiến độ.",
+    "affected_factor": "capex, capacity, revenue",
+    "when": "Theo ngày nghị quyết nêu trong tài liệu.",
+    "confirmed": "Việc HĐQT ban hành nghị quyết hoặc quyết định có tiêu đề này, theo báo cáo quản trị công ty của PV GAS.",
+    "uncertain": "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành.",
+    "risks": "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025-04-10",
+     "source_ref": "S1",
+     "note": "HĐQT ban hành quyết định về dự án mở rộng Kho LNG Thị Vải"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 9,
+     "quote": "411/QĐ-KVN 10/04/2025 Dự án Mở rộng, nâng công suất Kho chứa LNG 1 triệu"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 9,
+     "quote": "555/QĐ-KVN 19/05/2025 Dự án Mở rộng, nâng công suất Kho chứa LNG 1 triệu"
+    },
+    {
+     "source_ref": "S3",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 9,
+     "quote": "579/QĐ-KVN 28/05/2025 Dự án Mở rộng, nâng công suất Kho chứa LNG 1 triệu"
+    },
+    {
+     "source_ref": "S4",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 9,
+     "quote": "tấn/năm tại Thị Vải lên 3 triệu tấn/ năm"
+    }
+   ]
+  },
+  {
+   "development_id": "GAS-LO-B-O-MON",
+   "ticker": "GAS",
+   "name": "Dự án Đường ống dẫn khí Lô B - Ô Môn (quyết định, nghị quyết HĐQT)",
+   "kind": "infrastructure_project",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "HĐQT PV GAS ban hành Quyết định số 369/QĐ-KVN ngày 31/03/2025 về Dự án Đường ống dẫn khí Lô B - Ô Môn, sau Nghị quyết số 10/NQ-KVN ngày 07/02/2025 về kế hoạch năm 2025 của dự án.",
+   "why_it_matters_vi": "Đường ống Lô B - Ô Môn là hạ tầng vận chuyển khí cho cụm điện khí; tiến độ ảnh hưởng đến sản lượng khí của PV GAS.",
+   "affected_factors": [
+    "capex",
+    "revenue"
+   ],
+   "effect_vi": "Hội đồng quản trị PV GAS đã ban hành nghị quyết hoặc quyết định về nội dung này trong năm báo cáo; tác động tài chính chưa được nêu.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "HĐQT ban hành quyết định về dự án đường ống Lô B - Ô Môn"
+   ],
+   "risks_vi": [
+    "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành."
+   ],
+   "explanation": {
+    "what_happened": "HĐQT PV GAS ban hành Quyết định số 369/QĐ-KVN ngày 31/03/2025 về Dự án Đường ống dẫn khí Lô B - Ô Môn, sau Nghị quyết số 10/NQ-KVN ngày 07/02/2025 về kế hoạch năm 2025 của dự án.",
+    "meaning": "Đây là đầu mục trong danh mục nghị quyết của HĐQT, chưa phải kết quả đầu tư.",
+    "why_it_matters": "Đường ống Lô B - Ô Môn là hạ tầng vận chuyển khí cho cụm điện khí; tiến độ ảnh hưởng đến sản lượng khí của PV GAS.",
+    "affected_factor": "capex, revenue",
+    "when": "Theo ngày nghị quyết nêu trong tài liệu.",
+    "confirmed": "Việc HĐQT ban hành nghị quyết hoặc quyết định có tiêu đề này, theo báo cáo quản trị công ty của PV GAS.",
+    "uncertain": "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành.",
+    "risks": "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025-03-31",
+     "source_ref": "S1",
+     "note": "HĐQT ban hành quyết định về dự án đường ống Lô B - Ô Môn"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 8,
+     "quote": "369/QĐ-KVN 31/03/2025 Dự án Đường ống dẫn khí Lô B - Ô Môn"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 8,
+     "quote": "10/NQ-KVN 07/02/2025 Kế hoạch năm 2025 của Dự án đường ống dẫn khí Lô"
+    }
+   ]
+  },
+  {
+   "development_id": "GAS-LPG-TAU-KHO-NOI",
+   "ticker": "GAS",
+   "name": "Chủ trương tiếp tục kinh doanh LPG bằng tàu kho nổi tại miền Bắc",
+   "kind": "new_segment",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "HĐQT PV GAS ban hành Nghị quyết số 52/NQ-KVN ngày 29/05/2025 về chủ trương tiếp tục kinh doanh LPG bằng tàu kho nổi tại miền Bắc.",
+   "why_it_matters_vi": "Cho thấy hướng tiếp tục hoạt động kinh doanh LPG ở khu vực phía Bắc; báo cáo không nêu số liệu.",
+   "affected_factors": [
+    "revenue"
+   ],
+   "effect_vi": "Hội đồng quản trị PV GAS đã ban hành nghị quyết hoặc quyết định về nội dung này trong năm báo cáo; tác động tài chính chưa được nêu.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "HĐQT thông qua chủ trương kinh doanh LPG bằng tàu kho nổi"
+   ],
+   "risks_vi": [
+    "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành."
+   ],
+   "explanation": {
+    "what_happened": "HĐQT PV GAS ban hành Nghị quyết số 52/NQ-KVN ngày 29/05/2025 về chủ trương tiếp tục kinh doanh LPG bằng tàu kho nổi tại miền Bắc.",
+    "meaning": "Đây là đầu mục trong danh mục nghị quyết của HĐQT, chưa phải kết quả đầu tư.",
+    "why_it_matters": "Cho thấy hướng tiếp tục hoạt động kinh doanh LPG ở khu vực phía Bắc; báo cáo không nêu số liệu.",
+    "affected_factor": "revenue",
+    "when": "Theo ngày nghị quyết nêu trong tài liệu.",
+    "confirmed": "Việc HĐQT ban hành nghị quyết hoặc quyết định có tiêu đề này, theo báo cáo quản trị công ty của PV GAS.",
+    "uncertain": "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành.",
+    "risks": "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025-05-29",
+     "source_ref": "S1",
+     "note": "HĐQT thông qua chủ trương kinh doanh LPG bằng tàu kho nổi"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 9,
+     "quote": "52/NQ-KVN 29/05/2025 Chủ trương tiếp tục kinh doanh LPG bằng tàu kho nổi"
+    }
+   ]
+  },
+  {
+   "development_id": "GAS-PM3-CAA-CA-MAU",
+   "ticker": "GAS",
+   "name": "Hợp đồng khí PM3 CAA tại Cà Mau (nghị quyết HĐQT)",
+   "kind": "long_term_contract",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "HĐQT PV GAS ban hành Nghị quyết số 79/NQ-KVN ngày 29/08/2025 về các hợp đồng liên quan khí PM3 CAA và Nghị quyết số 92/NQ-KVN ngày 14/11/2025 về các hợp đồng khí PM3 CAA tại Cà Mau.",
+   "why_it_matters_vi": "Hợp đồng khí PM3 CAA liên quan đến nguồn khí khu vực Cà Mau của PV GAS; báo cáo không nêu khối lượng hay giá trị.",
+   "affected_factors": [
+    "revenue",
+    "costs"
+   ],
+   "effect_vi": "Hội đồng quản trị PV GAS đã ban hành nghị quyết hoặc quyết định về nội dung này trong năm báo cáo; tác động tài chính chưa được nêu.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "HĐQT thông qua nghị quyết về hợp đồng khí PM3 CAA tại Cà Mau"
+   ],
+   "risks_vi": [
+    "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành."
+   ],
+   "explanation": {
+    "what_happened": "HĐQT PV GAS ban hành Nghị quyết số 79/NQ-KVN ngày 29/08/2025 về các hợp đồng liên quan khí PM3 CAA và Nghị quyết số 92/NQ-KVN ngày 14/11/2025 về các hợp đồng khí PM3 CAA tại Cà Mau.",
+    "meaning": "Đây là đầu mục trong danh mục nghị quyết của HĐQT, chưa phải kết quả đầu tư.",
+    "why_it_matters": "Hợp đồng khí PM3 CAA liên quan đến nguồn khí khu vực Cà Mau của PV GAS; báo cáo không nêu khối lượng hay giá trị.",
+    "affected_factor": "revenue, costs",
+    "when": "Theo ngày nghị quyết nêu trong tài liệu.",
+    "confirmed": "Việc HĐQT ban hành nghị quyết hoặc quyết định có tiêu đề này, theo báo cáo quản trị công ty của PV GAS.",
+    "uncertain": "Báo cáo quản trị chỉ liệt kê tiêu đề nghị quyết của HĐQT; không nêu nội dung phê duyệt, vốn, công suất hay thời điểm hoàn thành. Đây không phải xác nhận dự án đã được xây dựng hay hoàn thành.",
+    "risks": "Tài liệu chỉ nêu tiêu đề nghị quyết, không nêu giá trị đầu tư, công suất hay tiến độ"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025-11-14",
+     "source_ref": "S1",
+     "note": "HĐQT thông qua nghị quyết về hợp đồng khí PM3 CAA tại Cà Mau"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 10,
+     "quote": "92/NQ-KVN 14/11/2025 Các hợp đồng khí PM3 CAA tại Cà Mau"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "GAS_GOV2025_R4",
+     "page": 10,
+     "quote": "79/NQ-KVN 29/08/2025 Các Hợp đồng liên quan khí PM3 CAA"
+    }
+   ]
+  },
+  {
+   "development_id": "THD-KIM-LIEN",
+   "ticker": "THD",
+   "name": "Dự án Khu tổ hợp Kim Liên (số 5-7 Đào Duy Anh, Hà Nội)",
+   "kind": "real_estate_project",
+   "location": "Số 5-7 Đào Duy Anh, Hà Nội",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Báo cáo thường niên nêu dự án tổ hợp thương mại, dịch vụ, khách sạn, văn phòng và căn hộ du lịch đang thực hiện thủ tục để được cấp quyết định chấp thuận chủ trương đầu tư và chấp thuận nhà đầu tư; dự kiến hoàn thành các thủ tục này trong Quý 3/2025 rồi triển khai các thủ tục đầu tư xây dựng tiếp theo.",
+   "why_it_matters_vi": "Là một trong hai dự án bất động sản hiện có mà Hội đồng quản trị tiếp tục triển khai; tiến độ pháp lý quyết định thời điểm có thể thi công.",
+   "affected_factors": [
+    "revenue",
+    "capex"
+   ],
+   "effect_vi": "Dự án chưa thi công; kết quả phụ thuộc phê duyệt chủ trương đầu tư.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "dự án đang làm thủ tục chấp thuận chủ trương đầu tư và nhà đầu tư, theo báo cáo thường niên"
+   ],
+   "risks_vi": [
+    "Chậm cấp quyết định chấp thuận chủ trương đầu tư làm lùi thời điểm thi công"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo thường niên này phát hành vào đầu năm; trạng thái sau thời điểm đó chưa được tài liệu chính thức đọc được xác nhận."
+   ],
+   "explanation": {
+    "what_happened": "Báo cáo thường niên nêu dự án tổ hợp thương mại, dịch vụ, khách sạn, văn phòng và căn hộ du lịch đang thực hiện thủ tục để được cấp quyết định chấp thuận chủ trương đầu tư và chấp thuận nhà đầu tư; dự kiến hoàn thành các thủ tục này trong Quý 3/2025 rồi triển khai các thủ tục đầu tư xây dựng tiếp theo.",
+    "meaning": "Đây là dự kiến của công ty, chưa phải dự án đã thi công.",
+    "why_it_matters": "Là một trong hai dự án bất động sản hiện có mà Hội đồng quản trị tiếp tục triển khai; tiến độ pháp lý quyết định thời điểm có thể thi công.",
+    "affected_factor": "revenue, capex",
+    "when": "Dự kiến Quý 3/2025 theo tài liệu.",
+    "confirmed": "Thủ tục đang thực hiện và mốc dự kiến Quý 3/2025 do công ty nêu trong báo cáo thường niên.",
+    "uncertain": "Báo cáo thường niên này phát hành vào đầu năm; trạng thái sau thời điểm đó chưa được tài liệu chính thức đọc được xác nhận.",
+    "risks": "Chậm cấp quyết định chấp thuận chủ trương đầu tư làm lùi thời điểm thi công"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025-04-02",
+     "source_ref": "S1",
+     "note": "dự án đang làm thủ tục chấp thuận chủ trương đầu tư và nhà đầu tư, theo báo cáo thường niên"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "THD_AR2024_R4",
+     "page": 20,
+     "quote": "Hiện nay, Dự án đang thực hiện các thủ tục để được cấp Quyết định chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư để thực hiện dự án. Dự kiến trong Quý 3/2025 sẽ hoàn thành và triển khai các thủ tục đầu tư xây dựng tiếp theo để thi công xây dựng dự án."
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "THD_AR2024_R4",
+     "page": 32,
+     "quote": "Dự án Khu phức hợp Kim Liên."
+    }
+   ]
+  },
+  {
+   "development_id": "THD-ENCLAVE-PHU-QUOC",
+   "ticker": "THD",
+   "name": "Dự án Enclave Phú Quốc (công ty liên kết Thaigroup)",
+   "kind": "real_estate_project",
+   "location": "Xã Bãi Thơm, Phú Quốc",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Báo cáo thường niên nêu dự án khu du lịch sinh thái, nghỉ dưỡng, giải trí Enclave Phú Quốc đang thực hiện giải phóng mặt bằng và giao, cho thuê đất; dự kiến trong Quý 3/2025 Công ty Cổ phần Enclave Phú Quốc được bàn giao đủ mặt bằng để triển khai thi công.",
+   "why_it_matters_vi": "Là dự án bất động sản thứ hai mà Hội đồng quản trị tiếp tục triển khai; mặt bằng là điều kiện để thi công.",
+   "affected_factors": [
+    "revenue",
+    "capex"
+   ],
+   "effect_vi": "Dự án chưa thi công; kết quả phụ thuộc việc bàn giao mặt bằng.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "dự án đang giải phóng mặt bằng, theo báo cáo thường niên"
+   ],
+   "risks_vi": [
+    "Chậm giải phóng mặt bằng làm lùi thời điểm thi công"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo thường niên này phát hành vào đầu năm; trạng thái sau thời điểm đó chưa được tài liệu chính thức đọc được xác nhận."
+   ],
+   "explanation": {
+    "what_happened": "Báo cáo thường niên nêu dự án khu du lịch sinh thái, nghỉ dưỡng, giải trí Enclave Phú Quốc đang thực hiện giải phóng mặt bằng và giao, cho thuê đất; dự kiến trong Quý 3/2025 Công ty Cổ phần Enclave Phú Quốc được bàn giao đủ mặt bằng để triển khai thi công.",
+    "meaning": "Đây là dự kiến của công ty, chưa phải dự án đã thi công.",
+    "why_it_matters": "Là dự án bất động sản thứ hai mà Hội đồng quản trị tiếp tục triển khai; mặt bằng là điều kiện để thi công.",
+    "affected_factor": "revenue, capex",
+    "when": "Dự kiến Quý 3/2025 theo tài liệu.",
+    "confirmed": "Tình trạng giải phóng mặt bằng và mốc dự kiến Quý 3/2025 do công ty nêu trong báo cáo thường niên.",
+    "uncertain": "Báo cáo thường niên này phát hành vào đầu năm; trạng thái sau thời điểm đó chưa được tài liệu chính thức đọc được xác nhận.",
+    "risks": "Chậm giải phóng mặt bằng làm lùi thời điểm thi công"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025-04-02",
+     "source_ref": "S1",
+     "note": "dự án đang giải phóng mặt bằng, theo báo cáo thường niên"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "THD_AR2024_R4",
+     "page": 21,
+     "quote": "Dự kiến trong Quý 3/2025, Công ty Cổ phần Enclave Phú Quốc sẽ được bàn giao đủ mặt bằng để triển khai thi công xây dựng Dự án."
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "THD_AR2024_R4",
+     "page": 32,
+     "quote": "Dự án Khu nghỉ dưỡng phức hợp"
+    }
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "ticker": "GAS",
+   "outcome": "FOUND",
+   "documents": [
+    "GAS_GOV2025_R4"
+   ],
+   "note": "Board resolution titles for the Thi Vai LNG expansion, LNG stores in the North and North Central, Lo B - O Mon pipeline, floating LPG storage, PM3 CAA contracts (pages 8-10). No amounts, capacity or timing in the document."
+  },
+  {
+   "ticker": "THD",
+   "outcome": "FOUND",
+   "documents": [
+    "THD_AR2024_R4"
+   ],
+   "note": "FY2024 annual report (text layer): Kim Lien complex (p20) and Enclave Phu Quoc (p21), plan statements as of April 2025; the FY2025 report remains image-only."
+  }
+ ],
+ "not_completed": []
+}

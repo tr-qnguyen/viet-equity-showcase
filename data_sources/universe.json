@@ -1,0 +1,667 @@
+{
+ "checked_at": "2026-11-22",
+ "note": "Universe candidates. 'current' = config.COMPANIES (unchanged); 'proposed' = the 60-ticker recommendation of the 2026-11-22 review (no other 60-stock list exists in the repository). framework / structure are analytical assignments for owner review, not provider classifications. exchange, listing status and history depth are UNVERIFIED until an authorized source confirms them (coverage matrix).",
+ "frameworks": [
+  "bank",
+  "healthcare",
+  "holding",
+  "insurance",
+  "logistics_transport",
+  "manufacturing_materials",
+  "real_estate",
+  "retail_consumer",
+  "securities",
+  "technology_telecom",
+  "utilities_energy"
+ ],
+ "securities": [
+  {
+   "ticker": "ACB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "ACV",
+   "framework": "logistics_transport",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "BCM",
+   "framework": "real_estate",
+   "structure": "diversified",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": "industrial parks and real estate (Binh Duong): real-estate framework"
+  },
+  {
+   "ticker": "BID",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "BMI",
+   "framework": "insurance",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": "insurer: needs the insurance framework"
+  },
+  {
+   "ticker": "BMP",
+   "framework": "manufacturing_materials",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "BSR",
+   "framework": "utilities_energy",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "BVH",
+   "framework": "insurance",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": "insurer: no insurance framework yet (sector_metrics does not map insurers)"
+  },
+  {
+   "ticker": "BWE",
+   "framework": "utilities_energy",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "CTG",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "CTR",
+   "framework": "technology_telecom",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "DBD",
+   "framework": "healthcare",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "DGC",
+   "framework": "manufacturing_materials",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "DGW",
+   "framework": "retail_consumer",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "DHG",
+   "framework": "healthcare",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "DPM",
+   "framework": "manufacturing_materials",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "FOX",
+   "framework": "technology_telecom",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "FPT",
+   "framework": "technology_telecom",
+   "structure": "diversified",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": "technology services, telecom (FOX), education: segment analysis needed"
+  },
+  {
+   "ticker": "FRT",
+   "framework": "retail_consumer",
+   "structure": "diversified",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": "electronics retail plus Long Chau pharmacy chain"
+  },
+  {
+   "ticker": "GAS",
+   "framework": "utilities_energy",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "GEE",
+   "framework": "holding",
+   "structure": "diversified",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": "electrical equipment / Gelex group member: classification to verify"
+  },
+  {
+   "ticker": "GMD",
+   "framework": "logistics_transport",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "GVR",
+   "framework": "manufacturing_materials",
+   "structure": "diversified",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": "rubber plus industrial-park land: segment analysis needed"
+  },
+  {
+   "ticker": "HAH",
+   "framework": "logistics_transport",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "HCM",
+   "framework": "securities",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "HDB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "HPG",
+   "framework": "manufacturing_materials",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "HSG",
+   "framework": "manufacturing_materials",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "HVN",
+   "framework": "logistics_transport",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": "negative equity history: ratio denominators need NOT_EVALUABLE handling"
+  },
+  {
+   "ticker": "IMP",
+   "framework": "healthcare",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "KBC",
+   "framework": "real_estate",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "KDH",
+   "framework": "real_estate",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "KSF",
+   "framework": "real_estate",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": null
+  },
+  {
+   "ticker": "LPB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "MBB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "MCH",
+   "framework": "retail_consumer",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "MSB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": null
+  },
+  {
+   "ticker": "MSN",
+   "framework": "holding",
+   "structure": "holding",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "MSR",
+   "framework": "manufacturing_materials",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": null
+  },
+  {
+   "ticker": "MVN",
+   "framework": "logistics_transport",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "MWG",
+   "framework": "retail_consumer",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "NLG",
+   "framework": "real_estate",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "NT2",
+   "framework": "utilities_energy",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "NVB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": null
+  },
+  {
+   "ticker": "PLX",
+   "framework": "utilities_energy",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "PNJ",
+   "framework": "retail_consumer",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "POW",
+   "framework": "utilities_energy",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "REE",
+   "framework": "utilities_energy",
+   "structure": "diversified",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": "power, water, property, M&E: segment analysis needed"
+  },
+  {
+   "ticker": "SAB",
+   "framework": "retail_consumer",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "SHB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "SSB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": null
+  },
+  {
+   "ticker": "SSI",
+   "framework": "securities",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "STB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "TCB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "TCX",
+   "framework": "securities",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": "listed 2025 (to verify): short history"
+  },
+  {
+   "ticker": "THD",
+   "framework": "holding",
+   "structure": "holding",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": null
+  },
+  {
+   "ticker": "TPB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": null
+  },
+  {
+   "ticker": "VCB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "VCK",
+   "framework": "securities",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": "listed 2025 (to verify): short history"
+  },
+  {
+   "ticker": "VEA",
+   "framework": "holding",
+   "structure": "holding",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": "earnings mostly from associates (equity method): analyse investee shares, not consolidated ratios"
+  },
+  {
+   "ticker": "VGI",
+   "framework": "technology_telecom",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "VHC",
+   "framework": "retail_consumer",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "VHM",
+   "framework": "real_estate",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "VIB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "VIC",
+   "framework": "holding",
+   "structure": "holding",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "VJC",
+   "framework": "logistics_transport",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "VND",
+   "framework": "securities",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": false,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "VNM",
+   "framework": "retail_consumer",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "VPB",
+   "framework": "bank",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  },
+  {
+   "ticker": "VPL",
+   "framework": "holding",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": "hospitality (Vinpearl); listed 2025 (to verify): short history"
+  },
+  {
+   "ticker": "VPX",
+   "framework": "securities",
+   "structure": "pure_play",
+   "financial_institution": true,
+   "in_current": true,
+   "in_proposed": false,
+   "notes": "listed 2025 (to verify): short history"
+  },
+  {
+   "ticker": "VRE",
+   "framework": "real_estate",
+   "structure": "pure_play",
+   "financial_institution": false,
+   "in_current": true,
+   "in_proposed": true,
+   "notes": null
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+[
+ {
+  "ticker": "TCX",
+  "file": "data/company_documents/TCX_Q3-2026_r3.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 80632256999009,
+   "liabilities": 36532676815634,
+   "owners_equity": 44099580183375
+  }
+ },
+ {
+  "ticker": "GMD",
+  "file": "data/company_documents/GMD_Q3_2026.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 19826401375577,
+   "liabilities": 4908147222414,
+   "owners_equity": 14918254153163
+  }
+ },
+ {
+  "ticker": "LPB",
+  "file": "data/company_documents/LPB_Q3_2026.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 605584514000000,
+   "liabilities": 558392040000000,
+   "owners_equity": 47192474000000
+  }
+ },
+ {
+  "ticker": "MSR",
+  "file": "data/company_documents/MSR_Q3_2026.pdf",
+  "missing": [
+   [
+    "is",
+    "attributable_to_parent_company"
+   ],
+   [
+    "is",
+    "minority_interests"
+   ]
+  ],
+  "opening": {
+   "total_assets": 26460335304000,
+   "liabilities": 14278657825000,
+   "owners_equity": 12181677479000
+  }
+ },
+ {
+  "ticker": "NVB",
+  "file": "data/company_documents/NVB_Q3_2026_vi.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 163614988000000,
+   "liabilities": 150022064000000,
+   "owners_equity": 13592924000000
+  }
+ },
+ {
+  "ticker": "MSB",
+  "file": "data/company_documents/MSB_Q3_2026.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 407673941000000,
+   "liabilities": 365227883000000,
+   "owners_equity": 42446058000000
+  }
+ },
+ {
+  "ticker": "MSB",
+  "file": "data/company_documents/MSB_H1_2026.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 407673941000000,
+   "liabilities": 365227883000000,
+   "owners_equity": 42446058000000
+  }
+ },
+ {
+  "ticker": "SSB",
+  "file": "data/company_documents/SSB_Q3_2026.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 396443131000000,
+   "liabilities": 356070537000000,
+   "owners_equity": 40372594000000
+  }
+ },
+ {
+  "ticker": "VCK",
+  "file": "data/company_documents/VCK_Q3_2026_vi.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 48402380273658,
+   "liabilities": 19567271018191,
+   "owners_equity": 28835109255467
+  }
+ },
+ {
+  "ticker": "BSR",
+  "file": "data/company_documents/BSR_Q3_2026.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 85143227486974,
+   "liabilities": 24630141853109,
+   "owners_equity": 60513085633865
+  }
+ },
+ {
+  "ticker": "MCH",
+  "file": "data/company_documents/MCH_Q3-2026_consol_r3.pdf",
+  "missing": [],
+  "opening": {
+   "liabilities": 15270792508202
+  }
+ },
+ {
+  "ticker": "THD",
+  "file": "data/company_documents/THD_Q3-2026_vi_r3.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 4541466175561,
+   "liabilities": 127290488837,
+   "owners_equity": 4414175686724
+  }
+ },
+ {
+  "ticker": "VIC",
+  "file": "data/company_documents/VIC_Q3-2026_consol_vi_r3.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 1118622625000000,
+   "liabilities": 967133690000000,
+   "owners_equity": 151488935000000
+  }
+ },
+ {
+  "ticker": "VPL",
+  "file": "data/company_documents/VPL_Q3-2026_consol_r3.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 86845921000000,
+   "liabilities": 50248105000000,
+   "owners_equity": 36597816000000
+  }
+ },
+ {
+  "ticker": "HVN",
+  "file": "data/company_documents/HVN_Q3-2026_r3.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 72996286721729,
+   "liabilities": 66266621765154,
+   "owners_equity": 6729664956575
+  }
+ },
+ {
+  "ticker": "VGI",
+  "file": "data/company_documents/VGI_Q3-2026_vi_r3.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 81510550856141,
+   "liabilities": 38672356541926,
+   "owners_equity": 42838194314215
+  }
+ },
+ {
+  "ticker": "VEA",
+  "file": "data/company_documents/VEA_Q3-2026_vi_r3.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 28377415052786,
+   "liabilities": 1336540019404,
+   "owners_equity": 27040875033382
+  }
+ },
+ {
+  "ticker": "BVH",
+  "file": "data/company_documents/BVH_Q3-2026_consol_reviewed_r3.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 291805652090226,
+   "liabilities": 266325310635901,
+   "owners_equity": 25480341454325
+  }
+ },
+ {
+  "ticker": "ACV",
+  "file": "data/company_documents/ACV_Q3-2026_vi_r4.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 91909790961051,
+   "liabilities": 22007296617156,
+   "owners_equity": 69902494343895
+  }
+ },
+ {
+  "ticker": "GEE",
+  "file": "data/company_documents/GEE_Q3-2026_en_r4.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 16301568711560,
+   "liabilities": 7904513884286,
+   "owners_equity": 8397054827274
+  }
+ },
+ {
+  "ticker": "FOX",
+  "file": "data/company_documents/FOX_Q3-2026_vi_r4.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 26104774744853,
+   "liabilities": 14873990102754,
+   "owners_equity": 11230784642099
+  }
+ },
+ {
+  "ticker": "KSF",
+  "file": "data/company_documents/KSF_Q3-2026_vi_r4.pdf",
+  "missing": [],
+  "opening": {
+   "total_assets": 120072858271773,
+   "liabilities": 100209586939955,
+   "owners_equity": 19863271331818
+  }
+ }
+]

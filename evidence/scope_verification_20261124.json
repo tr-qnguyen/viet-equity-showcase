@@ -1,0 +1,667 @@
+{
+ "schema": "scope-verification-1",
+ "checked": "2026-11-24",
+ "method": "exact digits of production FY2025 total assets / liabilities / equity searched in local official PDFs (scratch_work/scope_scan.py); scope read from the page header",
+ "tickers": {
+  "ACB": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "ACB_CFS2025.pdf",
+   "page": 8,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "BÁO CÁO TÌNH HÌNH TÀI CHÍNH HỢP NHẤT",
+    "Các thuyết minh từ trang 11 đến trang 97 là một phần hợp thành báo cáo tài chính hợp nhất này."
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "ACV": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "BCM": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "BCM_AR2025.pdf",
+   "page": 87,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT (tiếp theo)                                                       ĐVT: đồng    BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT ("
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "BID": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "BID_AR2025.pdf",
+   "page": 81,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "Báo cáo tài chính hợp nhất                                                                                                                  "
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "BSR": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "BSR_AR2025.pdf",
+   "page": 42,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "HỢP NHẤT"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "BVH": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "CTG": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "CTG_AR2025_EN.pdf",
+   "page": 138,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "PART 7 AUDITED CONSOLIDATED FINANCIAL STATEMENTS                                                                                     4 - CON",
+    "4 - CONSOLIDATED STATEMENT OF FINANCIAL POSITION (continued)"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "FOX": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "FPT": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "FPT_AR2025.pdf",
+   "page": 169,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "MASTERING                        CONSOLIDATED BALANCE SHEET (Continued)                                                       Form B 01 – DN",
+    "08 CONSOLIDATED FINANCIAL STATEMENTS            411a       Ordinary shares with voting rights                    24  17,035,071,210,000     "
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "GAS": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "GEE": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "GEE_AR2025.pdf",
+   "page": 98,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "3. Bảng cân đối kế toán hợp nhất (Tiếp theo)"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "GMD": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "GMD_AR2025.pdf",
+   "page": 84,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "GEMADEPT - GẮN KẾT ĐỂ VƯƠN XA                                                                              Bảng cân đối kế toán hợp nhất (ti",
+    "Bảng cân đối kế toán hợp nhất (tiếp theo)                                                                  Cho năm tài chính kết thúc ngày 3"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "GVR": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "GVR_AR2025.pdf",
+   "page": 79,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "BÁO CÁO TÀI CHÍNH KIỂM TOÁN NĂM 2025                                               BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT",
+    "BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "HDB": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "HDB_AFS2025_r3.pdf",
+   "page": 104,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "CHAPTER 7. CONSOLIDATED FINANCIAL STATEMENTS  CONSOLIDATED STATEMENT OF FINANCIAL POSITION                                                 F",
+    "The accompanying notes are an integral part of these consolidated financial statements"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "HPG": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "HPG_Q3_2026.pdf",
+     4,
+     "liabilities"
+    ],
+    [
+     "HPG_Q3_2026.pdf",
+     5,
+     "owners_equity"
+    ],
+    [
+     "HPG_Q3_2026.pdf",
+     5,
+     "total_assets"
+    ],
+    [
+     "HPG_Q3_2026.pdf",
+     27,
+     "owners_equity"
+    ]
+   ]
+  },
+  "HVN": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "HVN_Q2-2026_r3.pdf",
+     2,
+     "total_assets"
+    ],
+    [
+     "HVN_Q2-2026_r3.pdf",
+     3,
+     "liabilities"
+    ],
+    [
+     "HVN_Q2-2026_r3.pdf",
+     3,
+     "owners_equity"
+    ],
+    [
+     "HVN_Q2-2026_r3.pdf",
+     3,
+     "total_assets"
+    ]
+   ]
+  },
+  "KSF": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "LPB": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "MBB": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "MCH": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "MSB": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "MSB_AR2025_r3.pdf",
+   "page": 74,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "BÁO CÁO TÌNH HÌNH TÀI CHÍNH HỢP NHẤT                                                                                                     BÁO"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "MSN": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "MSN_AR2025.pdf",
+   "page": 68,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "Bảng cân đối kế toán hợp nhất                                           Các thuyết minh đính kèm là bộ phận hợp thành                       ",
+    "của báo cáo tài chính hợp nhất này                                                                             45.078.644                   "
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "MSR": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "MSR_AR2025_EN.pdf",
+   "page": 107,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "Consolidated balance sheet as at 31 December 2025                           (Issued under Circular No. 202/2014/TT-BTC         Consolidated ",
+    "The accompanying notes are an integral part of these consolidated ﬁnancial statements                                                The acc"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "MVN": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "MVN_H1_2026.pdf",
+     11,
+     "liabilities"
+    ],
+    [
+     "MVN_H1_2026.pdf",
+     65,
+     "liabilities"
+    ]
+   ]
+  },
+  "MWG": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "MWG_AR2025.pdf",
+     10,
+     "owners_equity"
+    ],
+    [
+     "MWG_AR2025.pdf",
+     82,
+     "total_assets"
+    ],
+    [
+     "MWG_AR2025.pdf",
+     83,
+     "liabilities"
+    ],
+    [
+     "MWG_AR2025.pdf",
+     84,
+     "owners_equity"
+    ]
+   ]
+  },
+  "NVB": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "NVB_AR2025.pdf",
+   "page": 52,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "AUDITED CONSOLIDATED                                                                                                                        ",
+    "CONSOLIDATED STATEMENT OF FINANCIAL POSITION                                                  As at 31 December 2025"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "PLX": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "PLX_AR2025.pdf",
+   "page": 84,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "Bảng cân đối kế toán hợp nhất tại ngày 31 tháng 12 năm 2025",
+    "viên (i)       không thuộc khối                                         sản phẩm hóa dầu               sản phẩm gas                  vụ vận "
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "POW": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "POW_AGM2026_BusinessReport.pdf",
+     8,
+     "total_assets"
+    ]
+   ]
+  },
+  "SAB": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "SAB_AR2025.pdf",
+   "page": 68,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "132 BÁO CÁO TÀI CHÍNH HỢP NHẤT KIỂM TOÁN                                                                                                    ",
+    "BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT                                                                                                               "
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "SHB": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "SHB_AFS2025_r3.pdf",
+   "page": 188,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "Báo cáo tình hình tài chính hợp nhất (tiếp theo)"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "SSB": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "SSB_AR2025.pdf",
+   "page": 147,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "292 ANNUAL REPORT 2025 I SEABANK                                                                                                            ",
+    "CONSOLIDATED STATEMENT OF FINANCIAL POSITION                                               CONSOLIDATED STATEMENT OF FINANCIAL POSITION"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "SSI": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "SSI_AR2025_en.pdf",
+     6,
+     "owners_equity"
+    ]
+   ]
+  },
+  "STB": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "STB_AFS2025_r3.pdf",
+   "page": 92,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "BÁO CÁO TÌNH HÌNH TÀI CHÍNH HỢP NHẤT                                                                                                        ",
+    "BÁO CÁO TÌNH HÌNH TÀI CHÍNH HỢP NHẤT"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "TCB": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "TCB_AR2025_EN.pdf",
+   "page": 150,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "298 Annual report 2025                                                                        B02/TCTD-HN               CONSOLIDATED STATEME",
+    "CONSOLIDATED STATEMENT OF FINANCIAL POSITION (continued)                                                                as at 12 December 20"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "TCX": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "TCX_Q3-2026_r3.pdf",
+     5,
+     "total_assets"
+    ],
+    [
+     "TCX_Q3-2026_r3.pdf",
+     6,
+     "liabilities"
+    ],
+    [
+     "TCX_Q3-2026_r3.pdf",
+     6,
+     "owners_equity"
+    ],
+    [
+     "TCX_Q3-2026_r3.pdf",
+     6,
+     "total_assets"
+    ]
+   ]
+  },
+  "THD": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "TPB": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "VCB": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "VCB_AR2025_en_r3.pdf",
+   "page": 77,
+   "items_matching_production_fy2025": [
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "CONSOLIDATED STATEMENT                                                             Form B02/TCTD-HN                      No. Items          "
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "VCK": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "VCK_AR2025_en_r3.pdf",
+     5,
+     "owners_equity"
+    ]
+   ]
+  },
+  "VEA": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "VEA_AR2025.pdf",
+     7,
+     "owners_equity"
+    ]
+   ]
+  },
+  "VGI": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "VGI_AR2025_EN.pdf",
+   "page": 52,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "CONSOLIDATED BALANCE SHEET (Continued)",
+    "The accompanying notes are an integral part of these consolidated financial statements"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "VHM": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "VHM_AR2025_EN.pdf",
+     91,
+     "owners_equity"
+    ],
+    [
+     "VHM_AR2025_EN.pdf",
+     115,
+     "owners_equity"
+    ]
+   ]
+  },
+  "VIB": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "VIC": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "VIC_AR2025_EN.pdf",
+   "page": 108,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "Consolidated Balance Sheet (continued)                                                                             Consolidated Balance Shee"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "VJC": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "VJC_AR2025.pdf",
+   "page": 89,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "BẢNG CÂN ĐỐI KẾ TOÁN HỢP NHẤT (tiếp theo)                                                                           BẢNG CÂN ĐỐI KẾ TOÁN HỢP",
+    "Các thuyết minh đính kèm là một bộ phận hợp thành Báo cáo tài chính hợp nhất                                        Các thuyết minh đính kèm"
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "VNM": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "VPB": {
+   "status": "UNVERIFIED",
+   "reason": "no local official document prints production values",
+   "partial_hits": []
+  },
+  "VPL": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "VPL_AR2025.pdf",
+   "page": 68,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "owners_equity",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "Bảng cân đối kế toán hợp nhất                                                                                                               ",
+    "1.   Doanh thu chưa thực hiện dài hạn                                                                                                       "
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  },
+  "VPX": {
+   "status": "UNVERIFIED",
+   "reason": "values printed but the page does not name the consolidated scope",
+   "partial_hits": [
+    [
+     "VPX_AR2025.pdf",
+     64,
+     "total_assets"
+    ],
+    [
+     "VPX_AR2025.pdf",
+     65,
+     "liabilities"
+    ],
+    [
+     "VPX_AR2025.pdf",
+     65,
+     "owners_equity"
+    ],
+    [
+     "VPX_AR2025.pdf",
+     65,
+     "total_assets"
+    ]
+   ]
+  },
+  "VRE": {
+   "status": "CONSOLIDATED_VALUE_MATCH",
+   "document": "VRE_AR2025.pdf",
+   "page": 278,
+   "items_matching_production_fy2025": [
+    "liabilities",
+    "total_assets"
+   ],
+   "page_header_lines": [
+    "Thuyết minh báo cáo tài chính hợp nhất                                                                                                      ",
+    "THUYẾT MINH BÁO CÁO TÀI CHÍNH HỢP NHẤT (tiếp theo)                                                                                          "
+   ],
+   "page_also_mentions_separate": false,
+   "meaning": "production FY2025 values are printed on a page titled consolidated"
+  }
+ }
+}

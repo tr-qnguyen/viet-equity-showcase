@@ -1,0 +1,1410 @@
+{
+  "pack_id": "developments_consumer_v1",
+  "prepared_at": "2026-11-22",
+  "prepared_by": "research agent consumer (owner review pending)",
+  "scope_note": "Consumer batch (SAB, MCH, MWG, PNJ, FRT, DGW, VHC). Searched the FY2025 annual report of each company (company website copy where reachable, otherwise the copy of the company's own filed PDF hosted by a disclosure aggregator, as stated per document). AGM 2026 documents were not systematically searched. Statuses are as of each document. Page numbers are PDF page indexes.",
+  "documents": [
+    {
+      "id": "SAB_AR2025",
+      "ticker": "SAB",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "SABECO - Báo cáo thường niên 2025",
+      "source_url": "https://stsbcwebsitemedia.blob.core.windows.net/media/baocaothuongnien/2025/2025AR_VN%20v2.pdf",
+      "source_page_url": "http://www.sabeco.com.vn/co-dong/bao-cao-thuong-nien/2025-8",
+      "publication_date": "2026-04-20",
+      "publication_date_basis": "HTTP Last-Modified of the file linked from the company's annual-report page (2026-04-20); no publication date printed on the cover",
+      "file_name": "SAB_AR2025.pdf",
+      "sha256": "a2c1fd8d3f74f63c9cdcbbead41d69ec659456c8503a0bb9346f70efa62cc4a4"
+    },
+    {
+      "id": "MCH_AR2025",
+      "ticker": "MCH",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "en",
+      "title": "Masan Consumer Corporation - Annual Report 2025",
+      "source_url": "https://static2.vietstock.vn/vietstock/2026/3/24/20260322___mch___2025_annual_report.pdf",
+      "source_page_url": "https://en.vietstock.vn/2026/03/mch-2025-annual-report-962-629963.htm",
+      "publication_date": "2026-03-22",
+      "publication_date_basis": "date in the disclosed file name (20260322); copy of the company's filed PDF hosted by Vietstock (company IR site refused automated access)",
+      "file_name": "MCH_AR2025.pdf",
+      "sha256": "e4828306ad4742ebaacaa6d490de9bc58b963a2db6185d58e428a380ee4c3f6e"
+    },
+    {
+      "id": "MWG_AR2025",
+      "ticker": "MWG",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Công ty Cổ phần Đầu tư Thế Giới Di Động - Báo cáo thường niên 2025",
+      "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/MWG_Baocaothuongnien_2025.pdf",
+      "source_page_url": "https://mwg.vn/bao-cao",
+      "publication_date": null,
+      "publication_date_basis": "unknown: the company's report page renders its list by script and could not be read; the file is the company's digitally signed PDF as filed with HOSE, copy hosted by Vietstock",
+      "file_name": "MWG_AR2025.pdf",
+      "sha256": "d986f81125cf2af44d75e7f1f06b7201984bce401af2084994502365a6340d6d"
+    },
+    {
+      "id": "PNJ_AR2025",
+      "ticker": "PNJ",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "PNJ - Báo cáo thường niên 2025",
+      "source_url": "https://static2.vietstock.vn/vietstock/2026/4/8/20260407___pnj___bao_cao_thuong_nien_2025__file_nhe__signed.pdf",
+      "source_page_url": "https://static2.vietstock.vn/vietstock/2026/4/8/20260407___pnj___bao_cao_thuong_nien_2025__file_nhe__signed.pdf",
+      "publication_date": "2026-04-07",
+      "publication_date_basis": "date in the disclosed file name (20260407); digitally signed company PDF, copy hosted by Vietstock (company IR page not checked)",
+      "file_name": "PNJ_AR2025.pdf",
+      "sha256": "9ac06f4c8a2da3a5daf05577a064e94418bd352b92508afeb574259555baeb2b"
+    },
+    {
+      "id": "FRT_AR2025",
+      "ticker": "FRT",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "FPT Retail - Báo cáo thường niên 2025 (Công nghệ tiên phong - Nâng tầm sức khỏe)",
+      "source_url": "https://new.bsc.com.vn/News/NewsAttachedFile/1308340",
+      "source_page_url": "https://new.bsc.com.vn/News/NewsAttachedFile/1308340",
+      "publication_date": null,
+      "publication_date_basis": "unknown: copy of the company's annual report attached to a disclosure item on the BSC securities website; the company's own IR copy was not located",
+      "file_name": "FRT_AR2025.pdf",
+      "sha256": "cdbacbde852d80078a11c7aa8cb4a7f15fe588e9b4d2821a1373c69e313bfbbc"
+    },
+    {
+      "id": "DGW_AR2025",
+      "ticker": "DGW",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Digiworld - Báo cáo thường niên 2025 (Thập kỷ vút bay)",
+      "source_url": "https://static2.vietstock.vn/vietstock/2026/4/14/20260413___dgw___bao_cao_thuong_nien_2025__signed_.pdf",
+      "source_page_url": "https://static2.vietstock.vn/vietstock/2026/4/14/20260413___dgw___bao_cao_thuong_nien_2025__signed_.pdf",
+      "publication_date": "2026-04-13",
+      "publication_date_basis": "date in the disclosed file name (20260413); signed company PDF, copy hosted by Vietstock (company IR page not checked)",
+      "file_name": "DGW_AR2025.pdf",
+      "sha256": "8dc06310aa2fba313fc5045399856ba18986ce7e104397c5b73db0154952b608"
+    },
+    {
+      "id": "VHC_AR2025_EN",
+      "ticker": "VHC",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "en",
+      "title": "Vinh Hoan Corporation - Annual Report 2025",
+      "source_url": "https://www.vinhhoan.com/wp-content/uploads/2026/04/VHC_AR2025_EN.pdf",
+      "source_page_url": "https://www.vinhhoan.com/investor-annual-reports/",
+      "publication_date": "2026-04-20",
+      "publication_date_basis": "HTTP Last-Modified of the file on the company website (2026-04-20); upload folder 2026/04",
+      "file_name": "VHC_AR2025.pdf",
+      "sha256": "d4fa8fb13efe72c3f7120899715d3d28ecb681d399473f76314fddd8ef81ffb8"
+    }
+  ],
+  "developments": [
+    {
+      "development_id": "SAB-SABIBECO-ACQUISITION",
+      "ticker": "SAB",
+      "name": "Mua thêm cổ phần, đưa Bia Sài Gòn Bình Tây (Sabibeco) thành công ty con",
+      "kind": "ma_investment",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 3 tháng Một năm 2025, SABECO mua thêm 37.814.900 cổ phần của Công ty Cổ phần Bia Sài Gòn Bình Tây (Sabibeco), nâng tỷ lệ sở hữu từ 21,80% lên 65,00%, với tổng thanh toán 842.957 triệu đồng. Sabibeco chuyển từ công ty liên kết thành công ty con và có 05 nhà máy.",
+      "why_it_matters_vi": "Từ năm 2025, doanh thu và chi phí của Sabibeco được cộng toàn bộ vào báo cáo hợp nhất của SABECO, nên số liệu năm 2025 không so sánh trực tiếp được với năm trước. Công ty có thêm nhà máy bia, tức thêm năng lực sản xuất.",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "capacity",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Hợp nhất làm doanh thu và chi phí hợp nhất lớn hơn; công ty cho biết nếu loại trừ tác động hợp nhất Sabibeco, doanh thu thuần chỉ giảm khoảng 4% thay vì 19%. Lợi nhuận năm 2025 có một khoản thu nhập một lần từ thương vụ (lãi từ giao dịch mua rẻ), không lặp lại các năm sau.",
+      "investment": {
+        "value_text": "842.957 triệu VND (tổng thanh toán cho giao dịch)",
+        "source_ref": "S1"
+      },
+      "capacity": {
+        "value_text": "05 nhà máy thuộc SABIBECO",
+        "source_ref": "S2"
+      },
+      "timeline": {
+        "value_text": "3 tháng 1 năm 2025: mua thêm cổ phần, Sabibeco thành công ty con",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "03/01/2025: mua thêm cổ phần, sở hữu lên 65% (S1)",
+        "2025: tích hợp vận hành và chuỗi cung ứng (S4)"
+      ],
+      "risks_vi": [
+        "Hiệu quả kinh doanh của các nhà máy Sabibeco chưa phục hồi như kỳ vọng",
+        "Chi phí tích hợp và khấu hao tài sản đánh giá lại theo giá trị hợp lý",
+        "Nhu cầu bia trong nước suy yếu"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu riêng doanh thu và lợi nhuận đóng góp của Sabibeco.",
+        "Báo cáo không nêu công suất (lít/năm) của các nhà máy Sabibeco."
+      ],
+      "explanation": {
+        "what_happened": "SABECO mua thêm cổ phần để nắm 65,00% Sabibeco, một công ty sản xuất bia trước đây chỉ là công ty liên kết.",
+        "meaning": "Khi sở hữu trên một nửa, SABECO kiểm soát Sabibeco và phải cộng toàn bộ doanh thu, chi phí, tài sản của Sabibeco vào báo cáo hợp nhất.",
+        "why_it_matters": "Số liệu hợp nhất năm 2025 thay đổi do thương vụ chứ không chỉ do kinh doanh; người đọc cần tách tác động này khi so sánh với năm trước.",
+        "affected_factor": "Doanh thu, chi phí và số nhà máy hợp nhất; một khoản thu nhập một lần trong lợi nhuận năm 2025.",
+        "when": "Từ ngày 3 tháng Một năm 2025.",
+        "confirmed": "Ngày giao dịch, số cổ phần, tỷ lệ sở hữu và số tiền thanh toán nằm trong thuyết minh báo cáo tài chính hợp nhất đã kiểm toán.",
+        "uncertain": "Mức đóng góp riêng của Sabibeco vào doanh thu và lợi nhuận, và tốc độ cải thiện hiệu quả sau tích hợp.",
+        "risks": "Tích hợp không đạt hiệu quả, chi phí khấu hao tăng, nhu cầu bia giảm."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-01-03",
+          "source_ref": "S1",
+          "note": "Sabibeco became a subsidiary"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "SAB_AR2025",
+          "page": 77,
+          "quote": "Vào ngày 3 tháng 1 năm 2025, Tập đoàn đã mua thêm 37.814.900 cổ phần của Công ty Cổ phần Bia Sài Gòn Bình Tây (“Sabibeco”), tăng quyền sở hữu của Tập đoàn trong Sabibeco từ 21,80% lên 65,00% và qua đó chuyển Sabibeco từ một công ty liên kết thành một công ty con. Tổng giá trị khoản thanh toán cho giao dịch này là 842.957 triệu VND."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "SAB_AR2025",
+          "page": 62,
+          "quote": "Trong năm 2025, sau quá trình sáp nhập công ty cổ phần tập đoàn bia Sài Gòn Bình Tây (SABIBECO) thành công ty con của SABECO, phạm vi dữ liệu môi trường được mở rộng bao gồm: 11 nhà máy bia của SABECO, 05 nhà máy thuộc SABIBECO, 01 công ty chuỗi cung ứng, 01 công ty cơ khí."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "SAB_AR2025",
+          "page": 39,
+          "quote": "doanh thu thuần ghi nhận giảm 19% so với cùng kỳ. Tuy nhiên, loại trừ tác động hợp nhất của Công ty Cổ phần Bia Sài Gòn – Bình Tây, doanh thu cơ bản chỉ giảm khoảng 4%."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "SAB_AR2025",
+          "page": 11,
+          "quote": "Việc hợp nhất công ty cổ phần Bia Saigon Bình Tây đánh dấu một bước tiến quan trọng trong quá trình củng cố hệ thống."
+        }
+      ]
+    },
+    {
+      "development_id": "SAB-CHUONG-DUONG-NHON-TRACH3-TRANSFER",
+      "ticker": "SAB",
+      "name": "Chương Dương chuyển nhượng dự án Nhà máy Nước giải khát Nhơn Trạch 3",
+      "kind": "ma_investment",
+      "location": "Nhơn Trạch (Đồng Nai)",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 27 tháng Hai năm 2026, cổ đông của Công ty Cổ phần Nước Giải Khát Chương Dương (công ty con của SABECO) phê duyệt kế hoạch chuyển nhượng Dự án Nhà máy Nước Giải Khát Nhơn Trạch 3 và tài sản liên quan, tức toàn bộ mảng nước giải khát của công ty con này. Khi lập báo cáo, ban giám đốc Chương Dương đang xem xét các đề xuất.",
+      "why_it_matters_vi": "SABECO có thể rút khỏi mảng nước giải khát không cồn qua công ty con này và tập trung vào bia; khoản tiền bán dự án (nếu thực hiện) sẽ đi vào dòng tiền.",
+      "affected_factors": [
+        "revenue",
+        "cash_flow",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu chuyển nhượng xong, doanh thu nước giải khát của Chương Dương không còn trong số liệu hợp nhất; tiền thu được và lãi/lỗ chuyển nhượng phụ thuộc giá bán chưa được công bố.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "27 tháng 2 năm 2026: cổ đông Chương Dương phê duyệt kế hoạch chuyển nhượng",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "27/02/2026: cổ đông Chương Dương phê duyệt kế hoạch (S1)",
+        "Đang xem xét đề xuất của các bên quan tâm (S2)"
+      ],
+      "risks_vi": [
+        "Không tìm được bên nhận chuyển nhượng phù hợp",
+        "Giá chuyển nhượng thấp hơn giá trị sổ sách"
+      ],
+      "uncertainties_vi": [
+        "Chưa có bên nhận chuyển nhượng, giá trị giao dịch và thời điểm hoàn tất.",
+        "Báo cáo không nêu quy mô doanh thu của mảng nước giải khát Chương Dương."
+      ],
+      "explanation": {
+        "what_happened": "Cổ đông của Chương Dương, một công ty con của SABECO, đồng ý bán dự án nhà máy nước giải khát Nhơn Trạch 3 cùng toàn bộ mảng nước giải khát.",
+        "meaning": "Đây mới là kế hoạch được phê duyệt; việc bán chỉ xảy ra khi tìm được người mua và ký hợp đồng.",
+        "why_it_matters": "Tập đoàn có thể thu tiền từ tài sản và thu hẹp mảng kinh doanh phụ để tập trung vào bia.",
+        "affected_factor": "Dòng tiền (tiền bán tài sản) và doanh thu mảng nước giải khát.",
+        "when": "Sau khi chọn được bên nhận chuyển nhượng; chưa có mốc thời gian.",
+        "confirmed": "Quyết định của cổ đông Chương Dương được nêu trong mục sự kiện sau niên độ của báo cáo tài chính hợp nhất đã kiểm toán.",
+        "uncertain": "Người mua, giá bán và thời điểm hoàn tất.",
+        "risks": "Không bán được hoặc bán với giá thấp."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2026-02-27",
+          "source_ref": "S1",
+          "note": "approved by the subsidiary's shareholders; buyer not yet selected (S2)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "SAB_AR2025",
+          "page": 99,
+          "quote": "Vào ngày 27 tháng 2 năm 2026, các cổ đông của Công ty Cổ phần Nước Giải Khát Chương Dương (“Chương Dương”), một công ty con, đã phê duyệt kế hoạch chuyển nhượng Dự án Đầu tư Nhà máy Nước Giải Khát Nhơn Trạch 3 và các tài sản liên quan của dự án, đây cũng là toàn bộ mảng kinh doanh sản phẩm nước giải khát của công ty con này, cho một bên nhận chuyển nhượng phù hợp."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "SAB_AR2025",
+          "page": 99,
+          "quote": "Tại ngày của báo cáo này, Ban Giám đốc của Chương Dương đang trong quá trình xem xét và đánh giá các đề xuất từ các bên quan tâm."
+        }
+      ]
+    },
+    {
+      "development_id": "MCH-RETAIL-SUPREME",
+      "ticker": "MCH",
+      "name": "Retail Supreme: chuyển kênh bán lẻ truyền thống sang mô hình phân phối trực tiếp, số hóa",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Trong năm báo cáo, Masan Consumer tái cấu trúc kênh bán lẻ truyền thống (tạp hóa, GT) từ hệ thống nhiều tầng trung gian sang nền tảng phục vụ trực tiếp, số hóa, gọi là Retail Supreme. Số điểm bán đang hoạt động tăng 1.8 lần từ 180,000 lên 330,000; điểm phục vụ trực tiếp tăng gấp đôi từ 200,000 lên 400,000. Kế hoạch 2026 là mở rộng độ phủ lên một triệu điểm bán GT.",
+      "why_it_matters_vi": "Bán trực tiếp đến cửa hàng giúp công ty kiểm soát giá bán, trưng bày và số mặt hàng trong mỗi đơn, thay vì phụ thuộc nhà phân phối trung gian. Đây là kênh chính để đưa sản phẩm đến người tiêu dùng trong nước.",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Nhiều điểm bán và nhiều mặt hàng hơn trong mỗi đơn có thể làm tăng sản lượng bán; bỏ bớt tầng trung gian có thể cải thiện biên lợi nhuận, nhưng công ty phải gánh chi phí đội bán hàng và hệ thống công nghệ. Chủ tịch thừa nhận công ty đã chấp nhận hy sinh tăng trưởng ngắn hạn trong giai đoạn chuyển đổi.",
+      "investment": null,
+      "capacity": {
+        "value_text": "active selling outlets increased 1.8x from 180,000 to 330,000; direct service points doubled from 200,000 to 400,000",
+        "source_ref": "S2"
+      },
+      "timeline": {
+        "value_text": "2026 priority: expand coverage to one million GT outlets",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "2025: chuyển đổi kênh GT sang Retail Supreme (S1)",
+        "2026: mục tiêu phủ một triệu điểm bán GT (S3)"
+      ],
+      "risks_vi": [
+        "Chi phí đội bán hàng trực tiếp và công nghệ tăng nhanh hơn doanh thu",
+        "Nhà bán lẻ không duy trì đơn hàng sau giai đoạn khuyến khích",
+        "Gián đoạn doanh số trong thời gian chuyển đổi"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu chi phí đầu tư của chương trình.",
+        "Mục tiêu một triệu điểm bán là kế hoạch, chưa phải kết quả."
+      ],
+      "explanation": {
+        "what_happened": "Masan Consumer đổi cách bán hàng cho các tiệm tạp hóa: thay vì bán qua nhiều nhà phân phối trung gian, công ty phục vụ trực tiếp cửa hàng qua một nền tảng số.",
+        "meaning": "Công ty tự quản lý quan hệ với hàng trăm nghìn cửa hàng, biết từng cửa hàng bán gì và bao nhiêu.",
+        "why_it_matters": "Doanh thu của một công ty hàng tiêu dùng phụ thuộc vào việc sản phẩm có mặt ở bao nhiêu cửa hàng và mỗi cửa hàng nhập bao nhiêu mặt hàng.",
+        "affected_factor": "Sản lượng bán, chi phí bán hàng và biên lợi nhuận.",
+        "when": "Chuyển đổi đã diễn ra trong năm báo cáo; mở rộng tiếp theo kế hoạch 2026.",
+        "confirmed": "Các chỉ số số điểm bán và điểm phục vụ do công ty công bố trong báo cáo thường niên.",
+        "uncertain": "Doanh thu tăng thêm thực tế và chi phí để đạt mục tiêu một triệu điểm bán.",
+        "risks": "Chi phí tăng, nhà bán lẻ không gắn bó, doanh số gián đoạn khi chuyển đổi."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "model in operation in 2025; 2026 expansion is a plan (S3)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MCH_AR2025",
+          "page": 14,
+          "quote": "We successfully rewired our general trade (“GT”) go-to-market model—shifting from a fragmented, intermediary-heavy system to a digitized, direct-coverage operating platform, “Retail Supreme”."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MCH_AR2025",
+          "page": 14,
+          "quote": "Direct coverage expanded rapidly, active selling outlets increased 1.8x from 180,000 to 330,000, while direct service points doubled from 200,000 to 400,000."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "MCH_AR2025",
+          "page": 14,
+          "quote": "The strategic priorities of Retail Supreme for 2026 are crystal clear: 1. Full coverage: Expand coverage to one million GT outlets"
+        }
+      ]
+    },
+    {
+      "development_id": "MCH-GO-GLOBAL",
+      "ticker": "MCH",
+      "name": "Chiến lược Go Global: mở rộng xuất khẩu và bán hàng ra thị trường quốc tế",
+      "kind": "new_segment",
+      "location": "Mỹ, Nhật Bản, Hàn Quốc, Đông Nam Á",
+      "priority": "MEDIUM",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Doanh thu quốc tế của Masan Consumer đạt gần 1,674 tỷ đồng năm 2025, tăng 26.8% so với năm trước. Công ty đặt mục tiêu đến năm 2030 thị trường quốc tế đóng góp khoảng 10% tổng doanh thu.",
+      "why_it_matters_vi": "Hiện doanh thu chủ yếu đến từ thị trường trong nước; mở rộng ra nước ngoài giúp công ty có thêm nguồn tăng trưởng khi thị trường trong nước bão hòa.",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu thành công, doanh thu quốc tế tăng thêm sản lượng cho các nhà máy hiện có; nhưng công ty phải chi nhiều hơn cho xây dựng thương hiệu và đáp ứng tiêu chuẩn từng nước, nên lợi nhuận phụ thuộc vào quy mô đạt được.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "By 2030: international markets approximately 10% of total revenue (target)",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "2025: doanh thu quốc tế gần 1.674 tỷ đồng (S1)",
+        "2030: mục tiêu khoảng 10% tổng doanh thu (S2)"
+      ],
+      "risks_vi": [
+        "Chi phí xây dựng thương hiệu ở nước ngoài cao",
+        "Rào cản thương mại, thuế quan và tiêu chuẩn an toàn thực phẩm của từng nước",
+        "Cạnh tranh với các thương hiệu quốc tế lớn"
+      ],
+      "uncertainties_vi": [
+        "Mục tiêu năm 2030 là kế hoạch của công ty, chưa phải kết quả.",
+        "Báo cáo không nêu biên lợi nhuận của mảng quốc tế."
+      ],
+      "explanation": {
+        "what_happened": "Masan Consumer bán nước chấm, mì và cà phê ở nước ngoài nhiều hơn; doanh thu quốc tế năm 2025 tăng 26.8%.",
+        "meaning": "Công ty đang biến các thương hiệu Việt Nam như CHIN-SU, Omachi thành sản phẩm bán ở nhiều quốc gia.",
+        "why_it_matters": "Thị trường nước ngoài lớn hơn nhiều so với Việt Nam; nếu chiếm được chỗ đứng, công ty có động lực tăng trưởng dài hạn.",
+        "affected_factor": "Doanh thu quốc tế và chi phí marketing ở nước ngoài.",
+        "when": "Dài hạn; mục tiêu đặt cho năm 2030.",
+        "confirmed": "Doanh thu quốc tế năm 2025 và mục tiêu năm 2030 do công ty công bố trong báo cáo thường niên.",
+        "uncertain": "Khả năng đạt mục tiêu và mức lợi nhuận của mảng này.",
+        "risks": "Chi phí thương hiệu cao, rào cản thương mại, cạnh tranh mạnh."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "international sales in operation; 2030 share is a target"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MCH_AR2025",
+          "page": 39,
+          "quote": "As a result, Masan Consumer’s international business recorded revenue of nearly VND 1,674 billion in 2025, representing growth of 26.8% YoY."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MCH_AR2025",
+          "page": 39,
+          "quote": "By 2030, the Company targets international markets to contribute approximately 10% of total revenue, progressively realizing its ambition of establishing Vietnamese food brands with a strong and sustainable presence in the global marketplace."
+        }
+      ]
+    },
+    {
+      "development_id": "MCH-HOSE-LISTING",
+      "ticker": "MCH",
+      "name": "Chuyển từ UPCoM sang niêm yết trên HOSE",
+      "kind": "regulatory_milestone",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Cổ phiếu Masan Consumer giao dịch trên UPCoM từ năm 2017 và được niêm yết trên Sở Giao dịch Chứng khoán TP.HCM (HOSE) từ ngày 25 tháng Mười Hai năm 2025.",
+      "why_it_matters_vi": "Niêm yết trên HOSE đi kèm yêu cầu công bố thông tin chặt chẽ hơn và giúp cổ phiếu tiếp cận nhiều nhà đầu tư hơn; đây là thay đổi về thị trường giao dịch, không trực tiếp thay đổi hoạt động kinh doanh.",
+      "affected_factors": [
+        "competitive_position"
+      ],
+      "effect_vi": "Không tác động trực tiếp đến doanh thu hay chi phí; có thể ảnh hưởng đến thanh khoản cổ phiếu và khả năng huy động vốn.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "listed to HOSE since December 25th, 2025",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2017: đăng ký giao dịch UPCoM (S1)",
+        "25/12/2025: niêm yết HOSE (S1)"
+      ],
+      "risks_vi": [
+        "Yêu cầu tuân thủ và công bố thông tin cao hơn"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tác động định lượng của việc chuyển sàn."
+      ],
+      "explanation": {
+        "what_happened": "Cổ phiếu Masan Consumer chuyển từ sàn UPCoM sang sàn HOSE.",
+        "meaning": "HOSE là sàn có tiêu chuẩn niêm yết cao hơn UPCoM; nhiều quỹ đầu tư chỉ mua cổ phiếu niêm yết trên sàn chính.",
+        "why_it_matters": "Thay đổi này ảnh hưởng đến ai có thể mua cổ phiếu và mức minh bạch thông tin, không phải đến việc bán hàng của công ty.",
+        "affected_factor": "Thanh khoản cổ phiếu và khả năng huy động vốn; không phải doanh thu.",
+        "when": "Từ ngày 25 tháng Mười Hai năm 2025.",
+        "confirmed": "Ngày niêm yết do công ty nêu trong báo cáo thường niên 2025.",
+        "uncertain": "Mức thay đổi thanh khoản sau khi chuyển sàn.",
+        "risks": "Chi phí tuân thủ cao hơn."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-12-25",
+          "source_ref": "S1"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MCH_AR2025",
+          "page": 63,
+          "quote": "Masan Consumer was established and has operated as a joint stock company since 2000, has been registered for trading on UPCoM since 2017 and listed to HOSE since December 25th, 2025."
+        }
+      ]
+    },
+    {
+      "development_id": "MWG-BHX-EXPANSION",
+      "ticker": "MWG",
+      "name": "Bách Hóa Xanh mở rộng mạng lưới ra miền Trung, miền Bắc và lộ trình IPO",
+      "kind": "other",
+      "location": "Việt Nam (miền Nam, miền Trung, miền Bắc)",
+      "priority": "CRITICAL",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Năm 2025 chuỗi Bách Hóa Xanh (BHX) mở 789 cửa hàng mới, vượt kế hoạch ban đầu 600 cửa hàng; gần 50% cửa hàng mới ở miền Trung, và chuỗi chính thức có mặt tại miền Bắc sau gần 10 năm chỉ phục vụ miền Nam và miền Trung. Cuối năm 2025 chuỗi có hơn 2.500 cửa hàng. Kế hoạch 2026: mở thêm khoảng 1.000 cửa hàng; công ty coi kết quả năm 2026 là bước trong lộ trình IPO/niêm yết BHX và tầm nhìn doanh thu 10 tỷ USD.",
+      "why_it_matters_vi": "BHX bán thực phẩm và hàng thiết yếu, nhu cầu ổn định hơn điện thoại và điện máy. Năm 2026 công ty dự kiến BHX đóng góp khoảng 30% doanh thu và gần 20% lợi nhuận của MWG, nên tốc độ mở cửa hàng và hiệu quả từng cửa hàng ảnh hưởng lớn đến tăng trưởng của cả tập đoàn.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "costs",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Mỗi cửa hàng mới làm tăng doanh thu nhưng cần chi phí thuê mặt bằng, trang thiết bị và nhân viên; lợi nhuận phụ thuộc vào việc cửa hàng mới đạt doanh thu đủ để bù chi phí. Vào miền Bắc nghĩa là cạnh tranh ở thị trường mới, chi phí hậu cần ban đầu cao hơn.",
+      "investment": null,
+      "capacity": {
+        "value_text": "789 cửa hàng mới (kế hoạch ban đầu 600 cửa hàng)",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "kế hoạch: mở thêm khoảng 1.000 cửa hàng",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "2025: mở 789 cửa hàng, vào miền Bắc (S1, S2)",
+        "2026: kế hoạch mở khoảng 1.000 cửa hàng (S3)",
+        "Lộ trình IPO/niêm yết BHX, chưa có ngày (S4)"
+      ],
+      "risks_vi": [
+        "Cửa hàng mới ở vùng mới không đạt doanh thu kỳ vọng",
+        "Cạnh tranh với các chuỗi siêu thị và chợ truyền thống tại miền Bắc",
+        "Chi phí thuê mặt bằng và hậu cần tăng",
+        "IPO phụ thuộc điều kiện thị trường và kết quả kinh doanh"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu chi phí đầu tư cho các cửa hàng mới.",
+        "Chưa có thời điểm, quy mô hay sàn niêm yết cụ thể cho IPO của BHX.",
+        "Tầm nhìn doanh thu 10 tỷ USD không kèm năm đạt được trong câu trích dẫn."
+      ],
+      "explanation": {
+        "what_happened": "Bách Hóa Xanh mở 789 cửa hàng mới trong năm 2025, phần lớn ở miền Trung, và bắt đầu vào miền Bắc.",
+        "meaning": "Chuỗi siêu thị mini bán thực phẩm của MWG đang chuyển từ một chuỗi khu vực thành chuỗi toàn quốc.",
+        "why_it_matters": "Doanh thu bán lẻ tăng theo số cửa hàng và doanh thu mỗi cửa hàng; BHX là phần MWG kỳ vọng tăng trưởng nhanh nhất.",
+        "affected_factor": "Doanh thu, chi phí mở cửa hàng (chi đầu tư) và lợi nhuận của BHX.",
+        "when": "Mở rộng đang diễn ra; kế hoạch 2026 là khoảng 1.000 cửa hàng; IPO chưa có ngày.",
+        "confirmed": "Số cửa hàng mở mới năm 2025, việc vào miền Bắc và kế hoạch 2026 do công ty công bố trong báo cáo thường niên.",
+        "uncertain": "Hiệu quả của cửa hàng ở vùng mới, thời điểm và hình thức IPO.",
+        "risks": "Cửa hàng mới kém hiệu quả, cạnh tranh, chi phí mặt bằng tăng."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "network expansion in progress (789 new stores in 2025); IPO is a roadmap only (S4)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MWG_AR2025",
+          "page": 50,
+          "quote": "Về mở rộng mạng lưới, BHX đã đưa vào hoạt động 789 cửa hàng mới, vượt kế hoạch ban đầu là 600 cửa hàng. Gần 50% số cửa hàng mới tập trung tại khu vực miền Trung."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MWG_AR2025",
+          "page": 50,
+          "quote": "Đồng thời, chuỗi chính thức hiện diện tại miền Bắc sau gần 10 năm phục vụ khách hàng miền Nam và miền Trung, đánh dấu bước tiến quan trọng trong chiến lược phủ sóng toàn quốc."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "MWG_AR2025",
+          "page": 39,
+          "quote": "Động lực đến từ việc tối ưu doanh thu cửa hàng cũ, song song với nỗ lực mở thêm khoảng 1.000 cửa hàng tại các vùng hiện hữu và các tỉnh thành mới."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "MWG_AR2025",
+          "page": 39,
+          "quote": "Việc hoàn thành kết quả kinh doanh năm 2026 là bước tiến quan trọng trong lộ trình IPO/niêm yết và hiện thực hóa tầm nhìn doanh thu 10 tỷ USD của BHX."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "MWG_AR2025",
+          "page": 39,
+          "quote": "Năm 2026, BHX dự kiến đóng góp khoảng 30% doanh thu và gần 20% lợi nhuận cho MWG."
+        },
+        {
+          "source_ref": "S6",
+          "document_id": "MWG_AR2025",
+          "page": 19,
+          "quote": "Đến cuối năm 2025, Bách hóa XANH chính thức đạt hơn 2.500 cửa hàng, gần 50% số cửa hàng mới mở tập trung ở khu vực miền Trung."
+        }
+      ]
+    },
+    {
+      "development_id": "MWG-ERABLUE-INDONESIA",
+      "ticker": "MWG",
+      "name": "Chuỗi điện máy EraBlue tại Indonesia (liên doanh) mở rộng và lộ trình IPO",
+      "kind": "other",
+      "location": "Indonesia",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Liên doanh EraBlue tại Indonesia có 181 cửa hàng cuối năm 2025, vượt mục tiêu 150 cửa hàng; doanh thu năm 2025 tăng hơn 70% và năm 2025 là năm đầu tiên chuỗi đóng góp lợi nhuận cho MWG. Mục tiêu 2026: hơn 300 cửa hàng, doanh thu tăng 30%, và hiện thực hóa lộ trình IPO trước 2030 cho liên doanh.",
+      "why_it_matters_vi": "Đây là thị trường nước ngoài chính của MWG; Indonesia đông dân, nếu mô hình Điện Máy Xanh thành công ở đó, MWG có nguồn tăng trưởng ngoài Việt Nam.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Mở thêm cửa hàng làm tăng doanh thu và chi phí đầu tư; nay chuỗi đã có lãi, nên tăng quy mô có thể làm tăng lợi nhuận đóng góp, tùy theo hiệu quả của cửa hàng mới. Một đợt IPO sau này có thể giúp liên doanh huy động vốn.",
+      "investment": null,
+      "capacity": {
+        "value_text": "181 cửa hàng cuối năm 2025 (mục tiêu ban đầu 150)",
+        "source_ref": "S2"
+      },
+      "timeline": {
+        "value_text": "2026: hơn 300 cửa hàng; IPO trước 2030 (mục tiêu)",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "2025: 181 cửa hàng, năm đầu có lãi (S1, S2)",
+        "2026: mục tiêu hơn 300 cửa hàng (S3)",
+        "Trước 2030: mục tiêu IPO liên doanh (S3)"
+      ],
+      "risks_vi": [
+        "Cạnh tranh với các nhà bán lẻ điện máy tại Indonesia",
+        "Rủi ro tỷ giá và quy định nước ngoài",
+        "Mở cửa hàng quá nhanh làm giảm hiệu quả"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tỷ lệ sở hữu của MWG trong liên doanh trên các trang được trích.",
+        "Mục tiêu IPO trước 2030 là định hướng, chưa có kế hoạch cụ thể."
+      ],
+      "explanation": {
+        "what_happened": "Chuỗi EraBlue ở Indonesia tăng lên 181 cửa hàng và lần đầu có lãi trong năm 2025.",
+        "meaning": "MWG đã mang mô hình bán điện thoại, điện máy sang Indonesia qua một liên doanh và mô hình bắt đầu sinh lời.",
+        "why_it_matters": "Indonesia là thị trường lớn hơn Việt Nam; mở rộng ở đó có thể là nguồn tăng trưởng dài hạn của MWG.",
+        "affected_factor": "Doanh thu quốc tế, chi phí mở cửa hàng, lợi nhuận đóng góp từ liên doanh.",
+        "when": "Mục tiêu hơn 300 cửa hàng trong năm 2026; IPO trước 2030.",
+        "confirmed": "Số cửa hàng, tăng trưởng doanh thu năm 2025 và các mục tiêu do công ty công bố trong báo cáo thường niên.",
+        "uncertain": "Việc đạt mục tiêu số cửa hàng và thời điểm IPO.",
+        "risks": "Cạnh tranh, tỷ giá, mở rộng quá nhanh."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "chain operating and profitable in 2025; 2026 targets and IPO are plans"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MWG_AR2025",
+          "page": 29,
+          "quote": "Năm 2025, chuỗi EraBlue tại Indonesia ghi nhận doanh thu tăng hơn 70% so với cùng kỳ, khẳng định năng lực thực thi và khả năng bản địa hóa mô hình bán lẻ của MWG tại thị trường nước ngoài."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MWG_AR2025",
+          "page": 29,
+          "quote": "Tính đến cuối năm 2025, chuỗi đã đưa vào vận hành 181 cửa hàng, vượt mục tiêu kế hoạch ban đầu là 150 cửa hàng"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "MWG_AR2025",
+          "page": 38,
+          "quote": "Tiếp tục mở rộng mạng lưới cửa hàng mạnh mẽ và hiện thực hóa lộ trình IPO trước 2030 cho liên doanh. Khẳng định vị thế nhà bán lẻ điện máy số 1 tại Indonesia, EraBlue hướng tới mục tiêu vận hành hơn 300 cửa hàng và tăng trưởng 30% về doanh thu trong năm 2026."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "MWG_AR2025",
+          "page": 29,
+          "quote": "Sau giai đoạn đầu tư và thâm nhập, năm 2025 là năm đầu tiên Erablue đóng góp lợi nhuận cho MWG."
+        }
+      ]
+    },
+    {
+      "development_id": "MWG-DMX-LISTING-PLAN",
+      "ticker": "MWG",
+      "name": "Định hướng đưa Điện Máy Xanh (DMX) thành công ty đại chúng và niêm yết độc lập",
+      "kind": "regulatory_milestone",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Công ty con Công ty Cổ phần Đầu tư Điện Máy Xanh (DMX), vận hành thegioididong.com, Topzone, Điện Máy Xanh, EraBlue, xác định lộ trình trở thành doanh nghiệp đại chúng và niêm yết. Năm 2026 DMX dự kiến đóng góp khoảng 65% doanh thu và hơn 80% lợi nhuận cho MWG.",
+      "why_it_matters_vi": "DMX là mảng tạo phần lớn lợi nhuận của MWG; niêm yết riêng có thể giúp DMX huy động vốn và làm rõ giá trị của từng mảng trong tập đoàn.",
+      "affected_factors": [
+        "cash_flow",
+        "competitive_position"
+      ],
+      "effect_vi": "Không thay đổi hoạt động bán hàng; nếu niêm yết kèm phát hành cổ phiếu, DMX có thêm vốn nhưng phần sở hữu của MWG trong DMX có thể giảm, nên phần lợi nhuận thuộc cổ đông MWG cũng có thể giảm tương ứng.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "Báo cáo thường niên 2025: nêu định hướng niêm yết DMX, chưa có ngày (S1)"
+      ],
+      "risks_vi": [
+        "Điều kiện thị trường chứng khoán không thuận lợi",
+        "Pha loãng phần sở hữu của MWG nếu phát hành cổ phiếu mới"
+      ],
+      "uncertainties_vi": [
+        "Chưa có thời điểm, sàn niêm yết hay tỷ lệ cổ phần chào bán.",
+        "Chưa thấy nghị quyết đại hội cổ đông về việc này trong tài liệu đã tìm."
+      ],
+      "explanation": {
+        "what_happened": "MWG nêu định hướng đưa công ty con DMX trở thành công ty đại chúng và niêm yết riêng.",
+        "meaning": "Cổ phiếu DMX có thể được giao dịch riêng trên sàn, bên cạnh cổ phiếu MWG.",
+        "why_it_matters": "DMX tạo phần lớn lợi nhuận của tập đoàn; việc niêm yết ảnh hưởng đến cơ cấu sở hữu và khả năng huy động vốn.",
+        "affected_factor": "Dòng tiền huy động vốn và cơ cấu sở hữu; không phải doanh thu.",
+        "when": "Chưa có thời điểm cụ thể.",
+        "confirmed": "Định hướng do công ty nêu trong phần trọng tâm chiến lược năm 2026 của báo cáo thường niên.",
+        "uncertain": "Thời điểm, cách thức và quy mô niêm yết.",
+        "risks": "Thị trường không thuận lợi, pha loãng sở hữu."
+      },
+      "status_history": [
+        {
+          "status": "PROPOSED",
+          "effective_date": "2026",
+          "source_ref": "S1",
+          "note": "strategic direction in the annual report; no approval or date"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MWG_AR2025",
+          "page": 38,
+          "quote": "6. Nâng tầm quản trị và Niêm yết: Công ty xác định lộ trình trở thành doanh nghiệp đại chúng và niêm yết để khơi thông nguồn lực phát triển cho giai đoạn mới."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MWG_AR2025",
+          "page": 38,
+          "quote": "Năm 2026, DMX vẫn đóng vai trò là trụ cột quan trọng, dự kiến đóng góp khoảng 65% doanh thu và hơn 80% lợi nhuận cho MWG."
+        }
+      ]
+    },
+    {
+      "development_id": "PNJ-FACTORY1-EXPANSION",
+      "ticker": "PNJ",
+      "name": "Mở rộng nhà máy sản xuất 1 của công ty chế tác trang sức PNJ (vốn phát hành riêng lẻ)",
+      "kind": "factory_capacity",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Trong phương án sử dụng vốn từ đợt phát hành cổ phiếu riêng lẻ (Hội đồng quản trị thông qua ngày 21/01/2022), PNJ dành một hạng mục để mở rộng nhà máy sản xuất 1 tại công ty con chế tác trang sức nhằm tăng công suất phục vụ mảng bán lẻ. Ngày 13/10/2025 Hội đồng quản trị điều chỉnh thời gian dự kiến giải ngân. Hiện PNJ có 2 nhà máy.",
+      "why_it_matters_vi": "PNJ tự sản xuất phần lớn trang sức bán ra; công suất nhà máy lớn hơn giúp công ty chủ động mẫu mã và chi phí gia công cho chuỗi cửa hàng.",
+      "affected_factors": [
+        "capacity",
+        "capex",
+        "costs",
+        "margin"
+      ],
+      "effect_vi": "Chi đầu tư tăng trong giai đoạn mở rộng; khi đi vào hoạt động, công suất cao hơn có thể giảm chi phí gia công trên mỗi sản phẩm nếu sản lượng bán tăng tương ứng.",
+      "investment": null,
+      "capacity": {
+        "value_text": "2 nhà máy; năng lực sản xuất 5.000K sản phẩm/năm (hiện tại)",
+        "source_ref": "S3"
+      },
+      "timeline": {
+        "value_text": "13/10/2025: Hội đồng quản trị điều chỉnh thời gian dự kiến giải ngân",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "21/01/2022: HĐQT thông qua phương án sử dụng vốn (S1)",
+        "13/10/2025: điều chỉnh tiến độ giải ngân (S2)"
+      ],
+      "risks_vi": [
+        "Nhu cầu trang sức giảm khiến công suất mới không được dùng hết",
+        "Tiến độ giải ngân tiếp tục bị điều chỉnh"
+      ],
+      "uncertainties_vi": [
+        "Bảng số tiền và thời gian giải ngân trên trang 35 bị trộn cột khi trích xuất, nên số vốn của từng hạng mục không được ghi nhận.",
+        "Báo cáo không nêu công suất tăng thêm và tiến độ xây dựng của nhà máy."
+      ],
+      "explanation": {
+        "what_happened": "PNJ có kế hoạch dùng tiền từ đợt phát hành cổ phiếu riêng lẻ để mở rộng một nhà máy chế tác trang sức; thời gian giải ngân được điều chỉnh vào tháng Mười năm 2025.",
+        "meaning": "Công ty muốn tự sản xuất nhiều trang sức hơn cho các cửa hàng của mình.",
+        "why_it_matters": "Tự sản xuất giúp kiểm soát giá thành và mẫu mã, ảnh hưởng đến biên lợi nhuận bán lẻ.",
+        "affected_factor": "Công suất sản xuất, chi đầu tư, chi phí gia công.",
+        "when": "Chưa rõ thời điểm hoàn thành.",
+        "confirmed": "Hạng mục mở rộng nhà máy và các nghị quyết HĐQT được nêu trong báo cáo thường niên.",
+        "uncertain": "Số vốn, công suất tăng thêm và thời điểm hoàn thành.",
+        "risks": "Nhu cầu giảm, tiếp tục chậm giải ngân."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2022-01-21",
+          "source_ref": "S1",
+          "note": "use-of-proceeds plan approved by the Board; disbursement timeline adjusted 2025-10-13 (S2); construction status not stated"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "PNJ_AR2025",
+          "page": 35,
+          "quote": "Căn cứ theo phương án sử dụng vốn đã được Hội đồng quản trị thông qua tại Nghị quyết số 38/2022/NQ-HĐQT-CTY ngày 21/01/2022"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "PNJ_AR2025",
+          "page": 35,
+          "quote": "Đồng thời,ngày 13/10/2025, Hội đồng quản trị đã ban hành Nghị quyết số 490B/2025/NQ-HĐQT-CTY thông qua việc điều chỉnh thời gian dự kiến giải ngân nêu trên."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "PNJ_AR2025",
+          "page": 12,
+          "quote": "2 nhà máy 5.000K năm sản phẩm NĂNG LỰC SẢN XUẤT"
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "PNJ_AR2025",
+          "page": 35,
+          "quote": "Tăng cường năng lực sản xuất: Mở rộng nhà máy sản xuất 1 tại Công ty MTV Chế tác và Kinh doanh trang sức PNJ nhằm tăng công suất sản xuất, phục vụ cho mảng bán lẻ"
+        }
+      ]
+    },
+    {
+      "development_id": "PNJ-DECREE-232-GOLD",
+      "ticker": "PNJ",
+      "name": "Nghị định 232/2025/NĐ-CP siết quản lý kinh doanh vàng",
+      "kind": "regulatory_milestone",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Năm 2025 Chính phủ ban hành Nghị định 232/2025/NĐ-CP về quản lý kinh doanh vàng, yêu cầu thanh toán qua tài khoản đối với giao dịch từ 20 triệu đồng. PNJ cho biết quy định mới nâng yêu cầu tuân thủ và phần nào làm giảm sức tiêu thụ của ngành trong những tháng cuối năm.",
+      "why_it_matters_vi": "Vàng và trang sức vàng là sản phẩm chính của PNJ; quy định về thanh toán và chống rửa tiền ảnh hưởng trực tiếp đến cách bán hàng tại mọi cửa hàng.",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Thủ tục thanh toán chặt hơn có thể làm giảm số giao dịch (doanh thu) và tăng chi phí tuân thủ; đồng thời các doanh nghiệp nhỏ khó đáp ứng có thể rời ngành, giúp doanh nghiệp lớn như PNJ có thêm thị phần.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "2025: Nghị định 232/2025/NĐ-CP ban hành (S1)"
+      ],
+      "risks_vi": [
+        "Sức mua vàng giảm do thủ tục thanh toán",
+        "Rủi ro sai sót tuân thủ tại các điểm bán"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không định lượng tác động của Nghị định lên doanh thu PNJ.",
+        "Ngày hiệu lực của Nghị định không nêu trong các câu trích dẫn."
+      ],
+      "explanation": {
+        "what_happened": "Chính phủ ban hành quy định mới về kinh doanh vàng, trong đó giao dịch từ 20 triệu đồng phải thanh toán qua tài khoản.",
+        "meaning": "Khách mua vàng giá trị lớn không còn trả tiền mặt; cửa hàng phải kiểm soát và lưu hồ sơ chặt hơn.",
+        "why_it_matters": "Thủ tục khó hơn có thể làm một số khách mua ít hơn, nhưng cũng loại bớt đối thủ nhỏ không tuân thủ được.",
+        "affected_factor": "Doanh thu bán vàng, chi phí tuân thủ, vị thế cạnh tranh.",
+        "when": "Từ năm 2025; PNJ ghi nhận tác động trong những tháng cuối năm.",
+        "confirmed": "Nội dung Nghị định và nhận định của PNJ nằm trong báo cáo thường niên của công ty.",
+        "uncertain": "Mức ảnh hưởng lâu dài đến nhu cầu.",
+        "risks": "Sức mua giảm, sai sót tuân thủ."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "decree issued"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "PNJ_AR2025",
+          "page": 40,
+          "quote": "Trong năm 2025, Nghị Định 232/2025/NĐ-CP ra đời góp phần hoàn thiện các cơ chế quản lý và nâng cao các yêu cầu tuân thủ của hoạt động kinh doanh vàng. Tuy nhiên, các quy định mới cũng nâng cao các yêu cầu tuân thủ đặc biệt trong hoạt động thanh toán, từ đó phần nào làm suy giảm sức tiêu thụ của ngành trong những tháng cuối năm."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "PNJ_AR2025",
+          "page": 22,
+          "quote": "Chính phủ đã ban hành Nghị định 232/2025/NĐ-CP quy định chặt chẽ về kiểm soát giao dịch, yêu cầu thanh toán qua tài khoản đối với giao dịch từ 20 triệu đồng."
+        }
+      ]
+    },
+    {
+      "development_id": "FRT-LONG-CHAU-NETWORK",
+      "ticker": "FRT",
+      "name": "Mở rộng chuỗi nhà thuốc và trung tâm tiêm chủng FPT Long Châu",
+      "kind": "other",
+      "location": "Việt Nam (34 tỉnh, thành)",
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Năm 2025 FPT Long Châu mở mới 474 nhà thuốc và 97 trung tâm tiêm chủng, nâng tổng số lên 2.640 điểm phục vụ. Doanh thu mảng chăm sóc sức khỏe đạt 34.501 tỷ đồng, tăng 36% và chiếm 68% doanh thu hợp nhất. Định hướng tiếp theo là mở rộng chọn lọc, ưu tiên hiệu quả từng điểm.",
+      "why_it_matters_vi": "Long Châu là động lực tăng trưởng chính của FPT Retail; số nhà thuốc và trung tâm tiêm chủng quyết định quy mô doanh thu. Tiêm chủng là dịch vụ mới bổ sung vào chuỗi nhà thuốc.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "costs",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Mở thêm điểm bán làm tăng doanh thu; trung tâm tiêm chủng cần vốn ban đầu cao hơn nhà thuốc (diện tích lớn hơn, thiết bị chuyên dụng, bác sĩ và điều dưỡng), nên lợi nhuận phụ thuộc vào thời gian các trung tâm mới đạt đủ lượt tiêm.",
+      "investment": null,
+      "capacity": {
+        "value_text": "474 nhà thuốc và 97 trung tâm tiêm chủng mở mới; tổng 2.640 điểm phục vụ",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "2025: mở 474 nhà thuốc, 97 trung tâm tiêm chủng (S1)",
+        "Kế hoạch: mở rộng chọn lọc (S3)"
+      ],
+      "risks_vi": [
+        "Trung tâm tiêm chủng mới chậm hòa vốn do chi phí ban đầu cao",
+        "Cạnh tranh với các chuỗi nhà thuốc và trung tâm tiêm chủng khác",
+        "Quy định quản lý ngành dược chặt chẽ hơn"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu số nhà thuốc hay trung tâm dự kiến mở mới.",
+        "Báo cáo không nêu riêng lợi nhuận của mảng tiêm chủng."
+      ],
+      "explanation": {
+        "what_happened": "FPT Long Châu mở thêm hàng trăm nhà thuốc và gần một trăm trung tâm tiêm chủng trong năm 2025.",
+        "meaning": "FPT Retail đang dựa chủ yếu vào chuỗi nhà thuốc và tiêm chủng để tăng trưởng, thay vì chuỗi bán điện thoại FPT Shop.",
+        "why_it_matters": "Mảng này đã chiếm 68% doanh thu, nên tốc độ mở điểm mới và hiệu quả từng điểm quyết định kết quả của cả công ty.",
+        "affected_factor": "Doanh thu, chi đầu tư mở điểm mới và biên lợi nhuận.",
+        "when": "Mở rộng đang diễn ra; định hướng mở chọn lọc.",
+        "confirmed": "Số điểm mở mới và doanh thu mảng do công ty công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Số điểm mở mới tiếp theo và lợi nhuận của trung tâm tiêm chủng.",
+        "risks": "Chi phí ban đầu cao, cạnh tranh, quy định ngành dược."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "network expansion in progress"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "FRT_AR2025",
+          "page": 35,
+          "quote": "Trong năm 2025, hệ thống nhà thuốc và trung tâm tiêm chủng FPT Long Châu tiếp tục mở rộng, với 474 nhà thuốc và 97 trung tâm tiêm chủng được mở mới, nâng tổng quy mô toàn chuỗi lên 2.640 điểm phục vụ khách hàng."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "FRT_AR2025",
+          "page": 8,
+          "quote": "Ở mảng chăm sóc sức khỏe, FPT Long Châu tiếp tục là động lực tăng trưởng chủ lực của FPT Retail khi ghi nhận doanh thu 34.501 tỷ đồng, tăng 36% so với năm 2024 và đóng góp 68% doanh thu hợp nhất."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "FRT_AR2025",
+          "page": 37,
+          "quote": "Mở rộng hệ thống nhà thuốc và trung tâm tiêm chủng trên phạm vi toàn quốc một cách chọn lọc, ưu tiên hiệu quả tại từng điểm phục vụ và tối ưu doanh thu trên mạng lưới hiện hữu."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "FRT_AR2025",
+          "page": 35,
+          "quote": "Mặc dù mô hình trung tâm tiêm chủng đòi hỏi chi phí đầu tư ban đầu cao hơn so với nhà thuốc, bao gồm diện tích lớn hơn, trang thiết bị chuyên dụng và chi phí nhân sự y tế (bác sĩ, điều dưỡng) cao hơn, nhưng đây được xác định là khoản đầu tư chiến lược nhằm hoàn thiện hệ sinh thái chăm sóc sức khỏe và tạo nền tảng tăng trưởng dài hạn."
+        }
+      ]
+    },
+    {
+      "development_id": "FRT-LONG-CHAU-STRATEGIC-INVESTOR",
+      "ticker": "FRT",
+      "name": "Nhà đầu tư chiến lược tham gia FPT Long Châu, tỷ lệ sở hữu của FPT Retail giảm",
+      "kind": "ma_investment",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Năm 2025 tỷ lệ sở hữu của FPT Retail tại Công ty Cổ phần Đầu tư FPT Long Châu (công ty nắm phần vốn của FPT Retail tại Công ty Cổ phần Dược phẩm FPT Long Châu) giảm từ 80,74% xuống 75,97%, tức giảm 4,77 điểm phần trăm, do nhà đầu tư chiến lược tham gia.",
+      "why_it_matters_vi": "Long Châu tạo phần lớn doanh thu của FPT Retail; phần sở hữu thấp hơn nghĩa là một phần lớn hơn lợi nhuận của Long Châu thuộc về cổ đông khác, đổi lại Long Châu có thêm tiềm lực tài chính và chuyên môn.",
+      "affected_factors": [
+        "profit",
+        "cash_flow",
+        "competitive_position"
+      ],
+      "effect_vi": "Lợi nhuận thuộc cổ đông FPT Retail từ Long Châu tính theo tỷ lệ sở hữu thấp hơn; nguồn vốn mới có thể giúp Long Châu mở rộng mà ít phụ thuộc vào vốn của FPT Retail.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "2025: sở hữu giảm từ 80,74% xuống 75,97%",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2025: nhà đầu tư chiến lược tham gia, sở hữu còn 75,97% (S1)"
+      ],
+      "risks_vi": [
+        "Phần lợi nhuận thuộc cổ đông FPT Retail giảm nếu tiếp tục pha loãng"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tên nhà đầu tư chiến lược, giá giao dịch hay số tiền thu được.",
+        "Không rõ đây là bán cổ phần hiện hữu hay phát hành cổ phần mới."
+      ],
+      "explanation": {
+        "what_happened": "Một nhà đầu tư chiến lược trở thành cổ đông của công ty sở hữu FPT Long Châu, nên phần sở hữu của FPT Retail giảm từ 80,74% xuống 75,97%.",
+        "meaning": "FPT Retail vẫn kiểm soát Long Châu nhưng chia sẻ một phần lợi ích với cổ đông mới.",
+        "why_it_matters": "Long Châu là mảng lớn nhất; tỷ lệ sở hữu quyết định bao nhiêu lợi nhuận của Long Châu được tính cho cổ đông FPT Retail.",
+        "affected_factor": "Lợi nhuận thuộc cổ đông công ty mẹ, dòng tiền nếu có tiền bán cổ phần.",
+        "when": "Trong năm 2025.",
+        "confirmed": "Tỷ lệ sở hữu đầu năm và cuối năm do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Danh tính nhà đầu tư, giá và hình thức giao dịch.",
+        "risks": "Tiếp tục pha loãng phần sở hữu."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025",
+          "source_ref": "S1"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "FRT_AR2025",
+          "page": 35,
+          "quote": "Trong năm 2025, tỷ lệ sở hữu của FPT Retail tại doanh nghiệp này giảm từ 80,74% xuống 75,97%, tương ứng giảm 4,77 điểm phần trăm, phản ánh bước tiến trong sự tham gia của nhà đầu tư chiến lược, qua đó hỗ trợ FPT Long Châu về tiềm lực tài chính, kinh nghiệm chuyên môn trong lĩnh vực chăm sóc sức khỏe, đồng thời mở rộng kết nối với các đối tác quốc tế."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "FRT_AR2025",
+          "page": 35,
+          "quote": "Công ty cung cấp dịch vụ tư vấn đầu tư và tư vấn quản lý, đồng thời đóng vai trò là đơn vị nhận chuyển nhượng phần vốn góp của FPT Retail tại Công ty Cổ phần Dược phẩm FPT Long Châu."
+        }
+      ]
+    },
+    {
+      "development_id": "DGW-HOLDINGS-RESTRUCTURING",
+      "ticker": "DGW",
+      "name": "Kế hoạch chuyển đổi Digiworld sang mô hình Holdings",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Digiworld công bố kế hoạch chuyển đổi sang mô hình Holdings để chuyên môn hóa sâu; các công ty con và công ty liên kết đang được tái cấu trúc theo mô hình này để tối ưu hiệu quả vận hành.",
+      "why_it_matters_vi": "Digiworld phân phối nhiều ngành hàng khác nhau (công nghệ, gia dụng, dược phẩm, thiết bị công nghiệp, đồ uống). Mô hình Holdings tách từng ngành thành công ty chuyên trách, có thể giúp quản lý và huy động vốn riêng cho từng mảng.",
+      "affected_factors": [
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Không tạo thêm doanh thu ngay; hiệu quả phụ thuộc vào việc từng công ty con kiểm soát chi phí và tăng trưởng tốt hơn khi được chuyên môn hóa. Tái cấu trúc có thể phát sinh chi phí và thay đổi cách trình bày số liệu hợp nhất.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "Báo cáo thường niên 2025: kế hoạch chuyển đổi, đang tái cấu trúc công ty con (S1, S2)"
+      ],
+      "risks_vi": [
+        "Tái cấu trúc làm gián đoạn vận hành",
+        "Chi phí quản lý tăng do thêm tầng công ty"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu lộ trình, thời điểm hoàn tất hay cơ cấu sở hữu sau chuyển đổi.",
+        "Chưa kiểm tra nghị quyết đại hội cổ đông về phương án này."
+      ],
+      "explanation": {
+        "what_happened": "Digiworld cho biết đang có kế hoạch chuyển thành mô hình Holdings, tức công ty mẹ nắm các công ty con chuyên từng ngành hàng.",
+        "meaning": "Thay vì một công ty phân phối mọi thứ, mỗi ngành hàng sẽ do một công ty con riêng phụ trách.",
+        "why_it_matters": "Cách tổ chức này ảnh hưởng đến chi phí quản lý, khả năng gọi vốn và cách đọc số liệu của từng mảng.",
+        "affected_factor": "Chi phí quản lý và vị thế cạnh tranh của từng mảng.",
+        "when": "Chưa có mốc thời gian trong báo cáo.",
+        "confirmed": "Kế hoạch và việc đang tái cấu trúc công ty con do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Lộ trình, chi phí và kết quả của việc chuyển đổi.",
+        "risks": "Gián đoạn vận hành, chi phí quản lý tăng."
+      },
+      "status_history": [
+        {
+          "status": "PROPOSED",
+          "effective_date": "2026",
+          "source_ref": "S1",
+          "note": "plan stated in the FY2025 annual report; subsidiaries being restructured (S2); shareholder approval not verified"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "DGW_AR2025",
+          "page": 37,
+          "quote": "Với định vị mới “Truly Vietnam – Truly Market Builder” cùng kế hoạch chuyển đổi sang mô hình Holdings để chuyên môn hóa sâu"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "DGW_AR2025",
+          "page": 38,
+          "quote": "Trong hệ sinh thái của Digiworld, các công ty con và công ty liên kết đóng vai trò then chốt trong việc thực hiện chiến lược \"Market Builder\" và đang được tái cấu trúc theo mô hình Holdings để tối ưu hóa hiệu quả vận hành."
+        }
+      ]
+    },
+    {
+      "development_id": "DGW-PRIVATE-LABEL",
+      "ticker": "DGW",
+      "name": "Định hướng phát triển sản phẩm thương hiệu riêng (gia dụng nhỏ, đồ uống)",
+      "kind": "new_segment",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Trong chiến lược phát triển giai đoạn 2025 - 2027, Digiworld dự định phát triển thương hiệu riêng bằng cách thuê các nhà máy uy tín gia công, tập trung vào thiết bị gia dụng nhỏ như ấm đun nước, máy xay sinh tố và các sản phẩm đồ uống.",
+      "why_it_matters_vi": "Hiện Digiworld chủ yếu phân phối hàng của thương hiệu khác với biên lợi nhuận mỏng; sản phẩm thương hiệu riêng thường cho biên lợi nhuận gộp cao hơn và ít phụ thuộc vào một hãng.",
+      "affected_factors": [
+        "revenue",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu thực hiện, công ty giữ phần chênh lệch giữa giá gia công và giá bán thay vì chỉ hưởng phí phân phối; đổi lại phải chịu chi phí xây dựng thương hiệu và rủi ro tồn kho.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "Chiến lược 2025 - 2027: dự định phát triển thương hiệu riêng (S1)"
+      ],
+      "risks_vi": [
+        "Cạnh tranh với chính các thương hiệu mà công ty đang phân phối",
+        "Rủi ro chất lượng khi thuê gia công",
+        "Chi phí xây dựng thương hiệu"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo chỉ nói 'trong tương lai gần', không có thời điểm, sản lượng hay vốn đầu tư."
+      ],
+      "explanation": {
+        "what_happened": "Digiworld nêu trong chiến lược rằng sẽ bán sản phẩm mang thương hiệu của chính mình, do nhà máy khác sản xuất thuê.",
+        "meaning": "Công ty muốn chuyển từ chỉ làm nhà phân phối sang có sản phẩm riêng.",
+        "why_it_matters": "Sản phẩm thương hiệu riêng có thể cho biên lợi nhuận cao hơn hàng phân phối.",
+        "affected_factor": "Doanh thu và biên lợi nhuận gộp.",
+        "when": "Chưa có mốc thời gian; nằm trong chiến lược giai đoạn 2025 - 2027.",
+        "confirmed": "Định hướng được nêu trong phần chiến lược của báo cáo thường niên.",
+        "uncertain": "Thời điểm ra mắt, quy mô và hiệu quả.",
+        "risks": "Cạnh tranh với đối tác, chất lượng gia công, chi phí thương hiệu."
+      },
+      "status_history": [
+        {
+          "status": "PROPOSED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "strategy statement only"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "DGW_AR2025",
+          "page": 32,
+          "quote": "Trong tương lai gần, khi Digiworld đã xây dựng được hệ thống phân phối vững mạnh trong ngành thiết bị gia dụng và hàng tiêu dùng, chúng tôi sẽ mở rộng sang phát triển thương hiệu riêng bằng cách hợp tác gia công với các nhà máy uy tín."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "DGW_AR2025",
+          "page": 32,
+          "quote": "CHIẾN LƯỢC PHÁT TRIỂN 2025 - 2027 1. Mở rộng theo chiều dọc"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "DGW_AR2025",
+          "page": 32,
+          "quote": "Danh mục sản phẩm sẽ tập trung vào các thiết bị gia dụng nhỏ không đòi hỏi đầu tư nghiên cứu công nghệ, như ấm đun nước, máy xay sinh tố, cùng các sản phẩm đồ uống."
+        }
+      ]
+    },
+    {
+      "development_id": "VHC-FEEDONE-EXPANSION",
+      "ticker": "VHC",
+      "name": "Mở rộng dây chuyền thức ăn thủy sản Feed One lên 550,000 tấn/năm",
+      "kind": "factory_capacity",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 21 tháng Mười Một năm 2025, công ty con Feed One khởi động dự án mở rộng dây chuyền sản xuất thức ăn thủy sản, nâng tổng công suất lên 550,000 tấn/năm (từ 450,000 tấn sau khi dây chuyền thứ tư vận hành năm 2024). Các dây chuyền mới dự kiến hoạt động trước Q4 2026.",
+      "why_it_matters_vi": "Thức ăn là chi phí lớn nhất khi nuôi cá tra. Tự sản xuất thức ăn giúp Vĩnh Hoàn kiểm soát giá thành cá nguyên liệu và bán phần dư cho người nuôi bên ngoài.",
+      "affected_factors": [
+        "capacity",
+        "capex",
+        "costs",
+        "revenue"
+      ],
+      "effect_vi": "Chi đầu tư tăng trong thời gian xây dựng; khi vận hành, công suất lớn hơn có thể giảm chi phí thức ăn cho vùng nuôi của công ty và tăng doanh thu bán thức ăn, tùy theo giá nguyên liệu thức ăn (đậu nành, bột cá) và nhu cầu.",
+      "investment": null,
+      "capacity": {
+        "value_text": "total annual capacity to 550,000 tons",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "operational by Q4 2026 (scheduled)",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2024: dây chuyền thứ tư, 450.000 tấn/năm (S2)",
+        "21/11/2025: khởi động dự án mở rộng (S1)",
+        "Q4/2026: dự kiến vận hành (S1)"
+      ],
+      "risks_vi": [
+        "Giá nguyên liệu thức ăn biến động",
+        "Chậm tiến độ xây dựng",
+        "Nhu cầu thức ăn giảm nếu diện tích nuôi cá tra giảm"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu vốn đầu tư của dự án.",
+        "Chưa rõ tỷ lệ thức ăn dùng nội bộ và bán ra ngoài."
+      ],
+      "explanation": {
+        "what_happened": "Feed One, nhà máy thức ăn thủy sản của Vĩnh Hoàn, bắt đầu mở rộng để nâng công suất lên 550,000 tấn mỗi năm.",
+        "meaning": "Công ty sẽ tự làm được nhiều thức ăn cho cá hơn.",
+        "why_it_matters": "Thức ăn chiếm phần lớn chi phí nuôi cá; tự chủ thức ăn giúp ổn định giá thành và biên lợi nhuận.",
+        "affected_factor": "Công suất, chi đầu tư, chi phí nuôi cá và doanh thu bán thức ăn.",
+        "when": "Dự kiến vận hành trước Q4 2026.",
+        "confirmed": "Ngày khởi động, công suất mục tiêu và thời gian dự kiến do công ty công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Vốn đầu tư và việc hoàn thành đúng hạn.",
+        "risks": "Giá nguyên liệu, chậm tiến độ, nhu cầu giảm."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025-11-21",
+          "source_ref": "S1",
+          "note": "expansion project launched"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VHC_AR2025_EN",
+          "page": 10,
+          "quote": "On 21 November 2025, Feed One officially launched its expansion project for aquaculture feed production lines, aiming to increase total annual capacity to 550,000 tons. These new lines are scheduled to become operational by Q4 2026"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VHC_AR2025_EN",
+          "page": 8,
+          "quote": "2024 Feed One Co., Ltd. officially commissioned its fourth production line, boosting the factory’s total annual capacity to 450,000 tons."
+        }
+      ]
+    },
+    {
+      "development_id": "VHC-US-ANTIDUMPING-REVOCATION",
+      "ticker": "VHC",
+      "name": "Vĩnh Hoàn được loại khỏi lệnh chống bán phá giá cá tra xuất khẩu sang Mỹ",
+      "kind": "regulatory_milestone",
+      "location": "Hoa Kỳ",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 17 tháng Một năm 2025, Bộ Công Thương Việt Nam ký thỏa thuận song phương với Văn phòng Đại diện Thương mại Hoa Kỳ (USTR) về thuế chống bán phá giá cá phi lê. Theo thỏa thuận, Vĩnh Hoàn, doanh nghiệp Việt Nam duy nhất đáp ứng yêu cầu, được chính thức loại khỏi phạm vi lệnh chống bán phá giá đối với cá tra xuất khẩu sang Mỹ.",
+      "why_it_matters_vi": "Mỹ là một thị trường xuất khẩu lớn của cá tra. Không còn chịu thuế chống bán phá giá giúp Vĩnh Hoàn có lợi thế giá so với các doanh nghiệp Việt Nam khác vẫn chịu thuế.",
+      "affected_factors": [
+        "revenue",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Không phải nộp thuế chống bán phá giá nghĩa là chi phí đưa hàng vào Mỹ thấp hơn, có thể bán giá cạnh tranh hơn hoặc giữ biên lợi nhuận cao hơn; vẫn chịu các loại thuế nhập khẩu thông thường khác của Mỹ.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "17 January 2025: bilateral agreement signed",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "17/01/2025: ký thỏa thuận song phương, VHC được loại khỏi lệnh (S1, S2)"
+      ],
+      "risks_vi": [
+        "Chính sách thương mại và thuế đối ứng của Mỹ thay đổi",
+        "Đối thủ cũng có thể được loại khỏi lệnh trong tương lai"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không định lượng mức tiết kiệm thuế.",
+        "Tác động của các loại thuế khác của Mỹ không nêu trong câu trích dẫn."
+      ],
+      "explanation": {
+        "what_happened": "Theo một thỏa thuận giữa Việt Nam và Mỹ, cá tra của Vĩnh Hoàn xuất sang Mỹ không còn chịu thuế chống bán phá giá.",
+        "meaning": "Thuế chống bán phá giá là khoản thuế phạt thêm mà Mỹ đánh lên hàng bị cho là bán giá thấp; Vĩnh Hoàn nay được miễn khoản này.",
+        "why_it_matters": "Chi phí xuất khẩu vào Mỹ thấp hơn đối thủ giúp Vĩnh Hoàn cạnh tranh tốt hơn ở thị trường này.",
+        "affected_factor": "Doanh thu và biên lợi nhuận xuất khẩu sang Mỹ; vị thế cạnh tranh.",
+        "when": "Từ ngày 17 tháng Một năm 2025.",
+        "confirmed": "Sự kiện được công ty nêu trong mục sự kiện nổi bật của báo cáo thường niên 2025.",
+        "uncertain": "Mức lợi ích tài chính cụ thể và các thay đổi chính sách thương mại tiếp theo của Mỹ.",
+        "risks": "Chính sách thuế của Mỹ thay đổi."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-01-17",
+          "source_ref": "S1"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VHC_AR2025_EN",
+          "page": 9,
+          "quote": "On 17 January 2025, in Washington, D.C., the Vietnamese Ministry of Industry and Trade, authorized by the Government, signed a bilateral agreement with the United States Trade Representative (USTR) regarding anti-dumping duties on fish fillets from Vietnam."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VHC_AR2025_EN",
+          "page": 9,
+          "quote": "Under this agreement, Vinh Hoan Corporation — the sole Vietnamese enterprise to meet the U.S. regulatory requirements for duty removal — has been officially revoked from the scope of anti-dumping order on pangasius exports to the United States."
+        }
+      ]
+    },
+    {
+      "development_id": "VHC-HOAN-NGOC-RICE-FACILITY",
+      "ticker": "VHC",
+      "name": "Nhà máy sản phẩm từ gạo mới của Hoàn Ngọc (công ty con của Sa Giang)",
+      "kind": "factory_capacity",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 27 tháng Mười Một năm 2025, Hoàn Ngọc, công ty con của Sa Giang, đánh dấu bước mở rộng danh mục sản phẩm từ gạo với một cơ sở mới để sản xuất thêm cơm ăn liền và nui. Dự án dự kiến hoàn thành và vận hành năm 2027.",
+      "why_it_matters_vi": "Đây là bước đa dạng hóa ngoài cá tra sang thực phẩm chế biến, giúp tập đoàn ít phụ thuộc vào giá cá tra và nhu cầu xuất khẩu thủy sản.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "capacity"
+      ],
+      "effect_vi": "Chi đầu tư trong giai đoạn xây dựng; doanh thu mới chỉ có sau khi cơ sở vận hành và bán được sản phẩm.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "expected for completion and commissioning in 2027",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "27/11/2025: cột mốc khởi động cơ sở mới (S1)",
+        "2027: dự kiến vận hành (S1)"
+      ],
+      "risks_vi": [
+        "Cạnh tranh trong thị trường thực phẩm tiện lợi",
+        "Chậm tiến độ"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu vốn đầu tư, công suất hay địa điểm.",
+        "Câu trích dẫn không nói rõ cột mốc ngày 27 tháng Mười Một là khởi công hay sự kiện khác."
+      ],
+      "explanation": {
+        "what_happened": "Hoàn Ngọc, thuộc nhóm Sa Giang của Vĩnh Hoàn, bắt đầu một cơ sở sản xuất mới để làm cơm ăn liền và nui.",
+        "meaning": "Tập đoàn mở rộng từ cá tra sang các sản phẩm thực phẩm từ gạo.",
+        "why_it_matters": "Có thêm nguồn doanh thu không phụ thuộc vào cá tra.",
+        "affected_factor": "Chi đầu tư, công suất và doanh thu mảng thực phẩm.",
+        "when": "Dự kiến vận hành năm 2027.",
+        "confirmed": "Sự kiện và thời gian dự kiến được nêu trong báo cáo thường niên 2025.",
+        "uncertain": "Vốn đầu tư, công suất và mức doanh thu.",
+        "risks": "Cạnh tranh, chậm tiến độ."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025-11-27",
+          "source_ref": "S1",
+          "note": "milestone stated (nature unclear: groundbreaking not explicit); completion expected 2027"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VHC_AR2025_EN",
+          "page": 10,
+          "quote": "On 27 November 2025, Hoan Ngoc, a subsidary of Sa Giang, marked a strategic milestone in expanding its rice-based product portfolio. The new facility is designed to diversify offerings beyond traditional rice products to include ready-to-eat rice and macaroni, addressing evolving global consumer trends. The project is expected for completion and commissioning in 2027."
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "ticker": "SAB",
+      "outcome": "FOUND",
+      "documents": [
+        "SAB_AR2025"
+      ],
+      "note": "FY2025 annual report (company website copy) searched for nhà máy, dự án, khởi công, công suất, sáp nhập, mua lại, chuyển nhượng; AGM 2026 documents not searched. No new brewery construction found in the report."
+    },
+    {
+      "ticker": "MCH",
+      "outcome": "FOUND",
+      "documents": [
+        "MCH_AR2025"
+      ],
+      "note": "FY2025 annual report (EN) searched for plant, capacity, acquisition, listing, expansion, Go Global; no new factory construction found. AGM 2026 documents not searched."
+    },
+    {
+      "ticker": "MWG",
+      "outcome": "FOUND",
+      "documents": [
+        "MWG_AR2025"
+      ],
+      "note": "FY2025 annual report searched (store expansion, Indonesia, IPO / listing, 2026 strategy pages 38-39, 50-51). AGM 2026 documents not searched (company report page not machine-readable)."
+    },
+    {
+      "ticker": "PNJ",
+      "outcome": "FOUND",
+      "documents": [
+        "PNJ_AR2025"
+      ],
+      "note": "FY2025 annual report searched (nhà máy, công suất, cửa hàng, phương án sử dụng vốn, Nghị định 232). Store network: 17 opened, 15 closed / converted in 2025 (not a development). AGM 2026 documents not searched."
+    },
+    {
+      "ticker": "FRT",
+      "outcome": "FOUND",
+      "documents": [
+        "FRT_AR2025"
+      ],
+      "note": "FY2025 annual report searched (investment / projects page 35, 2026 plan pages 36-37, Long Châu network). AGM 2026 documents not searched."
+    },
+    {
+      "ticker": "DGW",
+      "outcome": "FOUND",
+      "documents": [
+        "DGW_AR2025"
+      ],
+      "note": "FY2025 annual report searched (M&A, Holdings, new categories, strategy 2025-2027 pages 30-33, 37-38). No factory / large capex project found. AGM 2026 documents not searched."
+    },
+    {
+      "ticker": "VHC",
+      "outcome": "FOUND",
+      "documents": [
+        "VHC_AR2025_EN"
+      ],
+      "note": "FY2025 annual report (EN, company website) searched: highlight events pages 9-10, history page 8, 2026 outlook page 24. Also found but not recorded (limit 3): Vinh Wellness confectionery joint-venture plant (operational 2027, 150 tons/year, page 10). AGM 2026 documents not searched."
+    }
+  ],
+  "not_completed": []
+}

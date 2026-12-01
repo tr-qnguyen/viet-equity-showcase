@@ -1,0 +1,48 @@
+{
+ "pack_id": "statement_documents_r2",
+ "purpose": "Document entries (copied unchanged from the packs that already hold them) for evidence/statement_checks_r2.json; used with statement_reconcile.py --pack",
+ "documents": [
+  {
+   "id": "ACB_CFS2025",
+   "ticker": "ACB",
+   "fiscal_year": 2025,
+   "document_type": "audited_consolidated_financial_statements",
+   "language": "vi",
+   "title": "ACB - Báo cáo tài chính hợp nhất đã kiểm toán cho năm tài chính kết thúc ngày 31/12/2025",
+   "source_url": "https://acb.com.vn/acbwebsite/files/ACB-FS2025-Consol-VN_searchable.pdf",
+   "source_page_url": "https://acb.com.vn/nha-dau-tu/bao-cao-tai-chinh",
+   "publication_date": null,
+   "publication_date_basis": "Exact publication date not stated in the file; approved for issue by the Board of Management on 24 February 2026 (auditor's report page). Local copy verified byte-identical (SHA-256) to the acb.com.vn file on 2026-11-22.",
+   "file_name": "ACB_CFS2025.pdf",
+   "sha256": "fb60616ec02e1b4d967100f8370efd4d7b34b1f0fa44da1063bf9075f3498f9a"
+  },
+  {
+   "id": "VHM_AR2025_EN",
+   "ticker": "VHM",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "en",
+   "title": "Vinhomes Annual Report 2025 (English)",
+   "source_url": "https://storage.googleapis.com/vinhomes-data-02/ENG_Vinhomes%20AR%202025_260411_Compressed_compressed.pdf",
+   "source_page_url": "https://vinhomes.vn/en/investor-relations",
+   "publication_date": "2026-04-11",
+   "publication_date_basis": "date code 260411 in the official file name; the IR page itself refused automated access (HTTP 403), so not confirmed on the page",
+   "file_name": "VHM_AR2025_EN.pdf",
+   "sha256": "113566209833dc160f7e93fcc98d541ba088f57b5bdf3c67289491e45c5a09f1"
+  },
+  {
+   "id": "PLX_AR2025",
+   "ticker": "PLX",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "Tập đoàn Xăng dầu Việt Nam (Petrolimex) - Báo cáo thường niên 2025 (kèm công bố thông tin 0859/PLX-TCKT)",
+   "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/PLX_Baocaothuongnien_2025.pdf",
+   "source_page_url": "https://finance.vietstock.vn/PLX/tai-tai-lieu.htm",
+   "publication_date": "2026-04-20",
+   "publication_date_basis": "date of the disclosure letter on page 1 ('ngày 20 tháng 04 năm 2026'); copy from the Vietstock document mirror, not the company site",
+   "file_name": "PLX_AR2025.pdf",
+   "sha256": "0dabb3c2bb3124d89cfa5a72e3497e51caf6d972300099493d0600e1d6894344"
+  }
+ ]
+}

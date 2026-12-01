@@ -1,0 +1,1074 @@
+{
+ "pack_id": "industry_profiles_r1_a",
+ "prepared": "2026-11-24",
+ "note": "Every quote verified verbatim against the cited page text (or profile description); unverifiable items dropped. No general-knowledge relations.",
+ "companies": [
+  {
+   "ticker": "ACB",
+   "business_model": "Ngân hàng thương mại cổ phần hoạt động huy động, kinh doanh vốn và cung cấp dịch vụ tài chính liên quan (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Ngân hàng thương mại cổ phần hoạt động huy động, kinh doanh vốn và cung cấp dịch vụ tài chính liên quan (mô tả hồ sơ công ty).",
+    "quote": "hoạt động trong lĩnh vực huy động, kinh doanh vốn và cung cấp các dịch vụ tài chính liên quan",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "ACB_AR2025.pdf (image-only, skipped)",
+    "ACB_AGM2026_DOCS.pdf",
+    "ACB_ESG2025_VN_r2.pdf",
+    "ACB_FS2025_Consol_VN_r2.pdf (no driver quote found)"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "UNKNOWN",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "ACV",
+   "business_model": "Đơn vị duy nhất quản lý, vận hành và khai thác hệ thống 22 cảng hàng không Việt Nam (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Đơn vị duy nhất quản lý, vận hành và khai thác hệ thống 22 cảng hàng không Việt Nam (mô tả hồ sơ công ty).",
+    "quote": "ACV là đơn vị duy nhất quản lý, vận hành và khai thác toàn bộ hệ thống 22 Cảng hàng không",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Quản lý, vận hành, khai thác 22 cảng hàng không (10 quốc tế, 12 nội địa)",
+     "quote": "bao gồm 10 cảng hàng không quốc tế và 12 cảng hàng không nội địa",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "ACV_AR2025.pdf (image-only, skipped)",
+    "ACV_AGM2026.pdf",
+    "ACV_AGM2026_BCKD.pdf (no driver quote found)"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "BCM",
+   "business_model": "Đầu tư phát triển công nghiệp - đô thị và xây dựng; 21 khu công nghiệp tại 15 tỉnh thành (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Đầu tư phát triển công nghiệp - đô thị và xây dựng; 21 khu công nghiệp tại 15 tỉnh thành (mô tả hồ sơ công ty).",
+    "quote": "hoạt động trong lĩnh vực đầu tư phát triển công nghiệp - đô thị, xây dựng dân dụng - công nghiệp - giao thông",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Khu công nghiệp (21 KCN, 15 tỉnh thành)",
+     "quote": "21 KCN, hiện diện tại 15 tỉnh thành cả nước",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "BCM_AR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "BID",
+   "business_model": "Ngân hàng thương mại cổ phần, huy động và kinh doanh vốn, cung cấp dịch vụ tài chính liên quan.",
+   "business_model_quote": {
+    "text": "Ngân hàng thương mại cổ phần, huy động và kinh doanh vốn, cung cấp dịch vụ tài chính liên quan.",
+    "quote": "Ngân hàng hoạt động trong lĩnh vực huy động và kinh doanh vốn, và cung cấp các dịch vụ tài chính liên quan",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "BID_AR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "UNKNOWN",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "DOCUMENT_QUOTE"
+   }
+  },
+  {
+   "ticker": "BSR",
+   "business_model": "Vận hành Nhà máy lọc dầu Dung Quất, công suất 6,5 triệu tấn dầu thô/năm (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Vận hành Nhà máy lọc dầu Dung Quất, công suất 6,5 triệu tấn dầu thô/năm (mô tả hồ sơ công ty).",
+    "quote": "đơn vị quản lý vận hành Nhà máy lọc dầu Dung Quất",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "BSR_AR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "BVH",
+   "business_model": "Tập đoàn tài chính - bảo hiểm; bảo hiểm là ngành nghề kinh doanh chủ đạo (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Tập đoàn tài chính - bảo hiểm; bảo hiểm là ngành nghề kinh doanh chủ đạo (mô tả hồ sơ công ty).",
+    "quote": "bảo hiểm vẫn là ngành nghề kinh doanh chủ đạo của Tập đoàn",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Bảo hiểm nhân thọ và phi nhân thọ",
+     "quote": "BVH cung cấp cho khách hàng danh mục sản phẩm đa dạng với 100 sản phẩm bảo hiểm phi nhân thọ, và 74 sản phẩm bảo hiểm nhân thọ",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "BVH_IR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "CTG",
+   "business_model": "Ngân hàng thương mại cổ phần huy động và kinh doanh vốn, cung cấp dịch vụ tài chính liên quan (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Ngân hàng thương mại cổ phần huy động và kinh doanh vốn, cung cấp dịch vụ tài chính liên quan (mô tả hồ sơ công ty).",
+    "quote": "Ngân hàng hoạt động trong lĩnh vực huy động và kinh doanh vốn, và cung cấp các dịch vụ tài chính liên quan",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "CTG_AR2025_EN.pdf (no driver quote found)"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "UNKNOWN",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "FOX",
+   "business_model": "Cung cấp dịch vụ internet và viễn thông (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Cung cấp dịch vụ internet và viễn thông (mô tả hồ sơ công ty).",
+    "quote": "Công ty hoạt động chính trong lĩnh vực cung cấp các dịch vụ internet viễn thông",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Truyền hình trực tuyến OneTV, IP Camera, điện toán đám mây",
+     "quote": "truyền hình trực tuyến OneTV, giám sát từ xa IP Camera, điện toán đám mây",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "FOX_Q3-2026_vi_r4.pdf (no driver quote found)"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "FPT",
+   "business_model": "Tập đoàn công nghệ và dịch vụ CNTT: phần mềm, tích hợp hệ thống, viễn thông, giáo dục đào tạo (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Tập đoàn công nghệ và dịch vụ CNTT: phần mềm, tích hợp hệ thống, viễn thông, giáo dục đào tạo (mô tả hồ sơ công ty).",
+    "quote": "Công ty hoạt động chính trong lĩnh vực phần mềm, công nghệ thông tin, tích hợp hệ thống, viễn thông, và giáo dục đào tạo",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "AI, điện toán đám mây, bán dẫn, an ninh mạng và dữ liệu",
+     "quote": "Doanh nghiệp tập trung vào các mảng công nghệ chiến lược như AI, điện toán đám mây, bán dẫn, an ninh mạng và dữ liệu",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [
+    {
+     "type": "subsidiary_in_universe",
+     "counterparty": "FPT Telecom",
+     "counterparty_ticker": "FOX",
+     "evidence_quote": "FPT Telecom Charter Capital 7,387,634,630,000 VND Ownership: 45.66%",
+     "source": "FPT_AR2025.pdf",
+     "page": 32,
+     "confidence": "STATED_IN_DOCUMENT",
+     "verification": "VERIFIED_ON_PAGE"
+    }
+   ],
+   "relationships_status": "FOUND",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "FPT_AR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "GAS",
+   "business_model": "Thu gom, vận chuyển, lưu trữ, chế biến, xuất nhập khẩu, kinh doanh khí và sản phẩm khí; thành viên Tập đoàn Dầu khí Quốc gia Việt Nam (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Thu gom, vận chuyển, lưu trữ, chế biến, xuất nhập khẩu, kinh doanh khí và sản phẩm khí; thành viên Tập đoàn Dầu khí Quốc gia Việt Nam (mô tả hồ sơ công ty).",
+    "quote": "GAS chủ yếu hoạt động trong lĩnh vực thu gom, vận chuyển, lưu trữ, chế biến, xuất khẩu, nhập khẩu, kinh doanh khí và các sản phẩm khí",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "LPG, condensate",
+     "quote": "năng lực sản xuất 450.000 - 500.000 tấn LPG/năm và 70.000 tấn condensate/năm",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [
+    {
+     "type": "strategic_partner",
+     "counterparty": "Tập đoàn Dầu khí Quốc gia Việt Nam (đơn vị thành viên)",
+     "counterparty_ticker": null,
+     "evidence_quote": "là đơn vị thành viên thuộc Tập Đoàn Dầu Khí Quốc gia Việt Nam",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "confidence": "STATED_IN_DOCUMENT",
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "relationships_status": "FOUND",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "GAS_AR2025.pdf (image-only, skipped)",
+    "GAS_AR2025_vi_vietstock.pdf (no driver quote found)"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "GEE",
+   "business_model": "Sản xuất, kinh doanh thiết bị điện và năng lượng điện qua các công ty con (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Sản xuất, kinh doanh thiết bị điện và năng lượng điện qua các công ty con (mô tả hồ sơ công ty).",
+    "quote": "Công ty hoạt động chính trong lĩnh vực sản xuất, kinh doanh thiết bị điện và năng lượng điện",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Dây cáp điện Cadivi, máy biến áp Thibidi, thiết bị đo điện Emic, động cơ điện HEM",
+     "quote": "dây cáp điện Cadivi, máy biến áp Thibidi, thiết bị đo điện Emic, động cơ điện HEM",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "GEE_AR2025.pdf (no driver quote found)"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "GMD",
+   "business_model": "Khai thác cảng và logistics, hệ thống cảng và hạ tầng logistics từ Bắc vào Nam (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Khai thác cảng và logistics, hệ thống cảng và hạ tầng logistics từ Bắc vào Nam (mô tả hồ sơ công ty).",
+    "quote": "Công ty hoạt động chính trong lĩnh vực khai thác cảng và logistics",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Cảng biển, kho hàng, vận tải, logistics trọn gói",
+     "quote": "từ cảng biển, kho hàng và các phương tiện vận tải",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "GMD_AR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "GVR",
+   "business_model": "Trồng, khai thác, chế biến và kinh doanh sản phẩm từ cây cao su; mở rộng sang gỗ, khu công nghiệp, năng lượng tái tạo (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Trồng, khai thác, chế biến và kinh doanh sản phẩm từ cây cao su; mở rộng sang gỗ, khu công nghiệp, năng lượng tái tạo (mô tả hồ sơ công ty).",
+    "quote": "Tập đoàn hoạt động chính trong lĩnh vực trồng, khai thác, chế biến và kinh doanh sản phẩm từ cây cao su",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Sản phẩm cao su; gỗ, khu công nghiệp, năng lượng tái tạo",
+     "quote": "đồng thời mở rộng hoạt động sang chế biến gỗ, khu công nghiệp và năng lượng tái tạo",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "GVR_AR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "DOCUMENT_QUOTE"
+   }
+  },
+  {
+   "ticker": "HDB",
+   "business_model": "Ngân hàng huy động vốn và cho vay tín dụng (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Ngân hàng huy động vốn và cho vay tín dụng (mô tả hồ sơ công ty).",
+    "quote": "Ngân hàng hoạt động chính trong lĩnh vực huy động vốn và cho vay tín dụng",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [],
+   "revenue_drivers": [
+    {
+     "text": "Thu nhập lãi thuần",
+     "quote": "Net interest income (NII) continued to play a flagship role, contributing 81.4% of TOI",
+     "source": "HDB_AR2025_EN.pdf",
+     "page": 58,
+     "verification": "VERIFIED_ON_PAGE"
+    },
+    {
+     "text": "Thu nhập ngoài lãi",
+     "quote": "accounting for 18.6% of TOI",
+     "source": "HDB_AR2025_EN.pdf",
+     "page": 58,
+     "verification": "VERIFIED_ON_PAGE"
+    }
+   ],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "HDB_AR2025_EN.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "UNKNOWN",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "HPG",
+   "business_model": "Tập đoàn sản xuất công nghiệp đa ngành; thép là mảng cốt lõi (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Tập đoàn sản xuất công nghiệp đa ngành; thép là mảng cốt lõi (mô tả hồ sơ công ty).",
+    "quote": "lĩnh vực Thép đóng vai trò chủ đạo và là mảng kinh doanh cốt lõi của tập đoàn",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Gang thép, sản phẩm thép, điện máy gia dụng, nông nghiệp, bất động sản",
+     "quote": "hoạt động chủ yếu trong các lĩnh vực gang thép, sản phẩm thép, điện máy gia dụng, nông nghiệp và bất động sản",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [
+    {
+     "text": "Thép",
+     "quote": "steel production, which is the core business sector, contributed 93% of the Group’s total revenue",
+     "source": "HPG_AR2025_en.pdf",
+     "page": 4,
+     "verification": "VERIFIED_ON_PAGE"
+    },
+    {
+     "text": "Nông nghiệp",
+     "quote": "The agricultural sector accounted for 5% of the Group’s revenue",
+     "source": "HPG_AR2025_en.pdf",
+     "page": 28,
+     "verification": "VERIFIED_ON_PAGE"
+    }
+   ],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "HPG_AR2025_en.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "HVN",
+   "business_model": "Cung cấp dịch vụ vận tải hàng không (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Cung cấp dịch vụ vận tải hàng không (mô tả hồ sơ công ty).",
+    "quote": "Hoạt động sản xuất chính của Tổng Công ty là cung cấp dịch vụ vận tải hàng không",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Vận chuyển hành khách và hàng hóa hàng không",
+     "quote": "vận chuyển khoảng 25,6 triệu lượt khách và hơn 344 nghìn tấn hàng hóa",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "HVN_AR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "DOCUMENT_QUOTE"
+   }
+  },
+  {
+   "ticker": "KSF",
+   "business_model": "Đầu tư phát triển và kinh doanh bất động sản (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Đầu tư phát triển và kinh doanh bất động sản (mô tả hồ sơ công ty).",
+    "quote": "Công ty hoạt động chính trong lĩnh vực đầu tư phát triển và kinh doanh bất động sản",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Dự án Sunshine Riverside, Sunshine City Sài Gòn, sân golf Hòn Rơm",
+     "quote": "Sunshine Riverside, Sunshine City Sài Gòn, Sân Golf Hòn Rơm",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "KSF_AR2025_vi_r3.pdf (no driver quote found)"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "LPB",
+   "business_model": "Ngân hàng thương mại cổ phần (Bưu điện Liên Việt) (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Ngân hàng thương mại cổ phần (Bưu điện Liên Việt) (mô tả hồ sơ công ty).",
+    "quote": "Ngân hàng được sáp nhập với Công ty Dịch vụ Tiết kiệm Bưu điện - VPSC",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [
+    {
+     "type": "strategic_partner",
+     "counterparty": "Viettel",
+     "counterparty_ticker": null,
+     "evidence_quote": "các tổ chức quốc gia Viettel, EVN",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "confidence": "STATED_IN_DOCUMENT",
+     "verification": "VERIFIED_IN_PROFILE"
+    },
+    {
+     "type": "strategic_partner",
+     "counterparty": "EVN",
+     "counterparty_ticker": null,
+     "evidence_quote": "các tổ chức quốc gia Viettel, EVN",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "confidence": "STATED_IN_DOCUMENT",
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "relationships_status": "FOUND",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "LPB_AR2025.pdf (no driver quote found)"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "UNKNOWN",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "MBB",
+   "business_model": "Ngân hàng huy động vốn, cấp tín dụng và dịch vụ tài chính liên quan; ban đầu phục vụ doanh nghiệp Quân đội (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Ngân hàng huy động vốn, cấp tín dụng và dịch vụ tài chính liên quan; ban đầu phục vụ doanh nghiệp Quân đội (mô tả hồ sơ công ty).",
+    "quote": "Ngân hàng hoạt động trong lĩnh vực huy động vốn, cấp tín dụng và các dịch vụ tài chính liên quan",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "MBB_AGM2026_MINUTES.pdf (no driver quote found)"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "UNKNOWN",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "MCH",
+   "business_model": "Sản xuất và kinh doanh thực phẩm và đồ uống (nước mắm, nước tương, mì ăn liền, cà phê...) (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Sản xuất và kinh doanh thực phẩm và đồ uống (nước mắm, nước tương, mì ăn liền, cà phê...) (mô tả hồ sơ công ty).",
+    "quote": "Công ty sản xuất và kinh doanh các loại thực phẩm và đồ uống",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Omachi, Chinsu, Kokomi, Vinacafe, Wake-up, Tam Thái Tử, Nam Ngư",
+     "quote": "Omachi, Chinsu, Kokomi, Vinacafe, Wake-up, Tam Thái Tử, Nam Ngư và Wake-up 247",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [
+    {
+     "text": "Mạng lưới phân phối",
+     "quote": "mạng lưới khoảng 500.000 điểm bán trên toàn quốc",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "main_cost_drivers": [],
+   "relationships": [
+    {
+     "type": "strategic_partner",
+     "counterparty": "Masan Group",
+     "counterparty_ticker": "MSN",
+     "evidence_quote": "integrate it into Masan Group’s AI-driven, machine-learning scoring platform",
+     "source": "MCH_AR2025.pdf",
+     "page": 14,
+     "confidence": "STATED_IN_DOCUMENT",
+     "verification": "VERIFIED_ON_PAGE"
+    }
+   ],
+   "relationships_status": "FOUND",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "MCH_AR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "MSB",
+   "business_model": "Ngân hàng huy động, cấp tín dụng và dịch vụ tài chính liên quan (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Ngân hàng huy động, cấp tín dụng và dịch vụ tài chính liên quan (mô tả hồ sơ công ty).",
+    "quote": "Ngân hàng hoạt động trong lĩnh vực huy động, cấp tín dụng và các dịch vụ tài chính liên quan",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "MSB_AR2025_r3.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "UNKNOWN",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "DOCUMENT_QUOTE"
+   }
+  },
+  {
+   "ticker": "MSN",
+   "business_model": "Công ty quản lý vốn đầu tư và tài sản, chủ yếu là cổ phần của các công ty khác (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Công ty quản lý vốn đầu tư và tài sản, chủ yếu là cổ phần của các công ty khác (mô tả hồ sơ công ty).",
+    "quote": "MSN là công ty quản lý vốn đầu tư và tài sản, chủ yếu là các cổ phần của những công ty khác",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Vonfram, bismut, florit; đạm động vật và thức ăn chăn nuôi",
+     "quote": "MSN là nhà cung cấp vonfram và bismut lớn nhất bên ngoài Trung Quốc",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "MSN_AR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "MSR",
+   "business_model": "Khai thác, chế biến và kinh doanh khoáng sản, kim loại màu và quý hiếm; mỏ Núi Pháo (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Khai thác, chế biến và kinh doanh khoáng sản, kim loại màu và quý hiếm; mỏ Núi Pháo (mô tả hồ sơ công ty).",
+    "quote": "Công ty hoạt động chính trong lĩnh vực khai thác, chế biến và kinh doanh khoáng sản, kim loại màu và kim loại quý hiếm",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Vonfram, florit, bismuth, đồng",
+     "quote": "Sản phẩm chính của Công ty là Vonfram, florit, bismuth và đồng",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [
+    {
+     "text": "Doanh thu tăng 19% (không tính HCS)",
+     "quote": "Revenue increased to VND 7,443 billion, an increase from VND 6,277 billion in FY2024 (excluding HCS), representing 19% year-on-year growth",
+     "source": "MSR_AR2025_EN.pdf",
+     "page": 3,
+     "verification": "VERIFIED_ON_PAGE"
+    }
+   ],
+   "main_cost_drivers": [],
+   "relationships": [
+    {
+     "type": "strategic_partner",
+     "counterparty": "H.C. Starck Germany",
+     "counterparty_ticker": null,
+     "evidence_quote": "Processing technology transfer from H.C. Starck Germany",
+     "source": "MSR_AR2025_EN.pdf",
+     "page": 139,
+     "confidence": "STATED_IN_DOCUMENT",
+     "verification": "VERIFIED_ON_PAGE"
+    }
+   ],
+   "relationships_status": "FOUND",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "MSR_AR2025_EN.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "MVN",
+   "business_model": "Quản lý và khai thác đội tàu biển đa chủng loại (container, hàng rời, dầu) (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Quản lý và khai thác đội tàu biển đa chủng loại (container, hàng rời, dầu) (mô tả hồ sơ công ty).",
+    "quote": "Vinalines hiện đang quản lý và khai thác một đội tàu biển đa chủng loại",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "MVN_AR2025.pdf (no driver quote found)"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "UNKNOWN",
+    "revenue_drivers": "UNKNOWN",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  },
+  {
+   "ticker": "MWG",
+   "business_model": "Bán lẻ quy mô lớn: điện thoại, điện máy, thực phẩm tiêu dùng, dược phẩm, mẹ & bé (mô tả hồ sơ công ty).",
+   "business_model_quote": {
+    "text": "Bán lẻ quy mô lớn: điện thoại, điện máy, thực phẩm tiêu dùng, dược phẩm, mẹ & bé (mô tả hồ sơ công ty).",
+    "quote": "MWG là một trong những doanh nghiệp bán lẻ quy mô lớn tại Việt Nam",
+    "source": "company_profile.description_vi",
+    "page": null,
+    "verification": "VERIFIED_IN_PROFILE"
+   },
+   "main_products_services": [
+    {
+     "text": "Chuỗi Bách Hóa Xanh, Điện Máy Xanh, TopZone",
+     "quote": "Bách Hóa Xanh và Điện Máy Xanh là hai chuỗi có quy mô lớn nhất",
+     "source": "company_profile.description_vi",
+     "page": null,
+     "verification": "VERIFIED_IN_PROFILE"
+    }
+   ],
+   "revenue_drivers": [],
+   "main_cost_drivers": [],
+   "relationships": [],
+   "relationships_status": "NOT_FOUND_IN_REVIEWED_SOURCES",
+   "sources_reviewed": [
+    "company_profile.description_vi (data/financial_data.db, read-only)",
+    "MWG_AR2025.pdf"
+   ],
+   "items_basis": {
+    "business_model": "PROFILE_DESCRIPTION",
+    "main_products_services": "PROFILE_DESCRIPTION/DOCUMENT_QUOTE",
+    "revenue_drivers": "DOCUMENT_QUOTE",
+    "main_cost_drivers": "UNKNOWN"
+   }
+  }
+ ],
+ "dropped_unverified": [
+  {
+   "ticker": "BCM",
+   "item": {
+    "type": "strategic_partner",
+    "counterparty": "Sembcorp (đối tác VSIP)",
+    "counterparty_ticker": null,
+    "evidence_quote": "Becamex và Sembcorp đã ký kết các biên bản ghi nhớ nhằm tiếp tục mở rộng hệ thống VSIP trên toàn quốc",
+    "source": "BCM_AR2025.pdf",
+    "page": 15,
+    "confidence": "STATED_IN_DOCUMENT"
+   }
+  },
+  {
+   "ticker": "BID",
+   "item": {
+    "text": "Thu nhập lãi thuần",
+    "quote": "Thu nhập lãi thuần đạt 61.225 tỷ đồng, tăng 8,9% so năm 2024 nhờ tăng trưởng dư nợ tốt",
+    "source": "BID_AR2025.pdf",
+    "page": 51
+   }
+  },
+  {
+   "ticker": "BID",
+   "item": {
+    "text": "Chi phí hoạt động (CIR)",
+    "quote": "CIR năm 2025 giảm xuống mức 32,7% (so với 33,5% năm 2024)",
+    "source": "BID_AR2025.pdf",
+    "page": 51
+   }
+  },
+  {
+   "ticker": "BSR",
+   "item": {
+    "text": "Xăng dầu, nhiên liệu phản lực Jet-A1, hạt nhựa",
+    "quote": "Các sản phẩm xăng dầu, nhiên liệu phản lực Jet-A1, hạt nhựa",
+    "source": "BSR_AR2025.pdf",
+    "page": 12
+   }
+  },
+  {
+   "ticker": "BSR",
+   "item": {
+    "text": "Thị trường tiêu thụ chủ yếu trong nước",
+    "quote": "Địa bàn tiêu thụ sản phẩm của Công ty: Chủ yếu là thị trường Việt Nam",
+    "source": "BSR_AR2025.pdf",
+    "page": 12
+   }
+  },
+  {
+   "ticker": "BVH",
+   "item": {
+    "text": "Kênh phân phối: chi nhánh, phòng giao dịch, đại lý",
+    "quote": "Hệ thống phân phối gồm hàng trăm chi nhánh, phòng giao dịch và hàng trăm nghìn đại lý, tư vấn viên",
+    "source": "BVH_IR2025.pdf",
+    "page": 4
+   }
+  },
+  {
+   "ticker": "GMD",
+   "item": {
+    "text": "Doanh thu cụm Cảng Phước Long - Bình Dương tăng",
+    "quote": "Doanh thu năm 2025, toàn khối Cảng Phước Long - Bình Dương tăng 30% so với cùng kỳ năm 2024",
+    "source": "GMD_AR2025.pdf",
+    "page": 59
+   }
+  },
+  {
+   "ticker": "GVR",
+   "item": {
+    "text": "Mảng sản phẩm công nghiệp cao su",
+    "quote": "doanh thu từ mảng sản phẩm công nghiệp cao su ước đạt hơn 920 tỷ đồng",
+    "source": "GVR_AR2025.pdf",
+    "page": 20
+   }
+  },
+  {
+   "ticker": "GVR",
+   "item": {
+    "text": "Giá nguyên liệu, nhiên liệu",
+    "quote": "giá nguyên, nhiên liệu tăng cao",
+    "source": "GVR_AR2025.pdf",
+    "page": 20
+   }
+  },
+  {
+   "ticker": "HVN",
+   "item": {
+    "text": "Nhiên liệu",
+    "quote": "khoảng 30% chi phí trong điều kiện giá nhiên liệu ở mức thông thường",
+    "source": "HVN_AR2025.pdf",
+    "page": 11
+   }
+  },
+  {
+   "ticker": "MSB",
+   "item": {
+    "text": "Thu nhập lãi thuần",
+    "quote": "tổng thu nhập lãi thuần (NII) ghi nhận tăng trưởng 6,9% trong năm 2025",
+    "source": "MSB_AR2025_r3.pdf",
+    "page": 54
+   }
+  },
+  {
+   "ticker": "MSB",
+   "item": {
+    "text": "Chi phí nhân sự",
+    "quote": "chi phí nhân sự chiếm 46,2% tổng chi phí của ngân hàng",
+    "source": "MSB_AR2025_r3.pdf",
+    "page": 54
+   }
+  },
+  {
+   "ticker": "MSN",
+   "item": {
+    "type": "subsidiary_in_universe",
+    "counterparty": "Masan High-Tech Materials",
+    "counterparty_ticker": "MSR",
+    "evidence_quote": "giảm tỷ lệ sở hữu tại Masan High-Tech Materials (“MHT”)",
+    "source": "MSN_AR2025.pdf",
+    "page": 18,
+    "confidence": "STATED_IN_DOCUMENT"
+   }
+  },
+  {
+   "ticker": "MSN",
+   "item": {
+    "type": "subsidiary_in_universe",
+    "counterparty": "Masan Consumer",
+    "counterparty_ticker": "MCH",
+    "evidence_quote": "Masan Consumer (“MCH”) là doanh nghiệp hàng tiêu dùng nhanh (FMCG)",
+    "source": "MSN_AR2025.pdf",
+    "page": 18,
+    "confidence": "STATED_IN_DOCUMENT",
+    "note": "ownership % not quoted in this sentence"
+   }
+  },
+  {
+   "ticker": "MSN",
+   "item": {
+    "type": "strategic_partner",
+    "counterparty": "Techcombank",
+    "counterparty_ticker": "TCB",
+    "evidence_quote": "phản ánh lợi ích kinh tế của Công ty tại Techcombank, VISSAN và Công ty Cổ phần Thực phẩm Cholimex",
+    "source": "MSN_AR2025.pdf",
+    "page": 44,
+    "confidence": "STATED_IN_DOCUMENT",
+    "note": "công ty liên kết (associate)"
+   }
+  },
+  {
+   "ticker": "MWG",
+   "item": {
+    "text": "Chuỗi Bách hóa XANH",
+    "quote": "Chuỗi Bách hóa XANH đạt doanh thu hơn 1,6 tỷ USD",
+    "source": "MWG_AR2025.pdf",
+    "page": 13
+   }
+  },
+  {
+   "ticker": "MWG",
+   "item": {
+    "type": "strategic_partner",
+    "counterparty": "Apple",
+    "counterparty_ticker": null,
+    "evidence_quote": "TopZone được Apple công nhận là Apple Authorized Reseller (AAR) và Apple Premium Reseller (APR)",
+    "source": "MWG_AR2025.pdf",
+    "page": 18,
+    "confidence": "STATED_IN_DOCUMENT"
+   }
+  }
+ ]
+}

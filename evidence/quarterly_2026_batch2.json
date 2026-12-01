@@ -1,0 +1,71 @@
+{
+ "schema": "quarterly-pilot-1",
+ "curated": "2026-11-23; batch 2 attempt. No item could be verified: every official consolidated 2026 interim PDF that was reachable has no text layer (pdftotext returns only a signature stamp or nothing), the rest were blocked or not exposed by the issuer site. Nothing was guessed.",
+ "items": [],
+ "tried_urls": {
+  "CTG": [
+   "https://investor.vietinbank.vn/documents/20126/1872056/BCTC%20hop%20nhat%20Quy%203.2026.pdf.pdf/705b46cf-4b1f-7981-7487-131330123101?download=true",
+   "https://investor.vietinbank.vn/documents/20126/1706111/BCTC%20hop%20nhat%206%20thang%202026%20da%20soat%20xet_VN.pdf.pdf/2d71d946-e77f-e059-2c94-9d9aea1c4387?download=true"
+  ],
+  "VRE": [
+   "https://ir.vincom.com.vn/wp-content/uploads/2026/10/Consolidated-Financial-Statement-Q3-2026.pdf",
+   "https://ir.vincom.com.vn/wp-content/uploads/2026/08/Reviewed-Interim-Consolidated-Financial-Statements.pdf"
+  ],
+  "DGC": [
+   "https://ducgiangchem.vn/wp-content/uploads/2026/10/20261028-DGC-Q3-2026-Consolidated-Financial-statements.pdf",
+   "https://ducgiangchem.vn/wp-content/uploads/2026/10/20261028-DGC-BCTC-Hop-nhat-Quy-3-2026.pdf"
+  ],
+  "VJC": [
+   "https://ir.vietjetair.com/File_Upload/thong-tin-tai-chinh/bao-cao-tai-chinh-quy/2026/20261030 – VJC – Bao cao tai chinh hop nhat Q3.2026 sealed.pdf",
+   "https://ir.vietjetair.com/File_Upload/thong-tin-tai-chinh/bao-cao-tai-chinh-quy/2026/20260730 - VJC - BCTC Hop nhat Q2-26.pdf"
+  ],
+  "VCB": ["https://www.vietcombank.com.vn/en/Investors/Financial-Reports (404)", "https://www.vietcombank.com.vn/en/Nha-dau-tu/Bao-cao-tai-chinh (404)", "https://portal.vietcombank.com.vn/Investors/Pages/chi-tiet-nha-dau-tu.aspx?ItemID=1087 (no connection)"],
+  "BID": ["https://www.bidv.vn/en/quan-he-nha-dau-tu/thong-tin-tai-chinh/ (404)", "https://www.bidv.vn/vn/quan-he-nha-dau-tu/bao-cao-va-tai-lieu/ (404)", "http://bidv.com.vn/en/quan-he-nha-dau-tu (page has no PDF links)"],
+  "MBB": ["https://www.mbbank.com.vn/investor (403, not retried)"],
+  "VPB": ["https://ir.vpbank.com.vn (no connection)", "https://www.vpbank.com.vn/en/nha-dau-tu (404)", "https://www.vpbank.com.vn/nha-dau-tu/bao-cao-tai-chinh (404)"],
+  "ACB": ["https://acb.com.vn/en/investor-relations", "https://acb.com.vn/vi/nha-dau-tu/bao-cao-tai-chinh", "https://acb.com.vn/nha-dau-tu/bao-cao-tai-chinh (all JavaScript-rendered, no PDF links in the HTML)"],
+  "HDB": ["https://hdbank.com.vn/en/investor (page has no document links in the HTML)"],
+  "STB": ["https://www.sacombank.com.vn/en/investor-relations (404)", "https://www.sacombank.com.vn/trang-chu/nha-dau-tu/bao-cao.html", "https://www.sacombank.com.vn/trang-chu/nha-dau-tu/bao-cao.html/cf/nha-dau-tu/bao-cao-tai-chinh.html (list loaded dynamically, no 2026 statement links)"],
+  "SHB": ["https://www.shb.com.vn/en/quan-he-co-dong (403)", "https://www.shb.com.vn/bao-cao-tai-chinh-quy-iii-nam-2026/ (403, not retried)"],
+  "TPB": ["https://tpb.vn/en/investor-relations (redirects to https://tpb.vn/trang-loi, no statement links)"],
+  "PLX": ["https://www.petrolimex.com.vn/bao-cao-nha-dau-tu.html (document list loaded dynamically, no PDF links in the HTML)"],
+  "MWG": ["https://mwg.vn/bao-cao (no 2026 PDF listed)"],
+  "GAS": ["https://www.pvgas.com.vn/bao-cao-tai-chinh (403, not retried)"],
+  "SAB": ["https://www.sabeco.com.vn/quan-he-co-dong (404)", "https://www.sabeco.com.vn/en/investor-relations (404)"],
+  "POW": ["https://www.pvpower.vn/quan-he-co-dong (404)"],
+  "GVR": ["https://www.vnrubber.vn (no connection)"],
+  "BCM": ["https://www.becamex.com.vn (home page only, no statement links); not pursued further"]
+ },
+ "downloaded_image_only_pdfs": {
+  "data/company_documents/CTG_Q3_2026_r2.pdf": "sha256 39851c22461f067ec02dd36a3a7734ce1cc3fb6486fef6e8b641d754af32bbe0",
+  "data/company_documents/CTG_H1_2026_r2.pdf": "sha256 d1f6d88f1f16f9f5c445ca658efa3a8c10fef8d66aec947e1709b93d15d888b8",
+  "data/company_documents/VRE_Q3_2026_r2.pdf": "sha256 7c5fafeb07ea73434240045406fc66b2ef1ba3fd21704755557771c943053048",
+  "data/company_documents/VRE_H1_2026_r2.pdf": "reviewed interim consolidated statements; no text layer",
+  "data/company_documents/DGC_Q3_2026_r2.pdf": "sha256 f0fcd588f7f8abf9b61079fa31a1f17914943f367a707cb3cbf0bb862b508656",
+  "data/company_documents/DGC_Q3_2026_vi_r2.pdf": "no text layer",
+  "data/company_documents/VJC_Q3_2026_r2.pdf": "sha256 027df91f9589434bb74c10dc2ab7c29bd6e04348015b96ecc8e4351d863d0ae7 (only a digital-signature stamp as text)",
+  "data/company_documents/VJC_H1_2026_r2.pdf": "sha256 979db52d2bed37e9f1e9a4308db39627f62bc10cb8d9ed1b3fe208f81d3ac682"
+ },
+ "not_completed": {
+  "CTG": "Q3 2026 and H1 2026 consolidated PDFs found on investor.vietinbank.vn and downloaded, but both are image-only (pdftotext returned 60 bytes); not used",
+  "VRE": "Q3 2026 consolidated and reviewed H1 2026 consolidated PDFs found on ir.vincom.com.vn and downloaded; both image-only",
+  "DGC": "Q3 2026 consolidated PDFs (English and Vietnamese) found on ducgiangchem.vn and downloaded; both image-only",
+  "VJC": "Q3 2026 and H1 2026 consolidated PDFs found on ir.vietjetair.com and downloaded; both image-only (Q3 text is only the digital signature block)",
+  "VCB": "Q3 2026 not on its event calendar; investor pages returned 404 or no connection; no PDF URL found",
+  "BID": "IR pages returned 404 or expose no PDF links (statements listed for 30/10/2026 but with no link); no PDF obtained",
+  "MBB": "mbbank.com.vn returned 403; not retried",
+  "VPB": "IR hosts returned 404 / no connection; only press releases found, no PDF URL",
+  "ACB": "IR pages are JavaScript-rendered; no PDF link obtainable without a browser",
+  "HDB": "IR page exposes no document links",
+  "STB": "financial report list is loaded dynamically; no 2026 statement URL found",
+  "SHB": "shb.com.vn returned 403; not retried",
+  "TPB": "IR page exposes no statement links",
+  "PLX": "IR document list is loaded dynamically; no PDF URL obtained",
+  "MWG": "mwg.vn/bao-cao lists no 2026 statements",
+  "GAS": "pvgas.com.vn returned 403; not retried",
+  "SAB": "IR URLs returned 404; no PDF obtained",
+  "POW": "IR URL returned 404; no PDF obtained",
+  "GVR": "site unreachable; no PDF obtained",
+  "BCM": "no statement URL found on the company home page; not pursued"
+ }
+}

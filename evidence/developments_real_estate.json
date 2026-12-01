@@ -1,0 +1,1636 @@
+{
+  "pack_id": "developments_real_estate_v1",
+  "prepared_at": "2026-11-22",
+  "prepared_by": "research agent real_estate (owner review pending)",
+  "scope_note": "Developments for VHM, VRE, KDH, NLG, KBC, BCM taken from each company's FY2025 annual report (published 2026) where downloadable. Exchange disclosures, AGM documents and later announcements were searched only where listed in documents: a development announced elsewhere may be missing, and statuses are as of each report. Page numbers are PDF page indexes.",
+  "documents": [
+    {
+      "id": "VHM_AR2025_EN",
+      "ticker": "VHM",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "en",
+      "title": "Vinhomes Annual Report 2025 (English)",
+      "source_url": "https://storage.googleapis.com/vinhomes-data-02/ENG_Vinhomes%20AR%202025_260411_Compressed_compressed.pdf",
+      "source_page_url": "https://vinhomes.vn/en/investor-relations",
+      "publication_date": "2026-04-11",
+      "publication_date_basis": "date code 260411 in the official file name; the IR page itself refused automated access (HTTP 403), so not confirmed on the page",
+      "file_name": "VHM_AR2025_EN.pdf",
+      "sha256": "113566209833dc160f7e93fcc98d541ba088f57b5bdf3c67289491e45c5a09f1"
+    },
+    {
+      "id": "VRE_AR2025",
+      "ticker": "VRE",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Vincom Retail - Báo cáo thường niên 2025",
+      "source_url": "https://ir.vincom.com.vn/wp-content/uploads/2026/04/Bao-cao-thuong-nien-2025.pdf",
+      "source_page_url": "https://ir.vincom.com.vn/bao-cao-thuong-nien",
+      "publication_date": "2026-04-04",
+      "publication_date_basis": "HTTP Last-Modified of the official file (2026-04-04) and upload folder 2026/04; not stated on the IR page",
+      "file_name": "VRE_AR2025.pdf",
+      "sha256": "f69e806db995909938c5b62eea16cfc0050d59c01390ba4b7b82697cf563edee"
+    },
+    {
+      "id": "KDH_AR2025",
+      "ticker": "KDH",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Khang Điền - Báo cáo thường niên 2025",
+      "source_url": "https://www.khangdien.com.vn/wp-content/uploads/2026/04/20260407-kdh-ar2025-vn.pdf",
+      "source_page_url": "https://www.khangdien.com.vn/co-dong/bao-cao-thuong-nien",
+      "publication_date": "2026-04-07",
+      "publication_date_basis": "date prefix 20260407 in the official file name on the company IR page",
+      "file_name": "KDH_AR2025.pdf",
+      "sha256": "03698765ac1f16df3684ddc14c2ce892fc69472de0f8799323577acf062f48f1"
+    },
+    {
+      "id": "NLG_AR2025",
+      "ticker": "NLG",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Nam Long - Báo cáo thường niên 2025 (công bố thông tin)",
+      "source_url": "https://static2.vietstock.vn/vietstock/2026/4/3/20260403___nlg___cbtt_bao_cao_thuong_nien_2025.pdf",
+      "source_page_url": "https://www.namlongvn.com/quan-he-nha-dau-tu/",
+      "publication_date": "2026-04-03",
+      "publication_date_basis": "date 20260403 in the file name of the company's disclosure (CBTT); copy hosted by Vietstock because the company IR page did not yet list the FY2025 annual report",
+      "file_name": "NLG_AR2025.pdf",
+      "sha256": "a59b3a046b5cbb6da1ca465ca5e7abc323d87d8c976f1fbaa01480f076993173"
+    },
+    {
+      "id": "KBC_AR2025_EN",
+      "ticker": "KBC",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "en",
+      "title": "Kinh Bac City Development Holding Corporation - Annual Report 2025 (English)",
+      "source_url": "https://kinhbaccity.vn/Pic/files/20260407-kbc-bao-cao-thuong-nien-2025-eng.pdf",
+      "source_page_url": "https://kinhbaccity.vn/en/bao-cao-thuong-nien.htm",
+      "publication_date": "2026-04-07",
+      "publication_date_basis": "date prefix 20260407 in the official file name on the company website",
+      "file_name": "KBC_AR2025_EN.pdf",
+      "sha256": "1dd111e7aaa192ea94fd132ac0bcf5405b1be2fa08c7305933827236baf7ac1e"
+    },
+    {
+      "id": "BCM_AR2025",
+      "ticker": "BCM",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Becamex - Báo cáo thường niên 2025 (công bố thông tin)",
+      "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/BCM_Baocaothuongnien_2025.pdf",
+      "source_page_url": "https://becamex.com.vn/quan-he-co-dong/",
+      "publication_date": "2026-04-20",
+      "publication_date_basis": "digital signature date 20/04/2026 on the company's disclosure cover page (page 1); copy hosted by Vietstock, the company IR page did not give a direct file link",
+      "file_name": "BCM_AR2025.pdf",
+      "sha256": "b5a5e444d38e09555dfad9092ac09749ae5f8bef62fc27f5162de199565b0d30"
+    }
+  ],
+  "developments": [
+    {
+      "development_id": "VHM-GREEN-PARADISE-CAN-GIO",
+      "ticker": "VHM",
+      "name": "Khu đô thị Vinhomes Green Paradise (Cần Giờ, TP. Hồ Chí Minh)",
+      "kind": "real_estate_project",
+      "location": "Cần Giờ, TP. Hồ Chí Minh",
+      "priority": "CRITICAL",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Đại đô thị lấn biển 2.870 ha tại Cần Giờ. Năm 2025 Vinhomes mở bán dự án (cùng Golden City, Wonder City, Green City) và khởi công xây dựng.",
+      "why_it_matters_vi": "Với bất động sản, doanh thu chỉ được ghi nhận khi bàn giao nhà. Green Paradise là một trong các dự án tạo ra phần lớn doanh số đã ký nhưng chưa bàn giao (186,4 nghìn tỷ đồng cuối năm 2025), nên tiến độ xây dựng của dự án ảnh hưởng trực tiếp tới doanh thu các năm sau.",
+      "affected_factors": [
+        "revenue",
+        "profit",
+        "cash_flow",
+        "capex",
+        "competitive_position"
+      ],
+      "effect_vi": "Tiền khách trả theo tiến độ đi vào dòng tiền trước; doanh thu và lợi nhuận chỉ được ghi nhận khi bàn giao. Chi phí xây dựng hạ tầng lớn làm tăng hàng tồn kho và nhu cầu vốn.",
+      "investment": null,
+      "capacity": {
+        "value_text": "2,870 hectares",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "2025: mở bán (S2)",
+        "2025: khởi công (S1)",
+        "Doanh số chưa ghi nhận làm nền cho doanh thu 2026 (S3, S4)"
+      ],
+      "risks_vi": [
+        "Chậm tiến độ lấn biển, hạ tầng hoặc thủ tục pháp lý làm lùi thời điểm bàn giao",
+        "Khách hàng không tiếp tục thanh toán theo tiến độ nếu thị trường yếu đi",
+        "Rủi ro môi trường của dự án lấn biển"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tổng vốn đầu tư, số căn và lịch bàn giao của dự án.",
+        "Báo cáo không tách riêng doanh số đã ký của Green Paradise trong tổng 186,4 nghìn tỷ đồng."
+      ],
+      "explanation": {
+        "what_happened": "Năm 2025 Vinhomes mở bán và khởi công đại đô thị Green Paradise rộng 2.870 ha ở Cần Giờ.",
+        "meaning": "Khách hàng đã đặt mua và trả tiền theo tiến độ, nhưng nhà chưa được bàn giao nên doanh thu chưa được ghi nhận.",
+        "why_it_matters": "Dự án nằm trong nhóm tạo ra doanh số chưa ghi nhận 186,4 nghìn tỷ đồng, nguồn doanh thu chính của những năm tới.",
+        "affected_factor": "Doanh thu và lợi nhuận khi bàn giao; dòng tiền từ khách trả trước; chi phí xây dựng hạ tầng.",
+        "when": "Khi bàn giao từng phần; công ty chỉ nói doanh số chưa ghi nhận là nền cho doanh thu năm 2026, không nêu lịch bàn giao riêng.",
+        "confirmed": "Quy mô 2.870 ha, việc mở bán và khởi công do công ty nêu trong báo cáo thường niên 2025.",
+        "uncertain": "Tổng vốn đầu tư, tiến độ bàn giao và phần doanh số thuộc riêng dự án này.",
+        "risks": "Chậm tiến độ xây dựng hoặc pháp lý, khách hàng ngừng thanh toán, rủi ro môi trường."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "launched for sale in 2025"
+        },
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "construction initiated in 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VHM_AR2025_EN",
+          "page": 13,
+          "quote": "In the Southern market, Vinhomes initiated construction on two landmark developments: the 2,870-hectare Vinhomes Green Paradise in Can Gio and the 197.2-hectare Vinhomes Green City in Long An."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VHM_AR2025_EN",
+          "page": 9,
+          "quote": "In 2025, Vinhomes reinforced its market leadership through the concurrent launch of four large-scale developments in strategic locations: Vinhomes Golden City, Vinhomes Wonder City, Vinhomes Green City, and Vinhomes Green Paradise."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VHM_AR2025_EN",
+          "page": 38,
+          "quote": "Deferred revenue stood at VND 186.4 trillion, driven by robust sales across major townships, notably Vinhomes Green Paradise, Vinhomes Wonder City, Vinhomes Royal Island, and Vinhomes Ocean Park 2-3."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "VHM_AR2025_EN",
+          "page": 38,
+          "quote": "This substantial earning provides a solid foundation for revenue and profit recognition in 2026."
+        }
+      ]
+    },
+    {
+      "development_id": "VHM-UNBILLED-BACKLOG-2025",
+      "ticker": "VHM",
+      "name": "Doanh số đã ký chưa ghi nhận doanh thu cuối năm 2025",
+      "kind": "order_backlog",
+      "location": "Toàn quốc",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Doanh số ký mới năm 2025 đạt 205,3 nghìn tỷ đồng; doanh số đã ký nhưng chưa ghi nhận doanh thu cuối năm là 186,4 nghìn tỷ đồng, chủ yếu từ Green Paradise, Wonder City, Royal Island và Ocean Park 2-3.",
+      "why_it_matters_vi": "Đây là phần doanh thu tương lai đã có hợp đồng: khi nhà được bàn giao, số tiền này chuyển thành doanh thu và lợi nhuận. Quy mô của nó cho biết công ty đã 'bán trước' được bao nhiêu.",
+      "affected_factors": [
+        "revenue",
+        "profit",
+        "cash_flow"
+      ],
+      "effect_vi": "Doanh thu các năm tới phụ thuộc vào tốc độ bàn giao phần doanh số này; biên lợi nhuận phụ thuộc vào cơ cấu dự án được bàn giao.",
+      "investment": null,
+      "capacity": {
+        "value_text": "backlog (unbilled sales) VND 186.4 trillion",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "revenue and profit recognition in 2026",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "Cuối 2025: doanh số chưa ghi nhận 186,4 nghìn tỷ đồng (S1)",
+        "2026: công ty kỳ vọng ghi nhận doanh thu, lợi nhuận từ phần này (S2)"
+      ],
+      "risks_vi": [
+        "Chậm bàn giao làm lùi doanh thu",
+        "Khách hàng hủy hợp đồng hoặc chậm thanh toán",
+        "Một phần doanh số là bán buôn (bán sỉ) cho đối tác, phụ thuộc vào năng lực tài chính của đối tác"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu lịch bàn giao theo từng năm, nên không biết bao nhiêu phần được ghi nhận trong 2026."
+      ],
+      "explanation": {
+        "what_happened": "Năm 2025 Vinhomes ký mới 205,3 nghìn tỷ đồng doanh số; cuối năm còn 186,4 nghìn tỷ đồng chưa ghi nhận doanh thu.",
+        "meaning": "Doanh số đã ký là tiền từ hợp đồng mua nhà; doanh thu chỉ được ghi nhận khi bàn giao nhà cho khách.",
+        "why_it_matters": "Con số này giống như 'đơn hàng tồn': nó cho thấy nguồn doanh thu đã có hợp đồng của những năm tới.",
+        "affected_factor": "Doanh thu, lợi nhuận và dòng tiền khi bàn giao.",
+        "when": "Công ty nói phần này là nền cho việc ghi nhận doanh thu, lợi nhuận năm 2026.",
+        "confirmed": "Doanh số ký mới và doanh số chưa ghi nhận do công ty công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Tốc độ bàn giao thực tế và phần được ghi nhận mỗi năm.",
+        "risks": "Chậm bàn giao, khách hủy hợp đồng, đối tác bán buôn gặp khó khăn tài chính."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025-12-31",
+          "source_ref": "S1",
+          "note": "backlog as at year-end 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VHM_AR2025_EN",
+          "page": 13,
+          "quote": "New contracted sales reached VND 205.3 trillion, while the backlog (unbilled sales) stood at VND 186.4 trillion, reflecting sustained absorption across our mega-cities."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VHM_AR2025_EN",
+          "page": 38,
+          "quote": "This substantial earning provides a solid foundation for revenue and profit recognition in 2026."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VHM_AR2025_EN",
+          "page": 38,
+          "quote": "Deferred revenue stood at VND 186.4 trillion, driven by robust sales across major townships, notably Vinhomes Green Paradise, Vinhomes Wonder City, Vinhomes Royal Island, and Vinhomes Ocean Park 2-3."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "VHM_AR2025_EN",
+          "page": 13,
+          "quote": "2025 represented a significant milestone for Vinhomes, characterized by exceptional financial growth."
+        }
+      ]
+    },
+    {
+      "development_id": "VHM-NATIONWIDE-GROUNDBREAKINGS-2025",
+      "ticker": "VHM",
+      "name": "Khởi công loạt dự án mới năm 2025 (Hải Vân Bay, Phước Vĩnh Tây, KCN Vũng Áng, Global Gate Hạ Long, Vịnh Cam Ranh, Sông Trí)",
+      "kind": "real_estate_project",
+      "location": "Đà Nẵng, Tây Ninh, Hà Tĩnh, Quảng Ninh, Khánh Hòa, Hưng Yên",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Trong năm 2025 Vinhomes khởi công nhiều dự án mới: Vinhomes Hải Vân Bay (Đà Nẵng), khu đô thị mới Phước Vĩnh Tây (Tây Ninh), khu công nghiệp Vinhomes Vũng Áng (Hà Tĩnh), và ngày 19 tháng Mười Hai năm 2025 đồng loạt khởi công Global Gate Hạ Long, khu đô thị Vịnh Cam Ranh, nhà ở xã hội Hưng Yên và khu đô thị Sông Trí.",
+      "why_it_matters_vi": "Các dự án này là 'hàng để bán' cho chu kỳ sau khi các đại đô thị hiện tại bán hết. Khu công nghiệp Vũng Áng cũng mở rộng mảng bất động sản công nghiệp, nguồn thu cho thuê đất dài hạn.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "debt",
+        "competitive_position"
+      ],
+      "effect_vi": "Trước mắt làm tăng chi phí giải phóng mặt bằng, xây dựng và nhu cầu vay; doanh thu chỉ đến khi mở bán và bàn giao (đô thị) hoặc cho thuê đất (khu công nghiệp).",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "December 19, 2025: coordinated groundbreaking",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "Tháng 6/2025: khởi công Hải Vân Bay (S3)",
+        "Tháng 8/2025: khởi công Phước Vĩnh Tây và KCN Vũng Áng (S1)",
+        "19/12/2025: đồng loạt khởi công nhiều dự án (S2)"
+      ],
+      "risks_vi": [
+        "Nhu cầu vốn lớn cùng lúc cho nhiều dự án làm tăng nợ vay",
+        "Chậm giải phóng mặt bằng hoặc thủ tục pháp lý",
+        "Sức mua ở các tỉnh xa trung tâm có thể thấp hơn kỳ vọng"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tổng vốn, quy mô hay thời điểm mở bán của từng dự án.",
+        "'Khởi công' chưa cho biết đã có sản phẩm mở bán hay chưa."
+      ],
+      "explanation": {
+        "what_happened": "Vinhomes khởi công nhiều dự án đô thị và một khu công nghiệp tại nhiều tỉnh trong năm 2025, đợt lớn nhất vào ngày 19 tháng Mười Hai năm 2025.",
+        "meaning": "Công ty bắt đầu xây dựng trên quỹ đất mới để có sản phẩm bán trong những năm tới.",
+        "why_it_matters": "Doanh thu bất động sản theo chu kỳ dự án; nếu không có dự án mới tiếp nối, doanh thu sẽ giảm khi dự án cũ bàn giao xong.",
+        "affected_factor": "Chi đầu tư và nợ vay trước mắt; doanh thu trong dài hạn.",
+        "when": "Dài hạn: sau khởi công còn cần mở bán, xây dựng và bàn giao.",
+        "confirmed": "Các lần khởi công và địa điểm do công ty nêu trong báo cáo thường niên 2025.",
+        "uncertain": "Vốn đầu tư, quy mô và lịch mở bán của từng dự án.",
+        "risks": "Nợ vay tăng, chậm pháp lý hoặc giải phóng mặt bằng, sức mua thấp ở thị trường mới."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025-12-19",
+          "source_ref": "S2",
+          "note": "groundbreakings during 2025, the last coordinated one on December 19, 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VHM_AR2025_EN",
+          "page": 10,
+          "quote": "August 2025: Initiated the Phuoc Vinh Tay New Urban Area (Tay Ninh) and Vinhomes Vung Ang Industrial Park (Ha Tinh), signaling a strategic move toward urban development integrated with industrial infrastructure."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VHM_AR2025_EN",
+          "page": 10,
+          "quote": "December 19, 2025: Executed a massive coordinated groundbreaking for multiple large-scale projects, including Vinhomes Global Gate Ha Long (Quang Ninh), the Cam Ranh Bay Urban Area (Khanh Hoa), Hung Yen Social Housing, and the Song Tri Urban Area (Ha Tinh)."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VHM_AR2025_EN",
+          "page": 10,
+          "quote": "June 2025: Broke ground on Vinhomes Hai Van Bay (Da Nang), extending the Company's footprint in Central Vietnam."
+        }
+      ]
+    },
+    {
+      "development_id": "VHM-HAPPY-HOME-SOCIAL-HOUSING",
+      "ticker": "VHM",
+      "name": "Thương hiệu nhà ở xã hội Happy Home",
+      "kind": "new_segment",
+      "location": "Toàn quốc",
+      "priority": "MEDIUM",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Năm 2025 Vinhomes ra mắt thương hiệu nhà ở xã hội Happy Home, mở bán bốn dự án nhà ở xã hội và đặt mục tiêu 500.000 căn trong những năm tới.",
+      "why_it_matters_vi": "Nhà ở xã hội có giá bán và lợi nhuận bị Nhà nước giới hạn, nhưng nhu cầu lớn và ổn định. Mảng này giúp Vinhomes mở rộng sang nhóm khách thu nhập trung bình - thấp.",
+      "affected_factors": [
+        "revenue",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Có thể tăng sản lượng bán, nhưng biên lợi nhuận của nhà ở xã hội thấp hơn nhà thương mại, nên tỷ trọng mảng này tăng có thể làm giảm biên lợi nhuận bình quân.",
+      "investment": null,
+      "capacity": {
+        "value_text": "target of 500,000 units",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "2025: ra mắt Happy Home, mở bán bốn dự án (S2)"
+      ],
+      "risks_vi": [
+        "Mục tiêu 500.000 căn là mục tiêu của công ty, chưa phải kế hoạch có lịch cụ thể",
+        "Lợi nhuận bị giới hạn theo quy định nhà ở xã hội",
+        "Thủ tục xét duyệt người mua kéo dài"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu thời hạn đạt mục tiêu 500.000 căn."
+      ],
+      "explanation": {
+        "what_happened": "Vinhomes ra mắt thương hiệu nhà ở xã hội Happy Home và mở bán bốn dự án trong năm 2025.",
+        "meaning": "Công ty bán thêm loại nhà giá thấp do Nhà nước quy định khung giá, cho người thu nhập trung bình - thấp.",
+        "why_it_matters": "Thêm một nguồn sản lượng bán ổn định, ít phụ thuộc vào nhóm khách mua nhà cao cấp.",
+        "affected_factor": "Sản lượng và doanh thu; biên lợi nhuận bình quân có thể thấp hơn.",
+        "when": "Dài hạn; công ty nói giao 500.000 căn trong những năm tới, không nêu năm cụ thể.",
+        "confirmed": "Việc ra mắt thương hiệu, mở bán bốn dự án và mục tiêu 500.000 căn do công ty công bố.",
+        "uncertain": "Tiến độ thực hiện mục tiêu và đóng góp lợi nhuận.",
+        "risks": "Lợi nhuận bị giới hạn, thủ tục kéo dài, mục tiêu có thể không đạt."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025",
+          "source_ref": "S3",
+          "note": "brand launched, four social housing projects launched"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VHM_AR2025_EN",
+          "page": 13,
+          "quote": "With an ambitious target of 500,000 units, we are committed to facilitating affordable homeownership for mid-to-low-income segments, aligning our corporate trajectory with the national strategy for sustainable housing development."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VHM_AR2025_EN",
+          "page": 9,
+          "quote": "During the year, Vinhomes simultaneously launched four social housing projects in key area, reflecting its commitment to the National Housing Development Program."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VHM_AR2025_EN",
+          "page": 9,
+          "quote": "2025 also marked a strategic step forward for Vinhomes in expanding its portfolio into the social housing segment with the launch of the Happy Home brand."
+        }
+      ]
+    },
+    {
+      "development_id": "VRE-MALL-PIPELINE",
+      "ticker": "VRE",
+      "name": "Lưới dự án trung tâm thương mại mới (chủ yếu Vincom Mega Mall) và TTTM Vincom Plaza Đan Phượng",
+      "kind": "real_estate_project",
+      "location": "Các đại đô thị miền Bắc và miền Nam; Đan Phượng (Hà Nội)",
+      "priority": "CRITICAL",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Vincom Retail nêu lưới dự án có thể lên tới 1,6 triệu m2 sàn bán lẻ trong hệ sinh thái Vingroup; công ty đã đặt cọc để phát triển 764.000 m2 GFA và đang nghiên cứu khả thi thêm trên 800.000 m2 GFA, gần 90% theo mô hình Vincom Mega Mall. Năm 2026 công ty dự kiến khai trương Vincom Plaza Đan Phượng (25.000 m2 GFA).",
+      "why_it_matters_vi": "Doanh thu của Vincom Retail chủ yếu là tiền cho thuê mặt bằng trung tâm thương mại. Thêm diện tích sàn cho thuê là cách chính để tăng doanh thu cho thuê trong dài hạn.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "capacity",
+        "cash_flow"
+      ],
+      "effect_vi": "Mỗi trung tâm mới cần vốn xây dựng trước (tiền đặt cọc, chi đầu tư), sau đó tạo doanh thu cho thuê định kỳ khi khai trương và lấp đầy.",
+      "investment": null,
+      "capacity": {
+        "value_text": "đã đặt cọc để phát triển 764.000 m2 GFA; lưới dự án có thể lên tới 1,6 triệu m2",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "năm 2026 dự kiến khai trương Vincom Plaza Đan Phượng (25.000 m2 GFA)",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "Đã đặt cọc phát triển 764.000 m2 GFA (S1)",
+        "2026: dự kiến khai trương Vincom Plaza Đan Phượng (S2)"
+      ],
+      "risks_vi": [
+        "Phụ thuộc vào tiến độ các đại đô thị của Vinhomes / Vingroup, nơi đặt các trung tâm mới",
+        "Tiền đặt cọc là khoản giao dịch với bên liên quan; nếu dự án chậm, vốn bị giữ lâu",
+        "Trung tâm mới có thể lấp đầy chậm nếu sức mua yếu"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tổng vốn đầu tư và lịch khai trương của từng trung tâm ngoài Đan Phượng.",
+        "Phần trên 800.000 m2 GFA mới ở giai đoạn nghiên cứu khả thi."
+      ],
+      "explanation": {
+        "what_happened": "Vincom Retail công bố lưới dự án trung tâm thương mại mới: đã đặt cọc phát triển 764.000 m2 GFA, nghiên cứu thêm trên 800.000 m2 GFA, và dự kiến mở Vincom Plaza Đan Phượng trong năm 2026.",
+        "meaning": "GFA là tổng diện tích sàn. Công ty đã trả tiền đặt cọc để giữ quyền phát triển các trung tâm này, phần lớn trong các khu đô thị của hệ sinh thái Vingroup.",
+        "why_it_matters": "Diện tích cho thuê là công suất của một công ty cho thuê mặt bằng; tăng diện tích là động lực chính của doanh thu dài hạn.",
+        "affected_factor": "Doanh thu cho thuê sau khai trương; chi đầu tư và dòng tiền trong giai đoạn xây dựng.",
+        "when": "Đan Phượng dự kiến năm 2026; các dự án khác chưa có lịch cụ thể.",
+        "confirmed": "Số liệu đặt cọc, lưới dự án và kế hoạch Đan Phượng do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Vốn đầu tư, thời điểm khai trương và tỷ lệ lấp đầy của các trung tâm mới.",
+        "risks": "Chậm tiến độ của các đô thị liên quan, vốn đặt cọc bị giữ lâu, lấp đầy chậm."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2026-04-04",
+          "source_ref": "S1",
+          "note": "pipeline and deposits stated in the FY2025 annual report"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VRE_AR2025",
+          "page": 53,
+          "quote": "Trong giai đoạn tới, Vincom Retail tiếp tục cộng hưởng sức mạnh trong hệ sinh thái Vingroup với lưới dự án có thể lên tới tổng cộng 1,6 triệu m2 mặt sàn bán lẻ, trong đó Vincom Retail đã đặt cọc để phát triển 764.000 m2 GFA, và đang nghiên cứu khả thi các dự án khác với tổng diện tích trên 800.000 m2 GFA trong đó gần 90% là các dự án với mô hình Vincom Mega Mall."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VRE_AR2025",
+          "page": 53,
+          "quote": "Trong ngắn hạn, năm 2026 Vincom Retail dự kiến khai trương TTTM Vincom Plaza Đan Phượng (Hà Nội) có tổng diện tích mặt sàn (GFA) 25.000 m2 và tập trung khai thác quỹ diện tích còn trống tại hệ thống 90 TTTM đang vận hành, đảm bảo tăng trưởng đi đôi với tối ưu hóa hiệu suất khai thác tài sản."
+        }
+      ]
+    },
+    {
+      "development_id": "VRE-NEW-MALLS-2025",
+      "ticker": "VRE",
+      "name": "Khai trương 3 TTTM mới năm 2025 (Vincom Mega Mall Royal Island, Vincom Mega Mall Ocean City, Vincom Plaza Vinh)",
+      "kind": "real_estate_project",
+      "location": "Hải Phòng, Hưng Yên, Nghệ An",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Năm 2025 Vincom Retail khai trương 03 trung tâm thương mại mới với tỷ lệ lấp đầy 98,8% đến 100% ngay khi khai trương: Vincom Mega Mall Royal Island và Vincom Plaza Vinh đạt 100%, Vincom Mega Mall Ocean City đạt 98,8%.",
+      "why_it_matters_vi": "Ba trung tâm này mới hoạt động một phần năm, nên khi vận hành đủ năm sẽ đóng góp thêm tiền thuê so với năm trước.",
+      "affected_factors": [
+        "revenue",
+        "capacity",
+        "profit"
+      ],
+      "effect_vi": "Doanh thu cho thuê tăng nhờ diện tích mới đã lấp đầy; chi phí khấu hao và vận hành của trung tâm mới cũng tăng.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "2025: khai trương 3 TTTM (S1)"
+      ],
+      "risks_vi": [
+        "Khách thuê mới rời đi khi hết thời gian ưu đãi",
+        "Lượng khách đến trung tâm thấp hơn kỳ vọng ở các khu đô thị mới"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu doanh thu riêng của ba trung tâm mới."
+      ],
+      "explanation": {
+        "what_happened": "Vincom Retail mở 03 trung tâm thương mại mới trong năm 2025, gần như kín khách thuê ngay khi mở.",
+        "meaning": "Tỷ lệ lấp đầy là phần diện tích đã có khách thuê; 98,8% đến 100% nghĩa là gần như toàn bộ diện tích đã cho thuê.",
+        "why_it_matters": "Diện tích mới đã có khách thuê sẽ tạo tiền thuê đều đặn trong nhiều năm.",
+        "affected_factor": "Doanh thu cho thuê và lợi nhuận gộp.",
+        "when": "Đóng góp đủ năm từ năm sau năm khai trương.",
+        "confirmed": "Việc khai trương và tỷ lệ lấp đầy do công ty công bố trong báo cáo thường niên.",
+        "uncertain": "Giá thuê và doanh thu riêng của các trung tâm này.",
+        "risks": "Khách thuê rời đi, lượng khách thấp ở khu đô thị mới."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "three malls opened in 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VRE_AR2025",
+          "page": 11,
+          "quote": "Năm 2025, Vincom Retail khai trương 03 TTTM mới với tỷ lệ lấp đầy đạt từ 98,8% đến 100% ngay từ thời điểm khai trương, nhờ năng lực kết nối khách thuê, quản lý tiến độ và phát triển sản phẩm hiệu quả."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VRE_AR2025",
+          "page": 11,
+          "quote": "Hai dự án Vincom Mega Mall Royal Island và Vincom Plaza Vinh đạt 100% lấp đầy, trong khi Vincom Mega Mall Ocean City đạt 98,8%."
+        }
+      ]
+    },
+    {
+      "development_id": "VRE-VINCOM-COLLECTION",
+      "ticker": "VRE",
+      "name": "Dòng sản phẩm khu phố thương mại Vincom Collection",
+      "kind": "new_segment",
+      "location": "Toàn quốc",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Năm 2026 công ty sẽ ra mắt dòng khu phố thương mại (KPTM) mang thương hiệu Vincom Collection: phối hợp với chủ đầu tư phát triển và vận hành khu phố, đổi lại Vincom Retail hưởng hoa hồng. Công ty cũng đã đặt cọc để phát triển quỹ căn nhà phố thương mại để bán, dự kiến mở bán sớm nhất từ năm 2027.",
+      "why_it_matters_vi": "Đây là nguồn thu mới ít cần vốn (hoa hồng thay vì tự sở hữu tài sản), bổ sung cho doanh thu cho thuê trung tâm thương mại.",
+      "affected_factors": [
+        "revenue",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Hoa hồng từ chủ đầu tư có thể tăng doanh thu mà không cần nhiều vốn; doanh thu bán nhà phố chỉ có khi mở bán và bàn giao.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "năm 2026 ra mắt dòng sản phẩm KPTM Vincom Collection",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2026: ra mắt Vincom Collection (S1)",
+        "Sớm nhất 2027: mở bán quỹ căn nhà phố thương mại (S3)"
+      ],
+      "risks_vi": [
+        "Mô hình mới, chưa có kết quả thực tế",
+        "Doanh thu hoa hồng phụ thuộc vào chủ đầu tư và khả năng lấp đầy khu phố",
+        "Mở bán nhà phố có thể lùi sau năm 2027"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu mức hoa hồng và số khu phố đã ký hợp tác."
+      ],
+      "explanation": {
+        "what_happened": "Vincom Retail công bố sẽ ra mắt dòng khu phố thương mại Vincom Collection trong năm 2026.",
+        "meaning": "Thay vì chỉ cho thuê mặt bằng trong trung tâm, công ty giúp chủ đầu tư quy hoạch và vận hành cả một khu phố mua sắm, và nhận hoa hồng.",
+        "why_it_matters": "Nguồn thu từ hoa hồng cần ít vốn hơn so với xây trung tâm thương mại mới.",
+        "affected_factor": "Doanh thu dịch vụ (hoa hồng); doanh thu bán nhà phố về sau.",
+        "when": "Ra mắt năm 2026; quỹ căn nhà phố để bán dự kiến mở bán sớm nhất từ năm 2027.",
+        "confirmed": "Kế hoạch ra mắt và cơ chế hoa hồng do công ty nêu trong báo cáo thường niên; đây là kế hoạch, chưa phải kết quả.",
+        "uncertain": "Mức hoa hồng, số khu phố tham gia và đóng góp doanh thu.",
+        "risks": "Mô hình mới chưa được kiểm chứng, phụ thuộc chủ đầu tư, có thể chậm tiến độ."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2026-04-04",
+          "source_ref": "S1",
+          "note": "plan stated in the FY2025 annual report; launch planned for 2026"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VRE_AR2025",
+          "page": 53,
+          "quote": "Bên cạnh việc phát triển hệ thống TTTM, năm 2026 Công ty sẽ cho ra mắt dòng sản phẩm KPTM mang thương hiệu “Vincom Collection”, nhằm mở rộng danh mục sản phẩm, tạo động lực tăng trưởng mới khi mở rộng khai thác thêm mô hình thương mại ngoài trời ở các địa bàn phù hợp."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VRE_AR2025",
+          "page": 53,
+          "quote": "Bù lại, Vincom Retail sẽ hưởng hoa hồng từ chủ đầu tư."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VRE_AR2025",
+          "page": 41,
+          "quote": "Công ty cũng đã đặt cọc với các bên liên quan để phát triển quỹ căn bất động sản nhà phố thương mại để bán, dự kiến mở bán sớm nhất từ năm 2027."
+        }
+      ]
+    },
+    {
+      "development_id": "KDH-GLADIA-BY-THE-WATERS",
+      "ticker": "KDH",
+      "name": "Dự án Gladia by the Waters (hợp tác với Keppel)",
+      "kind": "real_estate_project",
+      "location": "Phường Bình Trưng, TP. Hồ Chí Minh",
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Dự án 11,8 ha hợp tác với Keppel. Phân khu thấp tầng 226 căn đã xây xong và mở bán vào Quý IV năm 2025; hơn 100 căn đã bán với tổng giá trị hơn 4.000 tỷ đồng. Phân khu cao tầng gồm 616 căn hộ và 23 căn thương mại dịch vụ, xây dựng từ Quý I/2026 và dự kiến mở bán trong Quý III/2026.",
+      "why_it_matters_vi": "Đây là dự án lớn nhất đang bán của Khang Điền. Doanh thu chỉ được ghi nhận khi bàn giao nhà, nên tốc độ bán và bàn giao phân khu thấp tầng, rồi đến cao tầng, quyết định phần lớn doanh thu và lợi nhuận các năm tới.",
+      "affected_factors": [
+        "revenue",
+        "profit",
+        "cash_flow",
+        "margin"
+      ],
+      "effect_vi": "Nhà thấp tầng đã xây xong có thể bàn giao sớm, đưa doanh thu và lợi nhuận về nhanh; phân khu cao tầng cần vốn xây dựng trước và chỉ tạo doanh thu khi bàn giao về sau. Lợi nhuận được chia với đối tác Keppel theo tỷ lệ hợp tác.",
+      "investment": null,
+      "capacity": {
+        "value_text": "616 căn hộ và 23 căn thương mại dịch vụ (phân khu cao tầng)",
+        "source_ref": "S4"
+      },
+      "timeline": {
+        "value_text": "phân khu cao tầng mở bán dự kiến trong Quý III/2026",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "Quý IV/2025: mở bán phân khu thấp tầng (S1)",
+        "Quý I/2026: khởi công phân khu cao tầng (S5)",
+        "Quý III/2026: dự kiến mở bán phân khu cao tầng (S3)"
+      ],
+      "risks_vi": [
+        "Tín dụng mua nhà bị thắt chặt làm chậm tốc độ bán",
+        "Phân khu cao tầng chậm đủ điều kiện mở bán",
+        "Giá trị bán thực tế thay đổi theo thị trường"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tỷ lệ sở hữu và chia lợi nhuận với Keppel.",
+        "Thời điểm bàn giao và ghi nhận doanh thu của các căn đã bán chưa được nêu."
+      ],
+      "explanation": {
+        "what_happened": "Khang Điền mở bán 226 căn nhà thấp tầng của Gladia by the Waters vào cuối năm 2025, đã bán hơn 100 căn trị giá hơn 4.000 tỷ đồng, và bắt đầu xây phần căn hộ cao tầng.",
+        "meaning": "Công ty đã có hợp đồng bán cho một phần lớn nhà thấp tầng; phần cao tầng là đợt sản phẩm tiếp theo.",
+        "why_it_matters": "Bất động sản ghi nhận doanh thu khi bàn giao, nên các hợp đồng đã ký là nguồn doanh thu và lợi nhuận gần nhất của công ty.",
+        "affected_factor": "Doanh thu, lợi nhuận và dòng tiền từ khách trả tiền theo tiến độ.",
+        "when": "Thấp tầng: sau khi bàn giao; cao tầng: dự kiến mở bán Quý III/2026, doanh thu về sau.",
+        "confirmed": "Quy mô, việc mở bán, số căn đã bán và kế hoạch cao tầng do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Phần lợi nhuận chia cho Keppel, lịch bàn giao, tốc độ bán phần còn lại.",
+        "risks": "Tín dụng bất động sản thắt chặt, chậm thủ tục mở bán cao tầng, giá bán biến động."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "low-rise completed and launched for sale Q4 2025; high-rise construction from Q1 2026"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "KDH_AR2025",
+          "page": 35,
+          "quote": "Năm 2025, Công ty đã hoàn tất xây dựng toàn bộ 226 căn nhà liên kế, biệt thự và các công trình hạ tầng kỹ thuật, tiện ích cảnh quan của dự án và chính thức mở bán vào Quý IV với đầy đủ các văn bản pháp lý"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "KDH_AR2025",
+          "page": 35,
+          "quote": "Theo đó, hơn 100 căn nhà phố biệt thự đã được bán ra với tổng giá trị hơn 4.000 tỷ đồng."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "KDH_AR2025",
+          "page": 35,
+          "quote": "Song song đó Công ty cũng tiếp tục triển khai xây dựng phân khu cao tầng và chuẩn bị các thủ tục để mở bán dự kiến trong Quý III/2026."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "KDH_AR2025",
+          "page": 15,
+          "quote": "Khu Cao tầng gồm 616 căn hộ và 23 căn thương mại dịch vụ."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "KDH_AR2025",
+          "page": 15,
+          "quote": "Khu Cao tầng đang triển khai xây dựng từ Quý I/2026."
+        },
+        {
+          "source_ref": "S6",
+          "document_id": "KDH_AR2025",
+          "page": 43,
+          "quote": "Tiếp tục triển khai kinh doanh đối với phân khu thấp tầng của dự án Gladia by the Waters, hợp tác với Tập đoàn Keppel (Singapore) có tổng quy mô 11,8 ha tại Phường Bình Trưng, TP. Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "development_id": "KDH-LE-MINH-XUAN-IP-EXPANSION",
+      "ticker": "KDH",
+      "name": "Khu công nghiệp Lê Minh Xuân mở rộng",
+      "kind": "real_estate_project",
+      "location": "Xã Bình Lợi, TP. Hồ Chí Minh",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Khu công nghiệp 109,91 ha cạnh KCN Lê Minh Xuân đang vận hành. Giai đoạn 1 (khoảng 89,6 ha) đã có Giấy chứng nhận quyền sử dụng đất và giấy phép xây dựng hạ tầng; công ty bắt đầu xây dựng hạ tầng trong năm 2025, chuẩn bị kinh doanh trong năm 2026-2027.",
+      "why_it_matters_vi": "Cho thuê đất khu công nghiệp là nguồn thu khác với bán nhà ở, giúp Khang Điền bớt phụ thuộc vào chu kỳ thị trường nhà ở TP. Hồ Chí Minh.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "cash_flow",
+        "competitive_position"
+      ],
+      "effect_vi": "Chi phí xây dựng hạ tầng phải bỏ ra trước; khi cho thuê đất, công ty thường nhận tiền thuê một lần cho cả thời hạn, tạo dòng tiền lớn khi ký hợp đồng.",
+      "investment": null,
+      "capacity": {
+        "value_text": "109,91 ha",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "chuẩn bị cho việc triển khai kinh doanh trong năm 2026-2027",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "2025: bắt đầu xây dựng hạ tầng (S2)",
+        "2026-2027: dự kiến kinh doanh (S2)"
+      ],
+      "risks_vi": [
+        "Nhu cầu thuê đất công nghiệp phụ thuộc dòng vốn FDI",
+        "Chậm hoàn tất hạ tầng làm lùi thời điểm cho thuê",
+        "Cạnh tranh với các khu công nghiệp khác quanh TP. Hồ Chí Minh"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu vốn đầu tư, giá cho thuê dự kiến hay khách thuê đã ký."
+      ],
+      "explanation": {
+        "what_happened": "Khang Điền bắt đầu xây dựng hạ tầng khu công nghiệp Lê Minh Xuân mở rộng 109,91 ha trong năm 2025.",
+        "meaning": "Công ty làm đường, điện, nước cho khu đất để cho các nhà máy và kho bãi thuê lại.",
+        "why_it_matters": "Thêm một mảng kinh doanh cho thuê đất công nghiệp bên cạnh bán nhà ở.",
+        "affected_factor": "Chi đầu tư hạ tầng trước; doanh thu và dòng tiền khi cho thuê đất.",
+        "when": "Công ty chuẩn bị kinh doanh trong năm 2026-2027 khi đủ điều kiện.",
+        "confirmed": "Quy mô, pháp lý giai đoạn 1 và việc khởi công hạ tầng do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Vốn đầu tư, giá thuê, tốc độ lấp đầy.",
+        "risks": "FDI chậm lại, chậm hạ tầng, cạnh tranh từ khu công nghiệp khác."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S3",
+          "note": "Phase 1 land use right certificate and infrastructure construction permit"
+        },
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "infrastructure construction started in 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "KDH_AR2025",
+          "page": 35,
+          "quote": "Dự án Khu công nghiệp Lê Minh Xuân mở rộng là dự án đầu tư, xây dựng và kinh doanh cơ sở hạ tầng khu công nghiệp, có quy mô 109,91 ha tại Xã Bình Lợi, TP. Hồ Chí Minh"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "KDH_AR2025",
+          "page": 35,
+          "quote": "Trong năm 2025, Công ty đã bắt đầu triển khai xây dựng hạ tầng dự án, chuẩn bị cho việc triển khai kinh doanh trong năm 2026-2027."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "KDH_AR2025",
+          "page": 16,
+          "quote": "Dự án đã có Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và giấy phép xây dựng hạ tầng, hiện đang triển khai xây dựng hạ tầng cho Giai đoạn 1 (khoảng 89,6 ha)."
+        }
+      ]
+    },
+    {
+      "development_id": "KDH-LAND-BANK-PIPELINE-2026-2028",
+      "ticker": "KDH",
+      "name": "Quỹ đất và kế hoạch sản phẩm 2026-2028 (Khu nhà ở 11A, Khu nhà ở Bình Trưng, Tân Tạo - Khu A)",
+      "kind": "real_estate_project",
+      "location": "TP. Hồ Chí Minh",
+      "priority": "MEDIUM",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Cho giai đoạn 2026 – 2028, Khang Điền phát triển các dự án trên quỹ đất hơn 160 ha, kế hoạch đưa ra thị trường hơn 1.000 sản phẩm thấp tầng, hơn 5.000 căn hộ và 60 ha đất công nghiệp. Khu nhà ở tại Xã Bình Hưng (đang xây hạ tầng giai đoạn 1, khoảng 13,1 ha), Khu nhà ở Bình Trưng (đã có chấp thuận chủ trương đầu tư, dự kiến triển khai từ năm 2027) và Tân Tạo - Khu A (khoảng 329 ha, đang làm thủ tục pháp lý) là các dự án tiếp nối.",
+      "why_it_matters_vi": "Doanh thu của nhà phát triển bất động sản đi theo từng dự án; có sẵn quỹ đất với pháp lý tiến triển giúp công ty có hàng để bán sau Gladia.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "debt",
+        "competitive_position"
+      ],
+      "effect_vi": "Bồi thường, giải phóng mặt bằng và xây hạ tầng cần nhiều vốn trước (làm tăng hàng tồn kho và vay nợ); doanh thu chỉ đến khi dự án đủ điều kiện mở bán và bàn giao.",
+      "investment": null,
+      "capacity": {
+        "value_text": "hơn 1.000 sản phẩm nhà ở thấp tầng, hơn 5.000 căn hộ cao tầng, cùng 60 ha đất công nghiệp",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "giai đoạn 2026 – 2028",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Khu nhà ở Bình Hưng: đang xây hạ tầng giai đoạn 1 (S2)",
+        "Bình Trưng: dự kiến triển khai từ 2027 (S3)",
+        "Tân Tạo - Khu A: đang làm thủ tục pháp lý (S4)"
+      ],
+      "risks_vi": [
+        "Thủ tục pháp lý và giải phóng mặt bằng kéo dài",
+        "Nhu cầu vốn lớn làm tăng nợ vay",
+        "Thị trường nhà ở TP. Hồ Chí Minh chậm lại"
+      ],
+      "uncertainties_vi": [
+        "Kế hoạch sản phẩm là mục tiêu của công ty, không nêu lịch theo từng dự án.",
+        "Tân Tạo - Khu A chưa có mốc thời gian."
+      ],
+      "explanation": {
+        "what_happened": "Khang Điền công bố kế hoạch cho giai đoạn 2026 – 2028 trên quỹ đất hơn 160 ha, gồm hơn 1.000 sản phẩm thấp tầng, hơn 5.000 căn hộ và 60 ha đất công nghiệp.",
+        "meaning": "Công ty đang chuẩn bị các dự án nối tiếp: có dự án đang xây hạ tầng (Khu nhà ở tại Xã Bình Hưng), có dự án mới được chấp thuận chủ trương (Bình Trưng), có dự án còn làm thủ tục (Tân Tạo).",
+        "why_it_matters": "Nếu không có dự án nối tiếp, doanh thu sẽ giảm khi dự án hiện tại bán hết.",
+        "affected_factor": "Chi đầu tư và nợ vay trước mắt; doanh thu trong dài hạn.",
+        "when": "Giai đoạn 2026 – 2028 theo kế hoạch; Bình Trưng dự kiến triển khai từ năm 2027.",
+        "confirmed": "Quỹ đất, tình trạng pháp lý từng dự án và kế hoạch sản phẩm do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Thời điểm mở bán cụ thể và số vốn cần thiết.",
+        "risks": "Chậm pháp lý, nợ vay tăng, thị trường nhà ở yếu."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2026-04-07",
+          "source_ref": "S1",
+          "note": "2026-2028 plan in the FY2025 annual report; projects at different legal stages"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "KDH_AR2025",
+          "page": 6,
+          "quote": "Bước vào giai đoạn 2026 – 2028, Khang Điền hiện đang triển khai đầu tư và phát triển các dự án trên quy mô quỹ đất hơn 160 ha tại Thành phố Hồ Chí Minh, đặt kế hoạch cung cấp ra thị trường hơn 1.000 sản phẩm nhà ở thấp tầng, hơn 5.000 căn hộ cao tầng, cùng 60 ha đất công nghiệp dành cho nhà máy và kho bãi."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "KDH_AR2025",
+          "page": 16,
+          "quote": "Dự án đã có Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất, đã có giấy phép xây dựng hạ tầng và đang triển khai xây dựng hạ tầng cho Giai đoạn 1 (khoảng 13,1 ha)."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "KDH_AR2025",
+          "page": 16,
+          "quote": "Dự án đã có quyết định chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư và đang tiếp tục thực hiện các thủ tục pháp lý, dự kiến triển khai từ năm 2027."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "KDH_AR2025",
+          "page": 16,
+          "quote": "Dự án có quy mô khoảng 329 ha với đầy đủ tiện ích của một khu đô thị."
+        }
+      ]
+    },
+    {
+      "development_id": "NLG-IZUMI-CITY",
+      "ticker": "NLG",
+      "name": "Khu đô thị tích hợp Izumi City (Biên Hòa, Đồng Nai)",
+      "kind": "real_estate_project",
+      "location": "Biên Hòa, Đồng Nai",
+      "priority": "CRITICAL",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Khu đô thị 170 ha hợp tác với Hankyu Hanshin Properties. Năm 2025 Nam Long tháo gỡ các vướng mắc pháp lý trọng yếu tại dự án, đón đối tác Nhật Bản Tokyu Corporation tham gia và mở bán phân khu Canaria (giai đoạn 3).",
+      "why_it_matters_vi": "Izumi City là một trong các dự án lớn nhất của Nam Long. Gỡ được vướng mắc pháp lý nghĩa là dự án có thể tiếp tục mở bán và bàn giao, tạo doanh số và doanh thu cho nhiều năm.",
+      "affected_factors": [
+        "revenue",
+        "cash_flow",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Doanh số từ các đợt mở bán đi vào dòng tiền theo tiến độ thanh toán; doanh thu ghi nhận khi bàn giao. Có thêm đối tác góp vốn giúp chia sẻ nhu cầu vốn, nhưng lợi nhuận cũng được chia theo tỷ lệ sở hữu.",
+      "investment": null,
+      "capacity": {
+        "value_text": "quy mô 170 ha",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "2025: tháo gỡ vướng mắc pháp lý (S2)",
+        "2025: Tokyu Corporation tham gia dự án (S3)",
+        "2025: mở bán phân khu Canaria (S4, S5)"
+      ],
+      "risks_vi": [
+        "Vướng mắc pháp lý mới có thể làm chậm các phân khu tiếp theo",
+        "Sức mua tại Đồng Nai phụ thuộc vào hạ tầng kết nối và tín dụng",
+        "Lợi nhuận được chia với các đối tác Nhật Bản"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo ghi thời điểm mở bán Canaria khác nhau: Quý 3 2025 (tr. 18) và Quý 4/2025 (tr. 15).",
+        "Báo cáo không nêu tỷ lệ sở hữu của Tokyu Corporation và tổng vốn đầu tư dự án."
+      ],
+      "explanation": {
+        "what_happened": "Năm 2025 Nam Long gỡ các vướng mắc pháp lý chính tại Izumi City, đón đối tác Tokyu Corporation và mở bán phân khu Canaria.",
+        "meaning": "Dự án có thể tiếp tục bán hàng; đối tác mới cùng góp vốn và kinh nghiệm phát triển đô thị.",
+        "why_it_matters": "Với quy mô 170 ha, đây là nguồn sản phẩm bán ra trong nhiều năm của Nam Long.",
+        "affected_factor": "Doanh số bán hàng, doanh thu bàn giao và dòng tiền.",
+        "when": "Mở bán Canaria trong năm 2025; doanh thu khi bàn giao, báo cáo không nêu lịch.",
+        "confirmed": "Quy mô, việc gỡ vướng mắc pháp lý, đối tác mới và việc mở bán do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Quý mở bán chính xác, tỷ lệ sở hữu của đối tác, lịch bàn giao.",
+        "risks": "Pháp lý, sức mua và chia lợi nhuận với đối tác."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "key legal obstacles resolved in 2025 (company wording)"
+        },
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S5",
+          "note": "Canaria phase 3 infrastructure built and launched for sale"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "NLG_AR2025",
+          "page": 11,
+          "quote": "Hợp tác cùng Hankyu Hanshin Properties Corp. phát triển khu đô thị tích hợp Izumi City (Biên Hòa, Đồng Nai) quy mô 170 ha"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "NLG_AR2025",
+          "page": 14,
+          "quote": "Trong năm 2025, Nam Long Land chủ động tháo gỡ các vướng mắc pháp lý trọng yếu tại Izumi City và Waterpoint, tạo nền tảng cho hoạt động kinh doanh bền vững."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "NLG_AR2025",
+          "page": 18,
+          "quote": "Trong năm 2025, NLIC đón chào đối tác đầu tư Nhật Bản với hơn 100 năm phát triển - Tokyu Corporation vào dự án Izumi City."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "NLG_AR2025",
+          "page": 18,
+          "quote": "Quý 3 2025, dự án Izumi City đã mở bán phân khu Canaria, nhận được phản hồi tích cực từ thị trường và đạt được tốc độ bán hàng khá tốt."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "NLG_AR2025",
+          "page": 15,
+          "quote": "Trong năm 2025, Nam Khang triển khai các gói thầu hạ tầng kỹ thuật tại các dự án trọng điểm, bao gồm hạ tầng đường kết nối và hạ tầng phân khu Canaria (giai đoạn 3) - dự án Izumi City, góp phần đảm bảo tiến độ mở bán trong Quý 4/2025."
+        }
+      ]
+    },
+    {
+      "development_id": "NLG-WATERPOINT",
+      "ticker": "NLG",
+      "name": "Khu đô thị Waterpoint (Bến Lức, Tây Ninh), giai đoạn 1 và giai đoạn 2",
+      "kind": "real_estate_project",
+      "location": "Bến Lức, Tây Ninh (Long An cũ)",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Khu đô thị tổng quy mô 355 ha; giai đoạn 1 (165 ha, tên khác Southgate) hợp tác với Nishitetsu Group, giai đoạn 2 trên phần đất còn lại đang được phát triển. Nam Long phát hành 1.000 tỷ đồng trái phiếu riêng lẻ cho IFC vào dự án; năm 2025 công ty tháo gỡ các vướng mắc pháp lý trọng yếu tại dự án.",
+      "why_it_matters_vi": "Waterpoint là quỹ đất lớn nhất của Nam Long; giai đoạn 2 là nguồn sản phẩm cho nhiều năm sau khi giai đoạn 1 bán xong.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "debt",
+        "cash_flow"
+      ],
+      "effect_vi": "Phát triển giai đoạn 2 cần nhiều vốn cho hạ tầng (một phần từ trái phiếu IFC, làm tăng nợ vay); doanh thu chỉ đến khi mở bán và bàn giao.",
+      "investment": {
+        "value_text": "1.000 tỷ đồng trái phiếu riêng lẻ cho IFC",
+        "source_ref": "S2"
+      },
+      "capacity": {
+        "value_text": "165 ha giai đoạn 1; tổng quy mô 355 ha",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "Giai đoạn 1 (Southgate) đang bán và bàn giao",
+        "Giai đoạn 2 đang được phát triển (S3)"
+      ],
+      "risks_vi": [
+        "Nợ vay và chi phí lãi tăng trong thời gian phát triển",
+        "Sức mua ở khu vực vệ tinh xa trung tâm TP. Hồ Chí Minh",
+        "Chậm hoàn thiện pháp lý giai đoạn 2"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu thời điểm mở bán giai đoạn 2.",
+        "Năm phát hành trái phiếu IFC không được nêu rõ trong đoạn trích."
+      ],
+      "explanation": {
+        "what_happened": "Nam Long tiếp tục phát triển Waterpoint: giai đoạn 1 đã bán và bàn giao, giai đoạn 2 trên phần đất còn lại đang được phát triển.",
+        "meaning": "Dự án có tổng quy mô 355 ha; phần chưa phát triển là quỹ đất cho các năm tới.",
+        "why_it_matters": "Nhà phát triển cần dự án nối tiếp để duy trì doanh thu; giai đoạn 2 là một nguồn chính như vậy.",
+        "affected_factor": "Chi đầu tư và nợ vay trước; doanh thu và dòng tiền khi mở bán, bàn giao.",
+        "when": "Dài hạn; báo cáo không nêu lịch mở bán giai đoạn 2.",
+        "confirmed": "Quy mô, đối tác, trái phiếu IFC và việc phát triển giai đoạn 2 do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Tiến độ và vốn đầu tư giai đoạn 2.",
+        "risks": "Nợ vay, sức mua vùng vệ tinh, pháp lý."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S3",
+          "note": "phase 2 under development per the FY2025 report"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "NLG_AR2025",
+          "page": 11,
+          "quote": "Hợp tác với Nishitetsu Group phát triển 165 ha giai đoạn 1 của khu đô thị Waterpoint (Bến Lức, Tây Ninh - Long An cũ) tổng quy mô 355 ha (tên khác: Southgate)"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "NLG_AR2025",
+          "page": 11,
+          "quote": "Phát hành thành công 1.000 tỷ đồng trái phiếu riêng lẻ cho IFC vào dự án Waterpoint"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "NLG_AR2025",
+          "page": 19,
+          "quote": "Hiện tại Công ty đang thực hiện phát triển dự án Waterpoint giai đoạn 2 cho khu đất còn lại."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "NLG_AR2025",
+          "page": 14,
+          "quote": "Trong năm 2025, Nam Long Land chủ động tháo gỡ các vướng mắc pháp lý trọng yếu tại Izumi City và Waterpoint, tạo nền tảng cho hoạt động kinh doanh bền vững."
+        }
+      ]
+    },
+    {
+      "development_id": "NLG-AN-ZEN-NORTH-EXPANSION",
+      "ticker": "NLG",
+      "name": "Mở rộng ra thị trường phía Bắc: dự án An Zen Residences (Hải Phòng)",
+      "kind": "ma_investment",
+      "location": "Hải Phòng",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Nam Long ADC hoàn tất nhận chuyển nhượng dự án An Zen Residences và mở bán từ giữa năm 2025; dự án đóng góp chủ yếu vào doanh số năm 2025 của Nam Long ADC và mở rộng sự hiện diện ở thị trường phía Bắc.",
+      "why_it_matters_vi": "Trước đây Nam Long chủ yếu hoạt động ở phía Nam. Có dự án ở phía Bắc giúp công ty mở rộng thị trường và giảm phụ thuộc vào một khu vực.",
+      "affected_factors": [
+        "revenue",
+        "competitive_position",
+        "cash_flow"
+      ],
+      "effect_vi": "Doanh số mới từ thị trường phía Bắc; doanh thu ghi nhận khi bàn giao.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "mở bán từ giữa năm 2025",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Giữa 2025: hoàn tất chuyển nhượng và mở bán (S1)"
+      ],
+      "risks_vi": [
+        "Nam Long ít kinh nghiệm hơn ở thị trường phía Bắc",
+        "Cạnh tranh với các chủ đầu tư lớn tại Hải Phòng"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu giá nhận chuyển nhượng dự án."
+      ],
+      "explanation": {
+        "what_happened": "Nam Long nhận chuyển nhượng dự án An Zen Residences ở Hải Phòng và mở bán từ giữa năm 2025.",
+        "meaning": "Công ty mua lại một dự án có sẵn thay vì tự phát triển từ đầu, để vào thị trường phía Bắc nhanh hơn.",
+        "why_it_matters": "Mở thêm thị trường mới cho sản phẩm nhà ở vừa túi tiền của Nam Long.",
+        "affected_factor": "Doanh số và doanh thu của mảng nhà ở vừa túi tiền.",
+        "when": "Đã mở bán từ giữa năm 2025; doanh thu khi bàn giao.",
+        "confirmed": "Việc hoàn tất chuyển nhượng và mở bán do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Giá mua dự án và biên lợi nhuận.",
+        "risks": "Kinh nghiệm thị trường mới, cạnh tranh."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "transfer completed and sales launched mid-2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "NLG_AR2025",
+          "page": 14,
+          "quote": "An Zen Residences Hoàn tất chuyển nhượng và triển khai mở bán từ giữa năm 2025, đóng góp chủ yếu vào doanh số bán hàng năm 2025 của Nam Long ADC và mở rộng sự hiện diện tại thị trường phía Bắc."
+        }
+      ]
+    },
+    {
+      "development_id": "KBC-TRANG-CAT-TRANG-DUE-3",
+      "ticker": "KBC",
+      "name": "Khu đô thị và dịch vụ Tràng Cát và KCN Tràng Duệ 3 (Hải Phòng)",
+      "kind": "real_estate_project",
+      "location": "Hải Phòng",
+      "priority": "CRITICAL",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Hai dự án lớn tại Hải Phòng được gỡ vướng pháp lý sau nhiều năm chờ đợi: Khu đô thị và dịch vụ Tràng Cát (584,9 ha) và KCN Tràng Duệ 3 (652,73 ha). Hiện cả hai đang tập trung đầu tư hạ tầng và thu hút đầu tư.",
+      "why_it_matters_vi": "Doanh thu của Kinh Bắc chủ yếu đến từ cho thuê đất khu công nghiệp và bán đất đô thị. Hai quỹ đất lớn này là nguồn hàng để bán và cho thuê trong nhiều năm.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "cash_flow",
+        "debt"
+      ],
+      "effect_vi": "Giai đoạn đầu tốn vốn cho giải phóng mặt bằng và hạ tầng; khi cho thuê đất KCN, công ty thường ghi nhận doanh thu một lần lớn, nên lợi nhuận có thể dao động mạnh giữa các năm.",
+      "investment": null,
+      "capacity": {
+        "value_text": "Tràng Cát 584.9 hectares; Tràng Duệ 3 652.73 hectares",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "2025: gỡ vướng pháp lý (S1)",
+        "Đang đầu tư hạ tầng và thu hút đầu tư (S2)"
+      ],
+      "risks_vi": [
+        "Chi phí giải phóng mặt bằng và hạ tầng lớn làm tăng nợ vay",
+        "Dòng vốn FDI vào Hải Phòng chậm lại",
+        "Doanh thu và lợi nhuận phụ thuộc thời điểm ký hợp đồng thuê đất"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tổng vốn đầu tư và lịch kinh doanh của từng dự án.",
+        "Câu 'các dự án đã được gỡ pháp lý đều đã khởi công' là nhận định chung của công ty, không riêng cho hai dự án này."
+      ],
+      "explanation": {
+        "what_happened": "Hai dự án Tràng Cát (584,9 ha) và Tràng Duệ 3 (652,73 ha) ở Hải Phòng được gỡ vướng pháp lý và đang đầu tư hạ tầng.",
+        "meaning": "Công ty có thể bắt đầu làm hạ tầng và tìm khách thuê, khách mua cho hai quỹ đất lớn đã chờ nhiều năm.",
+        "why_it_matters": "Đây là nguồn sản phẩm chính của Kinh Bắc trong các năm tới, cả đất công nghiệp lẫn đất đô thị.",
+        "affected_factor": "Doanh thu cho thuê đất KCN và bán đất đô thị; chi đầu tư và nợ vay.",
+        "when": "Trung hạn; báo cáo không nêu năm bắt đầu ghi nhận doanh thu.",
+        "confirmed": "Quy mô và việc gỡ vướng pháp lý do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Vốn đầu tư, tiến độ hạ tầng và thời điểm ký hợp đồng.",
+        "risks": "Nợ vay tăng, FDI chậm lại, doanh thu không đều giữa các năm."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "legal procedures cleared in 2025"
+        },
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "infrastructure development under way (company general statement S3)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "KBC_AR2025_EN",
+          "page": 7,
+          "quote": "Two projects: Trang Cat Urban and Service Area Project (covering 584.9 hectares) and Trang Due 3 IP Infrastructure Construction and Business Project (covering 652.73 hectares), have had their legal procedures cleared after years of waiting."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "KBC_AR2025_EN",
+          "page": 7,
+          "quote": "Currently, both projects are focusing on infrastructure development and attracting investment"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "KBC_AR2025_EN",
+          "page": 7,
+          "quote": "Currently, all KBC projects that have had their legal procedures resolved and received new licenses in 2025 have commenced construction, secured funding, implemented land clearance plans, invested in infrastructure, and developed business plans, etc."
+        }
+      ]
+    },
+    {
+      "development_id": "KBC-NEW-IP-APPROVALS-2025",
+      "ticker": "KBC",
+      "name": "Các KCN mới được chấp thuận chủ trương đầu tư năm 2025 và tăng quỹ đất",
+      "kind": "regulatory_milestone",
+      "location": "Hải Phòng, Bắc Ninh, Hưng Yên, Thái Nguyên, Cần Thơ",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Năm 2025 Kinh Bắc được chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư cho nhiều KCN: Kim Thành 2 giai đoạn 1 (234,63 ha), Bình Giang (150 ha), Quế Võ 2 mở rộng (140,34 ha), Tân Dân (129,72 ha), Phú Bình (675 ha), Sông Hậu 2 (380 ha). Quỹ đất KCN tăng 2.216,34 ha, đất đô thị tăng 809,83 ha.",
+      "why_it_matters_vi": "Quỹ đất KCN là 'hàng tồn kho' để cho thuê của Kinh Bắc. Được chấp thuận nhiều KCN mới cùng lúc giúp công ty có nguồn đất cho thuê trong nhiều năm.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "debt",
+        "capacity",
+        "competitive_position"
+      ],
+      "effect_vi": "Mỗi KCN mới cần vốn lớn cho đền bù và hạ tầng trước khi cho thuê; doanh thu đến khi ký hợp đồng thuê đất với nhà đầu tư.",
+      "investment": null,
+      "capacity": {
+        "value_text": "industrial park land increasing by 2,216.34 hectares",
+        "source_ref": "S2"
+      },
+      "timeline": null,
+      "milestones": [
+        "2025: chấp thuận chủ trương đầu tư các KCN (S1)"
+      ],
+      "risks_vi": [
+        "Giải phóng mặt bằng chậm",
+        "Nhu cầu vốn lớn cùng lúc cho nhiều dự án",
+        "Cạnh tranh thu hút FDI giữa các khu công nghiệp"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu vốn đầu tư và lịch khởi công riêng của từng KCN.",
+        "Công ty nói các dự án có giấy phép mới năm 2025 đều đã khởi công, nhưng không nêu ngày khởi công từng KCN; trạng thái ở đây chỉ ghi APPROVED."
+      ],
+      "explanation": {
+        "what_happened": "Kinh Bắc được chấp thuận làm chủ đầu tư nhiều khu công nghiệp mới trong năm 2025; quỹ đất KCN tăng 2.216,34 ha.",
+        "meaning": "Chấp thuận chủ trương đầu tư là bước pháp lý đầu tiên; sau đó còn đền bù, xây hạ tầng rồi mới cho thuê được.",
+        "why_it_matters": "Quỹ đất lớn hơn nghĩa là công ty có thể duy trì doanh thu cho thuê đất trong nhiều năm.",
+        "affected_factor": "Doanh thu cho thuê đất dài hạn; chi đầu tư và nợ vay.",
+        "when": "Dài hạn; từ chấp thuận đến cho thuê thường mất nhiều năm.",
+        "confirmed": "Danh sách KCN, quy mô và mức tăng quỹ đất do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Tiến độ đền bù, xây dựng và thu hút khách thuê từng KCN.",
+        "risks": "Giải phóng mặt bằng chậm, nhu cầu vốn lớn, cạnh tranh FDI."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "investment policy and investor approval"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "KBC_AR2025_EN",
+          "page": 7,
+          "quote": "The Corporation wa approved for investment policy approval concurrently with investor approval for the following projects on investment in the construction and business of IP infrastructure including: Kim Thanh 2 IP (Phase 1) – Hai Phong with a scale of 234.63 hectares; Binh Giang IP – Hai Phong with a scale of 150 hectares; Expanded Que Vo 2 IP – Bac Ninh with a scale of 140.34 hectares; Tan Dan IP – Hung Yen with a scale of 129.72 hectares; Phu Binh IP – Thai Nguyen with a scale of 675 hectares; Song Hau 2 IP – Can Tho with a scale of 380 hectares, etc."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "KBC_AR2025_EN",
+          "page": 7,
+          "quote": "Land reserves have increased significantly, with industrial park land increasing by 2,216.34 hectares, urban area land increasing by 809.83 hectares, and energy-related projects increasing by 118.03 hectares."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "KBC_AR2025_EN",
+          "page": 7,
+          "quote": "Currently, all KBC projects that have had their legal procedures resolved and received new licenses in 2025 have commenced construction, secured funding, implemented land clearance plans, invested in infrastructure, and developed business plans, etc."
+        }
+      ]
+    },
+    {
+      "development_id": "KBC-TRUMP-INTERNATIONAL-HUNG-YEN",
+      "ticker": "KBC",
+      "name": "Khu đô thị, du lịch sinh thái và sân golf Khoái Châu (Trump International Hưng Yên)",
+      "kind": "real_estate_project",
+      "location": "Khoái Châu, Hưng Yên",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 21 tháng Năm năm 2025, công ty con của Kinh Bắc khởi công dự án khu đô thị, du lịch sinh thái và sân golf Khoái Châu rộng 888,53 ha, mang thương hiệu Trump International Hưng Yên, tổng vốn đầu tư khoảng 1,5 tỷ USD.",
+      "why_it_matters_vi": "Đây là dự án đô thị lớn, đưa Kinh Bắc vào mảng bất động sản nghỉ dưỡng - golf ngoài thế mạnh khu công nghiệp; doanh thu bán đất, nhà đô thị có thể lớn nhưng đến muộn.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "debt",
+        "competitive_position"
+      ],
+      "effect_vi": "Vốn đầu tư lớn làm tăng chi đầu tư và nợ vay nhiều năm; doanh thu chỉ đến khi bán và bàn giao sản phẩm.",
+      "investment": {
+        "value_text": "approximately US$1.5 billion",
+        "source_ref": "S2"
+      },
+      "capacity": {
+        "value_text": "888.53 hectares",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "May 21, 2025: groundbreaking ceremony",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "21/5/2025: khởi công (S1)"
+      ],
+      "risks_vi": [
+        "Nhu cầu vốn rất lớn so với quy mô công ty",
+        "Phụ thuộc hợp tác với đối tác nước ngoài mang thương hiệu",
+        "Thị trường bất động sản nghỉ dưỡng chậm"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu lịch mở bán và tỷ lệ sở hữu của Kinh Bắc trong công ty dự án."
+      ],
+      "explanation": {
+        "what_happened": "Ngày 21 tháng Năm năm 2025, công ty con của Kinh Bắc khởi công dự án Khoái Châu rộng 888,53 ha tại Hưng Yên.",
+        "meaning": "Dự án gồm khu đô thị, du lịch sinh thái và sân golf, hợp tác với The Trump Organization về thương hiệu.",
+        "why_it_matters": "Dự án mở thêm mảng bất động sản đô thị - nghỉ dưỡng lớn cho Kinh Bắc, ngoài khu công nghiệp.",
+        "affected_factor": "Chi đầu tư và nợ vay trong nhiều năm; doanh thu khi bán sản phẩm.",
+        "when": "Dài hạn; báo cáo không nêu thời điểm mở bán.",
+        "confirmed": "Ngày khởi công, quy mô và tổng vốn khoảng 1,5 tỷ USD do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Lịch mở bán, cơ cấu vốn, tỷ lệ sở hữu.",
+        "risks": "Nhu cầu vốn lớn, phụ thuộc đối tác thương hiệu, thị trường nghỉ dưỡng."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025-05-21",
+          "source_ref": "S1",
+          "note": "groundbreaking ceremony"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "KBC_AR2025_EN",
+          "page": 8,
+          "quote": "On May 21, 2025, within the framework of strategic cooperation with The Trump Organization, Hung Yen Investment and Development Corporation – a subsidiary of KBC – held the groundbreaking ceremony for Khoai Chau urban, eco-tourism, and golf complex project, covering 888.53 hectares, bearing the first Trump brand in Vietnam: “Trump International Hung Yen”."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "KBC_AR2025_EN",
+          "page": 8,
+          "quote": "The project has a total investment of approximately US$1.5 billion, contributing to the transformation of Hung Yen and connecting Hung Yen with international investors in a more comprehensive way."
+        }
+      ]
+    },
+    {
+      "development_id": "BCM-CAY-TRUONG-BAU-BANG-2-IP",
+      "ticker": "BCM",
+      "name": "KCN Cây Trường và KCN Bàu Bàng 2 (Bàu Bàng mở rộng giai đoạn 2)",
+      "kind": "real_estate_project",
+      "location": "Bàu Bàng (Bình Dương cũ, nay TP. Hồ Chí Minh)",
+      "priority": "CRITICAL",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 17/05/2025 Becamex khởi công 2 khu công nghiệp lớn: Cây Trường (700 ha) và Bàu Bàng 2 (380 ha trong tổng quy mô mở rộng 1.000 ha), định hướng KCN xanh, ưu tiên công nghệ cao và công nghiệp hỗ trợ.",
+      "why_it_matters_vi": "Cho thuê đất khu công nghiệp là mảng kinh doanh cốt lõi của Becamex. Hai KCN mới bổ sung quỹ đất cho thuê khi các KCN cũ đã lấp đầy dần.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "debt",
+        "capacity",
+        "cash_flow"
+      ],
+      "effect_vi": "Giai đoạn đầu cần vốn cho đền bù và hạ tầng (tăng nợ vay); khi ký hợp đồng thuê đất, doanh thu thường được ghi nhận một lần lớn, làm lợi nhuận dao động giữa các năm.",
+      "investment": null,
+      "capacity": {
+        "value_text": "Cây Trường 700 ha; Bàu Bàng 2 quy mô 380 ha trong tổng quy mô mở rộng 1.000 ha",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "Ngày 17/05/2025 khởi công",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "17/05/2025: khởi công (S1)"
+      ],
+      "risks_vi": [
+        "Dòng vốn FDI chậm lại làm chậm tốc độ cho thuê",
+        "Nhu cầu vốn lớn trong khi công ty đang huy động vốn",
+        "Chậm giải phóng mặt bằng"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu vốn đầu tư và thời điểm bắt đầu cho thuê."
+      ],
+      "explanation": {
+        "what_happened": "Becamex khởi công hai khu công nghiệp Cây Trường (700 ha) và Bàu Bàng 2 (380 ha) vào ngày 17/05/2025.",
+        "meaning": "Công ty bắt đầu làm hạ tầng để có thêm đất cho các nhà máy thuê.",
+        "why_it_matters": "Diện tích đất cho thuê là 'công suất' của mảng khu công nghiệp; thêm KCN nghĩa là có thêm nguồn doanh thu nhiều năm.",
+        "affected_factor": "Chi đầu tư và nợ vay trước; doanh thu và dòng tiền từ cho thuê đất về sau.",
+        "when": "Trung hạn; báo cáo không nêu lịch cho thuê.",
+        "confirmed": "Ngày khởi công và quy mô do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Vốn đầu tư, giá thuê và tốc độ lấp đầy.",
+        "risks": "FDI chậm lại, nhu cầu vốn lớn, chậm giải phóng mặt bằng."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025-05-17",
+          "source_ref": "S1",
+          "note": "groundbreaking"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "BCM_AR2025",
+          "page": 15,
+          "quote": "Ngày 17/05/2025, BCM phối hợp địa phương tổ chức khởi công 2 dự án KCN quy mô lớn (Cây Trường 700 ha; Bàu Bàng 2 quy mô 380 ha trong tổng quy mô mở rộng 1.000 ha)."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "BCM_AR2025",
+          "page": 15,
+          "quote": "Các KCN được định hướng phát triển theo mô hình KCN xanh, phát thải thấp, ưu tiên thu hút ngành công nghệ cao và công nghiệp hỗ trợ."
+        }
+      ]
+    },
+    {
+      "development_id": "BCM-VSIP-NATIONWIDE-EXPANSION",
+      "ticker": "BCM",
+      "name": "Mở rộng chuỗi VSIP (liên doanh với Sembcorp) ra nhiều tỉnh",
+      "kind": "ma_investment",
+      "location": "Cần Thơ, Bắc Ninh, Nghệ An, Quảng Trị, Lạng Sơn, Hưng Yên, Lâm Đồng, Hà Tĩnh",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Becamex và Sembcorp ký các biên bản ghi nhớ ngày 26/03/2025 để tiếp tục mở rộng VSIP trên toàn quốc. Báo cáo nêu VSIP nhận chấp thuận chủ trương đầu tư cho 04 KCN (Lạng Sơn, Thái Bình nay là Hưng Yên, Bình Thuận nay là Lâm Đồng, Hà Tĩnh) và khởi công 04 dự án mới (VSIP Cần Thơ, VSIP Bắc Ninh II, VSIP Nghệ An II, KCN Quảng Trị).",
+      "why_it_matters_vi": "Becamex hưởng lợi nhuận từ VSIP qua phần vốn góp trong liên doanh. Thêm KCN mới giúp chuỗi VSIP có thêm đất cho thuê ngoài Bình Dương cũ.",
+      "affected_factors": [
+        "profit",
+        "capex",
+        "competitive_position"
+      ],
+      "effect_vi": "Phần lãi từ liên doanh được ghi nhận theo tỷ lệ sở hữu; Becamex phải góp vốn cho các dự án mới.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "26/03/2025: ký biên bản ghi nhớ với Sembcorp (S3)",
+        "Chấp thuận chủ trương 04 KCN (S1)",
+        "Khởi công 04 dự án (S2)"
+      ],
+      "risks_vi": [
+        "Biên bản ghi nhớ chưa phải cam kết đầu tư ràng buộc",
+        "Nhu cầu góp vốn lớn",
+        "Cạnh tranh thu hút FDI tại các tỉnh mới"
+      ],
+      "uncertainties_vi": [
+        "Đoạn trích không nêu rõ năm của từng lần chấp thuận và khởi công; có thể bao gồm các năm trước 2025.",
+        "Báo cáo không nêu quy mô và vốn của từng dự án VSIP mới."
+      ],
+      "explanation": {
+        "what_happened": "Becamex và Sembcorp tiếp tục mở rộng chuỗi khu công nghiệp VSIP: có KCN mới được chấp thuận chủ trương và 04 dự án mới được khởi công.",
+        "meaning": "VSIP là liên doanh của Becamex với đối tác Singapore; các dự án mới nằm ở nhiều tỉnh khác ngoài Bình Dương cũ.",
+        "why_it_matters": "Mạng lưới KCN rộng hơn giúp nguồn lợi nhuận từ liên doanh tăng trong dài hạn.",
+        "affected_factor": "Lợi nhuận từ liên doanh; vốn góp của Becamex.",
+        "when": "Dài hạn; từ chấp thuận, khởi công đến cho thuê thường mất nhiều năm.",
+        "confirmed": "Việc ký biên bản ghi nhớ, danh sách KCN được chấp thuận và khởi công do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Năm của từng mốc, quy mô, vốn đầu tư và tỷ lệ sở hữu trong từng dự án.",
+        "risks": "Biên bản ghi nhớ chưa ràng buộc, nhu cầu vốn, cạnh tranh FDI."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "as reported in the FY2025 annual report; year of each approval not stated"
+        },
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "four new projects commenced (VSIP Can Tho, Bac Ninh II, Nghe An II, Quang Tri)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "BCM_AR2025",
+          "page": 20,
+          "quote": "Nhận chấp thuận chủ trương đầu tư cho 04 KCN: Lạng Sơn, Thái Bình (nay là Hưng Yên), Bình Thuận (nay là Lâm Đồng) và Hà Tĩnh."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "BCM_AR2025",
+          "page": 20,
+          "quote": "Khởi công 04 dự án mới: VSIP Cần Thơ, VSIP Bắc Ninh II và VSIP Nghệ An II, KCN Quảng Trị."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "BCM_AR2025",
+          "page": 15,
+          "quote": "Nối tiếp thành công của liên doanh Việt Nam - Singapore, ngày 26/03/2025, Becamex và Sembcorp đã ký kết các biên bản ghi nhớ nhằm tiếp tục mở rộng hệ thống VSIP trên toàn quốc."
+        }
+      ]
+    },
+    {
+      "development_id": "BCM-SOCIAL-WORKER-HOUSING",
+      "ticker": "BCM",
+      "name": "Đề án nhà ở xã hội và nhà ở công nhân",
+      "kind": "real_estate_project",
+      "location": "Bàu Bàng, Bến Cát, Thủ Dầu Một, Tân Uyên, Thuận An, Dĩ An",
+      "priority": "MEDIUM",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Becamex cho biết là đơn vị phát triển nhà ở xã hội lớn nhất Việt Nam; theo đề án được phê duyệt, quy mô nhà ở xã hội và nhà ở công nhân khoảng 118.000 căn hộ cho khoảng 300.000 người tại các đô thị công nghiệp.",
+      "why_it_matters_vi": "Nhà ở cho công nhân giúp các KCN của Becamex hấp dẫn hơn với nhà đầu tư thuê đất, đồng thời là nguồn doanh thu bán / cho thuê nhà dù biên lợi nhuận bị giới hạn.",
+      "affected_factors": [
+        "revenue",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Có thể tăng doanh thu bất động sản nhà ở, nhưng biên lợi nhuận nhà ở xã hội thấp hơn nhà thương mại do bị Nhà nước giới hạn.",
+      "investment": null,
+      "capacity": {
+        "value_text": "khoảng 118.000 căn hộ",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "Đề án đã được phê duyệt (S1)"
+      ],
+      "risks_vi": [
+        "Lợi nhuận bị giới hạn theo quy định",
+        "Tiến độ thực hiện dài, phụ thuộc thủ tục",
+        "Nhu cầu vốn lớn"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu thời hạn và số căn đã hoàn thành trong đề án."
+      ],
+      "explanation": {
+        "what_happened": "Becamex có đề án được phê duyệt cho khoảng 118.000 căn nhà ở xã hội và nhà ở công nhân.",
+        "meaning": "Đây là nhà giá thấp cho người lao động gần các khu công nghiệp của công ty.",
+        "why_it_matters": "Nhà ở cho công nhân hỗ trợ việc cho thuê đất KCN và tạo thêm doanh thu nhà ở.",
+        "affected_factor": "Doanh thu nhà ở; biên lợi nhuận bình quân; sức hấp dẫn của KCN.",
+        "when": "Dài hạn; báo cáo không nêu lịch.",
+        "confirmed": "Quy mô đề án do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Thời hạn, số căn đã xây, đóng góp lợi nhuận.",
+        "risks": "Lợi nhuận bị giới hạn, tiến độ dài, nhu cầu vốn."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "scheme approved (date of approval not stated)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "BCM_AR2025",
+          "page": 19,
+          "quote": "Theo đề án được phê duyệt số lượng NOXH và nhà ở công nhân với quy mô khoảng 118.000 căn hộ, đáp ứng chỗ ở cho khoảng 300.000 người"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "BCM_AR2025",
+          "page": 19,
+          "quote": "Becamex là đơn vị phát triển nhà ở xã hội lớn nhất Việt Nam tính đến thời điểm hiện tại."
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "ticker": "VHM",
+      "outcome": "FOUND",
+      "documents": [
+        "VHM_AR2025_EN"
+      ],
+      "note": "FY2025 annual report (English) searched for launches, groundbreakings, land bank, backlog, industrial parks, 2026 action plan. Vietnamese AR and AGM 2026 documents not obtained (IR site HTTP 403)."
+    },
+    {
+      "ticker": "VRE",
+      "outcome": "FOUND",
+      "documents": [
+        "VRE_AR2025"
+      ],
+      "note": "FY2025 annual report (Vietnamese) searched: khai trương, mở mới, khởi công, kế hoạch 2026, lưới dự án, M&A, REITs. AGM 2026 documents not searched."
+    },
+    {
+      "ticker": "KDH",
+      "outcome": "FOUND",
+      "documents": [
+        "KDH_AR2025"
+      ],
+      "note": "FY2025 annual report searched (dự án, mở bán, khởi công, quỹ đất, kế hoạch 2026, mua lại). A board resolution of 10/02/2026 (reported in the press as a VND 2,552 billion acquisition of An Lap real estate company) was downloaded as data/company_documents/KDH_NQHDQT_20260210.pdf but is a scanned PDF without text, so it is not used."
+    },
+    {
+      "ticker": "NLG",
+      "outcome": "FOUND",
+      "documents": [
+        "NLG_AR2025"
+      ],
+      "note": "FY2025 annual report (company disclosure copy) searched: Izumi, Waterpoint, Mizuki, Đại Phước, mở bán, quỹ đất, M&A, kế hoạch 2026. AGM 2026 resolution not searched."
+    },
+    {
+      "ticker": "KBC",
+      "outcome": "FOUND",
+      "documents": [
+        "KBC_AR2025_EN"
+      ],
+      "note": "FY2025 annual report (English) searched: approvals, groundbreakings, land reserves, Trang Cat, Trang Due, Hung Yen, data center, acquisitions. Vietnamese AR and AGM 2026 documents not searched. Other items seen but not entered (limit 3): AI data center MOU with AIC, Lang Ha office project acquisition, Van Canh wind power."
+    },
+    {
+      "ticker": "BCM",
+      "outcome": "FOUND",
+      "documents": [
+        "BCM_AR2025"
+      ],
+      "note": "FY2025 annual report (company disclosure copy) searched: khởi công, chấp thuận chủ trương, KCN, VSIP, nhà ở xã hội, kế hoạch 2026. AGM 2026 documents not searched; Đô Thị Khoa Học Công Nghệ Bắc TP.HCM mentioned on p4 but not entered (limit 3)."
+    }
+  ],
+  "not_completed": []
+}

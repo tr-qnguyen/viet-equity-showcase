@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Viet Equity · Closed Beta</title>
+  <!-- Public page served by the beta gateway WITHOUT a password: static only, it makes no data request and holds no data. -->
+  <link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/welcome/welcome.css" />
+  <script src="/welcome/vn-points.js" defer></script>
+  <script src="/welcome/welcome.js" defer></script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="brand"><span class="logo" aria-hidden="true">V</span><span><span class="viet">VIET</span> <b>EQUITY</b></span></div>
+    <div class="top-r">
+      <span class="tag">Closed Beta</span>
+      <button type="button" id="theme" class="ghost" aria-label="Sáng / Tối: đổi giao diện">Sáng / Tối</button>
+    </div>
+  </header>
+
+  <main id="main" class="center">
+    <p class="kicker" lang="en">Understand businesses. Analyze with data.</p>
+    <h1>Chào mừng đến với <span class="brandname"><span class="viet">Viet</span> Equity</span></h1>
+    <p class="lead">Nghiên cứu doanh nghiệp niêm yết Việt Nam bằng dữ liệu.</p>
+
+    <button type="button" class="cta" id="cta" data-next="/"><span>Đăng nhập và khám phá</span><i class="arrow" aria-hidden="true">→</i></button>
+    <p class="hint">Dùng tài khoản beta được gửi riêng cho bạn.</p>
+
+    <nav class="features" aria-label="Tính năng chính">
+      <a href="#signin" data-next="/companies" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-8M22 19H2"/></svg>Financial Analysis</a>
+      <a href="#signin" data-next="/companies" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM9 12h6M9 16h6M9 8h3"/></svg>Statements &amp; Ratios</a>
+      <a href="#signin" data-next="/screener" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>Stock Screener</a>
+      <a href="#signin" data-next="/compare" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v16M16 4v16M3 9h5M16 15h5"/></svg>Company Comparison</a>
+      <a href="#signin" data-next="/companies" title="Nhận định AI chỉ hiện sau khi được duyệt; hiện chưa có câu nào được duyệt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg><span lang="en">AI Insights</span><em>chờ duyệt</em></a>
+      <a href="#signin" data-next="/news" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 01-2-2zM17 9h3v8a2 2 0 01-2 2M8 9h5M8 13h5"/></svg>News &amp; Developments</a>
+    </nav>
+  </main>
+
+  <div class="modal" id="signin" hidden>
+    <div class="scrim" data-close></div>
+    <form class="dialog" id="signin-form" role="dialog" aria-modal="true" aria-labelledby="signin-title" novalidate>
+      <button type="button" class="x" data-close aria-label="Đóng">×</button>
+      <div class="brand"><span class="logo" aria-hidden="true">V</span><span><span class="viet">VIET</span> <b>EQUITY</b></span></div>
+      <h2 id="signin-title">Đăng nhập</h2>
+      <label for="u">Tên đăng nhập</label>
+      <input id="u" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="64" />
+      <label for="p">Mật khẩu</label>
+      <div class="pw"><input id="p" name="password" type="password" autocomplete="current-password" required maxlength="256" />
+        <button type="button" id="reveal" aria-pressed="false" aria-controls="p">Hiện</button></div>
+      <p class="err" id="signin-error" role="alert" aria-live="assertive"></p>
+      <button type="submit" class="submit" id="signin-submit">Sign in</button>
+      <p class="fine">Closed beta · mỗi tester một tài khoản · phiên tự hết hạn sau 8 giờ không dùng.</p>
+    </form>
+  </div>
+
+  <footer class="foot">Closed Beta · Dữ liệu có nhiều mức xác minh khác nhau, hãy đọc cảnh báo chất lượng trên từng trang · Không phải tư vấn đầu tư</footer>
+</body>
+</html>

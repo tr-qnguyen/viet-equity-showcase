@@ -1,0 +1,47 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-26",
+ "document_sha256": "275a98e3b0089c43b6085ceb28ed6f7f116145d00bc88b0d50cbcd0b689fde11",
+ "method": "text layer read (no OCR) of TCX_Q3-2026_r3.pdf pp.5-6: statement of financial position as at 30 September 2026 (B01a-CTCK), unit VND; the '31 December 2025' column (printed second, after the 30 September 2026 column) equals the stored FY2025 balance-sheet values digit for digit. This is the comparative column of a reviewed interim report, NOT the audited annual statement; scope (consolidated / separate) is not stated on these pages. Balance sheet only: income and cash flow of FY2024-2025 not reconciled",
+ "line_checks": [
+  {
+   "id": "TCX-2025-balance_sheet-total_assets-s12",
+   "ticker": "TCX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "TCX_Q3-2026_r3",
+   "pdf_page": 5,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126f.json",
+   "stored": 80632256999009.0,
+   "printed_in_vnd": 80632256999009
+  },
+  {
+   "id": "TCX-2025-balance_sheet-liabilities-s12",
+   "ticker": "TCX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "TCX_Q3-2026_r3",
+   "pdf_page": 6,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126f.json",
+   "stored": 36532676815634.0,
+   "printed_in_vnd": 36532676815634
+  },
+  {
+   "id": "TCX-2025-balance_sheet-owners_equity-s12",
+   "ticker": "TCX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "TCX_Q3-2026_r3",
+   "pdf_page": 6,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126f.json",
+   "stored": 44099580183375.0,
+   "printed_in_vnd": 44099580183375
+  }
+ ]
+}

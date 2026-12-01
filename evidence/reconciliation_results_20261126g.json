@@ -1,0 +1,47 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-26",
+ "document_sha256": "4861eb5a94f493826050876a393103a8f95a981a05bb418c309886fd95793a6d",
+ "method": "scanned PDF: RapidOCR (isolated venv) then page image of pdf p.5 VIEWED: consolidated statement of financial position (HỢP NHẤT, B 01a-DN/HN), unit VND, column 31.12.2025 printed second: liabilities (code 300) 14.873.990.102.754 and owners' equity (code 400) 11.230.784.642.099 equal the stored values digit for digit; total assets is taken from the printed total of resources (code 440, 'TỔNG CỘNG NGUỒN VỐN') 26.104.774.744.853 which equals total assets by the balance identity (code 280 on p.4 was read by OCR with the same digits but the p.4 image was not viewed). Comparative column of a reviewed interim report (23 Oct 2026), NOT the audited annual statement. Balance sheet only",
+ "line_checks": [
+  {
+   "id": "FOX-2025-balance_sheet-total_assets-s12",
+   "ticker": "FOX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "FOX_Q3-2026_vi_r4",
+   "pdf_page": 5,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126g.json",
+   "stored": 26104774744853.0,
+   "printed_in_vnd": 26104774744853
+  },
+  {
+   "id": "FOX-2025-balance_sheet-liabilities-s12",
+   "ticker": "FOX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "FOX_Q3-2026_vi_r4",
+   "pdf_page": 5,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126g.json",
+   "stored": 14873990102754.0,
+   "printed_in_vnd": 14873990102754
+  },
+  {
+   "id": "FOX-2025-balance_sheet-owners_equity-s12",
+   "ticker": "FOX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "FOX_Q3-2026_vi_r4",
+   "pdf_page": 5,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126g.json",
+   "stored": 11230784642099.0,
+   "printed_in_vnd": 11230784642099
+  }
+ ]
+}

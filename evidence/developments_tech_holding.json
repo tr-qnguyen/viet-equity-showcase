@@ -1,0 +1,905 @@
+{
+  "pack_id": "developments_tech_holding_v1",
+  "prepared_at": "2026-11-22",
+  "prepared_by": "research agent tech_holding (owner review pending)",
+  "scope_note": "Diversified / holding companies; each development names its business segment. Searched: VIC FY2025 English annual report (ch. 1-6); MSN FY2025 Vietnamese annual report (signed copy via Vietstock, company site 403); FOX via the parent FPT Corporation FY2025 annual report (telecommunications section; FOX own FY2025 report not on fpt.vn). CTR, VGI, VEA not completed (see not_completed). AGM 2026 documents not searched. Page numbers are PDF page indexes. Statuses as of each document.",
+  "documents_from": [
+    "evidence/official_fy2025.json"
+  ],
+  "documents": [
+    {
+      "id": "VIC_AR2025_EN",
+      "ticker": "VIC",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "en",
+      "title": "Vingroup Annual Report 2025 (English, chapters 1-6)",
+      "source_url": "https://ircdn.vingroup.net/storage/Uploads/0_Bao%20cao%20thuong%20nien/2025/ENG%20Vingroup%20AR25_Chap%201-6_260507.pdf",
+      "source_page_url": "https://ir.vingroup.net/",
+      "publication_date": null,
+      "publication_date_basis": "Not stated in the document; the file name suffix 260507 suggests a version dated 2026-05-07 (unconfirmed).",
+      "file_name": "VIC_AR2025_EN.pdf",
+      "sha256": "e01d878880aab14f07f332a2827f6002092647f609ded0673a24007cdde4d5fb"
+    },
+    {
+      "id": "MSN_AR2025",
+      "ticker": "MSN",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Masan Group - Báo cáo Thường niên 2025 (bản ký)",
+      "source_url": "https://static2.vietstock.vn/vietstock/2026/4/2/20260402___msn___bao_cao_thuong_nien_2025___signed.pdf",
+      "source_page_url": "https://www.masangroup.com/",
+      "publication_date": "2026-04-02",
+      "publication_date_basis": "Date in the file name of the signed company disclosure as re-hosted by Vietstock (masangroup.com refused automated access, HTTP 403); not an exchange timestamp. Page footers still print 'Annual Report 2024' (template), but the content covers FY2025.",
+      "file_name": "MSN_AR2025.pdf",
+      "sha256": "64e6c585268886845979e10d2928f67be7e3ba1d62e9991dfab88edd54c402ca"
+    }
+  ],
+  "developments": [
+    {
+      "development_id": "VIC-VINFAST-NEW-PLANTS",
+      "ticker": "VIC",
+      "name": "VinFast: nhà máy ô tô điện mới tại Hà Tĩnh, Tamil Nadu (Ấn Độ) và Subang (Indonesia)",
+      "kind": "factory_capacity",
+      "location": "Vũng Áng (Hà Tĩnh), Tamil Nadu (Ấn Độ), Subang (Indonesia)",
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng Công nghiệp - Công nghệ (VinFast): năm 2025 VinFast khánh thành nhà máy xe điện tại Hà Tĩnh với công suất 200 nghìn xe mỗi năm, cùng hai nhà máy lắp ráp tại Tamil Nadu (Ấn Độ) và Subang (Indonesia), mỗi nhà máy có công suất ban đầu 50 nghìn xe mỗi năm.",
+      "why_it_matters_vi": "VinFast là mảng sản xuất xe điện của Vingroup. Có thêm nhà máy nghĩa là có thể sản xuất và bán nhiều xe hơn, và lắp ráp ngay tại các thị trường châu Á mà công ty muốn mở rộng.",
+      "affected_factors": [
+        "capacity",
+        "revenue",
+        "capex",
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Công suất lớn hơn cho phép tăng sản lượng bán; đồng thời chi phí khấu hao, vận hành nhà máy mới tăng. Lợi nhuận phụ thuộc vào việc bán được đủ xe để lấp đầy công suất.",
+      "investment": null,
+      "capacity": {
+        "value_text": "Ha Tinh 200 thousand vehicles per year; Tamil Nadu and Subang each 50 thousand vehicles annually (initial)",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "in 2025: manufacturing facilities in Vung Ang (Ha Tinh), Tamil Nadu and Subang inaugurated",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "2024: khởi công nhà máy CKD tại Ấn Độ và Indonesia (S3)",
+        "2025: khánh thành ba nhà máy (S1, S2)"
+      ],
+      "risks_vi": [
+        "Nhu cầu xe điện ở các thị trường mới thấp hơn kỳ vọng, nhà máy chạy dưới công suất",
+        "Cạnh tranh giá từ các hãng xe điện khác",
+        "Chi phí khấu hao và vận hành của nhà máy mới làm giảm biên lợi nhuận"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu vốn đầu tư của từng nhà máy.",
+        "Công suất ở Ấn Độ và Indonesia là công suất tối đa khi hoàn thành giai đoạn đầu (chú thích trang 25), không phải sản lượng thực tế."
+      ],
+      "explanation": {
+        "what_happened": "VinFast đưa vào hoạt động nhà máy xe điện ở Hà Tĩnh và hai nhà máy lắp ráp ở Ấn Độ và Indonesia.",
+        "meaning": "Ngoài tổ hợp chính ở Hải Phòng, VinFast có thêm chỗ sản xuất, trong đó có nhà máy đặt ngay tại thị trường nước ngoài.",
+        "why_it_matters": "Sản xuất tại chỗ giúp giảm chi phí vận chuyển, thuế nhập khẩu và rút ngắn thời gian giao xe ở các thị trường đó, từ đó có thể bán được nhiều xe hơn.",
+        "affected_factor": "Công suất và sản lượng xe; doanh thu mảng xe điện; chi đầu tư và chi phí khấu hao.",
+        "when": "Các nhà máy đã khánh thành; tác động lên doanh thu phụ thuộc tốc độ tăng sản lượng.",
+        "confirmed": "Việc khánh thành và công suất thiết kế do Vingroup công bố trong báo cáo thường niên.",
+        "uncertain": "Vốn đầu tư, mức sử dụng công suất thực tế và nhu cầu ở các thị trường mới.",
+        "risks": "Bán không đủ xe để lấp đầy nhà máy, cạnh tranh giá, chi phí cố định cao."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2024",
+          "source_ref": "S3",
+          "note": "groundbreaking of CKD plants in India and Indonesia"
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "facilities inaugurated in 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VIC_AR2025_EN",
+          "page": 24,
+          "quote": "VinFast inaugurates an EV manufacturing plant in Ha Tinh (Vietnam) with a capacity of 200 thousand vehicles per year, along with assembly plants in Tamil Nadu (India) and Subang (Indonesia), each with an initial capacity of 50 thousand vehicles annually, further expanding its global production capacity."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VIC_AR2025_EN",
+          "page": 8,
+          "quote": "On the international front, in 2025 VinFast accelerated sales and after-sales activities in key markets across Asia, while inaugurating manufacturing facilities in Vung Ang (Ha Tinh), Tamil Nadu (India), and Subang (Indonesia)."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VIC_AR2025_EN",
+          "page": 24,
+          "quote": "VinFast breaks ground on its EV completely knocked down plants in India and Indonesia, marking a strategic expansion into these key markets."
+        }
+      ]
+    },
+    {
+      "development_id": "VIC-VINSPEED-RAILWAYS",
+      "ticker": "VIC",
+      "name": "VinSpeed: đường sắt Bến Thành - Cần Giờ và đường sắt tốc độ cao Hà Nội - Quảng Ninh",
+      "kind": "infrastructure_project",
+      "location": "TP. Hồ Chí Minh; Hà Nội - Quảng Ninh",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng Hạ tầng (trụ cột mới): VinSpeed, thành lập năm 2025, đang triển khai hai dự án đường sắt: Bến Thành - Cần Giờ dài hơn 54 km và Hà Nội - Quảng Ninh dài hơn 120 km, cả hai có tốc độ thiết kế tới 350 km/h.",
+      "why_it_matters_vi": "Đây là ngành mới hoàn toàn với Vingroup, cần vốn rất lớn và thời gian dài. Tuyến Bến Thành - Cần Giờ nối tới khu đô thị Vinhomes Green Paradise, nên cũng ảnh hưởng tới khả năng bán bất động sản của tập đoàn.",
+      "affected_factors": [
+        "capex",
+        "debt",
+        "cash_flow",
+        "competitive_position"
+      ],
+      "effect_vi": "Trong giai đoạn đầu tư, dự án làm tăng chi đầu tư và có thể tăng nợ vay; doanh thu từ vé hoặc khai thác chỉ đến khi tuyến đường sắt hoạt động.",
+      "investment": null,
+      "capacity": {
+        "value_text": "Ben Thanh - Can Gio over 54 km, designed speed up to 350 km/h",
+        "source_ref": "S3"
+      },
+      "timeline": null,
+      "milestones": [
+        "2025: thành lập VinSpeed (S1)",
+        "VinSpeed bắt đầu triển khai hai dự án (S2)"
+      ],
+      "risks_vi": [
+        "Nhu cầu vốn rất lớn trong nhiều năm",
+        "Phụ thuộc thủ tục phê duyệt, giải phóng mặt bằng và chính sách của Nhà nước",
+        "Công nghệ đường sắt tốc độ cao mới với doanh nghiệp trong nước"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tổng vốn đầu tư, hình thức đầu tư hay thời điểm hoàn thành.",
+        "'Bắt đầu triển khai' không cho biết dự án đã khởi công xây dựng hay chưa."
+      ],
+      "explanation": {
+        "what_happened": "Vingroup lập công ty VinSpeed và bắt đầu triển khai hai dự án đường sắt.",
+        "meaning": "Tập đoàn bước vào lĩnh vực hạ tầng giao thông, một ngành cần vốn lớn và thu hồi vốn chậm.",
+        "why_it_matters": "Dự án có thể thay đổi cơ cấu chi đầu tư và nợ của tập đoàn trong nhiều năm, đồng thời hỗ trợ các khu đô thị của Vinhomes mà tuyến đường đi qua.",
+        "affected_factor": "Chi đầu tư, nợ vay và dòng tiền của tập đoàn; giá trị các dự án bất động sản liên quan.",
+        "when": "Dài hạn; báo cáo không nêu ngày hoàn thành.",
+        "confirmed": "Việc thành lập VinSpeed, chiều dài và tốc độ thiết kế của hai tuyến do công ty công bố.",
+        "uncertain": "Tổng vốn, nguồn vốn, tiến độ xây dựng và mô hình thu tiền.",
+        "risks": "Vốn lớn, thủ tục phê duyệt, rủi ro công nghệ và chậm tiến độ."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "VinSpeed began implementing the two projects; construction status not stated"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VIC_AR2025_EN",
+          "page": 33,
+          "quote": "Established in May 2025, VinSpeed High-Speed Railway Investment and Development Joint Stock Company has the mission of developing the high-speed railway industry"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VIC_AR2025_EN",
+          "page": 15,
+          "quote": "In the Infrastructure sector, VinSpeed began implementing two of the first high-speed railway projects invested by a private enterprise, including the Ben Thanh – Can Gio metro line and the Ha Noi – Quang Ninh railway."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VIC_AR2025_EN",
+          "page": 33,
+          "quote": "The Ben Thanh – Can Gio railway project spans over 54 km with a designed speed of up to 350 km/h, connecting Ben Thanh to the Vinhomes Green Paradise urban area."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "VIC_AR2025_EN",
+          "page": 33,
+          "quote": "The Hanoi – Quang Ninh high-speed railway project stretches over 120 km, with a designed speed of up to 350 km/h."
+        }
+      ]
+    },
+    {
+      "development_id": "VIC-GREEN-PARADISE-CAN-GIO",
+      "ticker": "VIC",
+      "name": "Vinhomes Green Paradise (Cần Giờ, TP. Hồ Chí Minh)",
+      "kind": "real_estate_project",
+      "location": "Cần Giờ, TP. Hồ Chí Minh",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng Bất động sản & Dịch vụ (Vinhomes): siêu đô thị lấn biển Vinhomes Green Paradise ở Cần Giờ rộng 2,870 ha, khởi công năm 2025, là một trong bốn dự án lớn Vinhomes ra mắt trong năm.",
+      "why_it_matters_vi": "Bất động sản là nguồn lợi nhuận lớn của Vingroup. Một dự án rất lớn như vậy có thể mang lại doanh số bán hàng trong nhiều năm, nhưng cũng cần vốn đầu tư hạ tầng lớn trước khi bán.",
+      "affected_factors": [
+        "revenue",
+        "profit",
+        "cash_flow",
+        "capex"
+      ],
+      "effect_vi": "Tiền khách hàng trả trước khi mua căn hộ, biệt thự tạo dòng tiền; doanh thu và lợi nhuận được ghi nhận khi bàn giao. Chi phí hạ tầng phải bỏ ra trước.",
+      "investment": null,
+      "capacity": {
+        "value_text": "2,870 hectares",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "2025: khởi công dự án (S2)"
+      ],
+      "risks_vi": [
+        "Thị trường bất động sản chậm lại làm giảm doanh số bán",
+        "Rủi ro môi trường và kỹ thuật của dự án lấn biển",
+        "Chậm bàn giao làm chậm ghi nhận doanh thu"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tổng vốn đầu tư và lịch bàn giao."
+      ],
+      "explanation": {
+        "what_happened": "Vinhomes khởi công và mở bán dự án Green Paradise ở Cần Giờ.",
+        "meaning": "Đây là một khu đô thị mới rất lớn, được bán dần qua nhiều năm.",
+        "why_it_matters": "Doanh số và lợi nhuận bất động sản của tập đoàn những năm tới phụ thuộc nhiều vào các dự án lớn như thế này.",
+        "affected_factor": "Doanh thu, lợi nhuận và dòng tiền của mảng bất động sản.",
+        "when": "Doanh thu được ghi nhận khi bàn giao sản phẩm; báo cáo không nêu ngày bàn giao.",
+        "confirmed": "Diện tích, việc khởi công và mở bán do công ty công bố.",
+        "uncertain": "Tổng vốn, tiến độ bàn giao, tỷ lệ bán được.",
+        "risks": "Nhu cầu nhà ở, chi phí hạ tầng, rủi ro môi trường."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "groundbreaking among the 2025 milestones"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VIC_AR2025_EN",
+          "page": 28,
+          "quote": "Finally, the most prominent project is Vinhomes Green Paradise in Can Gio, HCMC, spanning 2,870 hectares."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VIC_AR2025_EN",
+          "page": 24,
+          "quote": "Across these events, Vingroup contributes a total of 18 key projects, notably the groundbreaking of the Vinhomes Green Paradise (Can Gio) megacity project, the inauguration of the National Exhibition and Convention Center, and the groundbreaking of the Olympic Sports Urban Area in Hanoi, etc."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VIC_AR2025_EN",
+          "page": 9,
+          "quote": "real estate market in 2025 with the launch of four largescale projects: Vinhomes Wonder City, Vinhomes Green City, Vinhomes Golden City, and Vinhomes Green Paradise."
+        }
+      ]
+    },
+    {
+      "development_id": "VIC-VINENERGO-RENEWABLES",
+      "ticker": "VIC",
+      "name": "VinEnergo: các dự án điện gió và điện mặt trời",
+      "kind": "energy_mining_asset",
+      "location": "Hà Tĩnh, Gia Lai, Lai Châu, Điện Biên",
+      "priority": "MEDIUM",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng Năng lượng xanh (trụ cột mới): VinEnergo, thành lập năm 2025, đang triển khai hai dự án điện gió ở Hà Tĩnh (tổng 898 MW), hai dự án điện gió ở Gia Lai (tổng 893 MW), hai dự án điện mặt trời nổi ở Lai Châu (tổng 550 MW) và một dự án điện mặt trời ở Điện Biên (300 MW).",
+      "why_it_matters_vi": "Điện tái tạo là một ngành kinh doanh mới của Vingroup, cần vốn lớn trước, sau đó tạo doanh thu bán điện ổn định khi nhà máy hoạt động.",
+      "affected_factors": [
+        "capex",
+        "debt",
+        "revenue",
+        "capacity"
+      ],
+      "effect_vi": "Giai đoạn xây dựng làm tăng chi đầu tư và nợ; doanh thu đến từ sản lượng điện bán ra nhân với giá bán điện khi dự án vận hành.",
+      "investment": null,
+      "capacity": {
+        "value_text": "Ha Tinh wind 898 MW; Gia Lai wind 893 MW; Lai Chau floating solar 550 MW; Dien Bien solar 300 MW",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "2025: thành lập VinEnergo (S2)"
+      ],
+      "risks_vi": [
+        "Giá bán điện và cơ chế mua điện chưa được nêu",
+        "Nhu cầu vốn lớn",
+        "Hạn chế đấu nối lưới điện"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu vốn đầu tư, tiến độ hay tình trạng phê duyệt của từng dự án.",
+        "Tiêu đề trang 34 ghi 'Wind power project in Gia Lai with a total capacity of 14 MW', khác với con số 893 MW trong phần nội dung; chỉ dùng câu nội dung."
+      ],
+      "explanation": {
+        "what_happened": "Vingroup lập VinEnergo và đang triển khai nhiều dự án điện gió và điện mặt trời.",
+        "meaning": "Tập đoàn bước vào ngành sản xuất điện từ năng lượng tái tạo.",
+        "why_it_matters": "Nếu vận hành, các nhà máy điện có thể tạo doanh thu dài hạn, nhưng trước đó cần vốn rất lớn.",
+        "affected_factor": "Chi đầu tư, nợ vay; doanh thu bán điện trong tương lai.",
+        "when": "Dài hạn; báo cáo không nêu thời điểm vận hành.",
+        "confirmed": "Danh sách dự án và công suất do công ty công bố.",
+        "uncertain": "Vốn đầu tư, giá bán điện, tiến độ và phê duyệt.",
+        "risks": "Giá điện, đấu nối, chi phí vốn."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "projects 'currently implementing'; approval / construction status not stated"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VIC_AR2025_EN",
+          "page": 34,
+          "quote": "These include two wind power projects in Ha Tinh with a combined capacity of 898 MW; two wind power project in Gia Lai with a total capacity of 893 MW; two floating solar power projects in Lai Chau with a combined capacity of 550 MW; and a solar power project in Dien Bien with a capacity of 300 MW."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VIC_AR2025_EN",
+          "page": 34,
+          "quote": "Established in March 2025, VinEnergo Energy Joint Stock Company is committed to pioneering the field of smart and sustainable energy."
+        }
+      ]
+    },
+    {
+      "development_id": "VIC-VINMETAL-STEEL",
+      "ticker": "VIC",
+      "name": "VinMetal: tổ hợp thép công nghệ cao",
+      "kind": "new_segment",
+      "location": null,
+      "priority": "MEDIUM",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng Công nghiệp - Công nghệ: VinMetal, thành lập năm 2025, đang triển khai một tổ hợp thép công nghệ cao theo nhiều giai đoạn, sản xuất thép chất lượng cao và hợp kim đặc biệt cho xe điện, hạ tầng giao thông và các dự án công nghiệp.",
+      "why_it_matters_vi": "Thép là nguyên liệu đầu vào của VinFast và các dự án hạ tầng của tập đoàn; tự sản xuất có thể giúp chủ động nguồn cung, nhưng là ngành cần vốn rất lớn.",
+      "affected_factors": [
+        "capex",
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Trước mắt làm tăng chi đầu tư; về lâu dài có thể ảnh hưởng chi phí nguyên liệu của các công ty trong tập đoàn.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "2025: thành lập VinMetal (S1)"
+      ],
+      "risks_vi": [
+        "Ngành thép có biên lợi nhuận phụ thuộc chu kỳ giá",
+        "Nhu cầu vốn lớn",
+        "Cạnh tranh với các nhà sản xuất thép đã có quy mô"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu địa điểm, công suất, vốn đầu tư hay tiến độ của tổ hợp thép."
+      ],
+      "explanation": {
+        "what_happened": "Vingroup lập VinMetal và đang triển khai một tổ hợp thép.",
+        "meaning": "Tập đoàn muốn tự làm thép cho xe điện và hạ tầng thay vì mua ngoài.",
+        "why_it_matters": "Có thể giúp chủ động nguyên liệu, nhưng thêm một khoản đầu tư lớn vào ngành có chu kỳ.",
+        "affected_factor": "Chi đầu tư; chi phí nguyên liệu của VinFast và các dự án hạ tầng.",
+        "when": "Dài hạn, theo nhiều giai đoạn; không có ngày cụ thể.",
+        "confirmed": "Việc thành lập và định hướng sản phẩm do công ty công bố.",
+        "uncertain": "Gần như toàn bộ thông số dự án (công suất, vốn, địa điểm, tiến độ).",
+        "risks": "Giá thép, nhu cầu vốn, cạnh tranh."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025",
+          "source_ref": "S1"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VIC_AR2025_EN",
+          "page": 26,
+          "quote": "Established in October 2025, VinMetal Trading and Production Joint Stock Company aims to become a leading smart steel brand driving the steel revolution in Vietnam and expanding globally."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VIC_AR2025_EN",
+          "page": 15,
+          "quote": "In the materials industry, VinMetal is implementing a high-tech steel complex with a multi-phase development roadmap aimed at strengthening the autonomy"
+        }
+      ]
+    },
+    {
+      "development_id": "MSN-WCM-STORE-EXPANSION",
+      "ticker": "MSN",
+      "name": "WinCommerce: mở rộng chuỗi cửa hàng WinMart+ / WiN",
+      "kind": "other",
+      "location": "Toàn quốc (đặc biệt nông thôn)",
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng Bán lẻ (WinCommerce - WCM): năm qua WCM mở mới ròng 764 cửa hàng, nâng tổng số lên 4.592 cửa hàng cuối năm, và đặt lộ trình mở thêm 1.500 cửa hàng mới trong năm 2026. Mục tiêu dài hạn của Masan là khoảng 20.000 cửa hàng WCM vào năm 2030.",
+      "why_it_matters_vi": "WCM vừa chuyển sang có lãi: doanh thu 38.979 tỷ đồng và lợi nhuận sau thuế trước cổ đông thiểu số 501 tỷ đồng, biên lợi nhuận ròng 1,3%. Mở thêm cửa hàng có lãi làm tăng doanh thu bán lẻ và là kênh bán hàng cho sản phẩm của các công ty khác trong tập đoàn.",
+      "affected_factors": [
+        "revenue",
+        "profit",
+        "capex",
+        "competitive_position"
+      ],
+      "effect_vi": "Doanh thu tăng theo số cửa hàng và doanh số mỗi cửa hàng; chi phí thuê mặt bằng, nhân viên và đầu tư cửa hàng mới cũng tăng, nên lợi nhuận phụ thuộc vào việc cửa hàng mới sớm có lãi.",
+      "investment": null,
+      "capacity": {
+        "value_text": "764 net new stores; 4,592 stores at year end",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "1,500 new profitable stores planned in 2026",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "Cuối năm tài chính: 4.592 cửa hàng (S1)",
+        "2026: kế hoạch mở thêm 1.500 cửa hàng (S2)",
+        "2030: mục tiêu khoảng 20.000 cửa hàng WCM (S3, S5)"
+      ],
+      "risks_vi": [
+        "Cửa hàng mới không đạt doanh số đủ để có lãi",
+        "Cạnh tranh từ các chuỗi bán lẻ khác và kênh tạp hóa truyền thống",
+        "Chi phí thuê mặt bằng và nhân công tăng làm giảm biên lợi nhuận vốn còn mỏng"
+      ],
+      "uncertainties_vi": [
+        "Thư Chủ tịch (tr. 15) nói mạng lưới 'đã vượt 4.600 cửa hàng', trong khi báo cáo Ban điều hành (tr. 25) ghi 4.592 cửa hàng cuối năm: con số trang 15 có thể là thời điểm muộn hơn.",
+        "Mục tiêu năm 2030 là kỳ vọng của Chủ tịch, không phải kế hoạch đã được phê duyệt."
+      ],
+      "explanation": {
+        "what_happened": "WCM mở thêm nhiều cửa hàng và đặt kế hoạch mở thêm 1.500 cửa hàng mới trong năm 2026.",
+        "meaning": "Masan tiếp tục mở rộng mạng lưới siêu thị mini, đặc biệt ở nông thôn.",
+        "why_it_matters": "WCM vừa chuyển sang có lãi; nhiều cửa hàng có lãi hơn nghĩa là lợi nhuận bán lẻ có thể tăng, và các sản phẩm của Masan có thêm chỗ bán.",
+        "affected_factor": "Doanh thu và lợi nhuận mảng bán lẻ; chi đầu tư cho cửa hàng mới.",
+        "when": "Ngắn hạn: kế hoạch cho năm 2026; mục tiêu dài hạn đến năm 2030.",
+        "confirmed": "Số cửa hàng cuối năm, kết quả kinh doanh của WCM và kế hoạch mở mới do công ty công bố trong báo cáo thường niên.",
+        "uncertain": "Tốc độ mở mới thực tế và khả năng sinh lời của cửa hàng mới.",
+        "risks": "Cạnh tranh, chi phí thuê và nhân công, biên lợi nhuận mỏng."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2026",
+          "source_ref": "S2",
+          "note": "expansion plan for 2026 stated in the annual report; store network already operating"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MSN_AR2025",
+          "page": 25,
+          "quote": "WCM đã vượt kế hoạch mở rộng với 764 cửa hàng mở mới (ròng), nâng tổng số cửa hàng lên 4.592 trên toàn quốc vào cuối năm"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MSN_AR2025",
+          "page": 15,
+          "quote": "Mạng lưới WCM hiện đã vượt 4.600 cửa hàng và đang trên lộ trình mở thêm 1.500 cửa hàng mới có lợi nhuận trong năm 2026, đồng thời tiếp tục cải thiện hiệu quả vận hành ở cấp độ từng cửa hàng."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "MSN_AR2025",
+          "page": 15,
+          "quote": "Tích hợp kênh bán lẻ truyền thống (GT) và hiện đại (MT) thành một mạng lưới thống nhất từ offline đến online (O2O), hướng tới xây dựng nền tảng bán lẻ O2O lớn nhất với khoảng 20.000 cửa hàng WCM và 70.000 cửa hàng đối tác WiN+."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "MSN_AR2025",
+          "page": 25,
+          "quote": "WCM ghi nhận doanh thu 38.979 tỷ đồng, tăng 18,3% so với cùng kỳ năm trước, đồng thời đạt bước ngoặt rõ nét về lợi nhuận khi lợi nhuận sau thuế trước phân bổ cổ đông thiểu số đạt 501 tỷ đồng, tăng 86,6 lần so với cùng kỳ và tương ứng biên lợi nhuận ròng 1,3%."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "MSN_AR2025",
+          "page": 15,
+          "quote": "Khi bốn trụ cột chiến lược này được kết nối thành một nền tảng vận hành thống nhất, chúng tôi tin rằng, vào năm 2030, Masan sẽ:"
+        }
+      ]
+    },
+    {
+      "development_id": "MSN-MCH-RETAIL-SUPREME",
+      "ticker": "MSN",
+      "name": "Masan Consumer: hệ thống phân phối số hóa Retail Supreme cho kênh tạp hóa truyền thống",
+      "kind": "other",
+      "location": "Toàn quốc",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng Hàng tiêu dùng (Masan Consumer - MCH): Masan hoàn tất triển khai Retail Supreme trên toàn quốc cho kênh tạp hóa truyền thống (GT) vào Q4/2025. Nền tảng phủ trực tiếp khoảng 420.000 điểm bán; năng suất đội bán hàng tăng 40% và số SKU mỗi đơn hàng tăng 70% so với cùng kỳ.",
+      "why_it_matters_vi": "MCH là mảng hàng tiêu dùng lớn của Masan; năm qua doanh thu MCH 30.557 tỷ đồng, giảm 1,1% do kênh GT bị gián đoạn. Bán thẳng tới cửa hàng tạp hóa thay vì qua nhiều tầng đại lý giúp công ty nắm số liệu bán hàng và có thể giảm chi phí phân phối.",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu kênh GT ổn định trở lại, doanh thu MCH có thể phục hồi nhờ phủ nhiều điểm bán hơn; bỏ bớt tầng trung gian có thể giảm chi phí phân phối và cải thiện biên lợi nhuận.",
+      "investment": null,
+      "capacity": {
+        "value_text": "about 420,000 outlets covered directly",
+        "source_ref": "S2"
+      },
+      "timeline": {
+        "value_text": "nationwide rollout completed by Q4/2025",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Q4/2025: hoàn tất triển khai toàn quốc (S1)",
+        "2026: kỳ vọng tăng tốc trở lại (S1)"
+      ],
+      "risks_vi": [
+        "Chủ cửa hàng tạp hóa không tiếp tục dùng nền tảng",
+        "Thay đổi chính sách thuế với hộ kinh doanh tiếp tục gây gián đoạn kênh GT",
+        "Chi phí vận hành đội bán hàng trực tiếp cao hơn mô hình đại lý"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu chi phí đầu tư của Retail Supreme.",
+        "Mức phục hồi doanh thu MCH trong năm 2026 chưa có số liệu."
+      ],
+      "explanation": {
+        "what_happened": "Masan hoàn tất triển khai hệ thống Retail Supreme cho kênh tạp hóa truyền thống trên toàn quốc.",
+        "meaning": "Công ty bán hàng trực tiếp và theo dõi số liệu tới từng cửa hàng tạp hóa, thay vì qua nhiều cấp đại lý.",
+        "why_it_matters": "Kênh tạp hóa là nơi bán phần lớn hàng tiêu dùng; nắm được dữ liệu từng điểm bán giúp đưa đúng hàng, đúng lượng và giảm chi phí trung gian.",
+        "affected_factor": "Doanh thu và chi phí phân phối của Masan Consumer.",
+        "when": "Đã triển khai xong; công ty kỳ vọng tăng tốc trở lại trong năm 2026.",
+        "confirmed": "Việc hoàn tất triển khai và các chỉ số điểm bán, năng suất do công ty công bố.",
+        "uncertain": "Doanh thu MCH có phục hồi hay không và mức độ.",
+        "risks": "Gián đoạn kênh GT do chính sách thuế, mức chấp nhận của cửa hàng."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "nationwide rollout completed by Q4/2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MSN_AR2025",
+          "page": 25,
+          "quote": "Tuy nhiên, đến Q4/2025, hoạt động của MCH đã ổn định trở lại sau khi hoàn tất triển khai hệ thống Retail Supreme trên toàn quốc cho kênh GT, qua đó thiết lập nền tảng vững chắc hơn cho quá trình tăng tốc trở lại trong năm 2026."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MSN_AR2025",
+          "page": 15,
+          "quote": "Nền tảng hiện phủ trực tiếp khoảng 420.000 điểm bán, giúp năng suất đội ngũ bán hàng tăng 40% so với cùng kỳ, đồng thời số lượng SKU trên mỗi đơn hàng tăng 70%."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "MSN_AR2025",
+          "page": 25,
+          "quote": "MCH đạt doanh thu 30.557 tỷ đồng, giảm 1,1% so với cùng kỳ năm trước"
+        }
+      ]
+    },
+    {
+      "development_id": "MSN-MHT-RESTRUCTURING",
+      "ticker": "MSN",
+      "name": "Masan High-Tech Materials (vonfram Núi Pháo): tái cơ cấu sau thoái vốn H.C. Starck",
+      "kind": "ma_investment",
+      "location": null,
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng Khai khoáng / vật liệu (MHT): sau khi bán công ty con HCS năm 2024, MHT có lãi trở lại trong năm 2025 với lợi nhuận sau thuế 11 tỷ đồng, tăng 1.598 tỷ đồng so với cùng kỳ. Ban lãnh đạo đang đánh giá các lựa chọn chiến lược khác cho MHT.",
+      "why_it_matters_vi": "Trước đây MHT làm giảm lợi nhuận chung của tập đoàn. Masan muốn tập trung vào mảng tiêu dùng - bán lẻ và giảm nợ, nên các bước tái cơ cấu tiếp theo ở MHT (nếu có) có thể thay đổi cơ cấu tài sản và nợ của tập đoàn.",
+      "affected_factors": [
+        "profit",
+        "debt",
+        "cash_flow"
+      ],
+      "effect_vi": "Giá vonfram cao giúp doanh thu và lợi nhuận MHT tốt hơn; nếu có thêm thương vụ bán hoặc tái cơ cấu, tập đoàn có thể thu tiền để trả nợ, nhưng sẽ mất phần lợi nhuận tương ứng.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "2024: thoái vốn HCS (S3)",
+        "2025: MHT có lãi trở lại (S1)",
+        "Đang đánh giá các lựa chọn chiến lược khác (S2)"
+      ],
+      "risks_vi": [
+        "Giá vonfram giảm trở lại",
+        "Chưa có phương án chiến lược cụ thể",
+        "Rủi ro chính sách xuất khẩu và thương mại quốc tế"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nói các lựa chọn chiến lược là gì (bán, hợp tác hay giữ lại).",
+        "Lợi nhuận 11 tỷ đồng của MHT là con số nhỏ so với quy mô tập đoàn."
+      ],
+      "explanation": {
+        "what_happened": "Sau khi bán HCS, MHT có lãi trở lại; Masan đang xem xét các bước tái cơ cấu tiếp theo.",
+        "meaning": "Masan có thể tiếp tục thu gọn mảng khai khoáng để tập trung vào tiêu dùng - bán lẻ.",
+        "why_it_matters": "Mảng này từng gây lỗ; một thương vụ tiếp theo có thể giúp giảm nợ của tập đoàn.",
+        "affected_factor": "Lợi nhuận hợp nhất, nợ vay và dòng tiền.",
+        "when": "Chưa có thời điểm; đang trong giai đoạn đánh giá.",
+        "confirmed": "Việc thoái vốn HCS và kết quả của MHT do công ty công bố.",
+        "uncertain": "Có thương vụ tiếp theo hay không, giá trị và thời điểm.",
+        "risks": "Giá vonfram, thiếu phương án cụ thể."
+      },
+      "status_history": [
+        {
+          "status": "PROPOSED",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "management evaluating further strategic options; no transaction announced"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MSN_AR2025",
+          "page": 26,
+          "quote": "Chiến lược thoái vốn HCS đã góp phần cải thiện lợi nhuận của MHT và tạo bước chuyển rõ rệt trong năm 2025, với lợi nhuận sau thuế đạt 11 tỷ đồng, tăng 1.598 tỷ đồng so với cùng kỳ, khi doanh nghiệp quay trở lại trạng thái có lãi trong cả năm."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MSN_AR2025",
+          "page": 26,
+          "quote": "Trên cơ sở đó, dù trong năm 2025, việc tái cơ cấu ở cấp độ MHT mới chỉ dừng ở thương vụ bán HCS, ban lãnh đạo vẫn đang tích cực đánh giá các lựa chọn chiến lược khác cho giai đoạn tới."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "MSN_AR2025",
+          "page": 26,
+          "quote": "(loại trừ tác động một lần từ thương vụ thoái vốn HCS trong năm 2024)"
+        }
+      ]
+    },
+    {
+      "development_id": "FOX-FORNIX-HCM02-DATA-CENTER",
+      "ticker": "FOX",
+      "name": "Trung tâm dữ liệu FPT Fornix HCM02 (mảng viễn thông - trung tâm dữ liệu)",
+      "kind": "infrastructure_project",
+      "location": "Khu Công nghệ cao Sài Gòn, TP. Hồ Chí Minh",
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng Trung tâm dữ liệu của dịch vụ viễn thông FPT (FPT Telecom): năm 2025 trung tâm dữ liệu FPT Fornix HCM02 tại Khu Công nghệ cao Sài Gòn đi vào hoạt động, diện tích gần 10.000 m² và công suất tới 3.600 tủ rack.",
+      "why_it_matters_vi": "Cho thuê chỗ đặt máy chủ và hạ tầng đám mây là doanh thu định kỳ (khách hàng trả theo tháng, hợp đồng dài). Nhu cầu tăng nhanh nhờ AI và điện toán đám mây, nên thêm công suất có thể làm tăng phần doanh thu ổn định của mảng viễn thông.",
+      "affected_factors": [
+        "revenue",
+        "capacity",
+        "capex",
+        "competitive_position"
+      ],
+      "effect_vi": "Doanh thu tăng khi số tủ rack được cho thuê tăng; chi phí khấu hao và điện năng của trung tâm mới phát sinh ngay cả khi chưa lấp đầy.",
+      "investment": null,
+      "capacity": {
+        "value_text": "nearly 10,000 m², up to 3,600 racks",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "In 2025: put into operation",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2025: đưa vào hoạt động (S1)"
+      ],
+      "risks_vi": [
+        "Tốc độ lấp đầy tủ rack chậm hơn kỳ vọng",
+        "Cạnh tranh từ các nhà cung cấp trung tâm dữ liệu trong và ngoài nước",
+        "Chi phí điện năng tăng"
+      ],
+      "uncertainties_vi": [
+        "Nguồn là báo cáo thường niên của công ty mẹ FPT (mảng dịch vụ viễn thông), không phải báo cáo riêng của FPT Telecom; báo cáo thường niên FY2025 riêng của FOX chưa có trên trang IR fpt.vn.",
+        "Báo cáo không nêu vốn đầu tư và tỷ lệ lấp đầy.",
+        "Dự án này cũng có trong gói evidence/developments_fy2025.json dưới mã FPT (FPT-...); cần chọn một mã khi tích hợp hoặc giữ cả hai với ghi chú."
+      ],
+      "explanation": {
+        "what_happened": "FPT đưa trung tâm dữ liệu Fornix HCM02 vào hoạt động.",
+        "meaning": "Trung tâm dữ liệu là tòa nhà chứa máy chủ của khách hàng, có điện, làm mát và đường truyền ổn định; doanh nghiệp thuê chỗ theo tủ rack.",
+        "why_it_matters": "Đây là nguồn thu định kỳ, ít biến động hơn bán thiết bị; nhu cầu tăng vì AI và đám mây.",
+        "affected_factor": "Doanh thu dịch vụ trung tâm dữ liệu; chi phí khấu hao và điện năng.",
+        "when": "Đã hoạt động; doanh thu tăng dần theo mức lấp đầy.",
+        "confirmed": "Việc đưa vào hoạt động, diện tích và số tủ rack do FPT công bố trong báo cáo thường niên.",
+        "uncertain": "Vốn đầu tư, tỷ lệ lấp đầy, phần doanh thu thuộc FPT Telecom.",
+        "risks": "Lấp đầy chậm, cạnh tranh, giá điện."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025",
+          "source_ref": "S1"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "FPT_AR2025_EN",
+          "page": 71,
+          "quote": "In 2025, FPT officially put into operation the FPT Fornix HCM02 Data Center at the Saigon Hi-Tech Park, with an area of nearly 10,000 m² and a capacity of up to 3,600 racks, designed according to international standards and a high level of redundancy architecture."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "FPT_AR2025_EN",
+          "page": 71,
+          "quote": "This data center serves as a critical infrastructure platform for FPT"
+        }
+      ]
+    },
+    {
+      "development_id": "FOX-EPL-BROADCAST-RIGHTS",
+      "ticker": "FOX",
+      "name": "FPT Play: bản quyền phát sóng Ngoại hạng Anh đến mùa 2030-2031 (mảng truyền hình - nội dung số)",
+      "kind": "long_term_contract",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng Truyền hình và nội dung số (FPT Play): FPT Play có bản quyền phát sóng giải Ngoại hạng Anh tại Việt Nam từ giữa mùa 2025-2026 đến hết mùa 2030-2031.",
+      "why_it_matters_vi": "Nội dung bóng đá độc quyền thu hút thuê bao truyền hình và giữ chân khách hàng Internet của FPT Telecom; đổi lại, chi phí bản quyền là khoản chi lớn kéo dài nhiều năm.",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Doanh thu có thể tăng nhờ thêm thuê bao và gói cước cao hơn; chi phí bản quyền được phân bổ hằng năm làm tăng giá vốn, nên biên lợi nhuận phụ thuộc vào số thuê bao thực tế.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "from mid-season 2025-2026 through the 2030-2031 season",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Giữa mùa 2025-2026: bắt đầu phát sóng (S1)",
+        "Hết mùa 2030-2031: kết thúc thời hạn (S1)"
+      ],
+      "risks_vi": [
+        "Số thuê bao tăng thêm không bù được chi phí bản quyền",
+        "Vi phạm bản quyền (xem lậu) làm giảm doanh thu",
+        "Cạnh tranh nội dung từ các nền tảng khác"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu giá trị hợp đồng bản quyền."
+      ],
+      "explanation": {
+        "what_happened": "FPT Play mua được bản quyền phát sóng giải Ngoại hạng Anh tại Việt Nam trong nhiều mùa giải.",
+        "meaning": "Người muốn xem giải đấu này hợp pháp tại Việt Nam cần dùng FPT Play.",
+        "why_it_matters": "Nội dung độc quyền giúp tăng thuê bao truyền hình và giữ khách hàng Internet, nhưng phải trả phí bản quyền lớn.",
+        "affected_factor": "Doanh thu thuê bao truyền hình; chi phí bản quyền và biên lợi nhuận.",
+        "when": "Từ giữa mùa 2025-2026 đến hết mùa 2030-2031.",
+        "confirmed": "Việc có bản quyền và thời hạn do FPT công bố trong báo cáo thường niên.",
+        "uncertain": "Giá trị hợp đồng và số thuê bao tăng thêm.",
+        "risks": "Chi phí bản quyền cao, xem lậu, cạnh tranh."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "broadcasting from mid-season 2025-2026"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "FPT_AR2025_EN",
+          "page": 71,
+          "quote": "The acquisition of the English Premier League broadcasting rights in Vietnam by FPT Play, from mid-season 2025-2026 through the 2030-2031 season, marked a significant milestone, positioning FPT Play as Top of Mind in the entertainment and sports segment, particularly for football content."
+        }
+      ]
+    },
+    {
+      "development_id": "FOX-STATE-OWNER-TO-MPS",
+      "ticker": "FOX",
+      "name": "Chuyển quyền đại diện vốn Nhà nước tại FPT Telecom từ SCIC sang Bộ Công an",
+      "kind": "regulatory_milestone",
+      "location": null,
+      "priority": "MEDIUM",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Quản trị doanh nghiệp: năm 2025 quyền đại diện chủ sở hữu phần vốn Nhà nước tại FPT Telecom được chuyển từ Tổng công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC) sang Bộ Công an.",
+      "why_it_matters_vi": "Cổ đông Nhà nước thay đổi có thể ảnh hưởng tới định hướng và quản trị công ty. FPT cho rằng điều này mở ra cơ hội tham gia các dự án quốc gia lớn về hạ tầng số và an ninh.",
+      "affected_factors": [
+        "revenue",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu FPT Telecom tham gia thêm các dự án hạ tầng số quốc gia, doanh thu từ khách hàng Nhà nước có thể tăng; ngược lại, quyết định kinh doanh có thể chịu thêm yêu cầu từ cổ đông Nhà nước.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "In 2025: transferred",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2025: chuyển quyền đại diện vốn Nhà nước (S1, S2)"
+      ],
+      "risks_vi": [
+        "Ưu tiên của cổ đông Nhà nước có thể khác với mục tiêu lợi nhuận của cổ đông khác",
+        "Cơ hội dự án quốc gia chưa được lượng hóa"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu dự án cụ thể hay giá trị hợp đồng mới phát sinh từ sự thay đổi này.",
+        "Tỷ lệ sở hữu của Bộ Công an không có trong tài liệu đã kiểm tra."
+      ],
+      "explanation": {
+        "what_happened": "Phần vốn Nhà nước tại FPT Telecom chuyển từ SCIC sang Bộ Công an quản lý.",
+        "meaning": "Cơ quan đại diện cổ đông Nhà nước của công ty thay đổi.",
+        "why_it_matters": "Theo FPT, việc này giúp FPT Telecom có vai trò lớn hơn trong các dự án hạ tầng số và an ninh quốc gia.",
+        "affected_factor": "Cơ hội doanh thu từ dự án Nhà nước; quản trị công ty.",
+        "when": "Đã hoàn tất trong năm 2025; tác động kinh doanh là dài hạn.",
+        "confirmed": "Việc chuyển giao do FPT công bố trong báo cáo thường niên.",
+        "uncertain": "Dự án và doanh thu cụ thể phát sinh.",
+        "risks": "Mâu thuẫn mục tiêu giữa các cổ đông, cơ hội chưa thành hợp đồng."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025",
+          "source_ref": "S1"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "FPT_AR2025_EN",
+          "page": 8,
+          "quote": "In 2025, the Telecommunications segment also underwent a significant change as the state ownership representative for the State"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "FPT_AR2025_EN",
+          "page": 8,
+          "quote": "capital contribution in FPT Telecom was transferred to the Ministry of Public Security."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "FPT_AR2025_EN",
+          "page": 71,
+          "quote": "from the State Capital Investment Corporation (SCIC) to the Ministry of Public Security marked an important milestone in the Company"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "ticker": "VIC",
+      "outcome": "FOUND",
+      "documents": [
+        "VIC_AR2025_EN"
+      ],
+      "note": "FY2025 English annual report chapters 1-6 (highlights, CEO message, milestones, business pages 5-34 searched for VinFast plants, VinSpeed, VinEnergo, VinMetal, Vinhomes projects). AGM 2026 documents not searched."
+    },
+    {
+      "ticker": "MSN",
+      "outcome": "FOUND",
+      "documents": [
+        "MSN_AR2025"
+      ],
+      "note": "FY2025 Vietnamese annual report (Chairman's letter p15, management report p25-26 searched for expansion, M&A, divestment, plants). AGM 2026 documents not obtained (masangroup.com returns HTTP 403). The report's MCH profit after tax figure on p25 equals the group figure (6.764 tỷ) and looks like a typo; not used."
+    },
+    {
+      "ticker": "FOX",
+      "outcome": "FOUND",
+      "documents": [
+        "FPT_AR2025_EN"
+      ],
+      "note": "FPT Telecom's own FY2025 annual report was not found on its IR site fpt.vn (latest listed: AR2024, AGM 2025 documents) nor via search; the parent FPT Corporation's FY2025 annual report (telecommunications section, pages 8, 70-71) was used instead. Its 'Telecommunications services' segment is FPT's segment view of FPT Telecom, not FOX's own consolidated figures."
+    }
+  ],
+  "not_completed": [
+    {
+      "ticker": "CTR",
+      "reason": "FY2025 annual report not obtained: viettelconstruction.com.vn serves a JavaScript cookie challenge to automated clients (not bypassed); no exchange / Vietstock copy found by search or by the usual static2.vietstock.vn path patterns."
+    },
+    {
+      "ticker": "VGI",
+      "reason": "FY2025 annual report not found: search returned only press and analyst notes; viettelglobal.vn is an unrelated loan site, the official IR site was not located."
+    },
+    {
+      "ticker": "VEA",
+      "reason": "FY2025 annual report not obtained: veamcorp.com annual-report list is rendered by script with no file links in the HTML; no Vietstock copy found (only the FY2024 reports)."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+ "schema": "nci-zero-checks-1",
+ "checked": "2026-11-25",
+ "rule": "A stored non-controlling interest of 0 is accepted only when an audited document shows it (every subsidiary 100 % owned, or an explicit zero line).",
+ "note": "Supplements nci_zero_checks_20261124.json (not edited). pdftotext -layout page 126 re-read on 2026-11-25.",
+ "confirmed": [
+  {"ticker": "MSR", "years": [2024, 2025],
+   "document": "data/company_documents/MSR_AR2025_EN.pdf", "page": 126,
+   "evidence": "audited consolidated statement of changes in equity: Non-controlling interests = 212,558,053 (VND'000) at 1/1/2024, '-' at 1/1/2025 (= 31/12/2024) and '-' at 31/12/2025; the 2024 profit share 51,858,035 left through divestment of subsidiaries / other movements"}
+ ]
+}

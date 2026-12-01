@@ -1,0 +1,236 @@
+{
+ "schema": "quarterly-sources-1",
+ "agent": "B",
+ "checked_at": "2026-11-24",
+ "tickers": {
+  "HVN": {
+   "status": "PARTIAL",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-10-30",
+     "source_url": "https://www.vietnamairlines.com/content/dam/vna/vna-footer/investor-relations/cong-bo-thong-tin/2026/T10/20261030 - HVN - Bao cao tai chinh Hop nhat Q3 2026.pdf",
+     "local_file": "data/company_documents/HVN_Q3-2026_r3.pdf",
+     "sha256": "b7ba0fbef7e79280c96026b56e8e48bf1eb58e8c6d13eb873fb6806aaedc62e6",
+     "text_layer": "image_only",
+     "pages": 34,
+     "statement_pages": null
+    },
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-10-30",
+     "source_url": "https://www.vietnamairlines.com/content/dam/vna/vna-footer/investor-relations/cong-bo-thong-tin/2026/T10/20261030 - HVN - Consolidated financial statement Q3 2026.pdf",
+     "local_file": "data/company_documents/HVN_Q3-2026_en_r3.pdf",
+     "sha256": "4567d57698a97d9bfd0e364ad98ad2da4a8db8490c952b41256da87fee407b60",
+     "text_layer": "image_only",
+     "pages": 34,
+     "statement_pages": null
+    },
+    {
+     "period": "H1-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "REVIEWED",
+     "published_date": "2026-08-29",
+     "source_url": "https://www.vietnamairlines.com/content/dam/vna/vna-footer/investor-relations/cong-bo-thong-tin/2026/29.08.2026/VNA - BCTC HN 30.06.2026- VIE.pdf",
+     "local_file": "data/company_documents/HVN_H1-2026_r3.pdf",
+     "sha256": "ba2c00d2e099f18d755d9db7775433a643125c72b8994dc76e2b119432529e61",
+     "text_layer": "image_only",
+     "pages": 57,
+     "statement_pages": null
+    },
+    {
+     "period": "H1-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "REVIEWED",
+     "published_date": "2026-08-29",
+     "source_url": "https://www.vietnamairlines.com/content/dam/vna/vna-footer/investor-relations/bao-cao-tai-chinh/2026/VNA_CS 30.06.26-ENG-Hop nhat.pdf",
+     "local_file": "data/company_documents/HVN_H1-2026_en_r3.pdf",
+     "sha256": "0638dc6e178a18fa6017953e49d7975e135f5d5d98b2270b45fbd90fdf3ca2f4",
+     "text_layer": "image_only",
+     "pages": 57,
+     "statement_pages": null
+    },
+    {
+     "period": "Q2-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-07-30",
+     "source_url": "https://www.vietnamairlines.com/content/dam/vna/vna-footer/investor-relations/cong-bo-thong-tin/2026/t7/HVN BCTCHN Quí 2 2026.pdf",
+     "local_file": "data/company_documents/HVN_Q2-2026_r3.pdf",
+     "sha256": "5c671cbf630599531b5e5aafe3aa9ab0713a177eb91f5926caafde0b9d549752",
+     "text_layer": "corrupt",
+     "pages": 34,
+     "statement_pages": null
+    }
+   ],
+   "checked": [
+    "https://www.vietnamairlines.com/vn/vi/vietnam-airlines/investor-relations/financial-reports 200 (AEM page; list loaded from data-api-url rollouts.vna.rollouts.json?year=2026, 200, vi list)",
+    "same endpoint under /vn/en/ 200 (English list)",
+    "the 5 PDFs above downloaded 200; Q3/H1 have only the cover letter as text (image_only); Q2 has a garbled hidden OCR layer (corrupt, not usable)",
+    "https://www.vietnamairlines.com/vn/vi/about-us/investor-relations 404"
+   ],
+   "blocker": "All statement PDFs are scans (no usable text layer). HVN site offers no Excel/XBRL alternative in its list."
+  },
+  "THD": {
+   "status": "PARTIAL",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-11-02",
+     "source_url": "https://owa.hnx.vn/ftp///cims/2026/10_W5/000000016990482_VI_BaoCaoTaiChinhHN_Q3.2026.pdf",
+     "local_file": "data/company_documents/THD_Q3-2026_vi_r3.pdf",
+     "sha256": "7454e61d37ab765891a148a75bb9137fa89e9bf28a1cf8287de1d3d93bf1e102",
+     "text_layer": "image_only",
+     "pages": 41,
+     "statement_pages": null
+    },
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-11-02",
+     "source_url": "https://owa.hnx.vn/ftp///cims/2026/10_W5/000000017000565_EN_ConsolidatedFinancialStatements_Q3.2026.pdf",
+     "local_file": "data/company_documents/THD_Q3-2026_en_r3.pdf",
+     "sha256": "c0258ad7bb15b6d628422962e75a451e213cab7616b33c0c9a1a10b0798ee7ad",
+     "text_layer": "image_only",
+     "pages": 42,
+     "statement_pages": null
+    }
+   ],
+   "checked": [
+    "https://www.thaiduong.com.vn -> saothaiduong.com.vn (different company, not THD)",
+    "https://thaiholdings.vn / www.thaiholdings.vn no connection (DNS/TLS)",
+    "https://hnx.vn/ModuleArticles/ArticlesCPEtfs/NextPageTinCPNY_CBTCPH (HNX page's own JSON/HTML list endpoint) 200: THD list incl. Q3/2026 (article 640409), H1 (633487), Q2 (627874), Q1 (610836)",
+    "https://hnx.vn/ModuleArticles/ArticlesCPEtfs/ArticlesFileAttach 200: attachment links on owa.hnx.vn",
+    "owa.hnx.vn PDFs downloaded 200: Q3 VI + EN consolidated; also checked (not kept) H1, Q2 VI and EN, Q1 VI: all image_only (about 300 chars of text each)"
+   ],
+   "blocker": "HNX attachments for Q3, H1, Q2, Q1 2026 are all scanned images; no text/Excel/XBRL attachment."
+  },
+  "VGI": {
+   "status": "PARTIAL",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-11-02",
+     "source_url": "https://owa.hnx.vn/ftp///cims/2026/10_W5/000000016998870_BCTC_Hop_nhat_QIII.2026_TV.pdf",
+     "local_file": "data/company_documents/VGI_Q3-2026_vi_r3.pdf",
+     "sha256": "13b4094540a1cbbf3bacc7dfcc5f7eaa2808dfe627cb99c53b9d096091e13a75",
+     "text_layer": "image_only",
+     "pages": null,
+     "statement_pages": null
+    },
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-11-02",
+     "source_url": "https://owa.hnx.vn/ftp///cims/2026/10_W5/000000016998986_BCTC_Hop_nhat_QIII.2026_TA.pdf",
+     "local_file": "data/company_documents/VGI_Q3-2026_en_r3.pdf",
+     "sha256": "e65a60717526b38edaf75a6b660401ececc2bd877ae49d4db705c2f4e47fe226",
+     "text_layer": "image_only",
+     "pages": null,
+     "statement_pages": null
+    },
+    {
+     "period": "H1-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNKNOWN",
+     "published_date": "2026-09-03",
+     "source_url": "https://owa.hnx.vn/ftp///cims/2026/8_W5/000000016814815_BCTC_Hop_nhat_6T2026_TV.pdf",
+     "local_file": "data/company_documents/VGI_H1-2026_vi_r3.pdf",
+     "sha256": "86c5e1b10cbd3fba1c08cfc8cbb1b1c959986925ab731458e7888b6f67eeff86",
+     "text_layer": "image_only",
+     "pages": null,
+     "statement_pages": null
+    }
+   ],
+   "checked": [
+    "https://www.vgi.com.vn / vgi.com.vn = a crane retailer (Liebherr), not Viettel Global; https://viettelglobal.vn = unrelated loan site; neither used",
+    "https://hnx.vn/cophieu-etfs/chi-tiet-chung-khoan-uc-vgi.html 200 (UPCoM page)",
+    "https://hnx.vn/ModuleIssuer/List/BaoCaoDinhKy (the page's own periodic-report list) 200: VGI Q3 (article 640387), H1 (633065), Q2, Q1",
+    "owa.hnx.vn Q3 VI/EN and H1 VI downloaded 200, text about 400 chars (image_only)",
+    "WebSearch: only aggregator summaries, no other official file"
+   ],
+   "blocker": "HNX attachments are scans; Viettel Global's own IR site was not identified (the vgi.com.vn domain belongs to another company)."
+  },
+  "VEA": {
+   "status": "PARTIAL",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "published_date": "2026-10-31",
+     "source_url": "https://owa.hnx.vn/ftp///cims/2026/10_W5/000000016998753_4._BCTC_HN_30.9.2026.pdf",
+     "local_file": "data/company_documents/VEA_Q3-2026_vi_r3.pdf",
+     "sha256": "7b2166125f6a880525d1cefb9b497d1fa0749d6c088c105b6d8625a3685f60b9",
+     "text_layer": "image_only",
+     "pages": 49,
+     "statement_pages": null
+    },
+    {
+     "period": "H1-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "REVIEWED",
+     "published_date": "2026-08-28",
+     "source_url": "https://owa.hnx.vn/ftp///cims/2026/8_W5/000000016809026_5.1_BCTC_HN_30.6.2026_soat_xet_Vie.pdf",
+     "local_file": "data/company_documents/VEA_H1-2026_vi_r3.pdf",
+     "sha256": "a87c3f569714ee9e3b64bf283ca2a244ea17384037e96827b971d4917ec44996",
+     "text_layer": "image_only",
+     "pages": 54,
+     "statement_pages": null
+    },
+    {
+     "period": "H1-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "REVIEWED",
+     "published_date": "2026-08-28",
+     "source_url": "https://owa.hnx.vn/ftp///cims/2026/8_W5/000000016809708_5.2_BCTC_HN_30.6.2026_soat_xet_Eng.pdf",
+     "local_file": "data/company_documents/VEA_H1-2026_en_r3.pdf",
+     "sha256": "3254fc70f27fc555847c78deb1e7f42c94e1b9131e702d3c7ffa01092401ad37",
+     "text_layer": "image_only",
+     "pages": 55,
+     "statement_pages": null
+    }
+   ],
+   "checked": [
+    "https://www.vea.com.vn, https://vea.vn no connection (DNS/TLS); https://veam.org = a conference site, not VEAM",
+    "https://hnx.vn/ModuleIssuer/List/BaoCaoDinhKy (UPCoM, VEA) 200: Q3 (article 640245), H1 (632967), Q2, Q4/2025",
+    "owa.hnx.vn files downloaded 200; text about 450 chars (image_only)"
+   ],
+   "blocker": "HNX attachments are scans; VEAM's own IR site not reachable."
+  },
+  "VHM": {
+   "status": "BLOCKED",
+   "documents": [],
+   "checked": [
+    "https://vinhomes.vn/vi/quan-he-nha-dau-tu, /vi/investor-relations, /vi/bao-cao-tai-chinh, sitemap.xml, robots.txt: 403 (curl and WebFetch)",
+    "https://ir.vinhomes.vn no connection",
+    "https://gcp-cdn.vinhomes.vn/ root 403 (a known AGM PDF there is served 200, but no financial-statement URL is known)",
+    "https://www.hsx.vn 200 (SPA); its JS names api.hsx.vn endpoints; probing them with browser-origin headers was refused by the permission system and not done",
+    "WebSearch: Vinhomes page lists Q1/Q2/H1 reviewed files; Q3 statements not shown; no file URLs obtainable"
+   ],
+   "blocker": "Vinhomes site returns 403; HOSE API not probed; no unauthenticated official file URL known."
+  },
+  "VPX": {
+   "status": "BLOCKED",
+   "documents": [],
+   "checked": [
+    "https://vpx.vn = domain for sale, not the company (VPX is VPBank Securities)",
+    "https://hnx.vn/cophieu-etfs/chi-tiet-chung-khoan-uc-vpx.html 200 but ModuleIssuer/List/BaoCaoDinhKy and ThongTinCongBo return no data for VPX",
+    "https://www.vpbanks.com.vn/quan-he-co-dong and /bao-cao-tai-chinh 200 (Next.js, report list loaded by script, no file links in HTML)",
+    "WebSearch on vpbanks.com.vn / s3.vpbanks.com.vn: no financial-statement file found",
+    "https://www.hsx.vn API not probed (see VHM)"
+   ],
+   "blocker": "No official statement file URL found; VPBankS IR list is script-loaded and its data API was not identified; VPX not on HNX disclosures."
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-26",
+ "document_sha256": "204462c28640b0c3a134d5057a8430d2206221d5a2ecf4836930ccc6bca969b2",
+ "method": "OCR rows of the page image (digit strings equal to the stored values) of SAB_FS_2023_r6.pdf: page found automatically as a page printing both stored values in the column order given by the page header; unit VND; the sheet of cropped rows rendered from the page image must be looked at before promotion; auditor's opinion type not assessed; PAGE IMAGES (cropped rows + header bands) VIEWED 2026-11-26: 4 lines read on the sheet (scanned PDF, OCR located the rows, rendered row crops viewed): SABECO consolidated statements FY2023 (Mẫu B 01 / B 02 - DN/HN), VND, columns 31/12/2023 | 1/1/2023 and 2023 | 2022; liabilities 8.571.466.944.838 / 9.874.229.696.363, net revenue 30.461.367.282.215 / 34.979.083.993.835, profit after tax 4.255.052.995.709 / 5.499.797.977.284, profit of the parent company 4.117.605.068.688 / 5.223.851.427.095; total assets, equity and operating cash flow were not matched by OCR and are not promoted (see comparative_differences); FY2023 and FY2022; no auditor's report text found in this file (text layer / OCR not searched for it)",
+ "comparative_differences": [],
+ "line_checks": [
+  {
+   "id": "SAB-2023-balance_sheet-liabilities-s14",
+   "ticker": "SAB",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "SAB_FS_2023_r6",
+   "pdf_page": 8,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zj.json",
+   "stored": 8571466944838.0,
+   "printed_in_vnd": 8571466944838
+  },
+  {
+   "id": "SAB-2022-balance_sheet-liabilities-s14",
+   "ticker": "SAB",
+   "fiscal_year": 2022,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "SAB_FS_2023_r6",
+   "pdf_page": 8,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zj.json",
+   "stored": 9874229696363.0,
+   "printed_in_vnd": 9874229696363
+  },
+  {
+   "id": "SAB-2023-income_statement-net_sales-s14",
+   "ticker": "SAB",
+   "fiscal_year": 2023,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "SAB_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zj.json",
+   "stored": 30461367282215.0,
+   "printed_in_vnd": 30461367282215
+  },
+  {
+   "id": "SAB-2022-income_statement-net_sales-s14",
+   "ticker": "SAB",
+   "fiscal_year": 2022,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "SAB_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zj.json",
+   "stored": 34979083993835.0,
+   "printed_in_vnd": 34979083993835
+  },
+  {
+   "id": "SAB-2023-income_statement-net_profit_loss_after_tax-s14",
+   "ticker": "SAB",
+   "fiscal_year": 2023,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "SAB_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zj.json",
+   "stored": 4255052995709.0,
+   "printed_in_vnd": 4255052995709
+  },
+  {
+   "id": "SAB-2022-income_statement-net_profit_loss_after_tax-s14",
+   "ticker": "SAB",
+   "fiscal_year": 2022,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "SAB_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zj.json",
+   "stored": 5499797977284.0,
+   "printed_in_vnd": 5499797977284
+  },
+  {
+   "id": "SAB-2023-income_statement-attributable_to_parent_company-s14",
+   "ticker": "SAB",
+   "fiscal_year": 2023,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "document_id": "SAB_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zj.json",
+   "stored": 4117605068688.0,
+   "printed_in_vnd": 4117605068688
+  },
+  {
+   "id": "SAB-2022-income_statement-attributable_to_parent_company-s14",
+   "ticker": "SAB",
+   "fiscal_year": 2022,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "document_id": "SAB_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zj.json",
+   "stored": 5223851427095.0,
+   "printed_in_vnd": 5223851427095
+  }
+ ]
+}

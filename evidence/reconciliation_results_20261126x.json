@@ -1,0 +1,162 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-26",
+ "document_sha256": "de70ebacb224c626069b8f642cf7a579082d5312fd7cf995a5045f335e3a8194",
+ "method": "OCR rows of the page image (digit strings equal to the stored values) of VJC_FS_2023_r6.pdf: page found automatically as a page printing both stored values in the column order given by the page header; unit VND; the sheet of cropped rows rendered from the page image must be looked at before promotion; auditor's opinion type not assessed; PAGE IMAGES (cropped rows + header bands) VIEWED 2026-11-26: 6 lines read on the sheet (scanned PDF, OCR located the rows, rendered row crops and header bands viewed): Vietjet consolidated statements FY2023 (Mẫu B 01 / B 02 / B 03 - DN/HN), VND, columns 2023 | 2022; total assets 86.925.420.916.769 / 68.036.964.433.312, liabilities 71.672.280.613.334 / 53.138.669.609.828, equity 15.253.140.303.435 / 14.898.294.823.484, revenue (line 01) 58.340.618.715.308 / 40.141.863.488.029, profit/(loss) after tax 231.413.415.351 / (2.261.974.843.785), operating cash flow (4.246.636.941.616) / (2.393.429.182.013); the parent-profit match was found on the retained-earnings line 421b of the balance sheet, not on the face of the income statement, so it is NOT promoted; FY2023 and FY2022; an auditor's report is in the same file (pdf p.3)",
+ "comparative_differences": [
+  {
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "table": "cash_flow",
+   "year": 2022,
+   "stored": -2393085884618,
+   "printed_in_comparative_column": 2393429182013,
+   "page": 13,
+   "difference": 343297395
+  }
+ ],
+ "line_checks": [
+  {
+   "id": "VJC-2023-balance_sheet-total_assets-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": 86925420916769.0,
+   "printed_in_vnd": 86925420916769
+  },
+  {
+   "id": "VJC-2022-balance_sheet-total_assets-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2022,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": 68036964433312.0,
+   "printed_in_vnd": 68036964433312
+  },
+  {
+   "id": "VJC-2023-balance_sheet-liabilities-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": 71672280613334.0,
+   "printed_in_vnd": 71672280613334
+  },
+  {
+   "id": "VJC-2022-balance_sheet-liabilities-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2022,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": 53138669609828.0,
+   "printed_in_vnd": 53138669609828
+  },
+  {
+   "id": "VJC-2023-balance_sheet-owners_equity-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": 15253140303435.0,
+   "printed_in_vnd": 15253140303435
+  },
+  {
+   "id": "VJC-2022-balance_sheet-owners_equity-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2022,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": 14898294823484.0,
+   "printed_in_vnd": 14898294823484
+  },
+  {
+   "id": "VJC-2023-income_statement-net_sales-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2023,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": 58340618715308.0,
+   "printed_in_vnd": 58340618715308
+  },
+  {
+   "id": "VJC-2022-income_statement-net_sales-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2022,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": 40141863488029.0,
+   "printed_in_vnd": 40141863488029
+  },
+  {
+   "id": "VJC-2023-income_statement-net_profit_loss_after_tax-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2023,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": 231413415351.0,
+   "printed_in_vnd": 231413415351
+  },
+  {
+   "id": "VJC-2022-income_statement-net_profit_loss_after_tax-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2022,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": -2261974843785.0,
+   "printed_in_vnd": -2261974843785
+  },
+  {
+   "id": "VJC-2023-cash_flow-net_cash_inflows_outflows_from_operating_activities-s14",
+   "ticker": "VJC",
+   "fiscal_year": 2023,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VJC_FS_2023_r6",
+   "pdf_page": 13,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126x.json",
+   "stored": -4246636941616.0,
+   "printed_in_vnd": -4246636941616
+  }
+ ]
+}

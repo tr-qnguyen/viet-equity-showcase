@@ -1,0 +1,62 @@
+{
+ "pack_id": "statement_documents_r3",
+ "purpose": "Document entries for evidence/statement_checks_r3.json; used with statement_reconcile.py --pack",
+ "documents": [
+  {
+   "id": "VCB_AR2025_EN",
+   "ticker": "VCB",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "en",
+   "title": "Vietcombank Annual Report 2025 (English), incl. audited consolidated financial statements (EY, report dated 27 March 2026)",
+   "source_url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2453884/20260416%20-%20VCB%20-%202025%20Annual%20Report.pdf",
+   "source_page_url": "https://www.hsx.vn",
+   "publication_date": "2026-04-16",
+   "publication_date_basis": "date code 20260416 in the HOSE-hosted file name; audited statements dated 27 March 2026 inside the file",
+   "file_name": "VCB_AR2025_en_r3.pdf",
+   "sha256": "50c28252cec4fdfe4bfaf01deb2adb10e7a80880f5c1fb0789a0287efa6c2fb4"
+  },
+  {
+   "id": "STB_AR2025",
+   "ticker": "STB",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "Sacombank Bao cao thuong nien 2025, incl. consolidated financial statements (pages 91-94 of the PDF)",
+   "source_url": "https://www.sacombank.com.vn/content/dam/sacombank/cf/nha-dau-tu/bao-cao-thuong-nien/bao-cao-thuong-nien-2025.pdf",
+   "source_page_url": "https://www.sacombank.com.vn/en/home/investor/report.html",
+   "publication_date": null,
+   "publication_date_basis": "not stated in the file; statements signed 19 March 2026 by management. The auditor report was not located in the text layer and is not checked by this pack.",
+   "file_name": "STB_AFS2025_r3.pdf",
+   "sha256": "db45cf57543d2c914045b57976c4c9654fc2157243d08e71b845495918b1b3a3"
+  },
+  {
+   "id": "HDB_AR2025",
+   "ticker": "HDB",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "en",
+   "title": "HDBank Annual Report 2025 (English), incl. audited consolidated financial statements (pages 104-106 of the PDF)",
+   "source_url": "https://cdn.hdbank.com.vn/hdbank/bctn/2025/v1/assets/pdf/AR-HDBANK-2025.pdf",
+   "source_page_url": "https://cdn.hdbank.com.vn/hdbank/bctn/2025/v1/bao-cao-tai-chinh-EN.html",
+   "publication_date": null,
+   "publication_date_basis": "not stated in the file; auditor report dated 31 March 2026 per the company web page",
+   "file_name": "HDB_AFS2025_r3.pdf",
+   "sha256": "cc1e823b74c62f3575e0d75758906dd859b974b8266c7286e0e38f9ba89eeffd"
+  },
+  {
+   "id": "SHB_AR2025",
+   "ticker": "SHB",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "SHB Bao cao thuong nien 2025, incl. audited consolidated financial statements (pages 187-191 of the PDF)",
+   "source_url": "https://www.shb.com.vn/wp-content/uploads/2026/04/260420_SHB_BCTN_2025_Web.pdf",
+   "source_page_url": "https://www.shb.com.vn/language/en/shb-financial-statements-for-the-year-2025/",
+   "publication_date": "2026-04-20",
+   "publication_date_basis": "date code 260420 in the official file name",
+   "file_name": "SHB_AFS2025_r3.pdf",
+   "sha256": "224022f24e45a5c40ca1011b23169fcfc994c9b35e8ef84cd9a982831ce3d9ae"
+  }
+ ]
+}

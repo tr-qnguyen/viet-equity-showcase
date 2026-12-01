@@ -1,0 +1,113 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-26",
+ "document_sha256": "06ce1283da35fc1827879e44b38b11828db2ddc9dca94a3c65abd85c1e5db29e",
+ "method": "OCR rows of the page image (digit strings equal to the stored values) of VPX_FS_2024_r6.pdf: page found automatically as a page printing both stored values in the column order given by the page header; unit VND; the sheet of cropped rows rendered from the page image must be looked at before promotion; auditor's opinion type not assessed; PAGE IMAGES (cropped rows + header bands) VIEWED 2026-11-26: 4 lines read on the sheet (scanned PDF, OCR located the rows, rendered row crops and header bands viewed): VPBank Securities statements FY2024 (forms B01-CTCK / B03b-CTCK, the statements of the company itself, scope not stated as consolidated or separate), VND, columns 31/12/2024 | 31/12/2023 and Năm 2024 | Năm 2023; total assets 26.713.926.794.480 / 22.514.991.775.695, liabilities 9.309.976.095.183 / 6.069.562.583.579, equity 17.403.950.699.297 / 16.445.429.192.116, operating cash flow (2.686.294.222.667) / (8.816.230.151.098); income-statement lines were not matched by OCR and are not promoted; FY2024 and FY2023; an auditor's report is in the same file (pdf p.3, 7)",
+ "comparative_differences": [],
+ "line_checks": [
+  {
+   "id": "VPX-2024-balance_sheet-total_assets-s14",
+   "ticker": "VPX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VPX_FS_2024_r6",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zk.json",
+   "stored": 26713926794480.0,
+   "printed_in_vnd": 26713926794480
+  },
+  {
+   "id": "VPX-2023-balance_sheet-total_assets-s14",
+   "ticker": "VPX",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VPX_FS_2024_r6",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zk.json",
+   "stored": 22514991775695.0,
+   "printed_in_vnd": 22514991775695
+  },
+  {
+   "id": "VPX-2024-balance_sheet-liabilities-s14",
+   "ticker": "VPX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VPX_FS_2024_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zk.json",
+   "stored": 9309976095183.0,
+   "printed_in_vnd": 9309976095183
+  },
+  {
+   "id": "VPX-2023-balance_sheet-liabilities-s14",
+   "ticker": "VPX",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VPX_FS_2024_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zk.json",
+   "stored": 6069562583579.0,
+   "printed_in_vnd": 6069562583579
+  },
+  {
+   "id": "VPX-2024-balance_sheet-owners_equity-s14",
+   "ticker": "VPX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VPX_FS_2024_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zk.json",
+   "stored": 17403950699297.0,
+   "printed_in_vnd": 17403950699297
+  },
+  {
+   "id": "VPX-2023-balance_sheet-owners_equity-s14",
+   "ticker": "VPX",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VPX_FS_2024_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zk.json",
+   "stored": 16445429192116.0,
+   "printed_in_vnd": 16445429192116
+  },
+  {
+   "id": "VPX-2024-cash_flow-net_cash_inflows_outflows_from_operating_activities-s14",
+   "ticker": "VPX",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VPX_FS_2024_r6",
+   "pdf_page": 16,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zk.json",
+   "stored": -2686294222667.0,
+   "printed_in_vnd": -2686294222667
+  },
+  {
+   "id": "VPX-2023-cash_flow-net_cash_inflows_outflows_from_operating_activities-s14",
+   "ticker": "VPX",
+   "fiscal_year": 2023,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VPX_FS_2024_r6",
+   "pdf_page": 16,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zk.json",
+   "stored": -8816230151098.0,
+   "printed_in_vnd": -8816230151098
+  }
+ ]
+}

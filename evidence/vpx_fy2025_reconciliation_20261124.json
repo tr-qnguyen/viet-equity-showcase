@@ -1,0 +1,33 @@
+{
+ "schema": "annual-reconciliation-1",
+ "checked": "2026-11-24",
+ "ticker": "VPX",
+ "document": "VPX_annual_report_2025_r5.pdf",
+ "sha256": "bf63ff2cb74c00d72503bd0f15fe060ef8e71891753176bd065ea2db0936d846",
+ "source": "annual report 2025 (vietstock static2 mirror, see evidence/blocked_sources_r5.json)",
+ "audit_status": "audited (independent audit report on annual-report pp. 120-121 per the agent manifest; not independently re-read)",
+ "scope_note": "the company states it has no subsidiaries (note 1): one set of statements; CONSOLIDATED vs SEPARATE does not apply, so no scope row is stored",
+ "checks": [
+  {
+   "item": "total_assets (code 440, total liabilities and equity)",
+   "printed": 73017077466072,
+   "page": 65,
+   "production_fy2025": 73017077466072,
+   "result": "MATCH"
+  },
+  {
+   "item": "liabilities",
+   "printed": 39186035271450,
+   "page": 65,
+   "production_fy2025": 39186035271450,
+   "result": "MATCH"
+  },
+  {
+   "item": "owners_equity",
+   "printed": 33831042194622,
+   "page": 65,
+   "production_fy2025": 33831042194622,
+   "result": "MATCH"
+  }
+ ]
+}

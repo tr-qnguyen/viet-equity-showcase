@@ -1,0 +1,55 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Generated reports
+/data/*.csv
+# Official company PDFs (large binaries; each is recorded with URL + SHA-256 in evidence/*.json)
+/data/company_documents/
+/reports/*.csv
+/reports/company_reports.json
+/reports/company_profiles/
+# Report store (report_store.py): versioned report artifacts, catalog and published index
+/reports/store/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# AI financial analysis documents (financial_analysis.py)
+/reports/analysis/
+
+# Beta secrets: the password lives in logs/ (ignored); a file named like it anywhere else must never be committed
+*password*.txt
+# Local-only material, never tracked: database / frontend backups (236 MB) and work files (OCR, requests, answers; 2.2 GB)
+/backups/
+/scratch_work/
+
+# vnstock source dump (third-party code, local reference only)
+/finance_src.txt
+# Generated company analysis outputs (company_analysis.py)
+/reports/company_analysis/
+# The shareable demo database IS tracked (scripts/build_demo_db.py; audited company-years only)
+!/demo/*.db

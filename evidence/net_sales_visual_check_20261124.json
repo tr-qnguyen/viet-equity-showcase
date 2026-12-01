@@ -1,0 +1,139 @@
+{
+ "schema": "visual-check-1",
+ "checked": "2026-11-24",
+ "method": "rendered page image read by Claude Code; OCR value compared with the printed number",
+ "checks": [
+  {
+   "ticker": "GMD",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 2209794297973,
+   "document": "GMD_Q3_2026.pdf",
+   "pdf_page": 7,
+   "rendered_image": "scratch_work/ocr/GMD_Q3_p7.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; VND"
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 14556506260000,
+   "document": "MSR_Q3_2026.pdf",
+   "pdf_page": 5,
+   "rendered_image": "scratch_work/ocr/MSR_Q3_2026_p5.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; printed in thousand VND, x1000"
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 59580609291673,
+   "document": "BSR_Q3_2026.pdf",
+   "pdf_page": 6,
+   "rendered_image": "scratch_work/ocr/BSR_Q3_2026_p6.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; VND"
+  },
+  {
+   "ticker": "THD",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 318769899365,
+   "document": "THD_Q3-2026_vi_r3.pdf",
+   "pdf_page": 9,
+   "rendered_image": "scratch_work/ocr/THD_Q3-2026_vi_r3_p9.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; VND"
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 39078414967007,
+   "document": "HVN_Q3-2026_r3.pdf",
+   "pdf_page": 6,
+   "rendered_image": "scratch_work/ocr/HVN_Q3-2026_r3_p6.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; VND"
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 13414811825648,
+   "document": "VGI_Q3-2026_vi_r3.pdf",
+   "pdf_page": 6,
+   "rendered_image": "scratch_work/ocr/VGI_Q3-2026_vi_r3_p6.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; VND"
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 1255790804333,
+   "document": "VEA_Q3-2026_vi_r3.pdf",
+   "pdf_page": 6,
+   "rendered_image": "scratch_work/ocr/VEA_Q3-2026_vi_r3_p6.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; VND"
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 8743079490725,
+   "document": "MCH_Q3-2026_consol_r3.pdf",
+   "pdf_page": 7,
+   "rendered_image": "scratch_work/ocr/MCH_Q3-2026_consol_r3_p7.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; VND"
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 5916452925820,
+   "document": "FOX_Q3-2026_vi_r4.pdf",
+   "pdf_page": 6,
+   "rendered_image": "scratch_work/ocr/FOX_Q3-2026_vi_r4_p6.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; VND"
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 245358549622,
+   "document": "KSF_Q3-2026_vi_r4.pdf",
+   "pdf_page": 7,
+   "rendered_image": "scratch_work/ocr/KSF_Q3-2026_vi_r4_p7.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; VND"
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_period": "Q3",
+   "item_id": "net_sales",
+   "stored_value_vnd": 9671764051702,
+   "document": "GEE_Q3-2026_en_r4.pdf",
+   "pdf_page": 11,
+   "rendered_image": "scratch_work/ocr/GEE_Q3-2026_en_r4_p11.png",
+   "column_checked": "Quarter III 2026 (standalone), code 10",
+   "result": "MATCH",
+   "note": "printed value read from the rendered page image and compared digit by digit with the stored value; VND"
+  }
+ ]
+}

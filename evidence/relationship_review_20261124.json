@@ -1,0 +1,254 @@
+{
+ "schema": "relationship-review-1",
+ "reviewed": "2026-11-24",
+ "reviewer": "claude-code (semantic reading of each quote, not owner review)",
+ "types": [
+  "OWNERSHIP",
+  "CUSTOMER",
+  "SUPPLIER",
+  "INPUT_MATERIAL",
+  "STRATEGIC_PARTNER",
+  "OTHER_RELATIONSHIP"
+ ],
+ "rules": "VERIFIED only when the quote text itself states the relationship and its type; WEAK and UNCLEAR stay UNVERIFIED. OWNERSHIP is never a customer / supplier relation.",
+ "items": [
+  {
+   "ticker": "FPT",
+   "counterparty_startswith": "FPT Telecom",
+   "type": "OWNERSHIP",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote states the ownership percentage"
+  },
+  {
+   "ticker": "GAS",
+   "counterparty_startswith": "Tập đoàn Dầu khí",
+   "type": "OWNERSHIP",
+   "semantic_status": "SUPPORTED",
+   "reason": "profile says GAS is a member unit of PVN (parent group); PVN is not in the universe"
+  },
+  {
+   "ticker": "LPB",
+   "counterparty_startswith": "Viettel",
+   "type": "OTHER_RELATIONSHIP",
+   "semantic_status": "UNCLEAR",
+   "reason": "quote only lists national organisations; the role (customer, shareholder, partner) is not stated"
+  },
+  {
+   "ticker": "LPB",
+   "counterparty_startswith": "EVN",
+   "type": "OTHER_RELATIONSHIP",
+   "semantic_status": "UNCLEAR",
+   "reason": "same sentence as Viettel; role not stated"
+  },
+  {
+   "ticker": "MCH",
+   "counterparty_startswith": "Masan Group",
+   "type": "OWNERSHIP",
+   "semantic_status": "WEAK",
+   "reason": "quote shows MCH's platform sits inside the Masan Group; the ownership percentage is not quoted"
+  },
+  {
+   "ticker": "MSR",
+   "counterparty_startswith": "H.C. Starck",
+   "type": "STRATEGIC_PARTNER",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote states technology transfer from H.C. Starck; date of the transfer not stated"
+  },
+  {
+   "ticker": "NVB",
+   "counterparty_startswith": "Tập đoàn Dệt may",
+   "type": "CUSTOMER",
+   "semantic_status": "UNCLEAR",
+   "reason": "quote is a bare name; nothing says the entity is a borrower or customer"
+  },
+  {
+   "ticker": "NVB",
+   "counterparty_startswith": "Công ty Cổ phần Đại lý",
+   "type": "CUSTOMER",
+   "semantic_status": "UNCLEAR",
+   "reason": "quote is a bare name; role not stated"
+  },
+  {
+   "ticker": "NVB",
+   "counterparty_startswith": "Công ty Cổ phần Năng lượng",
+   "type": "CUSTOMER",
+   "semantic_status": "UNCLEAR",
+   "reason": "quote is a bare name; role not stated"
+  },
+  {
+   "ticker": "NVB",
+   "counterparty_startswith": "Sun Group",
+   "type": "STRATEGIC_PARTNER",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote names Sun Group a strategic partner"
+  },
+  {
+   "ticker": "PLX",
+   "counterparty_startswith": "Vitol",
+   "type": "SUPPLIER",
+   "semantic_status": "SUPPORTED",
+   "reason": "line of the trade-payables-by-supplier note"
+  },
+  {
+   "ticker": "PLX",
+   "counterparty_startswith": "ExxonMobil",
+   "type": "SUPPLIER",
+   "semantic_status": "SUPPORTED",
+   "reason": "line of the trade-payables-by-supplier note"
+  },
+  {
+   "ticker": "POW",
+   "counterparty_startswith": "PV Gas",
+   "type": "SUPPLIER",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote concerns the gas supply plan for the power plants"
+  },
+  {
+   "ticker": "SAB",
+   "counterparty_startswith": "Krones",
+   "type": "SUPPLIER",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote: production equipment is imported from Krones AG and KHS (capital equipment, not an input material)"
+  },
+  {
+   "ticker": "SSB",
+   "counterparty_startswith": "Petrolimex",
+   "type": "STRATEGIC_PARTNER",
+   "semantic_status": "WEAK",
+   "reason": "quote lists partners the bank connects with; the nature of the link is not stated"
+  },
+  {
+   "ticker": "SSI",
+   "counterparty_startswith": "HDBank",
+   "type": "CUSTOMER",
+   "semantic_status": "SUPPORTED",
+   "reason": "SSI advised the bond offering of HDBank"
+  },
+  {
+   "ticker": "SSI",
+   "counterparty_startswith": "VietinBank",
+   "type": "CUSTOMER",
+   "semantic_status": "SUPPORTED",
+   "reason": "SSI advised bond issuances of VietinBank"
+  },
+  {
+   "ticker": "SSI",
+   "counterparty_startswith": "Vinamilk",
+   "type": "CUSTOMER",
+   "semantic_status": "UNCLEAR",
+   "reason": "quote is a list of names without the role of each"
+  },
+  {
+   "ticker": "SSI",
+   "counterparty_startswith": "BIDV",
+   "type": "CUSTOMER",
+   "semantic_status": "UNCLEAR",
+   "reason": "quote is a list of names without the role of each"
+  },
+  {
+   "ticker": "SSI",
+   "counterparty_startswith": "FPT Group",
+   "type": "STRATEGIC_PARTNER",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote states a collaboration with FPT Group"
+  },
+  {
+   "ticker": "TCB",
+   "counterparty_startswith": "Techcom Securities",
+   "type": "OWNERSHIP",
+   "semantic_status": "WEAK",
+   "reason": "quote only reports the IPO of TCX; the stake is not quoted"
+  },
+  {
+   "ticker": "TCB",
+   "counterparty_startswith": "Manulife",
+   "type": "STRATEGIC_PARTNER",
+   "semantic_status": "SUPPORTED",
+   "reason": "bancassurance partnership figure quoted"
+  },
+  {
+   "ticker": "TPB",
+   "counterparty_startswith": "Tập đoàn Công nghệ FPT",
+   "type": "OWNERSHIP",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote lists strategic shareholders"
+  },
+  {
+   "ticker": "TPB",
+   "counterparty_startswith": "Tập đoàn Vàng bạc",
+   "type": "OWNERSHIP",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote lists strategic shareholders"
+  },
+  {
+   "ticker": "TPB",
+   "counterparty_startswith": "Tổng Công ty Tái bảo hiểm",
+   "type": "OWNERSHIP",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote lists strategic shareholders"
+  },
+  {
+   "ticker": "VEA",
+   "counterparty_startswith": "Toyota",
+   "type": "OWNERSHIP",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote: VEA is a partner in joint ventures including Toyota Vietnam (joint-venture stake)"
+  },
+  {
+   "ticker": "VEA",
+   "counterparty_startswith": "Vietnam Suzuki",
+   "type": "OWNERSHIP",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote: VEA is a partner in joint ventures including Vietnam Suzuki"
+  },
+  {
+   "ticker": "VHM",
+   "counterparty_startswith": "Vingroup",
+   "type": "OWNERSHIP",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote: Vingroup JSC is the company's parent"
+  },
+  {
+   "ticker": "VHM",
+   "counterparty_startswith": "Bao Viet",
+   "type": "STRATEGIC_PARTNER",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote: Vinhomes has partnered with Bao Viet"
+  },
+  {
+   "ticker": "VIC",
+   "counterparty_startswith": "Vinhomes",
+   "type": "OWNERSHIP",
+   "semantic_status": "WEAK",
+   "reason": "evidence is a group structure chart, no stake quoted"
+  },
+  {
+   "ticker": "VIC",
+   "counterparty_startswith": "Vinpearl",
+   "type": "OWNERSHIP",
+   "semantic_status": "WEAK",
+   "reason": "evidence is a group structure chart, no stake quoted"
+  },
+  {
+   "ticker": "VIC",
+   "counterparty_startswith": "Vincom Retail",
+   "type": "OWNERSHIP",
+   "semantic_status": "UNCLEAR",
+   "reason": "the annual report calls VRE an associate on one page and a subsidiary on another"
+  },
+  {
+   "ticker": "VPB",
+   "counterparty_startswith": "VPBankS",
+   "type": "OWNERSHIP",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote lists VPBankS among the subsidiaries"
+  },
+  {
+   "ticker": "VPB",
+   "counterparty_startswith": "SMBC",
+   "type": "STRATEGIC_PARTNER",
+   "semantic_status": "SUPPORTED",
+   "reason": "quote: partnership with SMBC"
+  }
+ ]
+}

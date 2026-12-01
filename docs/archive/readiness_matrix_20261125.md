@@ -1,0 +1,54 @@
+| Ticker | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|
+| VIC | UNRE --- | UNRE --- | VERI MMM | VERI MMM |
+| VHM | UNRE --- | UNRE --- | VERI MMM | INVA XMM |
+| VCB | UNRE --- | UNRE --- | VERI MMM | VERI MMM |
+| BID | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| CTG | UNRE --- | UNRE --- | PART PPM | PART PPM |
+| TCB | UNRE --- | UNRE --- | VERI MMM | VERI MMM |
+| VGI | UNRE --- | UNRE --- | PART M-M | PART M-M |
+| VPB | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| MBB | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| HPG | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| GAS | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| MCH | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| VPL | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| HDB | UNRE --- | UNRE --- | VERI MMM | VERI MMM |
+| ACV | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| BSR | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| STB | UNRE --- | UNRE --- | PART MPM | PART MPM |
+| GVR | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| VNM | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| ACB | UNRE --- | UNRE --- | VERI MMM | VERI MMM |
+| MSN | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| MWG | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| LPB | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| VJC | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| FPT | UNRE --- | UNRE --- | PART MM- | PART MM- |
+| TCX | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| MVN | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| VCK | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| HVN | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| MSR | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| KSF | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| MSB | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| SSI | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| SHB | UNRE --- | UNRE --- | VERI MMM | VERI MMM |
+| VRE | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| SAB | UNRE --- | UNRE --- | PART PM- | PART PM- |
+| VIB | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| SSB | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| VEA | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| BVH | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| NVB | UNRE --- | UNRE --- | PART M-- | PART M-- |
+| VPX | UNRE --- | UNRE --- | UNRE --- | PART M-- |
+| GEE | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| PLX | UNRE --- | UNRE --- | VERI MMM | VERI MMM |
+| FOX | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| TPB | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| BCM | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| POW | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| THD | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+| GMD | UNRE --- | UNRE --- | UNRE --- | UNRE --- |
+
+Cells: UNRE = unreconciled, PART = partially reconciled, VERI = verified audit (all three statements matched on material lines), INVA = invalid. Letters: balance sheet, income statement, cash flow (M matched material lines, P partial, X mismatch, - nothing compared).

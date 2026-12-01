@@ -1,0 +1,916 @@
+{
+  "pack_id": "developments_materials_health_v1",
+  "prepared_at": "2026-11-22",
+  "prepared_by": "research agent materials_health (owner review pending)",
+  "scope_note": "Developments of HSG, DGC, DPM, GVR, BMP, DHG, IMP, DBD from official company documents (FY2025 annual reports, 2026 AGM documents) downloaded from company websites. Exchange disclosures and later announcements were searched only where stated in each review. Statuses are as of each document. Page numbers are PDF page indexes.",
+  "documents": [
+    {
+      "id": "DHG_AR2025",
+      "ticker": "DHG",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "DHG Pharma - Báo cáo thường niên 2025",
+      "source_url": "https://dhgpharma.com.vn/sites/default/files/2026-04/VN-Annual-Report-2025.pdf",
+      "source_page_url": "https://dhgpharma.com.vn",
+      "publication_date": null,
+      "publication_date_basis": "Exact date not stated; the file is in the company's upload folder 2026-04 (April 2026).",
+      "file_name": "DHG_AR2025.pdf",
+      "sha256": "3a834bf068c3f53e75881bf90a8040540be91db3ac5a020e5df63d2bb18a77b0"
+    },
+    {
+      "id": "HSG_AGM2026_EN",
+      "ticker": "HSG",
+      "fiscal_year": 2025,
+      "document_type": "agm_document",
+      "language": "en",
+      "title": "Hoa Sen Group - Documents of the Annual General Meeting of Shareholders for FY 2024-2025 (held in FY 2025-2026)",
+      "source_url": "https://hoasengroup.vn/wp-content/uploads/2026/02/document-agm-fy-2025-2026.pdf",
+      "source_page_url": "https://hoasengroup.vn",
+      "publication_date": null,
+      "publication_date_basis": "Exact date not stated; the file is in the company's upload folder 2026/02 (February 2026), before the AGM. HSG's fiscal year runs from 1 October to 30 September. The FY2024-2025 annual report itself was not obtained.",
+      "file_name": "HSG_AGM2026.pdf",
+      "sha256": "66de6cb26e1fd24f22f4d30273b474cfda5e5a3e2882c94bc4da4336d94548f9"
+    },
+    {
+      "id": "DPM_AR2025",
+      "ticker": "DPM",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "PVFCCo - Phú Mỹ - Báo cáo thường niên 2025",
+      "source_url": "https://dpm.vn/public_folder/files_upload/202608/20260412-dpm-ar2025---vn---final-1pdf1786088933.pdf",
+      "source_page_url": "https://dpm.vn/bao-cao-thuong-nien/bao-cao-thuong-nien-2025-1335",
+      "publication_date": "2026-04-12",
+      "publication_date_basis": "Date prefix 20260412 in the official file name; a secondary source says the report was posted on dpm.vn from 13/04/2026 (not checked against the disclosure notice).",
+      "file_name": "DPM_AR2025.pdf",
+      "sha256": "060712c6690b73e1884f4b9fed06f41465f55fa13de8d6fbbcf79c54d11b486a"
+    },
+    {
+      "id": "GVR_AR2025",
+      "ticker": "GVR",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Tập đoàn Công nghiệp Cao su Việt Nam - Báo cáo thường niên 2025",
+      "source_url": "https://vrg.vn/wp-content/uploads/2026/04/Bao-cao-thuong-nien-2025.pdf",
+      "source_page_url": "https://vrg.vn/quan-he-co-dong/bao-cao-thuong-nien/",
+      "publication_date": null,
+      "publication_date_basis": "Exact date not stated in the file; upload folder 2026/04; a secondary source lists the disclosure as 19/04/2026 (not checked).",
+      "file_name": "GVR_AR2025.pdf",
+      "sha256": "bec46feaabb2d8865d2b6a7ab10b27821d68de7ef0ad516d86dfd21d4084542e"
+    },
+    {
+      "id": "IMP_AR2025",
+      "ticker": "IMP",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Imexpharm - Báo cáo thường niên 2025",
+      "source_url": "https://www.imexpharm.com/Data/Sites/1/media/ir/ar-sr-2025/imp_bao_cao_thuong_nien_2025_vn.pdf",
+      "source_page_url": "https://www.imexpharm.com/nha-dau-tu/bao-cao-thuong-nien-phat-trien-ben-vung/bao-cao-thuong-nien",
+      "publication_date": null,
+      "publication_date_basis": "Exact date not stated; downloaded 2026-11-22 from the company's investor page.",
+      "file_name": "IMP_AR2025.pdf",
+      "sha256": "a1a6c7d6a3ae07d551e3fd7eb0f031b1c9b9fb4e0817dded3bd5e86f5d3883ee"
+    },
+    {
+      "id": "DBD_AR2025",
+      "ticker": "DBD",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Bidiphar - Báo cáo thường niên năm 2025",
+      "source_url": "https://bidiphar.com/wp-content/uploads/2026/04/bao-cao-thuong-nien-nam-2025-1776174082.pdf",
+      "source_page_url": "https://bidiphar.com/bao-cao-thuong-nien-nam-2025/",
+      "publication_date": "2026-04-14",
+      "publication_date_basis": "Upload folder 2026/04 and Unix timestamp 1776174082 in the file name (14 April 2026); not checked against a disclosure notice.",
+      "file_name": "DBD_AR2025.pdf",
+      "sha256": "506d09cf21402ecffae136397e1ae06214df11bcd732bdb962fb678d80239cbc"
+    },
+    {
+      "id": "BMP_AR2025",
+      "ticker": "BMP",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Nhựa Bình Minh - Báo cáo thường niên 2025",
+      "source_url": "https://binhminhplastic.com.vn/Data/Sites/1/media/co-dong/bctn/20260414---bmp---bctn-nam-2025-tieng-viet.pdf",
+      "source_page_url": "https://binhminhplastic.com.vn/co-dong/bctn",
+      "publication_date": "2026-04-14",
+      "publication_date_basis": "Date prefix 20260414 in the official file name.",
+      "file_name": "BMP_AR2025.pdf",
+      "sha256": "1ea2c46deda17c5b246262faa49b658856f175b44ff27bd65cf5d25442be04a4"
+    }
+  ],
+  "developments": [
+    {
+      "development_id": "DHG-BETALACTAM-EU-GMP",
+      "ticker": "DHG",
+      "name": "Nhà máy dược phẩm Betalactam tại Hậu Giang đạt chuẩn EU-GMP",
+      "kind": "factory_capacity",
+      "location": "Khu công nghiệp Tân Phú Thạnh (Hậu Giang cũ, nay thuộc Cần Thơ)",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Nhà máy Betalactam mới (thuốc kháng sinh nhóm Penicillin và Cephalosporin dạng uống) khởi công năm 2022, đi vào hoạt động năm 2025 với 4 dây chuyền Penicillin và 4 dây chuyền Cephalosporin, và được chứng nhận EU-GMP ngày 2 tháng 9 năm 2025.",
+      "why_it_matters_vi": "Chuẩn EU-GMP cho phép sản phẩm của nhà máy cạnh tranh ở nhóm thuốc chất lượng cao trong kênh bệnh viện, nơi chính sách ưu tiên thuốc nội đạt chuẩn EU-GMP hoặc tương đương; đồng thời mở đường xuất khẩu.",
+      "affected_factors": [
+        "revenue",
+        "capacity",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Thuốc sản xuất trên dây chuyền EU-GMP thường được xếp vào nhóm đấu thầu cao hơn và có thể bán giá tốt hơn, nên doanh thu và biên lợi nhuận có thể cải thiện nếu nhà máy chạy đủ công suất; ngược lại khấu hao của nhà máy mới làm tăng giá vốn khi sản lượng còn thấp.",
+      "investment": null,
+      "capacity": {
+        "value_text": "Penicillin: 04 dây chuyền; Cephalosporin: 04 dây chuyền",
+        "source_ref": "S2"
+      },
+      "timeline": {
+        "value_text": "EU-GMP ngày 02/09/2025; Cục Quản Lý Dược công bố ngày 19/09/2025",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "2022: khởi công nhà máy Betalactam mới (S1)",
+        "2025: nhà máy đi vào hoạt động (S2)",
+        "02/09/2025: đạt chứng nhận EU-GMP; 19/09/2025: Cục Quản lý Dược công bố (S3)"
+      ],
+      "risks_vi": [
+        "Nhà máy mới chưa chạy đủ công suất làm khấu hao trên mỗi sản phẩm cao",
+        "Cạnh tranh từ các doanh nghiệp dược khác cũng đạt EU-GMP trong kênh bệnh viện",
+        "Kết quả đấu thầu thuốc ở bệnh viện khó dự đoán"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tổng vốn đầu tư và công suất (số đơn vị sản phẩm mỗi năm) của nhà máy Betalactam.",
+        "Báo cáo ghi ngày chứng nhận EU-GMP là 2 tháng 9 năm 2025 (tr. 29) nhưng trang giới thiệu nhà máy ghi 'chứng nhận lần đầu vào tháng 10/2025' (tr. 16)."
+      ],
+      "explanation": {
+        "what_happened": "Nhà máy Betalactam mới của DHG Pharma đi vào hoạt động năm 2025 và đạt chứng nhận EU-GMP ngày 2 tháng 9 năm 2025.",
+        "meaning": "EU-GMP là bộ tiêu chuẩn thực hành sản xuất thuốc tốt của châu Âu; đạt chuẩn này nghĩa là nhà máy sản xuất thuốc theo quy trình chất lượng ngang các nước phát triển.",
+        "why_it_matters": "Kháng sinh Betalactam là nhóm thuốc dùng nhiều; khi được sản xuất trên dây chuyền EU-GMP, sản phẩm có thể tham gia nhóm thầu cao hơn ở bệnh viện, nơi chính sách ưu tiên thuốc nội đạt chuẩn.",
+        "affected_factor": "Doanh thu kênh bệnh viện và xuất khẩu; giá bán; chi phí khấu hao của nhà máy mới.",
+        "when": "Từ năm 2025 khi nhà máy hoạt động và được chứng nhận; hiệu quả phụ thuộc vào các kỳ đấu thầu tiếp theo.",
+        "confirmed": "Năm khởi công, năm hoạt động, số dây chuyền và ngày chứng nhận do chính công ty công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Tổng vốn đầu tư, công suất thực tế và doanh thu mà nhà máy mang lại chưa được công bố.",
+        "risks": "Công suất sử dụng thấp, cạnh tranh trong đấu thầu và thay đổi chính sách mua thuốc."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2022",
+          "source_ref": "S1",
+          "note": "construction of the new Betalactam plant started"
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-09-02",
+          "source_ref": "S3",
+          "note": "plant in operation in 2025 (S2); EU-GMP certificate 02/09/2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "DHG_AR2025",
+          "page": 9,
+          "quote": "2022 Khởi công xây dựng nhà máy mới Betalactam đạt tiêu chuẩn toàn cầu."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "DHG_AR2025",
+          "page": 16,
+          "quote": "NHÀ MÁY DƯỢC PHẨM BETALACTAM TẠI HẬU GIANG (THEO ĐỊA GIỚI CŨ) Năm đi vào hoạt động: 2025 Tiêu chuẩn: EU-GMP (chứng nhận lần đầu vào tháng 10/2025) Sản phẩm: Dược phẩm Betalactam (uống dạng rắn) Số dây chuyền: Penicillin: 04 dây chuyền Cephalosporin: 04 dây chuyền"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "DHG_AR2025",
+          "page": 29,
+          "quote": "Nhà máy Betalactam đạt chứng nhận EU-GMP ngày 02/09/2025 và được Cục Quản Lý Dược công bố đạt EU-GMP ngày 19/09/2025."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "DHG_AR2025",
+          "page": 22,
+          "quote": "Nhờ chính sách ưu tiên thuốc sản xuất trong nước và doanh nghiệp liên tục đạt chuẩn EU - GMP hoặc tương đương, thuốc nội đang dần phá vỡ thế áp đảo của thuốc ngoại trong kênh bệnh viện."
+        }
+      ]
+    },
+    {
+      "development_id": "HSG-HOA-SEN-HOME-SPINOFF",
+      "ticker": "HSG",
+      "name": "Tách mảng phân phối vật liệu xây dựng thành Công ty Cổ phần Hoa Sen Home, định hướng niêm yết",
+      "kind": "new_segment",
+      "location": "Việt Nam (hệ thống cửa hàng toàn quốc)",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Hoa Sen Group thành lập Công ty Cổ phần Hoa Sen Home ngày 5 tháng Một năm 2026, ban đầu sở hữu 99% cổ phần, để quản lý chuỗi siêu thị vật liệu xây dựng và nội thất (hơn 400 điểm bán, trong đó cửa hàng Hoa Sen Home thứ 120 đã hoạt động). Kế hoạch 5 năm: ổn định hoạt động, trở thành công ty đại chúng và niêm yết.",
+      "why_it_matters_vi": "Mảng bán lẻ vật liệu xây dựng giúp Hoa Sen bán thêm nhiều sản phẩm ngoài tôn thép (gạch, ngói, thiết bị vệ sinh mang thương hiệu riêng). Tách thành công ty riêng giúp đo lường hiệu quả mảng này rõ hơn và có thể huy động vốn riêng khi niêm yết.",
+      "affected_factors": [
+        "revenue",
+        "margin",
+        "competitive_position",
+        "cash_flow"
+      ],
+      "effect_vi": "Nếu Hoa Sen Home bán thêm nhiều sản phẩm có biên lợi nhuận cao hơn tôn thép, biên lợi nhuận chung có thể cải thiện; khi niêm yết và bán bớt cổ phần, tập đoàn có thể thu tiền mặt nhưng tỷ lệ sở hữu giảm.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "Established on January 5, 2026; listing plan within the next 5 years",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Mạng lưới đạt cửa hàng Hoa Sen Home thứ 120 (S3)",
+        "05/01/2026: thành lập Công ty Cổ phần Hoa Sen Home, HSG sở hữu 99% (S1)",
+        "Trong 5 năm tới: trở thành công ty đại chúng và niêm yết (S2)"
+      ],
+      "risks_vi": [
+        "Nhu cầu xây dựng nhà ở dân dụng yếu làm giảm doanh số cửa hàng",
+        "Chi phí thuê mặt bằng và vận hành cửa hàng cao",
+        "Kế hoạch niêm yết có thể chậm hoặc không thực hiện"
+      ],
+      "uncertainties_vi": [
+        "Tài liệu không nêu vốn điều lệ, doanh thu hay lợi nhuận riêng của Hoa Sen Home.",
+        "Thời điểm niêm yết chỉ được nêu chung là trong 5 năm tới."
+      ],
+      "explanation": {
+        "what_happened": "Ngày 5 tháng Một năm 2026, Hoa Sen Group thành lập Công ty Cổ phần Hoa Sen Home để quản lý mảng phân phối vật liệu xây dựng và nội thất; tập đoàn sở hữu 99% ở giai đoạn đầu.",
+        "meaning": "Chuỗi cửa hàng Hoa Sen Home trước đây là một bộ phận bên trong tập đoàn; nay nó trở thành một công ty con riêng, có thể tự huy động vốn và sau này niêm yết.",
+        "why_it_matters": "Hoa Sen kiếm tiền chủ yếu từ tôn thép, vốn biến động theo giá thép; bán lẻ thêm gạch, ngói, thiết bị vệ sinh giúp đa dạng nguồn thu.",
+        "affected_factor": "Doanh thu và biên lợi nhuận mảng phân phối; dòng tiền nếu sau này bán bớt cổ phần.",
+        "when": "Công ty con đã thành lập năm 2026; kế hoạch đại chúng và niêm yết trong 5 năm tới.",
+        "confirmed": "Ngày thành lập, tỷ lệ sở hữu 99% và kế hoạch 5 năm do Hội đồng quản trị báo cáo trong tài liệu đại hội cổ đông.",
+        "uncertain": "Quy mô vốn, kết quả kinh doanh riêng và thời điểm niêm yết cụ thể.",
+        "risks": "Thị trường xây dựng dân dụng chậm lại, chi phí vận hành cửa hàng, kế hoạch niêm yết bị lùi."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2026-01-05",
+          "source_ref": "S1",
+          "note": "subsidiary established; listing is a 5-year plan, not yet started"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HSG_AGM2026_EN",
+          "page": 37,
+          "quote": "Hoa Sen Home Corporation was established on January 5, 2026. In which, Hoa Sen Group owns 99% of the total shares in Hoa Sen Home Corporation in the initial stage."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HSG_AGM2026_EN",
+          "page": 37,
+          "quote": "Plan for the next 5 years: Hoa Sen Home Corporation will gradually stabilize operations, become a public company, and be listed on the stock exchange."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "HSG_AGM2026_EN",
+          "page": 13,
+          "quote": "Launched exclusive product lines under the Hoa Sen Home Network, including Lustileceramic tiles, Lustime roof tiles, and Tuslo sanitary ware; and put into operation the 120th Hoa Sen Home outlets among more than 400 retail stores nationwide."
+        }
+      ]
+    },
+    {
+      "development_id": "HSG-MAG-SHIELD-ZAM",
+      "ticker": "HSG",
+      "name": "Tôn mạ hợp kim kẽm - nhôm - magie Hoa Sen Mag Shield tại Nhà máy Hoa Sen Nghệ An",
+      "kind": "new_segment",
+      "location": "Nhà máy Hoa Sen Nghệ An",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Tháng Tám năm 2025, Hoa Sen sản xuất thành công và chính thức ra mắt cuộn thép mạ hợp kim kẽm - nhôm - magie đầu tiên mang thương hiệu Hoa Sen Mag Shield tại Nhà máy Hoa Sen Nghệ An.",
+      "why_it_matters_vi": "Đây là dòng tôn cao cấp, chống ăn mòn tốt hơn tôn mạ thông thường; sản phẩm cao cấp thường có giá bán và biên lợi nhuận cao hơn, giúp Hoa Sen bớt phụ thuộc vào cạnh tranh giá ở tôn phổ thông.",
+      "affected_factors": [
+        "revenue",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu được thị trường đón nhận, sản phẩm mới có thể nâng giá bán bình quân và biên lợi nhuận gộp của mảng tôn.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "August 2025: first coil produced and officially launched",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Tháng 8/2025: sản xuất và ra mắt cuộn tôn Mag Shield đầu tiên (S1)",
+        "Hội đồng quản trị giám sát việc ra mắt dòng sản phẩm mới (S2)"
+      ],
+      "risks_vi": [
+        "Khách hàng chưa quen sản phẩm mới, sản lượng bán thấp",
+        "Đối thủ cũng ra mắt sản phẩm tương tự",
+        "Giá kẽm, nhôm và thép cán nóng đầu vào biến động"
+      ],
+      "uncertainties_vi": [
+        "Tài liệu không nêu công suất dây chuyền, vốn đầu tư hay sản lượng bán của sản phẩm Mag Shield."
+      ],
+      "explanation": {
+        "what_happened": "Tháng Tám năm 2025, Hoa Sen ra mắt tôn mạ hợp kim kẽm - nhôm - magie Hoa Sen Mag Shield sản xuất tại Nghệ An.",
+        "meaning": "Lớp mạ có thêm magie giúp tôn bền hơn trong môi trường ẩm, mặn; đây là sản phẩm cao cấp hơn tôn mạ kẽm hoặc nhôm kẽm thông thường.",
+        "why_it_matters": "Tôn phổ thông cạnh tranh chủ yếu bằng giá; sản phẩm khác biệt có thể bán giá cao hơn và giữ khách hàng tốt hơn.",
+        "affected_factor": "Giá bán bình quân, biên lợi nhuận gộp và thị phần mảng tôn.",
+        "when": "Đã ra mắt năm 2025; tác động phụ thuộc tốc độ bán hàng các năm sau.",
+        "confirmed": "Việc sản xuất thành công và ra mắt do công ty nêu trong tài liệu đại hội cổ đông.",
+        "uncertain": "Công suất, sản lượng bán và mức giá của sản phẩm.",
+        "risks": "Nhu cầu thấp, cạnh tranh, giá nguyên liệu kim loại biến động."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-08",
+          "source_ref": "S1",
+          "note": "first coil produced and launched"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HSG_AGM2026_EN",
+          "page": 13,
+          "quote": "August 2025: Hoa Sen Group successfully produced and officially launched its first Zinc-Aluminum-Magnesium alloy coated steel coil under the Hoa Sen Mag Shield brand at the Hoa Sen Nghe An Plant."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HSG_AGM2026_EN",
+          "page": 30,
+          "quote": "Supervising the launch of new product lines, especially high-quality MAG SHIELD products and exclusive Hoa Sen Home brand products, creating competitive advantages and expanding market share."
+        }
+      ]
+    },
+    {
+      "development_id": "HSG-PLASTICS-STRATEGIC-INVESTOR",
+      "ticker": "HSG",
+      "name": "Phát hành cổ phần Công ty Cổ phần Nhựa Hoa Sen cho nhà đầu tư chiến lược",
+      "kind": "ma_investment",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Hoa Sen đang làm thủ tục để Công ty Cổ phần Nhựa Hoa Sen (tập đoàn sở hữu 99,95%) phát hành cổ phần cho nhà đầu tư chiến lược, nhằm huy động vốn và tái cấu trúc nguồn lực theo chủ trương đại hội cổ đông đã thông qua.",
+      "why_it_matters_vi": "Nhà đầu tư chiến lược có thể mang thêm vốn và kinh nghiệm cho mảng ống nhựa; đồng thời tỷ lệ sở hữu của Hoa Sen tại công ty nhựa sẽ giảm.",
+      "affected_factors": [
+        "cash_flow",
+        "debt",
+        "competitive_position"
+      ],
+      "effect_vi": "Vốn mới vào công ty con có thể giảm nhu cầu vay của tập đoàn; phần lợi nhuận mảng nhựa thuộc về cổ đông Hoa Sen sẽ giảm theo tỷ lệ sở hữu.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "Đại hội cổ đông đã thông qua chủ trương; đang làm thủ tục phát hành (S1)"
+      ],
+      "risks_vi": [
+        "Không tìm được nhà đầu tư phù hợp hoặc giá phát hành thấp",
+        "Thủ tục kéo dài"
+      ],
+      "uncertainties_vi": [
+        "Tài liệu không nêu tên nhà đầu tư, số cổ phần, giá phát hành hay thời điểm."
+      ],
+      "explanation": {
+        "what_happened": "Hoa Sen đang tiến hành thủ tục để công ty con Nhựa Hoa Sen phát hành cổ phần cho nhà đầu tư chiến lược.",
+        "meaning": "Công ty con bán cổ phần mới cho một đối tác lớn; đối tác góp tiền và trở thành cổ đông của công ty nhựa.",
+        "why_it_matters": "Mảng nhựa có thêm vốn để phát triển mà tập đoàn không phải vay thêm, nhưng tập đoàn không còn nắm gần như toàn bộ công ty nhựa.",
+        "affected_factor": "Dòng tiền huy động, nợ vay và phần lợi nhuận thuộc cổ đông công ty mẹ.",
+        "when": "Chưa có thời điểm cụ thể; đang làm thủ tục.",
+        "confirmed": "Chủ trương đã được đại hội cổ đông thông qua và đang làm thủ tục, theo báo cáo của Hội đồng quản trị.",
+        "uncertain": "Nhà đầu tư, giá phát hành, số lượng cổ phần và thời gian hoàn tất.",
+        "risks": "Giao dịch có thể không hoàn tất hoặc giá phát hành không thuận lợi."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2026",
+          "source_ref": "S1",
+          "note": "policy approved by the GMS; procedures in progress (as of the 2026 AGM documents)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HSG_AGM2026_EN",
+          "page": 37,
+          "quote": "Proceeding with necessary procedures to issue shares to strategic investors, aiming to mobilize capital and restructure resources according to the policy approved by the GMS."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HSG_AGM2026_EN",
+          "page": 14,
+          "quote": "Hoa Sen Plastics Joint Stock Company (99,95% owned by Hoa Sen Group)"
+        }
+      ]
+    },
+    {
+      "development_id": "DPM-H2O2-PLANT",
+      "ticker": "DPM",
+      "name": "Dự án Nhà máy sản xuất Oxy già (H2O2)",
+      "kind": "factory_capacity",
+      "location": "Phú Mỹ (theo báo cáo, chưa nêu địa điểm cụ thể)",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "PVFCCo đã phê duyệt báo cáo nghiên cứu khả thi (FS) của dự án nhà máy sản xuất oxy già (H2O2) và đang thẩm định kế hoạch lựa chọn nhà cung cấp; đây là dự án hóa chất trọng tâm, được ưu tiên hơn dự án Melamine (đã tạm dừng nghiên cứu).",
+      "why_it_matters_vi": "PVFCCo xác định hóa chất là trụ cột tăng trưởng mới giai đoạn 2025-2035 bên cạnh phân bón. Doanh thu phân bón (urê) phụ thuộc mạnh vào giá khí đầu vào và giá urê thế giới; thêm sản phẩm hóa chất giúp đa dạng nguồn thu.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "capacity",
+        "competitive_position"
+      ],
+      "effect_vi": "Trong giai đoạn đầu tư, dự án làm tăng chi đầu tư; khi nhà máy chạy, doanh thu hóa chất tăng thêm, biên lợi nhuận phụ thuộc giá bán H2O2 và chi phí nguyên liệu.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "2025: phê duyệt FS; đang thẩm định kế hoạch lựa chọn nhà cung cấp (S1)",
+        "Thành viên HĐQT độc lập đề nghị đẩy nhanh tiến độ dự án (S3)"
+      ],
+      "risks_vi": [
+        "Giải ngân chậm: năm 2025 tổng công ty chỉ giải ngân 358,5 tỷ đồng, đạt 34% kế hoạch đầu tư",
+        "Giá bán H2O2 và nhu cầu thị trường biến động",
+        "Thủ tục pháp lý đầu tư kéo dài"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu công suất, tổng mức đầu tư, địa điểm cụ thể hay thời điểm vận hành dự kiến."
+      ],
+      "explanation": {
+        "what_happened": "PVFCCo đã phê duyệt báo cáo nghiên cứu khả thi cho nhà máy sản xuất oxy già (H2O2) và đang chọn nhà cung cấp.",
+        "meaning": "Oxy già là hóa chất dùng trong công nghiệp (tẩy trắng giấy, dệt, xử lý nước, điện tử); đây là sản phẩm mới ngoài phân bón của PVFCCo.",
+        "why_it_matters": "Lợi nhuận phân bón lên xuống theo giá urê và giá khí; mảng hóa chất có thể giúp doanh thu ổn định hơn.",
+        "affected_factor": "Chi đầu tư trong giai đoạn xây dựng; doanh thu và cơ cấu sản phẩm khi vận hành.",
+        "when": "Chưa có thời điểm vận hành được công bố; dự án mới ở bước sau phê duyệt FS.",
+        "confirmed": "Việc phê duyệt FS và đang thẩm định kế hoạch lựa chọn nhà cung cấp do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Công suất, vốn đầu tư, thời gian xây dựng và hiệu quả kinh tế.",
+        "risks": "Chậm giải ngân, thị trường hóa chất cạnh tranh, thủ tục pháp lý."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "feasibility study (FS) approved; supplier selection plan under appraisal"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "DPM_AR2025",
+          "page": 22,
+          "quote": "Dự án Nhà máy sản xuất Oxy già (H2O2): Đã phê duyệt FS, đang thẩm định KH lựa chọn nhà cung cấp làm cơ sở triển khai phê duyệt thực hiện theo quy định."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "DPM_AR2025",
+          "page": 10,
+          "quote": "PVFCCo định vị mảng hóa chất là trụ cột tăng trưởng mới giai đoạn 2025-2035 bên cạnh mảng phân bón."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "DPM_AR2025",
+          "page": 41,
+          "quote": "Cần tạo bước ngoặt về triển khai/giải ngân các dự án đầu tư, đẩy nhanh tiến độ triển khai dự án H2O2 và các dự án hóa chất mới."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "DPM_AR2025",
+          "page": 22,
+          "quote": "thực hiện giải ngân được 358,5 tỷ đồng đạt 34% kế hoạch năm theo tiến độ thực tế, tăng 39% so với năm 2024."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "DPM_AR2025",
+          "page": 22,
+          "quote": "HĐQT PVFCCo đã chấp thuận tạm dừng nghiên cứu dự án Melamine để tập trung nguồn lực cho dự án H2O2 đang triển khai và các dự án hóa chất tiềm năng tại Khu kinh tế Nghi Sơn trong chủ trương liên kết chuỗi giá trị của Tập đoàn."
+        }
+      ]
+    },
+    {
+      "development_id": "DPM-NSRP-CHEMICALS-MOU",
+      "ticker": "DPM",
+      "name": "Thỏa thuận hợp tác với Lọc hóa dầu Nghi Sơn (NSRP) về các dự án hóa chất",
+      "kind": "other",
+      "location": "Khu kinh tế Nghi Sơn (Thanh Hóa)",
+      "priority": "MEDIUM",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 15 tháng 11 năm 2025, tại Kuwait, PVFCCo và Công ty TNHH Lọc hóa dầu Nghi Sơn (NSRP) ký thỏa thuận hợp tác (MOU) để triển khai các dự án hóa chất như axit sunfuric (H2SO4, sản xuất từ khí H2S của nhà máy lọc dầu), NH3 và carbon black.",
+      "why_it_matters_vi": "Nếu thành dự án, PVFCCo có thể dùng phụ phẩm của nhà máy lọc dầu làm nguyên liệu, mở rộng sang hóa chất ở Nghi Sơn; công ty đã tạm dừng dự án Melamine để dồn nguồn lực cho các dự án hóa chất tiềm năng tại đây.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "competitive_position"
+      ],
+      "effect_vi": "Hiện mới là biên bản ghi nhớ, chưa có tác động tài chính; nếu triển khai, sẽ cần vốn đầu tư lớn và có thể tạo doanh thu hóa chất mới.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "MOU signed on 15/11/2025",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "15/11/2025: ký MOU tại Kuwait (S1)",
+        "PVFCCo theo sát kế hoạch của Petrovietnam và NSRP (S1)"
+      ],
+      "risks_vi": [
+        "MOU không ràng buộc, có thể không thành dự án",
+        "Phụ thuộc kế hoạch của Petrovietnam và NSRP",
+        "Tình hình tài chính và vận hành của nhà máy lọc dầu Nghi Sơn"
+      ],
+      "uncertainties_vi": [
+        "Chưa có công suất, vốn đầu tư, tỷ lệ góp vốn hay lịch trình."
+      ],
+      "explanation": {
+        "what_happened": "PVFCCo ký biên bản ghi nhớ với Lọc hóa dầu Nghi Sơn về việc cùng triển khai các dự án hóa chất (H2SO4, NH3, carbon black).",
+        "meaning": "Biên bản ghi nhớ là thỏa thuận ý định hợp tác, chưa phải quyết định đầu tư hay hợp đồng.",
+        "why_it_matters": "Đây có thể là bước đầu để PVFCCo mở rộng mảng hóa chất, tận dụng nguyên liệu sẵn có từ nhà máy lọc dầu.",
+        "affected_factor": "Chi đầu tư và doanh thu hóa chất trong dài hạn, nếu dự án được quyết định.",
+        "when": "Chưa có lịch trình; MOU ký tháng 11 năm 2025.",
+        "confirmed": "Ngày ký, địa điểm ký và danh sách sản phẩm dự kiến do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Dự án nào được chọn, quy mô, vốn và thời gian.",
+        "risks": "Thỏa thuận có thể không được triển khai."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025-11-15",
+          "source_ref": "S1",
+          "note": "MOU signed; no investment decision"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "DPM_AR2025",
+          "page": 22,
+          "quote": "Ngày 15/11/2025, tại Kuwait, PVFCCo và NSRP đã ký thỏa thuận hợp tác (MOU) về việc triển khai các dự án hoá chất như H2SO4, NH3, Carbon black,..."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "DPM_AR2025",
+          "page": 22,
+          "quote": "HĐQT PVFCCo đã chấp thuận tạm dừng nghiên cứu dự án Melamine để tập trung nguồn lực cho dự án H2O2 đang triển khai và các dự án hóa chất tiềm năng tại Khu kinh tế Nghi Sơn trong chủ trương liên kết chuỗi giá trị của Tập đoàn."
+        }
+      ]
+    },
+    {
+      "development_id": "GVR-HIEP-THANH-IP-PHASE1",
+      "ticker": "GVR",
+      "name": "Khu công nghiệp Hiệp Thạnh - giai đoạn 1 (Tây Ninh) trên đất cao su chuyển đổi",
+      "kind": "real_estate_project",
+      "location": "Xã Phước Thạnh, tỉnh Tây Ninh",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 19 tháng 12 năm 2025, Tập đoàn khởi công dự án hạ tầng Khu công nghiệp Hiệp Thạnh - giai đoạn 1, quy mô 495,17 ha, tổng vốn đầu tư 2.350 tỷ đồng, do Tập đoàn làm chủ đầu tư. Hiện Tập đoàn đầu tư vào 14 khu công nghiệp với hơn 4.200 ha đất chuyển đổi, tỷ lệ lấp đầy khoảng 86,7%.",
+      "why_it_matters_vi": "Chuyển đất trồng cao su thành khu công nghiệp cho thuê tạo nguồn thu lớn hơn nhiều so với trồng cao su trên cùng diện tích; đây là một trong ba trụ cột chiến lược của Tập đoàn.",
+      "affected_factors": [
+        "revenue",
+        "profit",
+        "cash_flow",
+        "capex"
+      ],
+      "effect_vi": "Khi xây xong hạ tầng và cho thuê đất, Tập đoàn thu tiền thuê (thường thu trước cho nhiều năm), làm tăng dòng tiền và lợi nhuận; trong giai đoạn xây dựng, chi đầu tư tăng và vườn cao su trên diện tích này không còn khai thác mủ.",
+      "investment": {
+        "value_text": "2.350 tỷ đồng (giai đoạn 1)",
+        "source_ref": "S2"
+      },
+      "capacity": {
+        "value_text": "495,17 ha (giai đoạn 1)",
+        "source_ref": "S2"
+      },
+      "timeline": {
+        "value_text": "Khởi công ngày 19/12/2025",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "19/12/2025: khởi công giai đoạn 1 (S1)"
+      ],
+      "risks_vi": [
+        "Thủ tục chuyển đổi mục đích sử dụng đất sang khu công nghiệp ngày càng chặt chẽ",
+        "Tốc độ cho thuê phụ thuộc dòng vốn đầu tư nước ngoài",
+        "Chậm giải phóng mặt bằng và xây dựng hạ tầng"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu thời điểm hoàn thành hạ tầng hay bắt đầu cho thuê, và không nêu quy mô các giai đoạn sau."
+      ],
+      "explanation": {
+        "what_happened": "Tập đoàn Cao su khởi công giai đoạn 1 Khu công nghiệp Hiệp Thạnh ở Tây Ninh, quy mô 495,17 ha, vốn 2.350 tỷ đồng.",
+        "meaning": "Tập đoàn có nhiều đất trồng cao su; một phần đất được chuyển sang làm khu công nghiệp để cho doanh nghiệp thuê xây nhà máy.",
+        "why_it_matters": "Tiền cho thuê đất khu công nghiệp trên mỗi ha cao hơn nhiều so với tiền bán mủ cao su, nên đây là nguồn tăng trưởng lợi nhuận chính trong dài hạn.",
+        "affected_factor": "Doanh thu cho thuê đất, dòng tiền thu trước, chi đầu tư hạ tầng.",
+        "when": "Đang xây dựng từ cuối năm 2025; thời điểm cho thuê chưa được công bố.",
+        "confirmed": "Ngày khởi công, quy mô và vốn đầu tư do Tập đoàn công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Tiến độ hoàn thành, giá thuê và tốc độ lấp đầy.",
+        "risks": "Thủ tục đất đai, cạnh tranh giữa các khu công nghiệp, biến động vốn đầu tư nước ngoài."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025-12-19",
+          "source_ref": "S1",
+          "note": "groundbreaking of phase 1"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "GVR_AR2025",
+          "page": 11,
+          "quote": "Ngày 19/12/2025, tại xã Phước Thạnh, tỉnh Tây Ninh, Tập đoàn phối hợp với UBND tỉnh Tây Ninh long trọng tổ chức Lễ khởi công Dự án đầu tư xây dựng và kinh doanh hạ tầng Khu công nghiệp Hiệp Thạnh – giai đoạn 1."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "GVR_AR2025",
+          "page": 11,
+          "quote": "Khu công nghiệp Hiệp Thạnh – giai đoạn 1 có quy mô 495,17 ha, tổng vốn đầu tư 2.350 tỷ đồng, do Tập đoàn làm chủ đầu tư."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "GVR_AR2025",
+          "page": 49,
+          "quote": "Tập đoàn hiện đang đầu tư vào 14 khu công nghiệp với tổng diện tích đất chuyển đổi hơn 4.200 ha. Tỷ lệ lấp đầy của các KCN này đạt mức cao, khoảng 86,7%."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "GVR_AR2025",
+          "page": 68,
+          "quote": "Quy định ngày càng chặt chẽ về quản lý đất đai, chuyển đổi mục đích sử dụng đất sang khu công nghiệp và bảo vệ môi trường"
+        }
+      ]
+    },
+    {
+      "development_id": "GVR-RENEWABLE-ON-RUBBER-LAND",
+      "ticker": "GVR",
+      "name": "Dự án điện mặt trời và điện gió trên quỹ đất cao su",
+      "kind": "energy_mining_asset",
+      "location": "Quỹ đất cao su của Tập đoàn",
+      "priority": "MEDIUM",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Trong giai đoạn 2025-2026, Tập đoàn rà soát quỹ đất cao su để đăng ký làm chủ đầu tư các dự án điện mặt trời và điện gió, hợp tác với Tập đoàn Điện lực Việt Nam và các đối tác lớn.",
+      "why_it_matters_vi": "Năng lượng tái tạo là một trụ cột chiến lược mới; điện sạch cũng có thể cung cấp cho các khu công nghiệp của Tập đoàn, giúp thu hút nhà đầu tư cần nguồn điện xanh.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "competitive_position"
+      ],
+      "effect_vi": "Hiện ở bước rà soát quỹ đất, chưa có tác động tài chính; nếu triển khai, cần vốn đầu tư lớn và tạo doanh thu bán điện.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "Giai đoạn 2025–2026: rà soát quỹ đất để đăng ký làm chủ đầu tư",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2025-2026: rà soát quỹ đất cao su, đăng ký làm chủ đầu tư (S1)"
+      ],
+      "risks_vi": [
+        "Chưa được chấp thuận chủ trương đầu tư",
+        "Cơ chế giá điện và quy hoạch điện thay đổi",
+        "Cần vốn lớn"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu công suất, vốn, địa điểm hay số dự án cụ thể."
+      ],
+      "explanation": {
+        "what_happened": "Tập đoàn đang rà soát đất cao su để đăng ký làm chủ đầu tư các dự án điện mặt trời, điện gió.",
+        "meaning": "Đây mới là bước chuẩn bị, chưa phải dự án đã được duyệt.",
+        "why_it_matters": "Nếu thành công, Tập đoàn có thêm nguồn thu từ bán điện và điện sạch cho khu công nghiệp.",
+        "affected_factor": "Chi đầu tư và doanh thu bán điện trong dài hạn.",
+        "when": "Giai đoạn rà soát 2025-2026; thời điểm đầu tư chưa xác định.",
+        "confirmed": "Định hướng và giai đoạn rà soát do Tập đoàn nêu trong báo cáo thường niên 2025.",
+        "uncertain": "Quy mô, vốn, đối tác cụ thể và thời gian.",
+        "risks": "Chính sách điện, phê duyệt đầu tư, nguồn vốn."
+      },
+      "status_history": [
+        {
+          "status": "PROPOSED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "land review for registering as investor"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "GVR_AR2025",
+          "page": 49,
+          "quote": "Trong giai đoạn 2025–2026, Tập đoàn tập trung rà soát quỹ đất cao su để đăng ký làm chủ đầu tư các dự án điện mặt trời và điện gió thông qua việc hợp tác với Tập đoàn Điện lực Việt Nam cùng các đối tác lớn."
+        }
+      ]
+    },
+    {
+      "development_id": "IMP-CAT-KHANH-PHARMA-COMPLEX",
+      "ticker": "IMP",
+      "name": "Tổ hợp Nhà máy Dược phẩm Cát Khánh",
+      "kind": "factory_capacity",
+      "location": "Cát Khánh (địa điểm cụ thể không nêu trong các trích dẫn)",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Cuối năm 2025, Imexpharm được cấp Giấy chứng nhận đăng ký đầu tư cho Dự án Tổ hợp Nhà máy Dược phẩm Cát Khánh, tổng vốn đầu tư gần 1.500 tỷ đồng, tập trung vào thuốc điều trị bệnh mạn tính và hợp tác quốc tế công nghệ cao; dự án triển khai theo từng giai đoạn.",
+      "why_it_matters_vi": "Dự án mở rộng năng lực sản xuất và giúp Imexpharm vào các phân khúc mới như thuốc sinh học tương tự, thuốc tim mạch, tiểu đường, nơi doanh nghiệp trong nước còn ít.",
+      "affected_factors": [
+        "capacity",
+        "capex",
+        "revenue",
+        "competitive_position"
+      ],
+      "effect_vi": "Chi đầu tư và khấu hao tăng trong các năm xây dựng; doanh thu mới chỉ đến khi từng giai đoạn nhà máy vận hành và sản phẩm được cấp phép.",
+      "investment": {
+        "value_text": "gần 1.500 tỷ đồng",
+        "source_ref": "S1"
+      },
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "Cuối năm 2025: được cấp Giấy chứng nhận đăng ký đầu tư (S2)",
+        "Triển khai theo từng giai đoạn (S1)"
+      ],
+      "risks_vi": [
+        "Khoản đầu tư lớn so với quy mô công ty",
+        "Thuốc sinh học tương tự cần công nghệ và thời gian đăng ký dài",
+        "Chậm tiến độ xây dựng hoặc chứng nhận GMP"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu công suất, thời điểm khởi công hay vận hành, và cách chia các giai đoạn."
+      ],
+      "explanation": {
+        "what_happened": "Imexpharm được cấp Giấy chứng nhận đăng ký đầu tư cho tổ hợp nhà máy dược Cát Khánh vào cuối năm 2025, vốn gần 1.500 tỷ đồng.",
+        "meaning": "Giấy chứng nhận đăng ký đầu tư là giấy phép pháp lý để bắt đầu triển khai dự án; nhà máy chưa được xây xong.",
+        "why_it_matters": "Nhà máy mới giúp công ty sản xuất nhiều thuốc hơn và làm các loại thuốc mới có giá trị cao.",
+        "affected_factor": "Chi đầu tư, khấu hao, công suất và doanh thu trong dài hạn.",
+        "when": "Triển khai theo giai đoạn; thời điểm vận hành chưa được công bố.",
+        "confirmed": "Việc được cấp giấy chứng nhận và tổng vốn đầu tư do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Tiến độ, công suất và sản phẩm cụ thể của từng giai đoạn.",
+        "risks": "Vốn lớn, công nghệ khó, chậm tiến độ."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S2",
+          "note": "investment registration certificate received at the end of 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "IMP_AR2025",
+          "page": 9,
+          "quote": "Dự án Tổ hợp Nhà máy Dược phẩm Cát Khánh sẽ được triển khai theo từng giai đoạn, phù hợp với năng lực tài chính và diễn biến nhu cầu thị trường, bảo đảm cân bằng giữa tăng trưởng và an toàn tài chính. Với tổng vốn đầu tư gần 1.500 tỷ đồng, dự án tập trung vào các nhóm điều trị bệnh mạn tính chuyên sâu và các hợp tác quốc tế công nghệ cao"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "IMP_AR2025",
+          "page": 10,
+          "quote": "cuối năm 2025, Công ty chính thức được cấp Giấy chứng nhận đăng ký đầu tư Dự án Tổ hợp Nhà máy Dược phẩm Cát Khánh, mở ra một chương mới trong chiến lược tăng trưởng của Imexpharm trong những năm tới."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "IMP_AR2025",
+          "page": 10,
+          "quote": "Dự án không chỉ giúp mở rộng năng lực sản xuất thuốc thuộc danh mục lĩnh vực điều trị hiện tại mà còn tạo dư địa để Imexpharm tham gia vào các phân khúc sản phẩm mới như thuốc sinh học tương tự, thuốc điều trị các bệnh tim mạch, tiểu đường"
+        }
+      ]
+    },
+    {
+      "development_id": "DBD-EU-GMP-ONCOLOGY-SVI",
+      "ticker": "DBD",
+      "name": "Nâng cấp Nhà máy thuốc điều trị ung thư và Nhà máy thuốc vô trùng thể tích nhỏ lên chuẩn EU-GMP",
+      "kind": "regulatory_milestone",
+      "location": "Chi nhánh Bidiphar Nhơn Hội (Gia Lai)",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Bidiphar đang đầu tư hoàn thiện điều kiện để Nhà máy sản xuất thuốc điều trị ung thư và Nhà máy sản xuất thuốc vô trùng thể tích nhỏ (SVI) đạt tiêu chuẩn EU-GMP; kế hoạch là trước ngày 31 tháng 12 năm 2026 hoàn thành đánh giá EU-GMP cho nhà máy thuốc ung thư.",
+      "why_it_matters_vi": "Thuốc ung thư là dòng sản phẩm thế mạnh của Bidiphar. Đạt EU-GMP giúp sản phẩm tham gia nhóm thầu cao hơn ở bệnh viện, nơi giá bán và yêu cầu chất lượng cao hơn.",
+      "affected_factors": [
+        "revenue",
+        "margin",
+        "competitive_position",
+        "capex"
+      ],
+      "effect_vi": "Nếu đạt chuẩn, thuốc ung thư và thuốc tiêm vô trùng của Bidiphar có thể cạnh tranh với thuốc nhập khẩu trong kênh bệnh viện, tăng doanh thu và giá bán; trước đó công ty phải chi đầu tư nâng cấp.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "Trước ngày 31/12/2026 hoàn thành đánh giá GMP EU cho nhà máy thuốc ung thư (kế hoạch)",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "Đang đầu tư hoàn thiện điều kiện EU-GMP (S1)",
+        "Kế hoạch: trước 31/12/2026 hoàn thành đánh giá EU-GMP nhà máy thuốc ung thư; thẩm định thiết bị cho nhà máy SVI (S2)"
+      ],
+      "risks_vi": [
+        "Không đạt đánh giá EU-GMP đúng kế hoạch",
+        "Chi phí nâng cấp cao",
+        "Cạnh tranh đấu thầu trong kênh bệnh viện"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu vốn đầu tư nâng cấp hay doanh thu kỳ vọng.",
+        "Đây là kế hoạch của công ty, chưa phải chứng nhận đã có."
+      ],
+      "explanation": {
+        "what_happened": "Bidiphar đang nâng cấp nhà máy thuốc ung thư và nhà máy thuốc tiêm vô trùng thể tích nhỏ để đạt chuẩn EU-GMP, với kế hoạch đánh giá trước cuối năm 2026.",
+        "meaning": "EU-GMP là tiêu chuẩn sản xuất thuốc của châu Âu; đạt chuẩn giúp thuốc được xếp vào nhóm chất lượng cao khi đấu thầu.",
+        "why_it_matters": "Thuốc ung thư là thế mạnh của Bidiphar; chuẩn cao hơn giúp bán được nhiều hơn và giá tốt hơn cho bệnh viện.",
+        "affected_factor": "Doanh thu và giá bán kênh bệnh viện; chi đầu tư nâng cấp.",
+        "when": "Kế hoạch hoàn thành đánh giá EU-GMP cho nhà máy thuốc ung thư trước ngày 31 tháng 12 năm 2026.",
+        "confirmed": "Việc đang đầu tư và mốc kế hoạch do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Kết quả đánh giá và thời điểm được cấp chứng nhận.",
+        "risks": "Không đạt chuẩn đúng hạn, chi phí cao, cạnh tranh đấu thầu."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "investment to meet EU-GMP in progress; assessment planned before 31/12/2026"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "DBD_AR2025",
+          "page": 24,
+          "quote": "Công ty đã và đang tiếp tục đầu tư và hoàn thiện các điều kiện cần thiết nhằm đáp ứng tiêu chuẩn GMP-EU cho Nhà máy sản xuất thuốc điều trị ung thư và Nhà máy sản xuất thuốc vô trùng thể tích nhỏ"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "DBD_AR2025",
+          "page": 25,
+          "quote": "Trước ngày 31/12/2026 hoàn thành: - Đánh giá GMP EU cho nhà máy Thuốc ung thư"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "ticker": "DHG",
+      "outcome": "FOUND",
+      "documents": [
+        "DHG_AR2025"
+      ],
+      "note": "FY2025 annual report (VN) searched for nhà máy, dự án, đầu tư, EU-GMP, Taisho, kế hoạch 2026. Other projects on page 32 (finished-goods warehouse 2, ERP, R&D) are small and have no figures; Taisho's 51.01% stake dates from 2019 (not a new development)."
+    },
+    {
+      "ticker": "HSG",
+      "outcome": "FOUND",
+      "documents": [
+        "HSG_AGM2026_EN"
+      ],
+      "note": "Only the 2026 AGM document set (English, 70 pages; BOD report, BOD resolution list, history) was obtained and searched (project, plant, investment, Hoa Sen Home, strategic investor, listing). The FY2024-2025 annual report was not downloaded. BOD resolutions on the Can Tho steel sheet / purlin plant and social housing projects (pages 25-26) carry no figures or status and were left out."
+    },
+    {
+      "ticker": "DPM",
+      "outcome": "FOUND",
+      "documents": [
+        "DPM_AR2025"
+      ],
+      "note": "FY2025 annual report (VN) searched: investment / project section page 22, strategy pages 10-12, BOD pages 35-43. Other items left out: NH3-NPK complex final settlement (completed 2018 project), H3PO4 acid tank (small), Ar/H2 off-gas recovery (FS under appraisal, no figures), Melamine (research suspended, moved to 2031-2035), 2025 capital increase from equity (bonus shares, no cash)."
+    },
+    {
+      "ticker": "GVR",
+      "outcome": "FOUND",
+      "documents": [
+        "GVR_AR2025"
+      ],
+      "note": "FY2025 annual report (VN) searched for khu công nghiệp, chuyển đổi, dự án, nhà máy, năng lượng. Left out: Điện Biên latex plant (60 bn VND, small). AGM 2026 documents (vrg.vn, June 2026) not searched; a secondary source mentions about 16,600 ha of further industrial land, not verified in the annual report."
+    },
+    {
+      "ticker": "IMP",
+      "outcome": "FOUND",
+      "documents": [
+        "IMP_AR2025"
+      ],
+      "note": "FY2025 annual report (VN) searched for khởi công, tổng vốn đầu tư, nhà máy, EU-GMP, Cát Khánh, SK. Older plants (IMP2-IMP4) and SK as strategic shareholder (2020s) are history, not new developments."
+    },
+    {
+      "ticker": "DBD",
+      "outcome": "FOUND",
+      "documents": [
+        "DBD_AR2025"
+      ],
+      "note": "FY2025 annual report (VN, 88 MB) searched for khởi công, tổng vốn đầu tư, Nhơn Hội, ung thư, EU-GMP, nhà máy mới."
+    },
+    {
+      "ticker": "BMP",
+      "outcome": "ZERO_QUALIFYING",
+      "documents": [
+        "BMP_AR2025"
+      ],
+      "note": "FY2025 annual report (VN) searched (investment section page 43, strategy page 38, khởi công, dự án, nhà máy mới, M&A, công suất). Only automation capex (153 bn VND, 79% of plan), a training academy planned for 2026 and no M&A in 2025; no new plant or major project found. AGM 2026 documents not searched."
+    }
+  ],
+  "not_completed": [
+    {
+      "ticker": "DGC",
+      "reason": "The FY2025 annual report (ducgiangchem.vn, 20260407), the 2026 AGM minutes/resolution and BOD resolution No. 34 on the Nghi Son project are all scanned PDFs without a text layer (pdftotext returns only the signature block), so no quote can be verified. Files kept in data/company_documents: DGC_AR2025.pdf, DGC_AGM2026_EN.pdf, DGC_NQ34_EN.pdf. Press reports a Duc Giang Nghi Son complex (about 1,378 bn VND disbursed, trial operation expected Q3 2026) - not verified."
+    }
+  ]
+}

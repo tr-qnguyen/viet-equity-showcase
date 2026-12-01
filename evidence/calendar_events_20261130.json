@@ -1,0 +1,205 @@
+{
+ "pack_id": "calendar_events_20261130",
+ "prepared": "2026-11-30",
+ "prepared_by": "2 research subagents (Sonnet) + main session; SAB and VPX notices re-read independently (match)",
+ "coverage_note": "Thin: VSDC (vsdc.vn) announcement pages were the only readable official source; HOSE / HNX returned no usable data and the VSDC rights calendar shows 10 records per day. Tickers without an event are NOT confirmed to have none.",
+ "events": [
+  {
+   "scope": "corporate",
+   "ticker": "GEE",
+   "event_type": "cash_dividend",
+   "event_date": "2026-10-07",
+   "date_status": "confirmed",
+   "title": "Interim cash dividend 2026 second payment: VND 500 per share",
+   "details": {
+    "amount_per_share_vnd": 500,
+    "record_date": "2026-09-18",
+    "payment_date": "2026-10-07"
+   },
+   "source_type": "regulator",
+   "source_url": "https://vsdc.vn/vi/ad/200034",
+   "published_at": "2026-09-10",
+   "retrieved_at": "2026-11-30T00:00:00+00:00",
+   "verification_status": "verified"
+  },
+  {
+   "scope": "corporate",
+   "ticker": "GEE",
+   "event_type": "other_corporate",
+   "event_date": "2026-10-23",
+   "date_status": "expected",
+   "title": "Written shareholder opinion poll, second round 2026 (tentative end 23 Oct 2026)",
+   "details": {
+    "record_date": "2026-09-28"
+   },
+   "source_type": "regulator",
+   "source_url": "https://vsdc.vn/vi/ad/200354",
+   "published_at": "2026-09-17",
+   "retrieved_at": "2026-11-30T00:00:00+00:00",
+   "verification_status": "verified"
+  },
+  {
+   "scope": "corporate",
+   "ticker": "SAB",
+   "event_type": "cash_dividend",
+   "event_date": "2027-02-02",
+   "date_status": "confirmed",
+   "title": "Interim cash dividend 2026: VND 3,000 per share",
+   "details": {
+    "amount_per_share_vnd": 3000,
+    "record_date": "2026-12-29",
+    "payment_date": "2027-02-02"
+   },
+   "source_type": "regulator",
+   "source_url": "https://vsdc.vn/vi/ad/202075",
+   "published_at": "2026-11-02",
+   "retrieved_at": "2026-11-30T00:00:00+00:00",
+   "verification_status": "verified"
+  },
+  {
+   "scope": "corporate",
+   "ticker": "VPX",
+   "event_type": "stock_dividend",
+   "event_date": "2026-11-30",
+   "date_status": "confirmed",
+   "title": "Bonus shares from owner's equity, ratio 100:45",
+   "details": {
+    "ratio": "100:45",
+    "record_date": "2026-11-30"
+   },
+   "source_type": "regulator",
+   "source_url": "https://vsdc.vn/en/ad/202886",
+   "published_at": "2026-11-19",
+   "retrieved_at": "2026-11-30T00:00:00+00:00",
+   "verification_status": "verified"
+  }
+ ],
+ "evidence": [
+  {
+   "ticker": "GEE",
+   "title": "Interim cash dividend 2026 second payment: VND 500 per share",
+   "source_url": "https://vsdc.vn/vi/ad/200034",
+   "excerpt": "Ngày đăng ký cuối cùng 18/09/2026; Tỷ lệ thực hiện: 05%/cổ phiếu (1 cổ phiếu được nhận 500 đồng); Ngày thanh toán: 07/10/2026"
+  },
+  {
+   "ticker": "GEE",
+   "title": "Written shareholder opinion poll, second round 2026 (tentative end 23 Oct 2026)",
+   "source_url": "https://vsdc.vn/vi/ad/200354",
+   "excerpt": "Lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026; ngày đăng ký cuối cùng 28/09/2026; thời gian dự kiến 28/09/2026 đến 23/10/2026"
+  },
+  {
+   "ticker": "SAB",
+   "title": "Interim cash dividend 2026: VND 3,000 per share",
+   "source_url": "https://vsdc.vn/vi/ad/202075",
+   "excerpt": "SAB: Tạm ứng cổ tức bằng tiền năm 2026. Ngày đăng ký cuối cùng: 29/12/2026. Ngày thanh toán: 02/02/2027. Tỷ lệ thực hiện: 30%/cổ phiếu (01 cổ phiếu được nhận 3.000 đồng)."
+  },
+  {
+   "ticker": "VPX",
+   "title": "Bonus shares from owner's equity, ratio 100:45",
+   "source_url": "https://vsdc.vn/en/ad/202886",
+   "excerpt": "Receipt of shares issued for increasing share capital from owner's equity. Payment rate: 100:45 (Shareholders are entitled to 45 new share for every 100 shares they own). Record date: 30/11/2026."
+  }
+ ],
+ "not_found": [
+  {
+   "ticker": "HDB",
+   "searched": "stock dividend 100:25 record date 2026-10-12 reported by press only (https://www.vietnamplus.vn/ngan-hang-hdbank-chot-chia-co-tuc-va-co-phieu-thuong-ty-le-30-post1139459.vnp); official VSDC/HOSE page not located"
+  },
+  {
+   "ticker": "ALL_OTHERS",
+   "searched": "ACB ACV BCM BID BSR BVH CTG FOX FPT GAS GMD GVR HPG HVN KSF LPB MBB MCH MSB MSN MSR MVN MWG: web searches (dividend, AGM/EGM since 2026-10-01) found no official post-Oct-2026 notice; vsd.vn certificate invalid, vsdc.vn per-ticker pages need ids; VSDC calendar pagination not reachable. Not exhaustive."
+  },
+  {
+   "ticker": "NVB",
+   "searched": "VSDC/HOSE web searches for 2026-10+ dividend/AGM/EGM; nothing official"
+  },
+  {
+   "ticker": "PLX",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "POW",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "SHB",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "SSB",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "SSI",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "STB",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "TCB",
+   "searched": "only 2025 dividend (record 20/05/2026), before window"
+  },
+  {
+   "ticker": "TCX",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "THD",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "TPB",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "VCB",
+   "searched": "only 2025 dividend paid Aug 2026, before window"
+  },
+  {
+   "ticker": "VCK",
+   "searched": "press mention of bonus plan only; no official dated notice in window"
+  },
+  {
+   "ticker": "VEA",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "VGI",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "VHM",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "VIB",
+   "searched": "only AGM/2025 dividend before window"
+  },
+  {
+   "ticker": "VIC",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "VJC",
+   "searched": "AGM held 26/04/2026, before window"
+  },
+  {
+   "ticker": "VNM",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "VPB",
+   "searched": "only 2025 dividend (record 18/05/2026); press mention of other issuance, not official"
+  },
+  {
+   "ticker": "VPL",
+   "searched": "same; nothing official"
+  },
+  {
+   "ticker": "VRE",
+   "searched": "same; nothing official"
+  }
+ ]
+}

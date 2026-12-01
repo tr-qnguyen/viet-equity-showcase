@@ -1,0 +1,158 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-25",
+ "method": "VNM consolidated FS (pdf pages 8-12, image-only): OCR candidates, every cited page viewed (2026-11-25). SSI pages 10-12 OCR-read but income and cash-flow pages not processed: no SSI line recorded.",
+ "line_checks": [
+  {
+   "id": "VNM-2025-balance_sheet-total_assets-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 8,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; FY2025 column"
+  },
+  {
+   "id": "VNM-2024-balance_sheet-total_assets-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 8,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; 2024 = prior-year column (balance sheet: 1/1/2025 opening)"
+  },
+  {
+   "id": "VNM-2025-balance_sheet-liabilities-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; FY2025 column"
+  },
+  {
+   "id": "VNM-2024-balance_sheet-liabilities-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; 2024 = prior-year column (balance sheet: 1/1/2025 opening)"
+  },
+  {
+   "id": "VNM-2025-balance_sheet-owners_equity-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; FY2025 column"
+  },
+  {
+   "id": "VNM-2024-balance_sheet-owners_equity-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; 2024 = prior-year column (balance sheet: 1/1/2025 opening)"
+  },
+  {
+   "id": "VNM-2025-income_statement-net_sales-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; FY2025 column"
+  },
+  {
+   "id": "VNM-2024-income_statement-net_sales-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; 2024 = prior-year column (balance sheet: 1/1/2025 opening)"
+  },
+  {
+   "id": "VNM-2025-income_statement-net_profit_loss_after_tax-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; FY2025 column"
+  },
+  {
+   "id": "VNM-2024-income_statement-net_profit_loss_after_tax-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; 2024 = prior-year column (balance sheet: 1/1/2025 opening)"
+  },
+  {
+   "id": "VNM-2025-cash_flow-net_cash_inflows_outflows_from_operating_activities-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; FY2025 column"
+  },
+  {
+   "id": "VNM-2024-cash_flow-net_cash_inflows_outflows_from_operating_activities-ocr-visual",
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VNM_CFS2025_audited",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125d.json",
+   "method": "RapidOCR candidate equal to the stored value to the VND, page image viewed: consolidated, FY ended 31/12/2025, unit VND; 2024 = prior-year column (balance sheet: 1/1/2025 opening)"
+  }
+ ],
+ "not_evaluable": [
+  {
+   "ticker": "SSI",
+   "document_id": "SSI_AFS2025_r3",
+   "note": "balance-sheet OCR hits only (pdf pages 10-12); statements of income and cash flow beyond the OCR range; images not viewed"
+  }
+ ]
+}

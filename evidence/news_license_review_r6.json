@@ -1,0 +1,166 @@
+{
+  "review_id": "news_license_review_r6",
+  "checked_at": "2026-11-24",
+  "method": "WebFetch of each source's own pages (home footer, terms pages, robots.txt). A public page or RSS feed is not treated as permission. No bypass of 403 / redirect loops / connection refusals. Not legal advice.",
+  "disclosure_law_context": {
+    "note": "Context only, NOT a licence from any source. Securities Law 2019 Art. 119 (via secondary source) requires disclosure to be 'đầy đủ, chính xác, kịp thời'; Circular 96/2020/TT-BTC (amended by 68/2024/TT-BTC) is the guiding circular, its principles article is Art. 4. The detailed provisions on website / exchange publication were NOT read verbatim from the primary text; they must be verified before relying on them.",
+    "quote": "Việc công bố thông tin phải đầy đủ, chính xác, kịp thời.",
+    "quote_source": "secondary summary of Luật Chứng khoán 2019 Điều 119 in search result; primary text not fetched",
+    "urls": ["https://vbpl.vn/FileData/TW/Lists/VBPQ/Attachments/146048/VanBanGoc_96-2020-TT-BTC.pdf"],
+    "implication": "Issuer disclosures are public by obligation, but that says nothing on whether a third party may crawl, store or republish the exchange's or an issuer website's copy."
+  },
+  "sources": [
+    {
+      "source_id": "hose_disclosures",
+      "name": "HOSE (hsx.vn)",
+      "fetch_status": "BLOCKED",
+      "fetch_note": "https://www.hsx.vn/ returned only a script shell with no footer or terms text (also noted 2026-11-22); no terms page could be located.",
+      "terms_urls_checked": ["https://www.hsx.vn/"],
+      "rights": {
+        "COLLECT": {"status": "NOT_STATED", "quote": null, "url": null},
+        "STORE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "SUMMARISE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "COMMERCIAL_USE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "DISPLAY": {"status": "NOT_STATED", "quote": null, "url": null}
+      },
+      "overall_status": "LICENSE_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "hnx_disclosures",
+      "name": "HNX (hnx.vn)",
+      "fetch_status": "PARTIAL",
+      "fetch_note": "Home page footer read; robots.txt returned 404 (so no robots rules exist); earlier TLS failure on 2026-11-22. No terms-of-use page found.",
+      "terms_urls_checked": ["https://hnx.vn/", "https://hnx.vn/robots.txt"],
+      "rights": {
+        "COLLECT": {"status": "NOT_STATED", "quote": null, "url": "https://hnx.vn/robots.txt"},
+        "STORE": {"status": "NOT_STATED", "quote": "© 2016 Bản quyền thuộc \"Sở Giao dịch Chứng khoán Hà Nội\".", "url": "https://hnx.vn/", "note": "Copyright claim only, no reuse terms."},
+        "SUMMARISE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "COMMERCIAL_USE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "DISPLAY": {"status": "NOT_STATED", "quote": null, "url": null}
+      },
+      "overall_status": "LICENSE_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "ssc_disclosures",
+      "name": "SSC (ssc.gov.vn)",
+      "fetch_status": "BLOCKED",
+      "fetch_note": "Both ssc.gov.vn and www.ssc.gov.vn failed with 'Too many redirects (exceeded 10)'. Not bypassed.",
+      "terms_urls_checked": ["https://ssc.gov.vn/", "https://www.ssc.gov.vn/"],
+      "rights": {
+        "COLLECT": {"status": "NOT_STATED", "quote": null, "url": null},
+        "STORE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "SUMMARISE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "COMMERCIAL_USE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "DISPLAY": {"status": "NOT_STATED", "quote": null, "url": null}
+      },
+      "overall_status": "LICENSE_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "company_ir_hoaphat",
+      "name": "Hoa Phat (hoaphat.com.vn) investor pages",
+      "fetch_status": "BLOCKED",
+      "fetch_note": "https://hoaphat.com.vn/ returned HTTP 403 (also /dieu-khoan-su-dung 404 guessed URL). Not bypassed.",
+      "terms_urls_checked": ["https://hoaphat.com.vn/", "https://www.hoaphat.com.vn/dieu-khoan-su-dung"],
+      "rights": {
+        "COLLECT": {"status": "NOT_STATED", "quote": null, "url": null},
+        "STORE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "SUMMARISE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "COMMERCIAL_USE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "DISPLAY": {"status": "NOT_STATED", "quote": null, "url": null}
+      },
+      "overall_status": "LICENSE_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "company_ir_vinamilk",
+      "name": "Vinamilk (vinamilk.com.vn) investor pages",
+      "fetch_status": "BLOCKED",
+      "fetch_note": "https://www.vinamilk.com.vn/ failed with connection refused; the investor-relations sub-page failed with too many redirects. Not bypassed.",
+      "terms_urls_checked": ["https://www.vinamilk.com.vn/", "https://www.vinamilk.com.vn/vi/quan-he-co-dong"],
+      "rights": {
+        "COLLECT": {"status": "NOT_STATED", "quote": null, "url": null},
+        "STORE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "SUMMARISE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "COMMERCIAL_USE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "DISPLAY": {"status": "NOT_STATED", "quote": null, "url": null}
+      },
+      "overall_status": "LICENSE_REVIEW_REQUIRED",
+      "generic_note": "Neither example company could be read, so no generalisation about company IR pages is possible. The existing news_sources.json 'curated_company_ir' entry rests on the disclosure obligation only, which is context, not a licence."
+    },
+    {
+      "source_id": "cafef",
+      "name": "CafeF (cafef.vn, VCCorp)",
+      "fetch_status": "PARTIAL",
+      "fetch_note": "Home footer read; /dieu-khoan-su-dung.chn is 404; only a privacy-policy link exists in the footer (not read).",
+      "terms_urls_checked": ["https://cafef.vn/", "https://cafef.vn/dieu-khoan-su-dung.chn"],
+      "rights": {
+        "COLLECT": {"status": "NOT_STATED", "quote": null, "url": "https://cafef.vn/"},
+        "STORE": {"status": "NOT_STATED", "quote": null, "url": "https://cafef.vn/"},
+        "SUMMARISE": {"status": "NOT_STATED", "quote": null, "url": "https://cafef.vn/"},
+        "COMMERCIAL_USE": {"status": "NOT_STATED", "quote": "© Copyright 2007 - 2026 - Công ty Cổ phần VCCorp.", "url": "https://cafef.vn/", "note": "Copyright claim only."},
+        "DISPLAY": {"status": "NOT_STATED", "quote": null, "url": "https://cafef.vn/"}
+      },
+      "overall_status": "LICENSE_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "vietstock",
+      "name": "Vietstock (vietstock.vn)",
+      "fetch_status": "PARTIAL",
+      "fetch_note": "Home footer (first 100,000 chars) and robots.txt read; no terms-of-use page linked; privacy policy exists (not read for reuse terms). en.vietstock.vn RSS page previously said RSS is 'a utility for readers' (news_sources.json).",
+      "terms_urls_checked": ["https://vietstock.vn/", "https://vietstock.vn/robots.txt"],
+      "rights": {
+        "COLLECT": {"status": "NOT_STATED", "quote": "Disallow: /*.js ; Disallow: /*.css ; Disallow: /manager ; Disallow: /export ; Disallow: /cache", "url": "https://vietstock.vn/robots.txt", "note": "robots.txt does not disallow article or RSS paths, but robots.txt is not a permission grant."},
+        "STORE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "SUMMARISE": {"status": "NOT_STATED", "quote": null, "url": null},
+        "COMMERCIAL_USE": {"status": "NOT_STATED", "quote": "© Bản quyền thuộc về Vietstock", "url": "https://vietstock.vn/", "note": "Copyright claim only."},
+        "DISPLAY": {"status": "NOT_STATED", "quote": null, "url": null}
+      },
+      "overall_status": "LICENSE_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "vnexpress_rss",
+      "name": "VnExpress RSS",
+      "fetch_status": "OK",
+      "fetch_note": "https://vnexpress.net/rss, 'Điều khoản sử dụng' section; no link to general site terms.",
+      "terms_urls_checked": ["https://vnexpress.net/rss"],
+      "rights": {
+        "COLLECT": {"status": "PERMITTED_WITH_CONDITIONS", "quote": "Các nguồn kênh tin được cung cấp miễn phí cho các cá nhân và các tổ chức phi lợi nhuận.", "url": "https://vnexpress.net/rss", "conditions": "individuals and non-profit organisations only; give required information; revocable at any time"},
+        "STORE": {"status": "NOT_STATED", "quote": null, "url": "https://vnexpress.net/rss"},
+        "SUMMARISE": {"status": "NOT_STATED", "quote": null, "url": "https://vnexpress.net/rss"},
+        "COMMERCIAL_USE": {"status": "PROHIBITED", "quote": "Các nguồn kênh tin được cung cấp miễn phí cho các cá nhân và các tổ chức phi lợi nhuận.", "url": "https://vnexpress.net/rss", "note": "Inferred by exclusion: feed is offered to individuals / non-profits only; no commercial grant."},
+        "DISPLAY": {"status": "NOT_STATED", "quote": "VnExpress có quyền yêu cầu bạn ngừng cung cấp và phân tán thông tin dưới dạng này ở bất kỳ thời điểm nào", "url": "https://vnexpress.net/rss", "note": "Redistribution ('phân tán') can be stopped at any time; no display grant."}
+      },
+      "overall_status": "RESEARCH_ONLY"
+    },
+    {
+      "source_id": "tinnhanhchungkhoan",
+      "name": "Tin nhanh chứng khoán (tinnhanhchungkhoan.vn)",
+      "fetch_status": "PARTIAL",
+      "fetch_note": "Home footer read; no dedicated terms page; footer links to editorial info and contact only.",
+      "terms_urls_checked": ["https://tinnhanhchungkhoan.vn/"],
+      "rights": {
+        "COLLECT": {"status": "NOT_STATED", "quote": null, "url": "https://tinnhanhchungkhoan.vn/"},
+        "STORE": {"status": "NOT_STATED", "quote": null, "url": "https://tinnhanhchungkhoan.vn/"},
+        "SUMMARISE": {"status": "NOT_STATED", "quote": null, "url": "https://tinnhanhchungkhoan.vn/"},
+        "COMMERCIAL_USE": {"status": "NOT_STATED", "quote": "© Bản quyền thuộc Báo Tài chính - Đầu tư (Cơ quan của Bộ Tài chính)", "url": "https://tinnhanhchungkhoan.vn/", "note": "Copyright claim only."},
+        "DISPLAY": {"status": "PERMITTED_WITH_CONDITIONS", "quote": "Ghi rõ nguồn “Báo Đầu tư Chứng khoán\" khi bạn phát hành lại thông tin từ website này.", "url": "https://tinnhanhchungkhoan.vn/", "conditions": "name the source when republishing; scope of republishing (full text vs. excerpt) undefined, so treat as unclear until clarified in writing"}
+      },
+      "overall_status": "LICENSE_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "baodautu",
+      "name": "Báo Đầu tư (baodautu.vn)",
+      "fetch_status": "PARTIAL",
+      "fetch_note": "Home footer read; no dedicated terms page.",
+      "terms_urls_checked": ["https://baodautu.vn/"],
+      "rights": {
+        "COLLECT": {"status": "NOT_STATED", "quote": null, "url": "https://baodautu.vn/"},
+        "STORE": {"status": "PROHIBITED", "quote": "Việc sử dụng nội dung trên website này phải có sự đồng ý bằng văn bản của Cơ quan Báo Tài chính - Đầu tư", "url": "https://baodautu.vn/", "note": "Any use of content requires prior written consent; copying to a database is a use, so prohibited without consent."},
+        "SUMMARISE": {"status": "PROHIBITED", "quote": "Việc sử dụng nội dung trên website này phải có sự đồng ý bằng văn bản của Cơ quan Báo Tài chính - Đầu tư", "url": "https://baodautu.vn/", "note": "Prohibited without written consent (derived use of content)."},
+        "COMMERCIAL_USE": {"status": "PROHIBITED", "quote": "Việc sử dụng nội dung trên website này phải có sự đồng ý bằng văn bản của Cơ quan Báo Tài chính - Đầu tư", "url": "https://baodautu.vn/", "note": "Prohibited without written consent."},
+        "DISPLAY": {"status": "PROHIBITED", "quote": "Báo Tài chính - Đầu tư giữ bản quyền nội dung trên website này.", "url": "https://baodautu.vn/", "note": "Prohibited without written consent; a plain link to the article is not addressed."}
+      },
+      "overall_status": "LICENSE_REVIEW_REQUIRED"
+    }
+  ],
+  "summary": "No source has all five rights covered by quoted terms. Nothing reaches PERMITTED_WITH_CONDITIONS. Only VnExpress RSS has a quoted collection permission (individual / non-profit)."
+}

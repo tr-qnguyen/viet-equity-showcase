@@ -1,0 +1,100 @@
+{
+  "pack_id": "developments_r2_c_v1",
+  "prepared_at": "2026-11-23",
+  "prepared_by": "research agent r2_c (owner review pending)",
+  "scope_note": "Tickers NVB (Ngân hàng TMCP Quốc Dân, NCB), TPB and MSB. Searched: NVB FY2025 annual report (English edition, copy on the 24hmoney CDN of the HNX disclosure, not the company site). Exchange disclosures and the 2026 AGM documents of NVB were not obtained (one AGM link returned an HTML page, not a PDF). Statuses are as of each report. Page numbers are PDF page indexes.",
+  "documents": [
+    {"id": "NVB_AR2025", "ticker": "NVB", "fiscal_year": 2025, "document_type": "annual_report", "language": "en",
+     "title": "NCB Annual Report 2025 (English, signed)",
+     "source_url": "https://cdn.24hmoney.vn/medialib/FG/2026/2026-04/2026-04-09/NVB/000000016117144_EN_Annual_Report_2025.signed.pdf",
+     "source_page_url": "https://24hmoney.vn/stock/NVB/events",
+     "publication_date": "2026-04-09",
+     "publication_date_basis": "date in the file path of the 24hmoney copy; not checked against the company site or HNX",
+     "file_name": "NVB_AR2025.pdf", "sha256": "a92e6af3b8b32978b302c90fd6fdfcc841e780f80543413bd4e963c1ca3c6e76"}
+  ],
+  "developments": [
+    {
+      "development_id": "NVB-CHARTER-CAPITAL-ROADMAP",
+      "ticker": "NVB",
+      "name": "Lộ trình tăng vốn điều lệ theo Phương án tái cơ cấu lên 29.000 tỷ đồng",
+      "kind": "other",
+      "location": null,
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngân hàng đã tăng vốn điều lệ lên 19.280 tỷ đồng vào tháng Mười năm 2025, sớm hơn một năm so với lộ trình trong Phương án tái cơ cấu. Báo cáo cho biết ngân hàng dự kiến hoàn thành đợt tăng vốn tiếp theo lên 29.000 tỷ đồng trong năm 2026.",
+      "why_it_matters_vi": "Vốn điều lệ là nền tảng vốn để ngân hàng cho vay thêm. Tăng vốn theo lộ trình giúp ngân hàng mở rộng quy mô tín dụng mà vẫn duy trì tỷ lệ an toàn vốn theo quy định.",
+      "affected_factors": ["capacity", "competitive_position"],
+      "effect_vi": "Vốn lớn hơn cho phép cho vay nhiều hơn, nên thu nhập lãi có thể tăng. Đồng thời, nếu tăng vốn bằng cách phát hành cổ phần, cổ phiếu hiện hữu có thể bị pha loãng.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {"value_text": "2026: increase to VND 29,000 billion", "source_ref": "S2"},
+      "milestones": ["Tháng Mười năm 2025: hoàn thành đợt tăng vốn lên 19.280 tỷ đồng (S1)", "Năm 2026: dự kiến tăng vốn điều lệ lên 29.000 tỷ đồng (S2)"],
+      "risks_vi": ["Việc tăng vốn có thể không hoàn thành đúng hạn 2026 nếu thị trường hoặc cơ quan quản lý thay đổi yêu cầu", "Phát hành cổ phần làm giảm tỷ lệ sở hữu của cổ đông hiện hữu", "Nợ xấu và trích lập dự phòng vẫn có thể làm giảm vốn tự có"],
+      "uncertainties_vi": ["Báo cáo nêu mức 29.000 tỷ đồng là dự kiến; chưa có thông tin về hình thức và thời điểm phát hành cụ thể trong báo cáo này.", "Ngày phê duyệt Phương án tái cơ cấu nêu trong báo cáo (tr. 50) là ngày của Ngân hàng Nhà nước; quyết định nội bộ của Hội đồng quản trị được nêu ở tr. 56 có thời điểm khác, báo cáo không giải thích sự khác nhau."],
+      "explanation": {
+        "what_happened": "Ngân hàng đã tăng vốn điều lệ lên 19.280 tỷ đồng vào tháng Mười năm 2025, và dự kiến tăng tiếp lên 29.000 tỷ đồng trong năm 2026.",
+        "meaning": "Vốn điều lệ là số vốn góp của cổ đông. Ngân hàng cần vốn lớn để cho vay: vốn càng lớn thì càng có thể mở rộng khoản vay mà vẫn đủ tỷ lệ an toàn.",
+        "why_it_matters": "Quy mô tín dụng và thu nhập lãi của ngân hàng phụ thuộc vào vốn. Lộ trình tăng vốn là một phần của kế hoạch tái cơ cấu nên có ý nghĩa với sức tăng trưởng dài hạn.",
+        "affected_factor": "Năng lực cho vay (tín dụng) và vị thế cạnh tranh; nếu phát hành cổ phần thì ảnh hưởng đến số cổ phiếu lưu hành.",
+        "when": "Đợt tăng vốn gần nhất đã hoàn thành vào tháng Mười năm 2025; đợt tiếp theo dự kiến trong năm 2026.",
+        "confirmed": "Việc tăng vốn lên 19.280 tỷ đồng và kế hoạch lên 29.000 tỷ đồng đều do chính ngân hàng nêu trong báo cáo thường niên 2025.",
+        "uncertain": "Thời điểm và hình thức của đợt tăng vốn lên 29.000 tỷ đồng chưa được báo cáo mô tả chi tiết.",
+        "risks": "Tăng vốn có thể làm pha loãng cổ đông hiện hữu; nợ xấu có thể làm giảm vốn tự có trước khi đợt tăng vốn hoàn tất."
+      },
+      "status_history": [
+        {"status": "APPROVED", "effective_date": "2024-02-07", "source_ref": "S3", "note": "Restructuring Plan (with the capital increase roadmap) approved by the competent authorities; see uncertainty on the dates"},
+        {"status": "OPERATIONAL", "effective_date": "2025-10", "source_ref": "S1", "note": "Charter capital raised to VND 19,280 billion; the next increase to 29,000 billion is expected in 2026"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "NVB_AR2025", "page": 8, "quote": "In October 2025, NCB successfully completed its third charter capital increase within four consecutive years, raising its total charter capital to VND 19,280 billion, one year ahead of the roadmap set out in the Restructuring Plan"},
+        {"source_ref": "S2", "document_id": "NVB_AR2025", "page": 5, "quote": "is expected to complete an increase to VND 29,000 billion in 2026"},
+        {"source_ref": "S3", "document_id": "NVB_AR2025", "page": 50, "quote": "in accordance with the roadmap to 2030 as set out in the Restructuring Plan approved by the competent authorities on 07 February 2024"}
+      ]
+    },
+    {
+      "development_id": "NVB-SUN-GROUP-PARTNERSHIP",
+      "ticker": "NVB",
+      "name": "Hợp tác với đối tác chiến lược Sun Group để phát triển cho vay mua nhà",
+      "kind": "other",
+      "location": null,
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Trong năm báo cáo, ngân hàng cho biết dư nợ cho vay bình quân tăng 11.228 tỷ đồng so với năm 2024, đạt 160% kế hoạch. Báo cáo nêu tăng trưởng này nhờ hợp tác với đối tác chiến lược Sun Group và các sản phẩm cho vay mua nhà.",
+      "why_it_matters_vi": "Khi một phần lớn tăng trưởng cho vay đến từ một nhóm đối tác, thu nhập lãi của ngân hàng phụ thuộc nhiều hơn vào hệ sinh thái đối tác đó.",
+      "affected_factors": ["revenue", "competitive_position"],
+      "effect_vi": "Cho vay tăng làm tăng thu nhập lãi thuần, nếu chất lượng khoản vay được giữ ổn định. Phụ thuộc vào một nhóm đối tác có thể làm rủi ro tập trung cao hơn.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {"value_text": "VND 11,228 billion compared to 2024", "source_ref": "S2"},
+      "milestones": ["Năm báo cáo: đẩy mạnh sản phẩm cho vay mua nhà cùng đối tác chiến lược (S1)"],
+      "risks_vi": ["Tăng trưởng tập trung vào một nhóm đối tác làm tăng rủi ro tập trung tín dụng", "Chất lượng khoản vay mua nhà phụ thuộc vào thị trường bất động sản", "Cạnh tranh về lãi suất cho vay mua nhà có thể làm giảm biên lãi"],
+      "uncertainties_vi": ["Báo cáo không công bố tỷ trọng cho vay liên quan đến Sun Group trong tổng dư nợ.", "Báo cáo không nêu thời hạn hợp tác với đối tác này."],
+      "explanation": {
+        "what_happened": "Trong năm báo cáo, dư nợ cho vay bình quân tăng 11.228 tỷ đồng so với năm 2024, với sản phẩm cho vay mua nhà triển khai cùng đối tác chiến lược Sun Group.",
+        "meaning": "Ngân hàng cho vay tiền cho khách hàng mua nhà, rồi thu lãi. Khi nhiều khoản vay mới đến từ cùng một nhóm đối tác, số lượng và chất lượng khoản vay phụ thuộc vào hoạt động của nhóm đối tác đó.",
+        "why_it_matters": "Thu nhập lãi là nguồn thu chính của ngân hàng. Tăng trưởng dư nợ nhanh hơn kế hoạch giúp thu nhập lãi tăng, nhưng cũng làm tăng sự phụ thuộc vào một hệ sinh thái.",
+        "affected_factor": "Doanh thu thu nhập lãi và vị thế cạnh tranh trong cho vay mua nhà.",
+        "when": "Kết quả được báo cáo cho năm tài chính gần nhất; báo cáo không nêu thời hạn hợp tác.",
+        "confirmed": "Mức tăng dư nợ và vai trò của đối tác chiến lược Sun Group được chính ngân hàng nêu trong báo cáo thường niên.",
+        "uncertain": "Tỷ trọng khoản vay liên quan đến nhóm đối tác này và chất lượng nợ của chúng chưa được báo cáo công bố.",
+        "risks": "Rủi ro tập trung vào một nhóm đối tác, rủi ro thị trường bất động sản và cạnh tranh về lãi suất cho vay mua nhà."
+      },
+      "status_history": [
+        {"status": "OPERATIONAL", "effective_date": "2025", "source_ref": "S1", "note": "home loan products deployed with the strategic partner in 2025"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "NVB_AR2025", "page": 12, "quote": "This growth was driven by a focused partnership strategy with strategic partner Sun Group, through the deployment of home loan products designed to enhance differentiation, pricing flexibility, and alignment with customer needs"},
+        {"source_ref": "S2", "document_id": "NVB_AR2025", "page": 12, "quote": "Average outstanding loans increased by VND 11,228 billion compared to 2024, achieving 160% of the plan."}
+      ]
+    }
+  ],
+  "reviews": [
+    {"ticker": "NVB", "outcome": "FOUND", "documents": ["NVB_AR2025"], "note": "Searched the FY2025 annual report (English) for projects, capital, restructuring, partnerships, strategy and 2026 plans. Two developments qualify. The 2026 AGM documents were not obtained (one link returned HTML, not a PDF)."}
+  ],
+  "not_completed": [
+    {"ticker": "TPB", "reason": "FY2025 annual report and 2026 AGM documents not obtained: no official PDF link found on tpb.vn (WebSearch, 24hmoney event list shows titles without URLs, tpb.vn investor page returned no PDF links). Three attempts."},
+    {"ticker": "MSB", "reason": "FY2025 annual report not located on msb.com.vn (only third-party listings). The 2026 AGM documents (msb.com.vn disclosure PDF and resolution / minutes PDF, downloaded to data/company_documents/MSB_AGM2026_DOCS.pdf and MSB_AGM2026_NQBB.pdf) are scanned images with no text layer, so no quote can be checked."}
+  ]
+}

@@ -1,0 +1,120 @@
+{
+ "audit": "docs/archive/ai_audit_v10_20261125.csv",
+ "note": "Audit exclusions (not a human review): these items are never returned by the API, even with an OK verdict.",
+ "items": [
+  {
+   "ticker": "BCM",
+   "item_id": "A06",
+   "statement_sha256": "fb3ac93f3a86da721575d1d2c9085eed8d0b13622be58cf76a8690f9ae25d594",
+   "reason": "unsupported_cause: names \"thu nhập tài chính\" as the content of the gap between gross and operating profit; the fact sheet only has the gap itself"
+  },
+  {
+   "ticker": "MSN",
+   "item_id": "A16",
+   "statement_sha256": "920bafe5cfb7ada09c264beff4909900b66c1000df8fecfb8bbaaec5affdb206",
+   "reason": "unsupported_cause: \"phụ thuộc vào khả năng tái tài trợ\" is not in the cited findings"
+  },
+  {
+   "ticker": "THD",
+   "item_id": "A10",
+   "statement_sha256": "ef57e411eef4ac15d26668552d69ef8d1cf656031b842421e9f327e1a8e29e35",
+   "reason": "id_leak + vague_quantity: contains \"(F03, F04)\" and \"hàng nghìn tỷ đồng\" which no cited fact states"
+  },
+  {
+   "ticker": "VEA",
+   "item_id": "A16",
+   "statement_sha256": "5ee26fba056dff452c586e5e6d89c1633d8b210001a18ff77702288dfd947619",
+   "reason": "unsupported_cause: attributes profit to joint-venture income without a cited figure"
+  },
+  {
+   "ticker": "VIC",
+   "item_id": "A07",
+   "statement_sha256": "00936269f4943f35308e12255545b82f1ed078cc3006fb31275c817a69082474",
+   "reason": "generic_template: \"no majority part\" repeated across companies, adds nothing"
+  },
+  {
+   "ticker": "VNM",
+   "item_id": "A07",
+   "statement_sha256": "00936269f4943f35308e12255545b82f1ed078cc3006fb31275c817a69082474",
+   "reason": "generic_template: \"no majority part\" repeated across companies, adds nothing"
+  },
+  {
+   "ticker": "VPL",
+   "item_id": "A16",
+   "statement_sha256": "53e3b8df4e9ff921e7c24244970da6f83f0d9bc46ea7a170b6fe36c80923ecaa",
+   "reason": "unsupported_cause: \"phụ thuộc vào nguồn tài trợ bên ngoài\" needs financing cash flow, which is not cited"
+  },
+  {
+   "ticker": "VRE",
+   "item_id": "A06",
+   "statement_sha256": "83dcc32cbfd150600a60e3ebecdf048f226f63f26edb22c5c795b09f873d020f",
+   "reason": "unsupported_cause: attributes the gap to financial income and associate profit; not in the cited finding"
+  },
+  {
+   "ticker": "GEE",
+   "item_id": "A16",
+   "statement_sha256": "1b2ada469aabe95759648ecc13f19f6a73f19fccc2a837c6d05483f0ad44ed3c",
+   "reason": "stale_status: says the data are not reconciled with the audited report, but FY2024-2025 were reconciled on 2026-11-26 (reconciliation_results_20261126a)"
+  },
+  {
+   "ticker": "GMD",
+   "item_id": "A16",
+   "statement_sha256": "aa776a909287f09e7994258ed01ba34ead9bdd09e7221464f3b7fd6dd73ad3f1",
+   "reason": "stale_status: same, reconciliation_results_20261126b"
+  },
+  {
+   "ticker": "GVR",
+   "item_id": "A17",
+   "statement_sha256": "081a10479b21e452de9d2d49936ed620f1bff5bb1e6b01b974e7c92b908d5506",
+   "reason": "stale_status: says 2022-2025 not reconciled; FY2024-2025 reconciled on 2026-11-26 (reconciliation_results_20261126c)"
+  },
+  {
+   "ticker": "MSR",
+   "item_id": "A07",
+   "statement_sha256": "e12cf297483b4fe85545f5569372c8c4fdd83b1d454d5c9e088cae55a6eb18ec",
+   "reason": "generic_template: \"no majority part\" repeated across companies, adds nothing"
+  },
+  {
+   "ticker": "MWG",
+   "item_id": "A16",
+   "statement_sha256": "d68a5ba02daf1585a7fba5c48dbdfc8aa45cf17768789e2653b87410ff7980b0",
+   "reason": "stale_status: same, reconciliation_results_20261126d"
+  },
+  {
+   "ticker": "ACB",
+   "item_id": "A16",
+   "statement_sha256": "9c4ac86f8a4b4478d81b2f35bddf05cc44bc59d6a5f462110820781e8243d0e9",
+   "reason": "dated: a strength / risk statement that cites only 2024 data in a FY2025 document (the latest year is not mentioned)"
+  },
+  {
+   "ticker": "HDB",
+   "item_id": "A12",
+   "statement_sha256": "535ff69407e8110d8bc53d00241ce989473236207397a6aff69794dd4d869efb",
+   "reason": "dated: a strength / risk statement that cites only 2024 data in a FY2025 document (the latest year is not mentioned)"
+  },
+  {
+   "ticker": "TCB",
+   "item_id": "A14",
+   "statement_sha256": "da9ab0126c13358c711f7265b94603a710dfe428a4bc7adb52669d02f7c381eb",
+   "reason": "dated: a strength / risk statement that cites only 2024 data in a FY2025 document (the latest year is not mentioned)"
+  },
+  {
+   "ticker": "VCB",
+   "item_id": "A13",
+   "statement_sha256": "330fa8f4a99b804e4e0d21d03f56fb6d79b38a77f09c27b16c46aad81906d961",
+   "reason": "dated: a strength / risk statement that cites only 2024 data in a FY2025 document (the latest year is not mentioned)"
+  },
+  {
+   "ticker": "BID",
+   "item_id": "A11",
+   "statement_sha256": "5c87c15335909ff73156f8647b3c8aeb236562f9b83ef01373c4262238417c35",
+   "reason": "stale_status: says NPL is not in the data; BID NPL 1.26 % (separate, khối NHTM) was loaded on 2026-11-26. The BID draft must be regenerated"
+  },
+  {
+   "ticker": "BID",
+   "item_id": "A16",
+   "statement_sha256": "9e529072dd5812b361ed37f472cfa4dd8d59baf1cc92699a555a02f0b183dc5a",
+   "reason": "stale_status: says NPL is not in the data; BID NPL 1.26 % (separate, khối NHTM) was loaded on 2026-11-26. The BID draft must be regenerated"
+  }
+ ]
+}

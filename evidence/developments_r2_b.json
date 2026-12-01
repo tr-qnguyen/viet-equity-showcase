@@ -1,0 +1,508 @@
+{
+  "pack_id": "developments_r2_b_v1",
+  "prepared_at": "2026-11-23",
+  "prepared_by": "research agent r2_b (owner review pending)",
+  "scope_note": "VPX: FY2025 annual report (VI). TCX: ONLY the Q4/FY2025 results presentation of 22 January 2026 (the FY2025 annual report and 2026 AGM documents were not found as downloadable PDFs within the attempts). SSB: FY2025 annual report (EN). VCK: not completed (annual report PDFs are image-only). AGM 2026 documents were not searched for VPX and SSB. Page numbers are PDF page indexes.",
+  "documents": [
+    {
+      "id": "VPX_AR2025",
+      "ticker": "VPX",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "VPBankS - Báo cáo thường niên 2025",
+      "source_url": "https://static2.vietstock.vn/vietstock/2026/4/6/20260404___vpx___bao_cao_thuong_nien_2025.pdf",
+      "source_page_url": "https://vietstock.vn/",
+      "publication_date": null,
+      "publication_date_basis": "not verified; the file name suggests 4 April 2026 (Vietstock mirror of the disclosure)",
+      "file_name": "VPX_AR2025.pdf",
+      "sha256": "bf63ff2cb74c00d72503bd0f15fe060ef8e71891753176bd065ea2db0936d846"
+    },
+    {
+      "id": "TCX_Q4RESULTS2025",
+      "ticker": "TCX",
+      "fiscal_year": 2025,
+      "document_type": "other",
+      "language": "vi",
+      "title": "TCBS - Công bố kết quả kinh doanh quý 4 và cả năm 2025 (bản trình bày)",
+      "source_url": "https://www.tcbs.com.vn/wp-content/uploads/2026/01/TCBS-Cong-bo-KQKD-quy-4-nam-2025.pdf",
+      "source_page_url": "https://www.tcbs.com.vn/en/investor/company-report/",
+      "publication_date": "2026-01-22",
+      "publication_date_basis": "date printed in the document (Hà Nội, 22 January 2026); this is a results presentation, NOT the annual report (not downloadable within the attempts)",
+      "file_name": "TCX_Q4RESULTS2025.pdf",
+      "sha256": "74291abd7c8059832dbf973e572d6f44f5cbd41084a8d6f28498f344035f74c2"
+    },
+    {
+      "id": "SSB_AR2025_EN",
+      "ticker": "SSB",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "en",
+      "title": "SeABank - Annual Report 2025",
+      "source_url": "https://cloud-cdn.seabank.com.vn/seabank-web/SB-AR-2026-ENG-up.pdf",
+      "source_page_url": "https://www.seabank.com.vn/en/tin-tuc/nha-dau-tu/bao-cao-thuong-nien/bao-cao-thuong-nien-seabank-2025",
+      "publication_date": "2026-04-01",
+      "publication_date_basis": "date shown on the SeABank investor page (01/04/2026) per search result",
+      "file_name": "SSB_AR2025.pdf",
+      "sha256": "b79ae4967cce318c1462d084d5ce35d5a01d45be5a79e2a0321dab25c331f7e8"
+    }
+  ],
+  "developments": [
+    {
+      "development_id": "VPX-IPO-CAPITAL",
+      "ticker": "VPX",
+      "name": "IPO của VPBankS và tăng vốn điều lệ",
+      "kind": "ma_investment",
+      "location": "Việt Nam",
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "VPBankS phát hành 375 triệu cổ phiếu ra công chúng, huy động 12.713 tỷ đồng và nâng vốn điều lệ lên 18.750 tỷ đồng. Cổ phiếu được đưa lên niêm yết trên HoSE ngày 11/12/2025.",
+      "why_it_matters_vi": "Công ty chứng khoán cho vay ký quỹ bằng vốn của mình và vốn vay; thêm vốn chủ sở hữu giúp mở rộng dư nợ và các hoạt động dùng vốn như tự doanh, đồng thời giảm phụ thuộc vào vay ngoài.",
+      "affected_factors": [
+        "capacity",
+        "cash_flow",
+        "debt",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Vốn lớn hơn cho phép cho vay ký quỹ nhiều hơn và tăng thu nhập lãi; nhưng số cổ phiếu tăng lên làm loãng lợi nhuận trên mỗi cổ phiếu và kéo tỷ suất lợi nhuận trên vốn chủ sở hữu xuống nếu vốn chưa được dùng hết.",
+      "investment": {
+        "value_text": "12.713 tỷ đồng (IPO proceeds)",
+        "source_ref": "S1"
+      },
+      "capacity": null,
+      "timeline": {
+        "value_text": "Ngày 11/12/2025: gần 1,9 tỷ cổ phiếu niêm yết trên HoSE",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "Năm 2025: IPO 375 triệu cổ phiếu (S3)",
+        "11/12/2025: niêm yết trên HoSE (S2)"
+      ],
+      "risks_vi": [
+        "Vốn mới chưa được triển khai hiệu quả sẽ làm giảm tỷ suất lợi nhuận trên vốn",
+        "Thị trường chứng khoán đi xuống làm giảm nhu cầu margin và giá trị danh mục tự doanh"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu phần vốn huy động được dùng cho từng mục đích cụ thể trong đoạn trích dẫn."
+      ],
+      "explanation": {
+        "what_happened": "VPBankS bán 375 triệu cổ phiếu ra công chúng với giá 33.900 đồng mỗi cổ phiếu, thu 12.713 tỷ đồng, nâng vốn điều lệ lên 18.750 tỷ đồng và niêm yết trên HoSE ngày 11/12/2025.",
+        "meaning": "IPO là lần đầu công ty bán cổ phiếu cho công chúng; tiền thu được trở thành vốn chủ sở hữu.",
+        "why_it_matters": "Vốn chủ sở hữu là nền để cho vay ký quỹ và đầu tư; nhiều vốn hơn thì công ty có thể cho vay và đầu tư nhiều hơn.",
+        "affected_factor": "Quy mô vốn, dư nợ cho vay ký quỹ và thu nhập lãi; số cổ phiếu và tỷ suất lợi nhuận trên vốn.",
+        "when": "Việc niêm yết diễn ra ngày 11/12/2025; việc dùng vốn kéo dài sang các năm sau.",
+        "confirmed": "Số tiền huy động, giá phát hành, số cổ phiếu và vốn điều lệ do chính công ty công bố trong báo cáo thường niên.",
+        "uncertain": "Mức độ và tốc độ công ty triển khai nguồn vốn mới vào hoạt động sinh lời.",
+        "risks": "Vốn mới chưa dùng hiệu quả làm giảm tỷ suất lợi nhuận trên vốn; thị trường đi xuống làm giảm nhu cầu vay margin."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-12-11",
+          "source_ref": "S2",
+          "note": "shares listed on HoSE; IPO completed in 2025 per S1"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VPX_AR2025",
+          "page": 9,
+          "quote": "Trong năm 2025, VPBankS thực hiện thành công thương vụ IPO lớn nhất của một công ty chứng khoán Việt Nam, huy động 12.713 tỷ đồng nâng vốn điều lệ lên 18.750 tỷ đồng"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VPX_AR2025",
+          "page": 9,
+          "quote": "Ngày 11/12/2025, công ty đã đưa gần 1,9 tỷ cổ phiếu niêm yết trên HoSE, đánh dấu giai đoạn phát triển mới."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VPX_AR2025",
+          "page": 12,
+          "quote": "phát hành 375 triệu cổ phiếu ở mức giá 33.900 đồng/cp và huy động 12.713 tỷ đồng"
+        }
+      ]
+    },
+    {
+      "development_id": "VPX-GROWTH-PLAN-2026-2030",
+      "ticker": "VPX",
+      "name": "Kế hoạch tăng trưởng lợi nhuận 2026-2030 của VPBankS",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "VPBankS đặt mục tiêu tăng trưởng kép lợi nhuận trước thuế 32% mỗi năm trong giai đoạn 2026 – 2030, dựa trên bốn trụ cột: ngân hàng đầu tư (IB), cho vay margin, tự doanh và môi giới; mục tiêu lợi nhuận năm 2026 dự kiến khoảng 40%. Định hướng còn gồm đa dạng hóa thu nhập qua công ty quản lý quỹ.",
+      "why_it_matters_vi": "Cho biết công ty muốn kiếm tiền từ đâu trong dài hạn: ngoài môi giới và margin còn có ngân hàng đầu tư và quản lý quỹ, vốn ít phụ thuộc vào khối lượng giao dịch hằng ngày.",
+      "affected_factors": [
+        "revenue",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu đạt được, thu nhập từ phí tư vấn và quản lý quỹ làm doanh thu đa dạng hơn; đây mới là mục tiêu của công ty, chưa phải kết quả.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "giai đoạn 2026 – 2030",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2026: mục tiêu tăng trưởng lợi nhuận khoảng 40% (S2)",
+        "2026 – 2030: CAGR lợi nhuận trước thuế 32% (S1)"
+      ],
+      "risks_vi": [
+        "Mục tiêu phụ thuộc vào thanh khoản và diễn biến thị trường chứng khoán",
+        "Mảng ngân hàng đầu tư phụ thuộc nhu cầu huy động vốn của doanh nghiệp"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo chỉ nêu mục tiêu, không nêu mức đầu tư cụ thể hay mốc thời gian ra mắt công ty quản lý quỹ."
+      ],
+      "explanation": {
+        "what_happened": "VPBankS công bố mục tiêu tăng trưởng kép lợi nhuận trước thuế 32% mỗi năm giai đoạn 2026 – 2030 và khoảng 40% cho năm 2026.",
+        "meaning": "Tăng trưởng kép là mức tăng trung bình mỗi năm; bốn trụ cột gồm ngân hàng đầu tư, cho vay margin, tự doanh và môi giới.",
+        "why_it_matters": "Cho biết hướng đi dài hạn và nguồn thu mới như công ty quản lý quỹ.",
+        "affected_factor": "Doanh thu và lợi nhuận trước thuế; cơ cấu nguồn thu.",
+        "when": "Giai đoạn 2026 – 2030, mục tiêu năm 2026 là khoảng 40%.",
+        "confirmed": "Mục tiêu và các định hướng do công ty nêu trong báo cáo thường niên.",
+        "uncertain": "Khả năng đạt mục tiêu, vì phụ thuộc thị trường; tiến độ công ty quản lý quỹ.",
+        "risks": "Thị trường chứng khoán yếu làm giảm môi giới, margin và tự doanh."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2026",
+          "source_ref": "S1",
+          "note": "target stated in the FY2025 annual report"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VPX_AR2025",
+          "page": 9,
+          "quote": "VPBankS hướng đến mục tiêu CAGR 32% tốc độ tăng trưởng kép lợi nhuận trước thuế hàng năm trong giai đoạn 2026 – 2030 dựa trên 4 trụ cột chiến lược là IB, cho vay margin, tự doanh và môi giới."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VPX_AR2025",
+          "page": 5,
+          "quote": "VPBankS đặt mục tiêu duy trì tốc độ tăng trưởng lợi nhuận cao trong năm 2026, dự kiến khoảng 40%."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VPX_AR2025",
+          "page": 16,
+          "quote": "đa dạng hóa thu nhập thông qua công ty quản lý quỹ"
+        }
+      ]
+    },
+    {
+      "development_id": "TCX-IPO-CAPITAL",
+      "ticker": "TCX",
+      "name": "IPO và niêm yết của TCBS (Chứng khoán Kỹ Thương)",
+      "kind": "ma_investment",
+      "location": "Việt Nam",
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "TCBS hoàn tất đợt IPO trong quý 4/2025, tăng vốn chủ sở hữu và duy trì hệ số an toàn thanh khoản 491%. Công ty cho biết vốn IPO sẽ được phản ánh toàn bộ vào vốn chủ sở hữu bình quân năm 2026.",
+      "why_it_matters_vi": "Thêm vốn chủ sở hữu cho phép tăng cho vay ký quỹ và đầu tư tài chính, nhưng cũng làm tỷ suất lợi nhuận trên vốn chủ sở hữu có thể giảm nhẹ khi vốn mới chưa được dùng hết.",
+      "affected_factors": [
+        "capacity",
+        "profit",
+        "debt",
+        "competitive_position"
+      ],
+      "effect_vi": "Công ty nêu tỷ suất lợi nhuận trên vốn chủ sở hữu có thể điều chỉnh giảm nhẹ do vốn tăng; mặt khác vốn lớn hơn tạo dư địa cho vay ký quỹ.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "quý 4/2025: hoàn tất IPO",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Quý 4/2025: IPO thành công (S1)",
+        "Năm 2026: vốn IPO tính toàn bộ vào vốn chủ sở hữu bình quân (S2)"
+      ],
+      "risks_vi": [
+        "Tỷ suất lợi nhuận trên vốn chủ sở hữu giảm nếu vốn mới chưa tạo ra thu nhập tương ứng"
+      ],
+      "uncertainties_vi": [
+        "Tài liệu này là bản trình bày kết quả, không nêu số tiền huy động được; báo cáo thường niên chưa được đọc."
+      ],
+      "explanation": {
+        "what_happened": "TCBS hoàn tất IPO trong quý 4/2025 và công bố hệ số an toàn thanh khoản 491%.",
+        "meaning": "Hệ số an toàn thanh khoản đo khả năng đáp ứng nghĩa vụ so với mức tối thiểu theo quy định.",
+        "why_it_matters": "Vốn lớn hơn là điều kiện để mở rộng cho vay ký quỹ và đầu tư tài chính.",
+        "affected_factor": "Vốn chủ sở hữu, hệ số an toàn và tỷ suất lợi nhuận trên vốn chủ sở hữu.",
+        "when": "Quý 4/2025; ảnh hưởng đầy đủ lên vốn bình quân năm 2026.",
+        "confirmed": "Việc IPO thành công và mức 491% do công ty công bố.",
+        "uncertain": "Số tiền huy động và cách dùng cụ thể không có trong tài liệu đã đọc.",
+        "risks": "Tỷ suất lợi nhuận trên vốn chủ sở hữu có thể giảm nhẹ khi vốn tăng."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "IPO completed in Q4 per the results presentation"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "TCX_Q4RESULTS2025",
+          "page": 11,
+          "quote": "Sau khi thành công IPO trong quý 4/2025, TCBS tiếp tục tăng trưởng và duy trì thế mạnh vốn chủ sở hữu với hệ số an toàn thanh khoản đạt 491%, vượt xa mức quy định tối thiểu."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "TCX_Q4RESULTS2025",
+          "page": 15,
+          "quote": "Có thể điều chỉnh giảm nhẹ do tăng vốn chủ sở hữu từ việc IPO sẽ được phản ánh toàn bộ vào vốn chủ sở hữu trung bình năm 2026"
+        }
+      ]
+    },
+    {
+      "development_id": "TCX-INSTITUTIONAL-2026",
+      "ticker": "TCX",
+      "name": "Mở rộng khách hàng tổ chức đón nâng hạng thị trường",
+      "kind": "new_segment",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Trong trọng tâm phát triển năm 2026, TCBS dự định phát triển mảng khách hàng tổ chức trong môi giới để đón đầu việc nâng hạng thị trường chứng khoán lên thị trường mới nổi, gồm nền tảng đặt lệnh thỏa thuận bảo mật Darkpool.",
+      "why_it_matters_vi": "Khách hàng tổ chức giao dịch khối lượng lớn nên có thể làm tăng doanh thu môi giới nếu vốn ngoại vào thị trường; đây là kế hoạch, chưa phải kết quả.",
+      "affected_factors": [
+        "revenue",
+        "competitive_position"
+      ],
+      "effect_vi": "Doanh thu môi giới từ tổ chức có thể tăng nếu thu hút được khách; công ty cũng phải đầu tư công nghệ nên chi phí tăng.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "Năm 2026: trọng tâm phát triển khách hàng tổ chức (S1)"
+      ],
+      "risks_vi": [
+        "Dòng vốn tổ chức nước ngoài có độ trễ và khó dự đoán",
+        "Cạnh tranh phí giữa các công ty chứng khoán"
+      ],
+      "uncertainties_vi": [
+        "Tài liệu không nêu mục tiêu doanh thu hay vốn đầu tư cho mảng tổ chức."
+      ],
+      "explanation": {
+        "what_happened": "TCBS đặt khách hàng tổ chức là một trọng tâm của năm 2026, kèm nền tảng đặt lệnh thỏa thuận Darkpool.",
+        "meaning": "Darkpool là nơi các nhà đầu tư lớn tìm đối ứng và giao dịch thỏa thuận, giữ kín thông tin lệnh.",
+        "why_it_matters": "Tổ chức giao dịch lớn, nên đóng góp thêm vào doanh thu môi giới.",
+        "affected_factor": "Doanh thu môi giới và vị thế cạnh tranh.",
+        "when": "Kế hoạch năm 2026.",
+        "confirmed": "Nội dung kế hoạch do công ty công bố trong bản trình bày kết quả.",
+        "uncertain": "Kết quả thực tế và quy mô doanh thu.",
+        "risks": "Dòng vốn ngoại chậm hơn kỳ vọng; cạnh tranh phí."
+      },
+      "status_history": [
+        {
+          "status": "PROPOSED",
+          "effective_date": "2026",
+          "source_ref": "S1",
+          "note": "2026 plan in results presentation"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "TCX_Q4RESULTS2025",
+          "page": 16,
+          "quote": "Phát triển khách hàng tổ chức trong mảng môi giới chứng khoán để đón đầu việc nâng hạng thị trường chứng khoán Việt nam lên Thị trường Mới nổi"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "TCX_Q4RESULTS2025",
+          "page": 16,
+          "quote": "Nền tảng đặt lệnh thỏa thuận bảo mật Darkpool, giúp các nhà đầu tư tổ chức dễ dàng tìm được đối ứng và đảm bảo bảo mật thông tin"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "TCX_Q4RESULTS2025",
+          "page": 16,
+          "quote": "Trọng tâm phát triển trong năm 2026"
+        }
+      ]
+    },
+    {
+      "development_id": "SSB-IFC-AIIB-BOND",
+      "ticker": "SSB",
+      "name": "Trái phiếu riêng lẻ phát hành cho IFC và AIIB",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Năm 2025 SeABank phát hành trái phiếu riêng lẻ ra thị trường quốc tế cho IFC và AIIB, tổng giá trị 150 triệu USD (mã SSBL2530001, ngày 28/11/2025).",
+      "why_it_matters_vi": "Đây là nguồn vốn trung dài hạn từ tổ chức quốc tế, giúp ngân hàng đa dạng hóa nguồn vốn và có thêm vốn cho vay.",
+      "affected_factors": [
+        "debt",
+        "cash_flow",
+        "capacity"
+      ],
+      "effect_vi": "Vốn dài hạn giúp ổn định nguồn tiền cho vay nhưng làm tăng nợ và chi phí lãi vay bằng đô la Mỹ.",
+      "investment": {
+        "value_text": "US$150 million",
+        "source_ref": "S2"
+      },
+      "capacity": null,
+      "timeline": {
+        "value_text": "28/11/2025",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "28/11/2025: phát hành SSBL2530001 (S2)"
+      ],
+      "risks_vi": [
+        "Rủi ro tỷ giá và chi phí lãi vay ngoại tệ"
+      ],
+      "uncertainties_vi": [
+        "Mục đích sử dụng vốn và kỳ hạn không có trong đoạn trích dẫn."
+      ],
+      "explanation": {
+        "what_happened": "SeABank phát hành 150.000 trái phiếu, mỗi trái phiếu 1.000 USD, tổng 150 triệu USD cho IFC và AIIB.",
+        "meaning": "Trái phiếu riêng lẻ là khoản vay bằng trái phiếu bán cho một số nhà đầu tư được chọn.",
+        "why_it_matters": "Tăng nguồn vốn trung dài hạn cho ngân hàng.",
+        "affected_factor": "Nợ phải trả, nguồn vốn cho vay.",
+        "when": "Phát hành ngày 28/11/2025.",
+        "confirmed": "Tổng giá trị và bên mua do ngân hàng công bố trong báo cáo thường niên.",
+        "uncertain": "Kỳ hạn, lãi suất và mục đích sử dụng vốn.",
+        "risks": "Tỷ giá và lãi suất bằng đô la Mỹ."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-11-28",
+          "source_ref": "S2",
+          "note": "issued per the release date in the table"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "SSB_AR2025_EN",
+          "page": 32,
+          "quote": "In 2025, SeABank issued private placement bonds to the international market for the International Finance Corporation (“IFC”) and Asian Infrastructure Investment Bank (“AIIB”)"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "SSB_AR2025_EN",
+          "page": 32,
+          "quote": "SSBL2530001 28/11/2025 150,000 bonds US$1,000 per bond US$150 million"
+        }
+      ]
+    },
+    {
+      "development_id": "SSB-CAPITAL-PLAN-2026",
+      "ticker": "SSB",
+      "name": "Kế hoạch tăng vốn điều lệ và hệ số an toàn vốn năm 2026",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Hội đồng quản trị SeABank đặt ưu tiên năm 2026 là củng cố vốn: kế hoạch nhằm tăng vốn điều lệ và nâng hệ số an toàn vốn. Vốn điều lệ cuối năm 2025 là 28.450 tỷ đồng sau khi tăng 100 tỷ đồng nhờ phát hành 10 triệu cổ phiếu ESOP.",
+      "why_it_matters_vi": "Ngân hàng chỉ cho vay thêm được khi vốn đủ lớn so với tài sản rủi ro; tăng vốn tạo dư địa tăng trưởng tín dụng nhưng có thể làm loãng cổ phần hiện hữu.",
+      "affected_factors": [
+        "capacity",
+        "debt",
+        "profit"
+      ],
+      "effect_vi": "Vốn lớn hơn mở rộng dư địa cho vay; quy mô và hình thức tăng vốn chưa được nêu trong đoạn trích dẫn.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "28/05/2025: NHNN chấp thuận tăng vốn lên 28.450 tỷ đồng (S2)",
+        "Năm 2026: kế hoạch tăng vốn điều lệ (S1)"
+      ],
+      "risks_vi": [
+        "Phát hành thêm cổ phiếu làm loãng cổ đông hiện hữu",
+        "Kế hoạch cần cổ đông và cơ quan quản lý phê duyệt"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu số tiền, hình thức và thời điểm tăng vốn năm 2026 trong đoạn trích dẫn."
+      ],
+      "explanation": {
+        "what_happened": "Hội đồng quản trị nêu mục tiêu tăng vốn điều lệ và hệ số an toàn vốn là một ưu tiên năm 2026.",
+        "meaning": "Hệ số an toàn vốn là tỷ lệ vốn của ngân hàng so với tài sản có rủi ro.",
+        "why_it_matters": "Vốn quyết định mức tăng trưởng tín dụng ngân hàng được phép đạt.",
+        "affected_factor": "Vốn điều lệ, hệ số an toàn vốn, khả năng cho vay.",
+        "when": "Năm 2026.",
+        "confirmed": "Ưu tiên và mức vốn điều lệ 28.450 tỷ đồng do ngân hàng công bố.",
+        "uncertain": "Quy mô, hình thức và thời điểm tăng vốn.",
+        "risks": "Loãng cổ phần và cần phê duyệt."
+      },
+      "status_history": [
+        {
+          "status": "PROPOSED",
+          "effective_date": "2026",
+          "source_ref": "S1",
+          "note": "board orientation for 2026; no amount stated in the quote"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "SSB_AR2025_EN",
+          "page": 63,
+          "quote": "The plan aims to increase charter capital and improve the capital adequacy ratio, creating room for sustainable growth and resilience to economic fluctuations."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "SSB_AR2025_EN",
+          "page": 10,
+          "quote": "The SBV issued Decision 2206/QD-NHNN dated May 28, 2025, approving the adjustment of SeABank’s charter capital from VND 28,350 billion to VND 28,450 billion, an increase of VND 100 billion through the issuance of 10 million ESOP shares"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "SSB_AR2025_EN",
+          "page": 63,
+          "quote": "BOD’ orientation and action plan for 2026"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "ticker": "VPX",
+      "outcome": "FOUND",
+      "documents": [
+        "VPX_AR2025"
+      ],
+      "note": "FY2025 annual report searched (strategy, IPO, capital, plan, expansion). AGM 2026 documents not searched."
+    },
+    {
+      "ticker": "TCX",
+      "outcome": "FOUND",
+      "documents": [
+        "TCX_Q4RESULTS2025"
+      ],
+      "note": "Only the Q4/FY2025 results presentation was read; annual report not obtained."
+    },
+    {
+      "ticker": "SSB",
+      "outcome": "FOUND",
+      "documents": [
+        "SSB_AR2025_EN"
+      ],
+      "note": "FY2025 annual report searched (capital, strategic partners, bonds, 2026 plan). AGM 2026 documents not searched."
+    }
+  ],
+  "not_completed": [
+    {
+      "ticker": "VCK",
+      "reason": "FY2025 annual report downloaded twice (Vietstock mirrors of the signed disclosure, Vietnamese and English, data/company_documents/VCK_AR2025_vi.pdf and VCK_AR2025_en.pdf) but both are image-only PDFs with no text layer; the VPS site page gives no direct file link. No AGM documents obtained."
+    }
+  ]
+}

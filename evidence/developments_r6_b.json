@@ -1,0 +1,752 @@
+{
+ "pack_id": "developments_r6_b_v1",
+ "prepared_at": "2026-11-24",
+ "prepared_by": "research agent r6_b (owner review pending)",
+ "scope_note": "Banks CTG, SHB, STB, TPB: additional strategic programmes from the banks' own FY2025 annual reports (text layer) and the TPBank AGM 2026 voting ballots, all local checksummed PDFs. Statuses are as stated in each document; items are plans, targets or proposals unless the status says otherwise. Page numbers are PDF page indexes. No second source (exchange or bank site) was fetched in this run.",
+ "documents": [
+  {
+   "id": "CTG_AR2025_EN",
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "en",
+   "title": "VietinBank Annual Report 2025 (English)",
+   "source_url": "https://investor.vietinbank.vn/documents/20126/32acccd3-8a3d-7828-3cd8-9b47d97eb9b4?download=true",
+   "source_page_url": "https://investor.vietinbank.vn/en/annualreports.aspx",
+   "publication_date": null,
+   "publication_date_basis": "Publication date not printed in the file; same document as already recorded in the store (developments_banks_a).",
+   "file_name": "CTG_AR2025_EN.pdf",
+   "sha256": "79f9e8b004138519238e9b24ae1778863cc89706ff5eeeab3f429235b42dae63"
+  },
+  {
+   "id": "SHB_AR2025_EN_r2",
+   "ticker": "SHB",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "en",
+   "title": "SHB Annual Report 2025 (English)",
+   "source_url": "https://www.shb.com.vn/wp-content/uploads/2026/04/260420_SHB_BCTN_2025_EN_Web.pdf",
+   "source_page_url": "https://www.shb.com.vn/category/nha-dau-tu/",
+   "publication_date": null,
+   "publication_date_basis": "Publication date not printed in the file (the URL carries 260420 but that is not printed in the document); the report states events of March 2026.",
+   "file_name": "SHB_AR2025_EN_r2.pdf",
+   "sha256": "54132b89b7746a5be614484e643fed182b0129fd15800ef68920cb737ed5cfa1"
+  },
+  {
+   "id": "STB_AR2025",
+   "ticker": "STB",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "Sacombank - Báo cáo thường niên 2025",
+   "source_url": "https://www.sacombank.com.vn/content/dam/sacombank/cf/nha-dau-tu/bao-cao-thuong-nien/bao-cao-thuong-nien-2025.pdf",
+   "source_page_url": "https://www.sacombank.com.vn/",
+   "publication_date": null,
+   "publication_date_basis": "Publication date not printed in the file; same document as already recorded in the store (developments_banks_b).",
+   "file_name": "STB_AR2025.pdf",
+   "sha256": "db45cf57543d2c914045b57976c4c9654fc2157243d08e71b845495918b1b3a3"
+  },
+  {
+   "id": "TPB_AGM2026_BALLOTS",
+   "ticker": "TPB",
+   "fiscal_year": 2025,
+   "document_type": "agm_document",
+   "language": "vi",
+   "title": "TPBank - Các tờ biểu quyết ĐHĐCĐ thường niên 2026",
+   "source_url": "https://tpb.vn/wps/wcm/connect/7f740c87-bbe8-4b27-8f51-fa79f69ea074/4.+C%C3%A1c+T%E1%BB%9D+bi%E1%BB%83u+quy%E1%BA%BFt+-+Voting+Ballots_updated1.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-7f740c87-bbe8-4b27-8f51-fa79f69ea074-pSLv.s1",
+   "source_page_url": "https://tpb.vn/nha-dau-tu/dai-hoi-dong-co-dong",
+   "publication_date": "2026-04-24",
+   "publication_date_basis": "meeting date printed on the ballot (Hà Nội, ngày 24 tháng 04 năm 2026); publication date of the file not stated",
+   "file_name": "TPB_AGM2026_BALLOTS_r3.pdf",
+   "sha256": "cc07b8e4404681a13b418aea8e703b05cb196d7e0ed0ee10164a724545845f99"
+  }
+ ],
+ "developments": [
+  {
+   "development_id": "CTG-DX-2026-PLAN",
+   "ticker": "CTG",
+   "name": "Kế hoạch chuyển đổi số năm 2026 của VietinBank (108 sáng kiến, mục tiêu tỷ trọng thu nhập số)",
+   "kind": "other",
+   "location": "Toàn ngân hàng",
+   "priority": "HIGH",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Báo cáo thường niên của VietinBank nêu kế hoạch năm 2026 về cơ bản hoàn thành 108 sáng kiến chuyển đổi số, sớm hơn hai năm so với lịch ban đầu, và mục tiêu đưa thu nhập số (digital TOI) lên 30-35% tổng thu nhập hoạt động (TOI) vào năm 2028.",
+   "why_it_matters_vi": "Chuyển đổi số là một trụ cột của chiến lược; mục tiêu tỷ trọng thu nhập số cho thấy hướng thay đổi cơ cấu thu nhập mà ngân hàng đặt ra.",
+   "affected_factors": [
+    "revenue",
+    "costs",
+    "competitive_position"
+   ],
+   "effect_vi": "Đây là kế hoạch và mục tiêu do ngân hàng nêu, chưa phải kết quả đạt được.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Kế hoạch năm 2026 về cơ bản hoàn thành 108 sáng kiến",
+    "Mục tiêu thu nhập số 30-35% tổng thu nhập vào năm 2028"
+   ],
+   "risks_vi": [
+    "Mục tiêu có thể không đạt như dự kiến"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu không nêu vốn đầu tư cho chương trình chuyển đổi số và không nêu tỷ trọng thu nhập số hiện tại trong đoạn này."
+   ],
+   "explanation": {
+    "what_happened": "Báo cáo thường niên của VietinBank nêu kế hoạch năm 2026 về cơ bản hoàn thành 108 sáng kiến chuyển đổi số, sớm hơn hai năm so với lịch ban đầu, và mục tiêu đưa thu nhập số (digital TOI) lên 30-35% tổng thu nhập hoạt động (TOI) vào năm 2028.",
+    "meaning": "Đây là kế hoạch và mục tiêu do ngân hàng nêu, chưa phải kết quả đạt được.",
+    "why_it_matters": "Chuyển đổi số là một trụ cột của chiến lược; mục tiêu tỷ trọng thu nhập số cho thấy hướng thay đổi cơ cấu thu nhập mà ngân hàng đặt ra.",
+    "affected_factor": "revenue, costs, competitive_position",
+    "when": "Kế hoạch năm 2026; mục tiêu tỷ trọng năm 2028.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tài liệu không nêu vốn đầu tư cho chương trình chuyển đổi số và không nêu tỷ trọng thu nhập số hiện tại trong đoạn này.",
+    "risks": "Mục tiêu có thể không đạt như dự kiến"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "Báo cáo thường niên nêu kế hoạch năm 2026"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "CTG_AR2025_EN",
+     "page": 57,
+     "quote": "In 2026, VietinBank plans to fundamentally complete 108 initiatives, two years ahead of the original schedule"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "CTG_AR2025_EN",
+     "page": 57,
+     "quote": "aiming to achieve digital TOI as 30-35% of total TOI by 2028"
+    }
+   ]
+  },
+  {
+   "development_id": "CTG-BASEL-IRB-ROADMAP",
+   "ticker": "CTG",
+   "name": "Lộ trình áp dụng Basel II (Thông tư 14/2025) và phương pháp xếp hạng nội bộ IRB",
+   "kind": "regulatory_milestone",
+   "location": "Toàn ngân hàng",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "VietinBank nêu kế hoạch triển khai Thông tư 14/2025/TT-NHNN theo phương pháp xếp hạng tín dụng nội bộ (IRB), được phê duyệt tại Nghị quyết số 483/NQ-HĐQTNHCT-VPHĐQT1 của Hội đồng quản trị.",
+   "why_it_matters_vi": "Chuẩn mực đo lường vốn theo Basel II ảnh hưởng đến cách tính hệ số an toàn vốn và nhu cầu vốn của ngân hàng.",
+   "affected_factors": [
+    "capacity",
+    "debt"
+   ],
+   "effect_vi": "Là kế hoạch tuân thủ quy định; tài liệu không nêu tác động lên hệ số an toàn vốn.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Hội đồng quản trị phê duyệt kế hoạch triển khai (nghị quyết ngày December 1, 2025)"
+   ],
+   "risks_vi": [
+    "Cần xây dựng hệ thống tính CAR và thu thập dữ liệu nhiều năm"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu không nêu thời điểm hoàn tất áp dụng phương pháp IRB."
+   ],
+   "explanation": {
+    "what_happened": "VietinBank nêu kế hoạch triển khai Thông tư 14/2025/TT-NHNN theo phương pháp xếp hạng tín dụng nội bộ (IRB), được phê duyệt tại Nghị quyết số 483/NQ-HĐQTNHCT-VPHĐQT1 của Hội đồng quản trị.",
+    "meaning": "Là kế hoạch tuân thủ quy định; tài liệu không nêu tác động lên hệ số an toàn vốn.",
+    "why_it_matters": "Chuẩn mực đo lường vốn theo Basel II ảnh hưởng đến cách tính hệ số an toàn vốn và nhu cầu vốn của ngân hàng.",
+    "affected_factor": "capacity, debt",
+    "when": "Theo nghị quyết ngày December 1, 2025; thời điểm hoàn tất không nêu.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tài liệu không nêu thời điểm hoàn tất áp dụng phương pháp IRB.",
+    "risks": "Cần xây dựng hệ thống tính CAR và thu thập dữ liệu nhiều năm"
+   },
+   "status_history": [
+    {
+     "status": "APPROVED",
+     "effective_date": "2025-12-01",
+     "source_ref": "S1",
+     "note": "Nghị quyết HĐQT phê duyệt kế hoạch triển khai"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "CTG_AR2025_EN",
+     "page": 33,
+     "quote": "approved in Resolution No. 483/NQ-HĐQTNHCT-VPHĐQT1 dated December 1, 2025, using the internal ratings-based (IRB) method"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "CTG_AR2025_EN",
+     "page": 33,
+     "quote": "Proactively research, plan, develop a roadmap for implementation to prepare for meeting the Basel II capital measurement standards as stipulated in Circular 14/2025"
+    }
+   ]
+  },
+  {
+   "development_id": "CTG-INT-COOPERATION-OFFICES",
+   "ticker": "CTG",
+   "name": "Mở rộng hiện diện quốc tế qua năm văn phòng hợp tác (Trung Quốc, Đài Loan, Singapore)",
+   "kind": "new_segment",
+   "location": "Toàn ngân hàng",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "VietinBank nêu đã tìm hiểu mở rộng mạng lưới quốc tế bằng việc thành lập năm văn phòng hợp tác tại các thị trường như Trung Quốc, Đài Loan và Singapore nhằm thúc đẩy hoạt động kinh doanh.",
+   "why_it_matters_vi": "Hiện diện nước ngoài hỗ trợ quan hệ với tổ chức tài chính, đối tác và khách hàng nước ngoài.",
+   "affected_factors": [
+    "revenue",
+    "competitive_position"
+   ],
+   "effect_vi": "Văn phòng hợp tác là hình thức hiện diện, tài liệu không nêu đóng góp doanh thu.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Thành lập năm văn phòng hợp tác"
+   ],
+   "risks_vi": [
+    "Tài liệu không nêu chi phí hay kết quả"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu không nêu địa điểm từng văn phòng, vốn đầu tư hay doanh thu."
+   ],
+   "explanation": {
+    "what_happened": "VietinBank nêu đã tìm hiểu mở rộng mạng lưới quốc tế bằng việc thành lập năm văn phòng hợp tác tại các thị trường như Trung Quốc, Đài Loan và Singapore nhằm thúc đẩy hoạt động kinh doanh.",
+    "meaning": "Văn phòng hợp tác là hình thức hiện diện, tài liệu không nêu đóng góp doanh thu.",
+    "why_it_matters": "Hiện diện nước ngoài hỗ trợ quan hệ với tổ chức tài chính, đối tác và khách hàng nước ngoài.",
+    "affected_factor": "revenue, competitive_position",
+    "when": "Năm báo cáo.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tài liệu không nêu địa điểm từng văn phòng, vốn đầu tư hay doanh thu.",
+    "risks": "Tài liệu không nêu chi phí hay kết quả"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Báo cáo thường niên nêu việc thành lập văn phòng hợp tác"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "CTG_AR2025_EN",
+     "page": 12,
+     "quote": "VietinBank explored the expansion of international network, increasing the presence by establishing five cooperation offices to promote business activities in markets such as China, Taiwan, and Singapore"
+    }
+   ]
+  },
+  {
+   "development_id": "SHB-SHBFINANCE-DIVESTMENT",
+   "ticker": "SHB",
+   "name": "Chuyển nhượng 50% vốn còn lại tại SHBFinance cho Krungsri (giai đoạn 2)",
+   "kind": "ma_investment",
+   "location": "Toàn ngân hàng",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "SHB nêu ngày November 5, 2025 công bố nghị quyết thông qua việc bán và chuyển nhượng 50% vốn còn lại tại SHBFinance (giai đoạn 2) cho Krungsri; đầu tháng Ba năm 2026 Ngân hàng Nhà nước chấp thuận nguyên tắc việc chuyển đổi cơ cấu pháp lý của SHBFinance.",
+   "why_it_matters_vi": "Giao dịch là bước cuối của lộ trình thoái vốn khỏi SHBFinance và theo tài liệu dự kiến tạo thặng dư vốn cho SHB.",
+   "affected_factors": [
+    "profit",
+    "capacity"
+   ],
+   "effect_vi": "Tài liệu nêu giao dịch dự kiến tạo thặng dư vốn đáng kể cho SHB; giá trị cụ thể không được nêu.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "November 5, 2025: nghị quyết thông qua bán và chuyển nhượng 50% vốn còn lại",
+    "Đầu tháng Ba 2026: Ngân hàng Nhà nước chấp thuận nguyên tắc việc chuyển đổi cơ cấu pháp lý"
+   ],
+   "risks_vi": [
+    "Giao dịch còn cần hoàn tất thủ tục chuyển nhượng"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu không nêu giá chuyển nhượng và không nêu giao dịch đã hoàn tất."
+   ],
+   "explanation": {
+    "what_happened": "SHB nêu ngày November 5, 2025 công bố nghị quyết thông qua việc bán và chuyển nhượng 50% vốn còn lại tại SHBFinance (giai đoạn 2) cho Krungsri; đầu tháng Ba năm 2026 Ngân hàng Nhà nước chấp thuận nguyên tắc việc chuyển đổi cơ cấu pháp lý của SHBFinance.",
+    "meaning": "Tài liệu nêu giao dịch dự kiến tạo thặng dư vốn đáng kể cho SHB; giá trị cụ thể không được nêu.",
+    "why_it_matters": "Giao dịch là bước cuối của lộ trình thoái vốn khỏi SHBFinance và theo tài liệu dự kiến tạo thặng dư vốn cho SHB.",
+    "affected_factor": "profit, capacity",
+    "when": "Nghị quyết ngày November 5, 2025; thời điểm hoàn tất không nêu.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tài liệu không nêu giá chuyển nhượng và không nêu giao dịch đã hoàn tất.",
+    "risks": "Giao dịch còn cần hoàn tất thủ tục chuyển nhượng"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025-11-05",
+     "source_ref": "S1",
+     "note": "SHB công bố nghị quyết thông qua giai đoạn 2"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "SHB_AR2025_EN_r2",
+     "page": 79,
+     "quote": "On November 5, 2025, SHB announced a resolution approving the sale and transfer the remaining 50% equity stake in SHBFinance (Phase 2)"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "SHB_AR2025_EN_r2",
+     "page": 79,
+     "quote": "In early March 2026, the SBV granted in-principle approval for the conversion of"
+    }
+   ]
+  },
+  {
+   "development_id": "SHB-VIFC-BANK",
+   "ticker": "SHB",
+   "name": "Thành lập ngân hàng con 100% vốn tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC)",
+   "kind": "new_segment",
+   "location": "Toàn ngân hàng",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Thư của Chủ tịch HĐQT trong báo cáo thường niên nêu SHB, với tư cách thành viên sáng lập VIFC, sẽ thành lập một ngân hàng thương mại trách nhiệm hữu hạn một thành viên sở hữu toàn bộ vốn tại VIFC.",
+   "why_it_matters_vi": "Là kế hoạch mở rộng mạng lưới và hiện diện thương hiệu của ngân hàng.",
+   "affected_factors": [
+    "capex",
+    "competitive_position"
+   ],
+   "effect_vi": "Là kế hoạch; tài liệu không nêu vốn, giấy phép hay thời điểm.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "SHB là một trong bảy thành viên sáng lập VIFC-HCMC, công bố tháng Hai năm 2026"
+   ],
+   "risks_vi": [
+    "Cần các phê duyệt cấp phép của cơ quan nhà nước (không được nêu chi tiết)"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu không nêu vốn điều lệ, thời điểm thành lập hay giấy phép."
+   ],
+   "explanation": {
+    "what_happened": "Thư của Chủ tịch HĐQT trong báo cáo thường niên nêu SHB, với tư cách thành viên sáng lập VIFC, sẽ thành lập một ngân hàng thương mại trách nhiệm hữu hạn một thành viên sở hữu toàn bộ vốn tại VIFC.",
+    "meaning": "Là kế hoạch; tài liệu không nêu vốn, giấy phép hay thời điểm.",
+    "why_it_matters": "Là kế hoạch mở rộng mạng lưới và hiện diện thương hiệu của ngân hàng.",
+    "affected_factor": "capex, competitive_position",
+    "when": "Không nêu thời điểm.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tài liệu không nêu vốn điều lệ, thời điểm thành lập hay giấy phép.",
+    "risks": "Cần các phê duyệt cấp phép của cơ quan nhà nước (không được nêu chi tiết)"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "Báo cáo thường niên nêu kế hoạch thành lập; năm 2026 là năm công bố, không phải ngày quyết định"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "SHB_AR2025_EN_r2",
+     "page": 15,
+     "quote": "SHB will establish a wholly-owned single-member limited liability commercial bank at VIFC"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "SHB_AR2025_EN_r2",
+     "page": 93,
+     "quote": "officially became one of the seven founding members of the Vietnam International Financial Center in HCMC (VIFC-HCMC), announced in February 2026"
+    }
+   ]
+  },
+  {
+   "development_id": "SHB-BASEL-IRB-2027",
+   "ticker": "SHB",
+   "name": "Mục tiêu tuân thủ đầy đủ Basel II theo phương pháp IRB vào năm 2027",
+   "kind": "regulatory_milestone",
+   "location": "Toàn ngân hàng",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "SHB nêu đang tiến tới hoàn thiện khung quản trị rủi ro nâng cao với mục tiêu tuân thủ đầy đủ Basel II theo phương pháp xếp hạng nội bộ (IRB) vào năm 2027.",
+   "why_it_matters_vi": "Phương pháp IRB ảnh hưởng đến cách đo lường rủi ro tín dụng và yêu cầu vốn của ngân hàng.",
+   "affected_factors": [
+    "capacity",
+    "costs"
+   ],
+   "effect_vi": "Là mục tiêu do ngân hàng nêu; tác động lên yêu cầu vốn không được nêu.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Mục tiêu tuân thủ đầy đủ Basel II - IRB vào năm 2027"
+   ],
+   "risks_vi": [
+    "Mục tiêu có thể không đạt đúng thời hạn"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu không nêu chi phí triển khai."
+   ],
+   "explanation": {
+    "what_happened": "SHB nêu đang tiến tới hoàn thiện khung quản trị rủi ro nâng cao với mục tiêu tuân thủ đầy đủ Basel II theo phương pháp xếp hạng nội bộ (IRB) vào năm 2027.",
+    "meaning": "Là mục tiêu do ngân hàng nêu; tác động lên yêu cầu vốn không được nêu.",
+    "why_it_matters": "Phương pháp IRB ảnh hưởng đến cách đo lường rủi ro tín dụng và yêu cầu vốn của ngân hàng.",
+    "affected_factor": "capacity, costs",
+    "when": "Mục tiêu năm 2027.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tài liệu không nêu chi phí triển khai.",
+    "risks": "Mục tiêu có thể không đạt đúng thời hạn"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Báo cáo thường niên nêu mục tiêu"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "SHB_AR2025_EN_r2",
+     "page": 95,
+     "quote": "with the goal of achieving full Basel II – IRB compliance by 2027"
+    }
+   ]
+  },
+  {
+   "development_id": "SHB-DIGITAL-2026-2030",
+   "ticker": "SHB",
+   "name": "Đầu tư công nghệ và chuyển đổi số giai đoạn 2026-2030",
+   "kind": "other",
+   "location": "Toàn ngân hàng",
+   "priority": "MEDIUM",
+   "horizon": "LONG_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "SHB nêu giai đoạn 2026-2030 coi công nghệ và chuyển đổi số là động lực cốt lõi, phân bổ nguồn lực đáng kể để đầu tư công nghệ hiện đại, gồm nền tảng dữ liệu tập trung và hạ tầng tích hợp với hệ thống dữ liệu quốc gia.",
+   "why_it_matters_vi": "Chương trình định hướng hiệu quả hoạt động, năng lực cạnh tranh và quản trị rủi ro của ngân hàng trong năm năm.",
+   "affected_factors": [
+    "costs",
+    "capex",
+    "competitive_position"
+   ],
+   "effect_vi": "Là định hướng đầu tư; tài liệu không nêu số vốn.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Giai đoạn 2026-2030: đầu tư nền tảng dữ liệu tập trung và hạ tầng hiện đại"
+   ],
+   "risks_vi": [
+    "Không nêu mức vốn nên chưa đánh giá được quy mô"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu không nêu ngân sách hay mốc hoàn thành từng hạng mục."
+   ],
+   "explanation": {
+    "what_happened": "SHB nêu giai đoạn 2026-2030 coi công nghệ và chuyển đổi số là động lực cốt lõi, phân bổ nguồn lực đáng kể để đầu tư công nghệ hiện đại, gồm nền tảng dữ liệu tập trung và hạ tầng tích hợp với hệ thống dữ liệu quốc gia.",
+    "meaning": "Là định hướng đầu tư; tài liệu không nêu số vốn.",
+    "why_it_matters": "Chương trình định hướng hiệu quả hoạt động, năng lực cạnh tranh và quản trị rủi ro của ngân hàng trong năm năm.",
+    "affected_factor": "costs, capex, competitive_position",
+    "when": "Giai đoạn 2026-2030.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tài liệu không nêu ngân sách hay mốc hoàn thành từng hạng mục.",
+    "risks": "Không nêu mức vốn nên chưa đánh giá được quy mô"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "Báo cáo thường niên nêu định hướng giai đoạn"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "SHB_AR2025_EN_r2",
+     "page": 14,
+     "quote": "For the 2026–2030 period, SHB identifies technology and digital transformation as a core enabler and breakthrough driver"
+    }
+   ]
+  },
+  {
+   "development_id": "STB-OVERSEAS-NETWORK-RESTRUCTURING",
+   "ticker": "STB",
+   "name": "Tái cơ cấu mạng lưới ngân hàng con ở nước ngoài (đẩy nhanh tiến độ, giảm số chi nhánh)",
+   "kind": "other",
+   "location": "Toàn ngân hàng",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Báo cáo thường niên của Sacombank nêu Sacombank Cambodia tập trung đẩy nhanh tiến độ tái cơ cấu mạng lưới và giảm số lượng chi nhánh; Sacombank Lao chịu tác động từ công tác tái cấu trúc mạng lưới, giảm số lượng chi nhánh.",
+   "why_it_matters_vi": "Tái cơ cấu mạng lưới ngân hàng con ở nước ngoài ảnh hưởng đến chi phí và kết quả của các ngân hàng con trong hợp nhất.",
+   "affected_factors": [
+    "costs",
+    "profit"
+   ],
+   "effect_vi": "Tác động tổng thể của việc tái cơ cấu mạng lưới không được tài liệu tách riêng.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Tái cơ cấu mạng lưới, giảm số lượng chi nhánh tại Campuchia và Lào"
+   ],
+   "risks_vi": [
+    "Kết quả kinh doanh các ngân hàng con có thể chịu tác động trong quá trình tái cơ cấu"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu không nêu số chi nhánh giảm, mốc hoàn thành hay chi phí tái cơ cấu."
+   ],
+   "explanation": {
+    "what_happened": "Báo cáo thường niên của Sacombank nêu Sacombank Cambodia tập trung đẩy nhanh tiến độ tái cơ cấu mạng lưới và giảm số lượng chi nhánh; Sacombank Lao chịu tác động từ công tác tái cấu trúc mạng lưới, giảm số lượng chi nhánh.",
+    "meaning": "Tác động tổng thể của việc tái cơ cấu mạng lưới không được tài liệu tách riêng.",
+    "why_it_matters": "Tái cơ cấu mạng lưới ngân hàng con ở nước ngoài ảnh hưởng đến chi phí và kết quả của các ngân hàng con trong hợp nhất.",
+    "affected_factor": "costs, profit",
+    "when": "Năm báo cáo; mốc hoàn thành không nêu.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tài liệu không nêu số chi nhánh giảm, mốc hoàn thành hay chi phí tái cơ cấu.",
+    "risks": "Kết quả kinh doanh các ngân hàng con có thể chịu tác động trong quá trình tái cơ cấu"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Báo cáo thường niên nêu việc tái cơ cấu mạng lưới"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "STB_AR2025",
+     "page": 35,
+     "quote": "tập trung đẩy nhanh tiến độ tái cơ cấu mạng lưới, giảm số lượng chi nhánh"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "STB_AR2025",
+     "page": 35,
+     "quote": "công tác tái cấu trúc mạng lưới, giảm số lượng chi nhánh"
+    }
+   ]
+  },
+  {
+   "development_id": "STB-OPEN-BANKING-2026",
+   "ticker": "STB",
+   "name": "Định hướng chuyển sang mô hình ngân hàng mở năm 2026",
+   "kind": "new_segment",
+   "location": "Toàn ngân hàng",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Báo cáo thường niên của Sacombank nêu năm 2026 ngân hàng tiếp tục bám sát định hướng chuyển đổi mạnh mẽ sang mô hình Ngân hàng mở, gắn với thiết kế giải pháp tài chính cá nhân hóa theo từng phân khúc.",
+   "why_it_matters_vi": "Mô hình ngân hàng mở ảnh hưởng đến cách ngân hàng cung cấp sản phẩm và cạnh tranh với khách hàng.",
+   "affected_factors": [
+    "revenue",
+    "competitive_position"
+   ],
+   "effect_vi": "Là định hướng; tài liệu không nêu mục tiêu số liệu riêng cho mô hình này.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Định hướng năm 2026: chuyển sang mô hình Ngân hàng mở"
+   ],
+   "risks_vi": [
+    "Không nêu nguồn lực hay mốc cụ thể"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu không nêu mốc triển khai, vốn đầu tư hay chỉ tiêu."
+   ],
+   "explanation": {
+    "what_happened": "Báo cáo thường niên của Sacombank nêu năm 2026 ngân hàng tiếp tục bám sát định hướng chuyển đổi mạnh mẽ sang mô hình Ngân hàng mở, gắn với thiết kế giải pháp tài chính cá nhân hóa theo từng phân khúc.",
+    "meaning": "Là định hướng; tài liệu không nêu mục tiêu số liệu riêng cho mô hình này.",
+    "why_it_matters": "Mô hình ngân hàng mở ảnh hưởng đến cách ngân hàng cung cấp sản phẩm và cạnh tranh với khách hàng.",
+    "affected_factor": "revenue, competitive_position",
+    "when": "Năm 2026.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tài liệu không nêu mốc triển khai, vốn đầu tư hay chỉ tiêu.",
+    "risks": "Không nêu nguồn lực hay mốc cụ thể"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "Báo cáo thường niên nêu định hướng"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "STB_AR2025",
+     "page": 41,
+     "quote": "định hướng chuyển đổi mạnh mẽ sang mô hình Ngân hàng mở"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "STB_AR2025",
+     "page": 41,
+     "quote": "Bước qua năm 2026 với nhiều vận hội và thách thức mới, SACOMBANK tiếp tục bám sát các định hướng"
+    }
+   ]
+  },
+  {
+   "development_id": "TPB-VIFC-BANK-2026",
+   "ticker": "TPB",
+   "name": "Đề xuất thành lập ngân hàng con 100% vốn tại VIFC (trình ĐHĐCĐ 2026)",
+   "kind": "new_segment",
+   "location": "Toàn ngân hàng",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Tờ biểu quyết của Đại hội đồng cổ đông thường niên 2026 của TPBank có nội dung thành lập ngân hàng con 100% vốn của TPBank hiện diện tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC) theo Tờ trình số 02/2026/TTr-TPB.HĐQT ngày 02/04/2026.",
+   "why_it_matters_vi": "Ngân hàng con mới có thể thay đổi cơ cấu tập đoàn và nhu cầu vốn của TPBank.",
+   "affected_factors": [
+    "capex",
+    "competitive_position"
+   ],
+   "effect_vi": "Là đề xuất đưa ra biểu quyết; tài liệu không nêu vốn hay kết quả biểu quyết.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Tờ trình ngày 02/04/2026",
+    "Đưa ra biểu quyết tại Đại hội đồng cổ đông"
+   ],
+   "risks_vi": [
+    "Cần cổ đông và cơ quan quản lý chấp thuận"
+   ],
+   "uncertainties_vi": [
+    "Tờ biểu quyết chỉ nêu tên nội dung; vốn, thời điểm và kết quả biểu quyết không có trong tài liệu."
+   ],
+   "explanation": {
+    "what_happened": "Tờ biểu quyết của Đại hội đồng cổ đông thường niên 2026 của TPBank có nội dung thành lập ngân hàng con 100% vốn của TPBank hiện diện tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC) theo Tờ trình số 02/2026/TTr-TPB.HĐQT ngày 02/04/2026.",
+    "meaning": "Là đề xuất đưa ra biểu quyết; tài liệu không nêu vốn hay kết quả biểu quyết.",
+    "why_it_matters": "Ngân hàng con mới có thể thay đổi cơ cấu tập đoàn và nhu cầu vốn của TPBank.",
+    "affected_factor": "capex, competitive_position",
+    "when": "Tờ trình ngày 02/04/2026.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tờ biểu quyết chỉ nêu tên nội dung; vốn, thời điểm và kết quả biểu quyết không có trong tài liệu.",
+    "risks": "Cần cổ đông và cơ quan quản lý chấp thuận"
+   },
+   "status_history": [
+    {
+     "status": "PROPOSED",
+     "effective_date": "2026-04-02",
+     "source_ref": "S1",
+     "note": "Tờ trình của HĐQT trình ĐHĐCĐ"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "TPB_AGM2026_BALLOTS",
+     "page": 4,
+     "quote": "Thành lập Ngân hàng con 100% vốn của TPBank hiện diện tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC) theo đề xuất tại Tờ trình số 02/2026/TTr-TPB.HĐQT ngày 02/04/2026"
+    }
+   ]
+  },
+  {
+   "development_id": "TPB-NON-LIFE-INSURANCE-SUB",
+   "ticker": "TPB",
+   "name": "Chủ trương thành lập hoặc mua lại công ty con bảo hiểm phi nhân thọ (trình ĐHĐCĐ 2026)",
+   "kind": "ma_investment",
+   "location": "Toàn ngân hàng",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Tờ biểu quyết ĐHĐCĐ thường niên 2026 của TPBank có nội dung chủ trương thành lập hoặc mua lại công ty con hoạt động trong lĩnh vực bảo hiểm phi nhân thọ theo Tờ trình số 06/2026/TTr-TPB.HĐQT ngày 15/04/2026.",
+   "why_it_matters_vi": "Công ty con bảo hiểm mở rộng danh mục dịch vụ của ngân hàng và có thể cần vốn góp.",
+   "affected_factors": [
+    "capex",
+    "revenue"
+   ],
+   "effect_vi": "Là đề xuất chủ trương; tài liệu không nêu giá trị giao dịch, đối tác hay kết quả biểu quyết.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Tờ trình ngày 15/04/2026",
+    "Đưa ra biểu quyết tại Đại hội đồng cổ đông"
+   ],
+   "risks_vi": [
+    "Cần cổ đông và cơ quan quản lý chấp thuận"
+   ],
+   "uncertainties_vi": [
+    "Tờ biểu quyết chỉ nêu chủ trương; chưa rõ thành lập mới hay mua lại, giá trị và kết quả biểu quyết."
+   ],
+   "explanation": {
+    "what_happened": "Tờ biểu quyết ĐHĐCĐ thường niên 2026 của TPBank có nội dung chủ trương thành lập hoặc mua lại công ty con hoạt động trong lĩnh vực bảo hiểm phi nhân thọ theo Tờ trình số 06/2026/TTr-TPB.HĐQT ngày 15/04/2026.",
+    "meaning": "Là đề xuất chủ trương; tài liệu không nêu giá trị giao dịch, đối tác hay kết quả biểu quyết.",
+    "why_it_matters": "Công ty con bảo hiểm mở rộng danh mục dịch vụ của ngân hàng và có thể cần vốn góp.",
+    "affected_factor": "capex, revenue",
+    "when": "Tờ trình ngày 15/04/2026.",
+    "confirmed": "Nội dung được ghi trong tài liệu chính thức của ngân hàng, theo trích dẫn.",
+    "uncertain": "Tờ biểu quyết chỉ nêu chủ trương; chưa rõ thành lập mới hay mua lại, giá trị và kết quả biểu quyết.",
+    "risks": "Cần cổ đông và cơ quan quản lý chấp thuận"
+   },
+   "status_history": [
+    {
+     "status": "PROPOSED",
+     "effective_date": "2026-04-15",
+     "source_ref": "S1",
+     "note": "Tờ trình của HĐQT trình ĐHĐCĐ"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "TPB_AGM2026_BALLOTS",
+     "page": 5,
+     "quote": "Chủ trương thành lập/mua lại Công ty con hoạt động trong lĩnh vực bảo hiểm phi nhân thọ theo đề nghị của Hội đồng Quản trị tại Tờ trình số 06/2026/TTr-TPB.HĐQT ngày 15/04/2026"
+    }
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "ticker": "CTG",
+   "outcome": "FOUND",
+   "documents": [
+    "CTG_AR2025_EN"
+   ],
+   "note": "Annual report 2025: DX 2026 plan (p57), Basel IRB roadmap (p33), cooperation offices (p12), tier-2 bonds (p67). Q3 / H1 2026 PDFs are image-only and were skipped."
+  },
+  {
+   "ticker": "SHB",
+   "outcome": "FOUND",
+   "documents": [
+    "SHB_AR2025_EN_r2"
+   ],
+   "note": "Annual report 2025: SHBFinance divestment (p79), VIFC bank (p15, p93), Basel IRB 2027 (p95), digital 2026-2030 (p14)."
+  },
+  {
+   "ticker": "STB",
+   "outcome": "FOUND",
+   "documents": [
+    "STB_AR2025"
+   ],
+   "note": "Annual report 2025: overseas subsidiary network restructuring (p35), open banking orientation 2026 (p41). The post-merger restructuring plan is already in the store."
+  },
+  {
+   "ticker": "TPB",
+   "outcome": "FOUND",
+   "documents": [
+    "TPB_AGM2026_BALLOTS"
+   ],
+   "note": "AGM 2026 ballots: VIFC subsidiary bank (p4) and non-life insurance subsidiary policy (p5); the capital increase item is already in the store."
+  }
+ ],
+ "not_completed": [],
+ "review_notes": [
+  "dropped (a bond issue is a financing action, not a development): Phát hành trái phiếu cấp 2 năm 2025 (16.350 tỷ đồng)",
+  "renamed: the quote does not name Laos or Cambodia: Tái cơ cấu mạng lưới ngân hàng con tại Lào và Campuchia (giảm số chi nhánh)"
+ ]
+}

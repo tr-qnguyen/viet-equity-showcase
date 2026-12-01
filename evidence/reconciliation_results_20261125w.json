@@ -1,0 +1,151 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-25",
+ "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column",
+ "line_checks": [
+  {
+   "id": "HVN-2025-balance_sheet-total_assets-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 94,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2024-balance_sheet-total_assets-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 94,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2025-balance_sheet-liabilities-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 95,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2024-balance_sheet-liabilities-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 95,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2025-balance_sheet-owners_equity-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 95,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2024-balance_sheet-owners_equity-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 95,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2025-income_statement-net_sales-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 95,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2024-income_statement-net_sales-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 95,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2025-income_statement-net_profit_loss_after_tax-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 95,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2024-income_statement-net_profit_loss_after_tax-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 95,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2025-cash_flow-net_cash_inflows_outflows_from_operating_activities-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 96,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  },
+  {
+   "id": "HVN-2024-cash_flow-net_cash_inflows_outflows_from_operating_activities-s8",
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "HVN_AR2025",
+   "pdf_page": 96,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125w.json",
+   "method": "page-spread image viewed (scanned, image-only pages): Vietnam Airlines annual report 2025 chapter 10, pdf pp.94-96 (printed pp.184-189), 'hợp nhất' (consolidated) audited statements, unit VND; OCR candidates checked against the image (one OCR digit misread of the 2024 operating cash flow was corrected by the image: printed 9.440.570.910.515); the 2024 income-statement column is labelled 'Trình bày lại' (restated) and equals the stored value; 2024 balance sheet = 'số đầu năm' column"
+  }
+ ]
+}

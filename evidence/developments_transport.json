@@ -1,0 +1,1264 @@
+{
+  "pack_id": "developments_transport_v1",
+  "prepared_at": "2026-11-22",
+  "prepared_by": "research agent transport (owner review pending)",
+  "scope_note": "Developments found in the FY2025 annual reports (published 2026) of transport companies, downloaded from the companies' own investor-relations pages. AGM resolutions, exchange disclosures and later announcements were searched only where stated in each review note: a development announced elsewhere may be missing, and statuses are as of each report. Page numbers are PDF page indexes (pdf_tool page output).",
+  "documents": [
+    {
+      "id": "GMD_AR2025",
+      "ticker": "GMD",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Gemadept - Báo cáo thường niên 2025 (Bond to Beyond)",
+      "source_url": "https://www.gemadept.com.vn/wp-content/uploads/2026/04/20260418_GMD-AR_VN_SmartPDF01.pdf",
+      "source_page_url": "https://www.gemadept.com.vn/co-dong/bao-cao-thuong-nien",
+      "publication_date": "2026-04-18",
+      "publication_date_basis": "date prefix 20260418 in the file name on the company's annual-report page (upload folder 2026/04); not a stated publication date",
+      "file_name": "GMD_AR2025.pdf",
+      "sha256": "19f18cccab1d93cd8b2db5713d2c82440fce3b5719fceaa0d152a05ec8f25f6a"
+    },
+    {
+      "id": "HAH_AR2025",
+      "ticker": "HAH",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Công ty CP Vận tải và Xếp dỡ Hải An - Báo cáo thường niên năm 2025 (song ngữ Việt - Anh)",
+      "source_url": "https://haiants.vn/files/Quan_he_co_dong/Bao-cao-thuong-nien/HAH-Bao-cao-thuong-nien-nam-2025.pdf",
+      "source_page_url": "https://haiants.vn/bao-cao-thuong-nien-q11.html",
+      "publication_date": "2026-03-06",
+      "publication_date_basis": "posting date 06-03-2026 shown on the company's annual-report page",
+      "file_name": "HAH_AR2025.pdf",
+      "sha256": "93e996178136ae1f6f3b8deeaf2387a8345007d3695c090ad386489965d7fa19"
+    },
+    {
+      "id": "VJC_AR2025",
+      "ticker": "VJC",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Vietjet - Báo cáo thường niên 2025",
+      "source_url": "https://ir.vietjetair.com/File_Upload/thong-tin-tai-chinh/bao-cao-thuong-nien-parent/bao-cao-thuong-nien/20260417_VJC_AR2025_VN_Final%201.pdf",
+      "source_page_url": "https://ir.vietjetair.com/Home/Menu/bao-cao-thuong-nien",
+      "publication_date": "2026-04-17",
+      "publication_date_basis": "date 17/04/2026 shown on the company's IR annual-report page (also the file-name prefix)",
+      "file_name": "VJC_AR2025.pdf",
+      "sha256": "e4f6880df939b8a0a229a7f307311e73f6c8583730cb44a39c30823f52e686c6"
+    },
+    {
+      "id": "HVN_AR2025",
+      "ticker": "HVN",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Vietnam Airlines - Báo cáo thường niên 2025 (tiếng Việt)",
+      "source_url": "https://www.vietnamairlines.com/content/dam/vna/vna-footer/investor-relations/bao-cao-thuong-nien/2026/BCTN2025.TIENGVIET.pdf",
+      "source_page_url": "https://www.vietnamairlines.com/vn/vi/vietnam-airlines/investor-relations",
+      "publication_date": null,
+      "publication_date_basis": "unknown: the file sits in the company's 2026 annual-report folder; no posting date was seen",
+      "file_name": "HVN_AR2025.pdf",
+      "sha256": "c0ba4d56554819079a127ef286e65234b4c4a36fc5e227edb5aac7ec6b02ad3c"
+    },
+    {
+      "id": "MVN_AR2025_EN",
+      "ticker": "MVN",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "en",
+      "title": "Vietnam Maritime Corporation (VIMC) - Annual Report 2025 (English)",
+      "source_url": "https://drive.google.com/file/d/1aQwWQv-2wFb0QNo6lbwJrSck-l38R_Jt/view?usp=sharing",
+      "source_page_url": "https://vimc.co/en/annual-report-2025/",
+      "publication_date": "2026-04-08",
+      "publication_date_basis": "digital signature time 08/04/2026 printed on page 1; the file is linked (Google Drive) from the company's annual-report-2025 page",
+      "file_name": "MVN_AR2025.pdf",
+      "sha256": "8dde32e482fcbd82f5bbaae859c236fbfce5e2a63fbd5c1be2ac6ea6d464c023"
+    }
+  ],
+  "developments": [
+    {
+      "development_id": "GMD-GEMALINK-PHASE2",
+      "ticker": "GMD",
+      "name": "Cảng nước sâu Gemalink giai đoạn 2 (Cái Mép)",
+      "kind": "infrastructure_project",
+      "location": "Cửa sông Cái Mép, cụm cảng Cái Mép - Thị Vải (TP. Hồ Chí Minh)",
+      "priority": "CRITICAL",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Gemadept cùng đối tác CMA CGM chuẩn bị mở rộng cảng nước sâu Gemalink: kéo dài cầu bến hiện hữu thêm 85m và bổ sung 358m cầu bến, tổng vốn đầu tư gồm lãi vay vốn hóa 250 triệu USD, bổ sung 1.250.000 TEU/năm, nâng tổng công suất thiết kế giai đoạn 1 và 2 lên 2.750.000 TEU/năm. Báo cáo ghi thời gian triển khai 2026 - 2027, khai thác dự kiến từ năm 2027.",
+      "why_it_matters_vi": "Gemalink là cảng nước sâu lớn nhất của Gemadept, tiếp nhận tàu mẹ đi thẳng châu Âu, Mỹ. Công suất thiết kế gần gấp đôi sẽ cho phép cảng xếp dỡ nhiều container hơn khi giai đoạn 1 đã gần kín công suất.",
+      "affected_factors": [
+        "revenue",
+        "capacity",
+        "capex",
+        "debt",
+        "competitive_position"
+      ],
+      "effect_vi": "Sản lượng xếp dỡ tăng có thể làm tăng doanh thu cảng; trong thời gian xây dựng, chi đầu tư và có thể cả nợ vay tăng; sau khi khai thác, chi phí khấu hao và lãi vay tăng, nên lợi nhuận phụ thuộc vào tốc độ lấp đầy công suất mới.",
+      "investment": {
+        "value_text": "250 triệu USD (tổng vốn đầu tư gồm lãi vay vốn hóa)",
+        "source_ref": "S1"
+      },
+      "capacity": {
+        "value_text": "Bổ sung 1.250.000 TEU/năm, tổng giai đoạn 1 và 2: 2.750.000 TEU/năm",
+        "source_ref": "S2"
+      },
+      "timeline": {
+        "value_text": "Thời gian triển khai: 2026 - 2027",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "2026: chuẩn bị pháp lý, nguồn lực và triển khai (S4)",
+        "Quý 2/2026: khởi công dự kiến (bảng tr. 37)",
+        "2027: đưa vào khai thác dự kiến (S4)"
+      ],
+      "risks_vi": [
+        "Chậm khởi công hoặc chậm xây dựng làm lùi thời điểm có thêm công suất",
+        "Cạnh tranh từ các cảng nước sâu khác tại Cái Mép - Thị Vải làm giảm giá xếp dỡ hoặc sản lượng",
+        "Biến động thương mại quốc tế (thuế quan, tuyến hàng hải) làm giảm lượng container"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo chỉ nêu kế hoạch; chưa có xác nhận khởi công thực tế trong tài liệu này.",
+        "Tỷ lệ sở hữu của Gemadept tại Gemalink và cách ghi nhận kết quả (hợp nhất hay liên doanh) không được kiểm tra trong gói này.",
+        "Báo cáo nhắc 'giai đoạn 2 và 3' tăng hơn gấp đôi công suất trong hai năm tới (tr. 7), nhưng chỉ nêu thông số cho giai đoạn 2."
+      ],
+      "explanation": {
+        "what_happened": "Gemadept công bố kế hoạch triển khai cảng Gemalink giai đoạn 2 cùng hãng tàu CMA CGM.",
+        "meaning": "Cảng sẽ có thêm cầu bến và thiết bị để đón thêm tàu container cỡ lớn, tức là xếp dỡ được nhiều container hơn mỗi năm.",
+        "why_it_matters": "Doanh thu cảng phụ thuộc vào số container xếp dỡ; công suất thiết kế tăng từ giai đoạn 1 lên 2.750.000 TEU/năm mở rộng giới hạn sản lượng.",
+        "affected_factor": "Sản lượng và doanh thu khai thác cảng; chi đầu tư 250 triệu USD và chi phí khấu hao, lãi vay sau này.",
+        "when": "Theo báo cáo, triển khai 2026 - 2027 và hướng tới khai thác từ năm 2027.",
+        "confirmed": "Vốn đầu tư, công suất bổ sung và kế hoạch thời gian do chính Gemadept công bố trong báo cáo thường niên mới nhất.",
+        "uncertain": "Ngày khởi công thực tế, tiến độ xây dựng và tốc độ hãng tàu đưa hàng vào công suất mới.",
+        "risks": "Chậm tiến độ, cạnh tranh giữa các cảng Cái Mép, và biến động thương mại quốc tế."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2026-04-18",
+          "source_ref": "S4",
+          "note": "annual report: preparing legal conditions and resources to deploy from 2026, operation targeted from 2027"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "GMD_AR2025",
+          "page": 37,
+          "quote": "Tổng vốn đầu tư gồm lãi vay vốn hóa: 250 triệu USD"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "GMD_AR2025",
+          "page": 37,
+          "quote": "Công suất: Bổ sung 1.250.000 TEU/năm, nâng tổng công suất thiết kế cảng Gemalink giai đoạn 1 và 2 lên đến 2.750.000 TEU/năm"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "GMD_AR2025",
+          "page": 37,
+          "quote": "Kéo dài cầu bến hiện hữu thêm 85m thẳng tuyến và bổ sung 358m cầu bến nối tiếp gấp khúc Tổng vốn đầu tư gồm lãi vay vốn hóa: 250 triệu USD Công suất: Bổ sung 1.250.000 TEU/năm, nâng tổng công suất thiết kế cảng Gemalink giai đoạn 1 và 2 lên đến 2.750.000 TEU/năm Cỡ tàu tiếp nhận: 250.000 DWT Thời gian triển khai: 2026 - 2027"
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "GMD_AR2025",
+          "page": 38,
+          "quote": "Chủ động chuẩn bị đầy đủ các điều kiện pháp lý và nguồn lực để triển khai Dự án Cảng Gemalink Giai đoạn 2 từ năm 2026, hướng tới đưa vào khai thác từ năm 2027."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "GMD_AR2025",
+          "page": 7,
+          "quote": "Việc sớm triển khai giai đoạn 2 và 3 của Cảng, tăng hơn gấp đôi công suất hiện hữu trong vòng hai năm tới, sẽ mở ra dư địa phát triển mới"
+        }
+      ]
+    },
+    {
+      "development_id": "GMD-NAM-DINH-VU-PHASE3",
+      "ticker": "GMD",
+      "name": "Cụm cảng Nam Đình Vũ giai đoạn 3 (Hải Phòng)",
+      "kind": "infrastructure_project",
+      "location": "Đình Vũ, Hải Phòng",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Giai đoạn 3 của cụm cảng Nam Đình Vũ khởi công tháng 10/2024 và đi vào hoạt động từ cuối năm 2025 (bảng của báo cáo ghi tháng 10/2025), với vốn đầu tư 2.800 tỷ đồng và công suất 800.000 TEU/năm, nâng tổng công suất cụm cảng lên 2 triệu TEU.",
+      "why_it_matters_vi": "Nam Đình Vũ là cảng chính của Gemadept tại Hải Phòng. Năm sau năm khởi động là năm đầu tiên giai đoạn 3 khai thác trọn năm, nên sản lượng có thể tăng nếu có thêm hãng tàu ghé cảng; luồng kênh Hà Nam được nâng cấp giúp tàu lớn hơn vào được cảng.",
+      "affected_factors": [
+        "revenue",
+        "capacity",
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Công suất mới cho phép tăng sản lượng và doanh thu; khấu hao của giai đoạn 3 bắt đầu tính vào chi phí, nên biên lợi nhuận phụ thuộc vào tốc độ lấp đầy công suất.",
+      "investment": {
+        "value_text": "2.800 tỷ đồng (vốn đầu tư giai đoạn 3)",
+        "source_ref": "S2"
+      },
+      "capacity": {
+        "value_text": "Giai đoạn 3: 800.000 TEU/năm; tổng cụm cảng 2.000.000 TEU/năm",
+        "source_ref": "S2"
+      },
+      "timeline": {
+        "value_text": "Khởi công tháng 10/2024, khai thác tháng 10/2025",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "Tháng 10/2024: khởi công giai đoạn 3 (S2)",
+        "Tháng 8/2025: hoàn tất lắp đặt 03 cẩu STS cho giai đoạn 3 (S4)",
+        "Cuối 2025: giai đoạn 3 đi vào hoạt động (S1)"
+      ],
+      "risks_vi": [
+        "Cạnh tranh với các cảng khác tại Hải Phòng (đặc biệt cảng nước sâu Lạch Huyện) làm giảm sản lượng hoặc giá",
+        "Luồng kênh Hà Nam bị bồi lắng trở lại nếu không duy tu"
+      ],
+      "uncertainties_vi": [
+        "Tổng vốn đầu tư 6.700 tỷ cho 3 giai đoạn và các giá trị theo giai đoạn được lấy từ một bảng; bảng giải ngân ở tr. 37 dùng cột khác (2.363 tỷ), chưa đối chiếu.",
+        "Công suất thực tế đạt được trong năm 2026 chưa được công bố trong tài liệu này."
+      ],
+      "explanation": {
+        "what_happened": "Gemadept đưa giai đoạn 3 của cụm cảng Nam Đình Vũ vào hoạt động, nâng tổng công suất lên 2 triệu TEU.",
+        "meaning": "Cảng có thêm cầu bến, bãi và cẩu, nên xếp dỡ được thêm tối đa 800.000 TEU container mỗi năm.",
+        "why_it_matters": "Doanh thu khai thác cảng tăng theo số container; có thêm công suất giúp cảng nhận thêm tuyến dịch vụ mới.",
+        "affected_factor": "Sản lượng và doanh thu cảng phía Bắc; chi phí khấu hao của khoản đầu tư 2.800 tỷ đồng.",
+        "when": "Từ cuối năm 2025; năm khai thác trọn vẹn đầu tiên là năm sau đó.",
+        "confirmed": "Thời gian khởi công, khai thác, vốn đầu tư và công suất do Gemadept công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Tốc độ lấp đầy công suất mới và hiệu quả tài chính của giai đoạn 3.",
+        "risks": "Cạnh tranh tại Hải Phòng và chi phí duy tu luồng kênh Hà Nam."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2024-10",
+          "source_ref": "S2",
+          "note": "construction started (table p. 40)"
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-10",
+          "source_ref": "S2",
+          "note": "operation start per table p. 40; chairman's letter says 'from the end of 2025' (S1)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "GMD_AR2025",
+          "page": 7,
+          "quote": "Tại khu vực phía Bắc, cụm cảng Nam Đình Vũ với giai đoạn 3 đi vào hoạt động từ cuối năm 2025, nâng tổng công suất lên 2 triệu TEU, mở rộng quy mô và nâng cao năng lực khai thác, trở thành cụm cảng liền lạc lớn nhất miền Bắc."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "GMD_AR2025",
+          "page": 40,
+          "quote": "Giai đoạn 3 23 660 2.800 800.000 Tháng 10/2024 Tháng 10/2025 Tổng 65 1.540 6.700 2.000.000"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "GMD_AR2025",
+          "page": 37,
+          "quote": "Điểm nhấn trong năm 2025, Gemadept đã hoàn thành giải ngân đầu tư cảng Nam Đình Vũ giai đoạn 3, qua đó đã hoàn thành các giai đoạn chính theo phân kỳ dự án và đưa toàn bộ cụm cảng vào vận hành đồng bộ"
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "GMD_AR2025",
+          "page": 32,
+          "quote": "Ngày 22/08/2025, Cảng Nam Đình Vũ chính thức vượt mốc 1 triệu TEU sản lượng thông qua, đồng thời hoàn tất lắp đặt 03 cẩu STS Ship-to-Shore hiện đại phục vụ Giai đoạn 3."
+        }
+      ]
+    },
+    {
+      "development_id": "HAH-NEWBUILD-3000TEU",
+      "ticker": "HAH",
+      "name": "Đóng mới 04 tàu container 3.000 TEU tại Yangzijiang (Trung Quốc)",
+      "kind": "factory_capacity",
+      "location": "Nhà máy đóng tàu Yangzijiang Shipbuilding (Trung Quốc); khai thác tuyến của Hải An",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Hải An đã ký hợp đồng đóng mới 04 tàu container loại 3000 TEU (03 tàu cho HATS, 01 tàu cho HACT) với Yangzijiang Shipbuilding, dự kiến nhận tàu đầu tiên vào tháng Mười Hai năm 2027. Đội tàu hiện có 18 chiếc với năng lực 29.400 TEU.",
+      "why_it_matters_vi": "Hải An kiếm tiền từ việc chở container và cho hãng tàu khác thuê tàu. Tàu mới làm tăng sức chở của đội tàu và có thể cho thuê với giá tốt nếu thị trường thuận lợi.",
+      "affected_factors": [
+        "capacity",
+        "revenue",
+        "capex",
+        "debt",
+        "costs"
+      ],
+      "effect_vi": "Khi nhận tàu, sức chở tăng có thể làm tăng doanh thu vận tải hoặc cho thuê tàu; trước đó công ty phải trả tiền đóng tàu theo tiến độ, thường bằng vốn vay, nên chi đầu tư, nợ vay, khấu hao và lãi vay tăng.",
+      "investment": null,
+      "capacity": {
+        "value_text": "04 tàu container loại 3000 TEU",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "Dự kiến nhận tàu đầu tiên vào tháng 12/2027",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2025: ký hợp đồng đóng mới (S1, S2)",
+        "2026: tìm đối tác thuê cho tàu đóng mới (S3)",
+        "Tháng 12/2027: dự kiến nhận tàu đầu tiên (S1)"
+      ],
+      "risks_vi": [
+        "Thị trường dư cung tàu container làm giá cước và giá cho thuê tàu giảm khi tàu được bàn giao",
+        "Chậm bàn giao từ nhà máy đóng tàu",
+        "Lãi suất và tỷ giá USD tăng làm chi phí vốn của khoản đầu tư tăng"
+      ],
+      "uncertainties_vi": [
+        "Mục dấu mốc (tr. 3) ghi ký hợp đồng 02 tàu 3.000 TEU với Jiangsu New Yangzi, còn mục đầu tư (tr. 37) ghi 04 tàu 3000 TEU với Yangzijiang: có thể là hai đợt ký, chưa xác nhận.",
+        "Giá trị hợp đồng của các tàu 3.000 TEU không được nêu trong báo cáo (đầu tư: không có số liệu).",
+        "Chưa có hợp đồng cho thuê dài hạn cho các tàu này tại thời điểm báo cáo."
+      ],
+      "explanation": {
+        "what_happened": "Hải An ký hợp đồng đặt đóng 04 tàu container mới cỡ 3000 TEU tại Trung Quốc.",
+        "meaning": "TEU là đơn vị đo sức chở bằng một container tiêu chuẩn cỡ nhỏ; mỗi tàu mới chở được khoảng 3000 container loại này.",
+        "why_it_matters": "Doanh thu của Hải An phụ thuộc vào số tàu và sức chở; đội tàu hiện có 18 chiếc với 29.400 TEU, nên 04 tàu mới là phần bổ sung đáng kể.",
+        "affected_factor": "Sức chở đội tàu, doanh thu vận tải và cho thuê tàu; chi đầu tư, nợ vay, khấu hao.",
+        "when": "Tàu đầu tiên dự kiến được nhận vào tháng Mười Hai năm 2027; tàu còn lại chưa có ngày trong báo cáo.",
+        "confirmed": "Việc ký hợp đồng và ngày nhận tàu dự kiến do Hải An công bố trong báo cáo thường niên.",
+        "uncertain": "Giá trị hợp đồng, số tàu chính xác của từng đợt ký và giá cho thuê khi tàu ra đời.",
+        "risks": "Dư cung tàu container trên thế giới làm giảm giá cước; chậm bàn giao; chi phí vốn tăng."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "shipbuilding contracts signed in 2025; vessels not yet delivered"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HAH_AR2025",
+          "page": 37,
+          "quote": "Ký hợp đồng đóng mới 04 tàu container loại 3000 TEU (HATS 03 tàu, HACT 01 tàu) với nhà máy đóng tàu Yangzijiang Shipbuilding, TQ. Dự kiến thời gian nhận tàu đầu tiên vào tháng 12/2027"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HAH_AR2025",
+          "page": 3,
+          "quote": "Ký hợp đồng đóng mới 02 tàu container 3.000 TEU với Công ty TNHH Jiangsu New Yangzi Shipbuilding của Trung Quốc."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "HAH_AR2025",
+          "page": 19,
+          "quote": "Tìm kiếm đối tác để có hợp đồng thuê với giá thuê và thời hạn tốt cho các tàu đóng mới 3000 TEU, 7000 TEU và các tàu hiện hữu hết hạn thuê trong 2026."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "HAH_AR2025",
+          "page": 37,
+          "quote": "Trong năm 2025, Công ty đã tiếp nhận thành công và đưa vào sử dụng 02 tàu container cũ là HA Zeta (Tháng 2/2025) và HA Iris (Tháng 10/2025) nâng tổng số tàu của Đội tàu Hải An lên 18 chiếc với năng lực vận tải 29.400 TEU"
+        }
+      ]
+    },
+    {
+      "development_id": "HAH-GREEN-SHIPPING-7100TEU",
+      "ticker": "HAH",
+      "name": "Liên doanh Hải An Green Shipping Lines đóng mới 02 tàu container 7.100 TEU",
+      "kind": "ma_investment",
+      "location": "Đóng tại Trung Quốc (CSTC / DSIC)",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Hải An góp 40% (cổ đông lớn VSC góp 60%) thành lập Công ty TNHH Hải An Green Shipping Lines với vốn điều lệ ban đầu 1.000 tỷ đồng, để đầu tư 02 tàu container loại 7100 TEU, giá trị 86,6 triệu USD mỗi tàu. Hợp đồng đóng mới được ký với CSTC và DSIC (Trung Quốc).",
+      "why_it_matters_vi": "Tàu cỡ 7.100 TEU lớn hơn nhiều so với các tàu Hải An đang có, đưa công ty sang phân khúc tàu cỡ lớn hơn. Vì Hải An chỉ nắm 40%, phần lợi nhuận hoặc lỗ có thể được ghi nhận theo tỷ lệ sở hữu thay vì toàn bộ doanh thu.",
+      "affected_factors": [
+        "capacity",
+        "capex",
+        "profit",
+        "competitive_position",
+        "debt"
+      ],
+      "effect_vi": "Hải An phải góp vốn theo tỷ lệ 40%; khi tàu khai thác, lợi nhuận từ cho thuê hoặc vận tải phụ thuộc giá thuê tàu cỡ lớn và chi phí vốn của liên doanh.",
+      "investment": {
+        "value_text": "86,6 triệu USD/1 tàu; vốn điều lệ liên doanh 1.000 tỷ (HAH 40%)",
+        "source_ref": "S1"
+      },
+      "capacity": {
+        "value_text": "02 tàu container loại 7100 TEU",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "Ký hợp đồng đóng 02 tàu với CSTC/DSIC (S2; năm 2024 hoặc 2025, dàn trang không rõ)",
+        "Góp vốn thành lập Hải An Green Shipping Lines (S1)",
+        "2026: tìm đối tác thuê cho tàu 7000 TEU (S3)"
+      ],
+      "risks_vi": [
+        "Giá thuê tàu cỡ lớn giảm do dư cung đội tàu toàn cầu",
+        "Hải An không nắm quyền chi phối, phụ thuộc kế hoạch của cổ đông lớn",
+        "Tỷ giá USD làm thay đổi giá trị khoản đầu tư tính bằng đồng"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu ngày bàn giao dự kiến của 02 tàu 7.100 TEU.",
+        "Cách hạch toán liên doanh (công ty liên kết hay hợp nhất) chưa được kiểm tra trong báo cáo tài chính.",
+        "Năm góp vốn thành lập liên doanh không được nêu rõ trong câu trích dẫn.",
+        "Mục dấu mốc đặt việc ký hợp đồng đóng tàu 7.100 TEU dưới năm 2024 nhưng cách dàn trang của trang này có thể làm lệch năm; chưa đối chiếu với công bố thông tin."
+      ],
+      "explanation": {
+        "what_happened": "Hải An cùng cổ đông lớn VSC lập công ty Hải An Green Shipping Lines để đầu tư 02 tàu container 7100 TEU.",
+        "meaning": "Thay vì tự bỏ toàn bộ tiền, Hải An chia sẻ vốn với đối tác: Hải An góp 40%, VSC góp 60%.",
+        "why_it_matters": "Mỗi tàu trị giá 86,6 triệu USD, một khoản đầu tư lớn so với quy mô công ty; tàu cỡ lớn có thể cho thuê cho các hãng tàu quốc tế.",
+        "affected_factor": "Vốn góp (chi đầu tư), phần lợi nhuận được chia từ liên doanh và vị thế trong phân khúc tàu lớn.",
+        "when": "Khi tàu được bàn giao; báo cáo chưa nêu ngày.",
+        "confirmed": "Tỷ lệ góp vốn, vốn điều lệ 1.000 tỷ và giá trị 86,6 triệu USD mỗi tàu do Hải An công bố.",
+        "uncertain": "Ngày nhận tàu, giá cho thuê và cách ghi nhận kết quả.",
+        "risks": "Giá thuê tàu giảm, chi phí vốn tăng, phụ thuộc vào đối tác góp vốn chính."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "JV capital contribution listed among the major investments of the 2025 report section; the milestone page places the 7,100 TEU contract near the 2024 label (layout ambiguous)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HAH_AR2025",
+          "page": 37,
+          "quote": "Góp vốn cùng Cổ đông lớn VSC thành lập Công ty TNHH Hải An Green Shipping Lines, số vốn điều lệ lần đầu 1.000 tỷ, trong đó VSC 60%, HAH 40% để đầu tư đóng mới 02 tàu container loại 7100 TEU với giá trị 86,6 triệu USD/1 tàu"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HAH_AR2025",
+          "page": 3,
+          "quote": "Ký hợp đồng đóng mới 02 tàu container 7.100 TEU với China Shipbuilding Trading Co., Ltd (CSTC) và Dalian Shipbuilding Industry Co., Ltd (DSIC) của Trung Quốc."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "HAH_AR2025",
+          "page": 19,
+          "quote": "Tìm kiếm đối tác để có hợp đồng thuê với giá thuê và thời hạn tốt cho các tàu đóng mới 3000 TEU, 7000 TEU và các tàu hiện hữu hết hạn thuê trong 2026."
+        }
+      ]
+    },
+    {
+      "development_id": "VJC-BOEING-737-8-ORDER",
+      "ticker": "VJC",
+      "name": "Đơn hàng 200 tàu bay Boeing 737-8: bắt đầu nhận tàu",
+      "kind": "long_term_contract",
+      "location": "Vietjet (Việt Nam) và Vietjet Thái Lan",
+      "priority": "CRITICAL",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Vietjet nhận bàn giao tàu bay Boeing 737-8 đầu tiên trong đơn đặt hàng 200 chiếc trị giá 32 tỷ USD (ngày 21/09/2025). Vietjet Thái Lan đã tiếp nhận và đưa vào khai thác 8 tàu Boeing 737-8, nâng đội tàu của hãng này lên 24 chiếc.",
+      "why_it_matters_vi": "Hãng hàng không bán vé theo số ghế; muốn bay nhiều chuyến hơn thì phải có thêm tàu bay. Đơn hàng lớn giúp Vietjet có nguồn tàu mới nhiều năm, trong khi các hãng khác gặp khó vì nhà sản xuất giao tàu chậm.",
+      "affected_factors": [
+        "capacity",
+        "revenue",
+        "capex",
+        "debt",
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Thêm tàu làm tăng số ghế và có thể làm tăng doanh thu vận chuyển; tàu thế hệ mới tiêu hao ít nhiên liệu hơn. Ngược lại, công ty phải thu xếp vốn (thuê, vay, bán và thuê lại) nên chi phí thuê tàu, lãi vay hoặc khấu hao tăng.",
+      "investment": {
+        "value_text": "Đơn hàng 200 chiếc trị giá 32 tỷ USD",
+        "source_ref": "S1"
+      },
+      "capacity": {
+        "value_text": "200 tàu bay Boeing 737-8",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "21/09/2025: nhận tàu Boeing 737-8 đầu tiên",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "21/09/2025: nhận tàu 737-8 đầu tiên tại Washington (S1)",
+        "2025: Vietjet Thái Lan đưa 8 tàu 737-8 vào khai thác (S2)",
+        "Các năm tiếp theo: nhận tiếp theo lịch của đơn hàng (lịch cụ thể không có trong báo cáo)"
+      ],
+      "risks_vi": [
+        "Boeing giao tàu chậm hơn kế hoạch",
+        "Giá nhiên liệu và tỷ giá USD tăng làm chi phí khai thác và chi phí thuê tàu tăng",
+        "Nhu cầu đi lại không tăng kịp số ghế mới làm giảm giá vé bình quân"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu lịch giao các tàu còn lại.",
+        "Giá trị 32 tỷ USD là giá trị đơn hàng do công ty nêu, không phải số tiền đã chi.",
+        "Bao nhiêu tàu dành cho Vietjet Việt Nam và bao nhiêu cho Vietjet Thái Lan chưa rõ."
+      ],
+      "explanation": {
+        "what_happened": "Năm 2025 Vietjet bắt đầu nhận tàu Boeing 737-8 từ đơn hàng 200 chiếc ký với Boeing.",
+        "meaning": "Đơn hàng đã chuyển từ giấy tờ sang giao tàu thực tế; mỗi tàu mới là thêm ghế để bán vé.",
+        "why_it_matters": "Số ghế là giới hạn trên của doanh thu vận chuyển hành khách; đơn hàng 200 chiếc là nguồn tăng số ghế dài hạn.",
+        "affected_factor": "Số ghế và doanh thu vận chuyển; chi phí thuê tàu, nhiên liệu, lãi vay.",
+        "when": "Tàu đầu tiên nhận ngày 21/09/2025; các tàu còn lại nhận dần trong nhiều năm.",
+        "confirmed": "Việc nhận tàu đầu tiên, quy mô và giá trị đơn hàng do Vietjet công bố trong báo cáo thường niên.",
+        "uncertain": "Lịch giao các tàu còn lại và cách thu xếp vốn cho từng tàu.",
+        "risks": "Chậm giao tàu, giá nhiên liệu, tỷ giá và cạnh tranh giá vé."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-09-21",
+          "source_ref": "S1",
+          "note": "first 737-8 of the 200-aircraft order delivered; the order is not completed"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VJC_AR2025",
+          "page": 26,
+          "quote": "21/09/2025 Vietjet chính thức nhận bàn giao tàu bay Boeing 737-8 đầu tiên trong đơn đặt hàng 200 chiếc trị giá 32 tỷ USD với Boeing tại Washington (Hoa Kỳ)."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VJC_AR2025",
+          "page": 46,
+          "quote": "Trong năm 2025, Vietjet Thái Lan ghi dấu cột mốc quan trọng khi tiếp nhận và đưa vào khai thác 8 tàu bay Boeing 737-8, nâng tổng quy mô đội tàu lên 24 chiếc"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VJC_AR2025",
+          "page": 42,
+          "quote": "Năm 2025, Vietjet bắt đầu tiếp nhận các tàu bay Boeing 737-8 đầu tiên trong đơn hàng đã ký với Boeing, đánh dấu bước triển khai thực tế của danh mục tàu bay Boeing."
+        }
+      ]
+    },
+    {
+      "development_id": "VJC-A330NEO-WIDEBODY",
+      "ticker": "VJC",
+      "name": "Đội tàu thân rộng Airbus A330NEO (40 chiếc đã đặt)",
+      "kind": "long_term_contract",
+      "location": "Đường bay quốc tế tầm trung và dài",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 26/05/2025 Vietjet và Airbus ký thỏa thuận mua 20 máy bay thân rộng A330NEO trị giá 7,9 tỷ USD, nâng tổng số A330NEO đã đặt lên 40 chiếc. Công ty cho biết sẽ đưa vào vận hành dòng tàu mới A321 XLR và A330NEO để bay tầm trung và dài.",
+      "why_it_matters_vi": "Tàu thân rộng chở nhiều khách hơn và bay xa hơn, cho phép mở đường bay dài (Úc, Ấn Độ, có thể châu Âu) với giá vé và doanh thu mỗi chuyến cao hơn đường bay nội địa.",
+      "affected_factors": [
+        "capacity",
+        "revenue",
+        "capex",
+        "debt",
+        "competitive_position"
+      ],
+      "effect_vi": "Đường bay dài có thể làm tăng doanh thu quốc tế; mỗi tàu thân rộng đắt hơn tàu thân hẹp nên chi phí thuê hoặc vay và rủi ro lấp đầy ghế cũng lớn hơn.",
+      "investment": {
+        "value_text": "20 máy bay A330NEO trị giá 7,9 tỷ USD (thỏa thuận 26/05/2025)",
+        "source_ref": "S1"
+      },
+      "capacity": {
+        "value_text": "Tổng số A330NEO đã đặt: 40 chiếc",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "Đặt 20 A330NEO đầu tiên với Airbus (S4, năm không rõ do dàn trang)",
+        "26/05/2025: thỏa thuận thêm 20 A330NEO (S1)",
+        "2026: dự kiến đưa A330NEO và A321 XLR vào vận hành (S3, kế hoạch)"
+      ],
+      "risks_vi": [
+        "Nhu cầu trên đường bay dài thấp hơn dự kiến làm hệ số sử dụng ghế thấp",
+        "Chậm giao tàu từ Airbus hoặc chậm giao động cơ",
+        "Cạnh tranh với các hãng quốc tế lớn trên đường bay dài"
+      ],
+      "uncertainties_vi": [
+        "Mục dấu mốc (tr. 17) ghi một hợp đồng 20 A330NEO trị giá 7,4 tỷ USD, còn sự kiện 26/05/2025 (tr. 25) ghi 20 A330NEO trị giá 7,9 tỷ USD: hai thỏa thuận khác nhau hay cùng một thỏa thuận được định giá lại chưa rõ.",
+        "Tr. 42 nói 'khoảng 40 tàu', tr. 25 nói 40 chiếc.",
+        "Chữ 'thỏa thuận' có thể chưa phải hợp đồng mua có ràng buộc; lịch giao tàu không được nêu."
+      ],
+      "explanation": {
+        "what_happened": "Vietjet ký thêm thỏa thuận mua 20 máy bay thân rộng A330NEO, nâng tổng số đã đặt lên 40 chiếc.",
+        "meaning": "Vietjet đang chuẩn bị đội tàu lớn hơn để bay đường dài, không chỉ đường bay ngắn trong khu vực.",
+        "why_it_matters": "Đường bay dài có doanh thu mỗi chuyến cao; đội tàu thân rộng hiện có 8 tàu A330 nên 40 chiếc đặt mua là mức tăng lớn.",
+        "affected_factor": "Doanh thu quốc tế, số ghế, chi phí thuê tàu hoặc lãi vay.",
+        "when": "Báo cáo nêu kế hoạch đưa A330NEO vào vận hành nhưng không nêu lịch giao từng tàu.",
+        "confirmed": "Ngày ký, số lượng 20 chiếc, trị giá 7,9 tỷ USD và tổng 40 chiếc do Vietjet công bố.",
+        "uncertain": "Lịch giao tàu, hình thức tài trợ và mối quan hệ với con số 7,4 tỷ USD ở phần dấu mốc.",
+        "risks": "Nhu cầu đường dài, chậm giao tàu, cạnh tranh quốc tế."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025-05-26",
+          "source_ref": "S1",
+          "note": "agreement for 20 more A330neo; 40 on order in total"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VJC_AR2025",
+          "page": 25,
+          "quote": "26/05/2025: Vietjet và Airbus ký thỏa thuận mua 20 máy bay thân rộng A330NEO trị giá 7,9 tỷ USD, nâng tổng số tàu bay thân rộng A330NEO đã đặt lên 40 chiếc."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VJC_AR2025",
+          "page": 42,
+          "quote": "Đơn hàng bổ sung A330-900, nâng tổng số lượng đặt hàng lên khoảng 40 tàu, phục vụ việc mở rộng mạng bay quốc tế và đường bay dài."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VJC_AR2025",
+          "page": 55,
+          "quote": "Đồng thời, sẽ đưa vào vận hành dòng tàu mới A321 XLR và A330NEO nhằm nâng cao năng lực bay tầm trung và dài"
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "VJC_AR2025",
+          "page": 17,
+          "quote": "Ký hợp đồng đặt mua 20 máy bay thân rộng thế hệ mới A330NEO trị giá 7,4 tỷ USD với Airbus."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "VJC_AR2025",
+          "page": 39,
+          "quote": "Vietjet đã mở rộng đội tàu bay thân rộng bằng 8 tàu A330 và nhận thêm 15 tàu bay mới trong năm, nâng tổng số tàu bay của Công ty lên 107 tàu."
+        }
+      ]
+    },
+    {
+      "development_id": "VJC-A321NEO-100-ORDER",
+      "ticker": "VJC",
+      "name": "Đơn hàng 100 tàu bay Airbus A321NEO",
+      "kind": "long_term_contract",
+      "location": "Đội bay thân hẹp",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Báo cáo nêu đơn hàng quy mô lớn với Airbus gồm 100 tàu bay A321NEO để mở rộng đội bay thân hẹp; phần dấu mốc ghi biên bản ghi nhớ (MOU) với Airbus cho 100 (và 50 quyền chọn mua) tàu bay A321 và 20 tàu bay A330.",
+      "why_it_matters_vi": "Tàu thân hẹp là xương sống của đội bay Vietjet trên đường bay nội địa và khu vực. Dòng NEO tiêu thụ ít nhiên liệu hơn, mà nhiên liệu là một trong những chi phí lớn nhất của hãng bay.",
+      "affected_factors": [
+        "capacity",
+        "costs",
+        "capex",
+        "debt",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu được giao, tàu mới tăng số ghế và có thể giảm chi phí nhiên liệu trên mỗi ghế; đổi lại công ty cần nguồn vốn lớn trong nhiều năm.",
+      "investment": null,
+      "capacity": {
+        "value_text": "100 tàu bay A321NEO",
+        "source_ref": "S1"
+      },
+      "timeline": null,
+      "milestones": [
+        "Ký MOU với Airbus cho 100 tàu A321 và 50 quyền chọn (S2, năm không rõ do dàn trang)",
+        "Báo cáo 2025 mô tả là đơn hàng (S1)"
+      ],
+      "risks_vi": [
+        "MOU có thể không trở thành hợp đồng có ràng buộc hoặc bị thay đổi số lượng",
+        "Chậm giao tàu và động cơ",
+        "Chi phí vốn tăng khi lãi suất hoặc tỷ giá tăng"
+      ],
+      "uncertainties_vi": [
+        "Chưa rõ 100 A321NEO đã là hợp đồng mua có ràng buộc hay vẫn ở mức biên bản ghi nhớ (tr. 17 ghi MOU, tr. 42 ghi đơn hàng).",
+        "Giá trị đơn hàng và lịch giao không được nêu trong báo cáo."
+      ],
+      "explanation": {
+        "what_happened": "Vietjet có kế hoạch mua 100 tàu bay A321NEO của Airbus (cùng 50 quyền chọn theo MOU).",
+        "meaning": "Đây là nguồn tàu thân hẹp mới cho nhiều năm tới, bổ sung cho đơn hàng Boeing.",
+        "why_it_matters": "Có tàu mới tiết kiệm nhiên liệu giúp hãng giữ chi phí thấp, lợi thế chính của mô hình hàng không giá rẻ.",
+        "affected_factor": "Chi phí nhiên liệu trên mỗi ghế, số ghế, nhu cầu vốn.",
+        "when": "Không có lịch giao trong báo cáo.",
+        "confirmed": "Báo cáo của Vietjet nêu đơn hàng 100 tàu A321NEO và MOU với Airbus.",
+        "uncertain": "Tính ràng buộc của thỏa thuận, giá trị và lịch giao.",
+        "risks": "Thỏa thuận thay đổi, chậm giao tàu, chi phí vốn."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "described as an order in the 2025 report; the milestone page calls it an MOU"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VJC_AR2025",
+          "page": 42,
+          "quote": "Đơn hàng quy mô lớn với Airbus, bao gồm 100 tàu bay A321NEO nhằm mở rộng đội bay thân hẹp và nâng cao hiệu quả khai thác."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VJC_AR2025",
+          "page": 17,
+          "quote": "Ký MOU với Airbus cho 100 (và 50 quyền chọn mua) tàu bay A321 và 20 tàu bay A330."
+        }
+      ]
+    },
+    {
+      "development_id": "VJC-LONG-THANH-HANGAR",
+      "ticker": "VJC",
+      "name": "Khu bảo trì tàu bay (Hangar / MRO) của Vietjet tại sân bay Long Thành",
+      "kind": "infrastructure_project",
+      "location": "Cảng hàng không quốc tế Long Thành (Đồng Nai)",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Năm 2025 Vietjet được chọn là nhà đầu tư dự án Khu bảo trì tàu bay (Hangar) số 3 và 4 tại sân bay Long Thành, tổng vốn hơn 1.700 tỷ đồng, khởi công tháng Tám năm 2025. Giai đoạn 1 của khu Hangar có tổng mức đầu tư 1.236 tỷ đồng, dự kiến hoàn thành giữa năm 2026; trung tâm MRO dự kiến khai thác toàn diện từ tháng Bảy năm 2026.",
+      "why_it_matters_vi": "Bảo dưỡng tàu bay là khoản chi phí lớn, hiện một phần phải thuê ngoài, có khi ở nước ngoài. Tự bảo dưỡng nặng trong nước có thể giảm chi phí và giảm thời gian tàu nằm đất.",
+      "affected_factors": [
+        "costs",
+        "capex",
+        "competitive_position"
+      ],
+      "effect_vi": "Khi đi vào hoạt động, chi phí bảo dưỡng thuê ngoài có thể giảm; trong thời gian xây dựng, chi đầu tư tăng và sau đó có thêm khấu hao.",
+      "investment": {
+        "value_text": "Hangar số 3 và 4: tổng vốn hơn 1.700 tỷ đồng",
+        "source_ref": "S1"
+      },
+      "capacity": {
+        "value_text": "Bảo dưỡng nặng đến 6-Year check (A320/A321) và C-03 check (A330)",
+        "source_ref": "S2"
+      },
+      "timeline": {
+        "value_text": "Khởi công tháng 8/2025",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Tháng 8/2025: khởi công (S1, S4)",
+        "19/12/2025: cất nóc Hangar kỹ thuật (S3)",
+        "Tháng 6/2026: dự kiến hoàn thành giai đoạn 1 (S6)",
+        "Tháng 7/2026: dự kiến khai thác toàn diện trung tâm MRO (S2)"
+      ],
+      "risks_vi": [
+        "Chậm hoàn thành làm lùi thời điểm tiết kiệm chi phí bảo dưỡng",
+        "Phụ thuộc tiến độ khai thác của sân bay Long Thành",
+        "Thiếu nhân lực kỹ thuật có chứng chỉ"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo nêu hai con số vốn (hơn 1.700 tỷ cho Hangar số 3 và 4; 1.236 tỷ cho giai đoạn 1 khu Hangar): quan hệ giữa hai con số chưa rõ.",
+        "Trạng thái tại ngày gói này (sau tháng Bảy năm 2026) chưa được kiểm tra bằng công bố mới hơn.",
+        "Danh sách nghị quyết HĐQT còn nhắc dự án bảo dưỡng số 05 và 06 tại Long Thành (đấu thầu) - không được đưa vào."
+      ],
+      "explanation": {
+        "what_happened": "Vietjet khởi công và cất nóc khu hangar bảo dưỡng tàu bay tại sân bay Long Thành.",
+        "meaning": "Hangar là nhà xưởng lớn để kéo tàu bay vào kiểm tra, sửa chữa định kỳ.",
+        "why_it_matters": "Tự làm bảo dưỡng nặng giúp giảm tiền thuê ngoài và chủ động lịch bảo dưỡng cho đội bay hơn 107 tàu.",
+        "affected_factor": "Chi phí bảo dưỡng, chi đầu tư khoảng 1.236 - 1.700 tỷ đồng và khấu hao.",
+        "when": "Giai đoạn 1 dự kiến hoàn thành giữa năm 2026, trung tâm khai thác toàn diện từ tháng Bảy năm 2026 (kế hoạch).",
+        "confirmed": "Khởi công, cất nóc, vốn đầu tư và kế hoạch hoàn thành do Vietjet công bố.",
+        "uncertain": "Mức tiết kiệm chi phí thực tế và ngày đi vào hoạt động thật.",
+        "risks": "Chậm tiến độ, phụ thuộc sân bay Long Thành, nhân lực kỹ thuật."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025-08",
+          "source_ref": "S1",
+          "note": "construction start of hangars No. 3 and 4; topping-out 2025-12-19 (S3)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VJC_AR2025",
+          "page": 44,
+          "quote": "Năm 2025, Vietjet được chọn là nhà đầu tư đặc biệt cho dự án Khu bảo trì tàu bay (Hangar) số 3 và 4 tại Cảng hàng không quốc tế Long Thành, tổng vốn hơn 1.700 tỷ đồng, khởi công vào tháng 8/2025. Dự án này nhằm phục vụ đội tàu bay lớn của hãng, tăng năng lực kỹ thuật và đảm bảo hoạt động thông suốt tại sân bay lớn nhất Việt Nam."
+        },
+        {
+          "source_ref": "S6",
+          "document_id": "VJC_AR2025",
+          "page": 44,
+          "quote": "Giai đoạn 1 của dự án Khu bảo trì tàu bay (Khu Hangar) với tổng mức đầu tư 1.236 tỷ đồng dự kiến hoàn thành vào tháng 6/2026."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VJC_AR2025",
+          "page": 55,
+          "quote": "Trung tâm MRO Long Thành của Vietjet dự kiến sẽ đi vào khai thác toàn diện vào tháng 7/2026, thực hiện bảo dưỡng nặng với năng định lên đến 6-Year check cho đội tàu A320/A321 và C-03 check cho tàu bay A330."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VJC_AR2025",
+          "page": 26,
+          "quote": "19/12/2025 Vietjet ghi dấu 2 cột mốc quan trọng tại Cảng Hàng không quốc tế Long Thành với lễ cất nóc dự án Hangar kỹ thuật đạt chuẩn quốc tế và chuyến bay khai trương đầu tiên tới sân bay mới"
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "VJC_AR2025",
+          "page": 25,
+          "quote": "19/08/2025 Vietjet chính thức khởi công Trung tâm Kỹ thuật Bảo dưỡng Tàu bay tại Cảng Hàng không Quốc tế Long Thành"
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "VJC_AR2025",
+          "page": 39,
+          "quote": "Vietjet đã mở rộng đội tàu bay thân rộng bằng 8 tàu A330 và nhận thêm 15 tàu bay mới trong năm, nâng tổng số tàu bay của Công ty lên 107 tàu."
+        }
+      ]
+    },
+    {
+      "development_id": "HVN-CAPITAL-RAISE-2025",
+      "ticker": "HVN",
+      "name": "Tăng vốn điều lệ 8.971 tỷ đồng (giai đoạn 1 theo Nghị quyết 174 của Quốc hội), chấm dứt âm vốn chủ sở hữu",
+      "kind": "regulatory_milestone",
+      "location": null,
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Vietnam Airlines hoàn thành phát hành 897.104.037 cổ phiếu (99,68% số cổ phiếu chào bán) cho cổ đông hiện hữu, vốn điều lệ tăng 8.971 tỷ đồng lên 31.115 tỷ đồng. Đây là giai đoạn 1 của giải pháp theo Nghị quyết 174/2024/QH15. Cùng với lãi trong các năm 2024 - 2025, vốn chủ sở hữu công ty mẹ và hợp nhất hết âm tại ngày 30/9/2025.",
+      "why_it_matters_vi": "Sau đại dịch, Vietnam Airlines lỗ nặng và vốn chủ sở hữu bị âm, nghĩa là nợ lớn hơn tài sản. Tiền tăng vốn giúp trả nợ quá hạn, giảm nợ vay ngắn hạn và giảm rủi ro mất khả năng thanh toán.",
+      "affected_factors": [
+        "debt",
+        "cash_flow",
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Tiền mặt tăng và nợ giảm làm giảm chi phí lãi vay; số cổ phiếu tăng nên lợi nhuận được chia cho nhiều cổ phiếu hơn (pha loãng).",
+      "investment": {
+        "value_text": "Vốn điều lệ tăng 8.971 tỷ đồng, đạt 31.115 tỷ đồng",
+        "source_ref": "S1"
+      },
+      "capacity": null,
+      "timeline": {
+        "value_text": "Hoàn thành cuối tháng 9/2025; giải ngân từ quí 4/2025",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "Cuối tháng 9/2025: hoàn thành phát hành giai đoạn 1 (S3)",
+        "30/9/2025: chấm dứt âm vốn chủ sở hữu (S2)",
+        "Từ quý 4/2025: dùng tiền thu được để thanh toán (S3)"
+      ],
+      "risks_vi": [
+        "Lỗ trở lại (giá nhiên liệu, tỷ giá) có thể làm vốn chủ sở hữu giảm lại",
+        "Pha loãng cổ phiếu do số cổ phiếu tăng",
+        "Các giai đoạn tiếp theo của giải pháp tài chính chưa được nêu chi tiết"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo gọi đây là 'giai đoạn 1'; nội dung và thời gian các giai đoạn sau không có trong trích dẫn.",
+        "Ngày công bố báo cáo không rõ (publication_date null)."
+      ],
+      "explanation": {
+        "what_happened": "Vietnam Airlines bán thêm cổ phiếu cho cổ đông hiện hữu, thu thêm 8.971 tỷ đồng vốn điều lệ.",
+        "meaning": "Vốn chủ sở hữu là phần tài sản thuộc về cổ đông sau khi trừ nợ; nó đã hết âm tại ngày 30/9/2025.",
+        "why_it_matters": "Công ty có vốn chủ sở hữu dương thì dễ vay vốn, thuê tàu và đàm phán với nhà cung cấp hơn.",
+        "affected_factor": "Nợ, dòng tiền, chi phí lãi vay và số lượng cổ phiếu.",
+        "when": "Hoàn thành cuối tháng Chín năm 2025; tiền được dùng từ quý cuối năm 2025.",
+        "confirmed": "Số cổ phiếu, số vốn tăng, vốn điều lệ mới và việc hết âm vốn do Vietnam Airlines công bố.",
+        "uncertain": "Các bước tiếp theo của giải pháp theo Nghị quyết 174 và khả năng duy trì lãi.",
+        "risks": "Lỗ trở lại do nhiên liệu, tỷ giá; pha loãng cổ phiếu."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-09",
+          "source_ref": "S3",
+          "note": "phase 1 share issue completed at the end of September 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HVN_AR2025",
+          "page": 33,
+          "quote": "Thực hiện phê duyệt của ĐHĐCĐ, TCT đã triển khai và hoàn thành phương án phát hành cổ phiếu tăng vốn điều lệ năm 2025 với tổng số cổ phiếu đã phát hành thêm là 897.104.037 cổ phiếu (tương ứng 99,68% tổng số cổ phiếu chào bán); vốn điều lệ của TCT sau đợt phát hành tăng 8.971 tỷ đồng, đạt 31.115 tỷ đồng."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HVN_AR2025",
+          "page": 33,
+          "quote": "Cùng với kết quả kinh doanh có lãi liên tục trong các năm 2024 - 2025, nguồn vốn chủ sở hữu của Công ty mẹ và hợp nhất đến 30/9/2025 đã chấm dứt tình trạng âm vốn"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "HVN_AR2025",
+          "page": 73,
+          "quote": "Đến cuối tháng 9/2025, VNA hoàn thành thủ tục phát hành cổ phiếu tăng vốn giai đoạn 1 theo NQ 174/2024/QH15 giúp bổ sung vốn điều lệ và dòng tiền 8.971 tỷ VND và từ quí 4/2025 bắt đầu triển khai giải ngân tiền thu tăng vốn để thanh toán các khoản theo quy định."
+        }
+      ]
+    },
+    {
+      "development_id": "HVN-50-B737-8-ORDER",
+      "ticker": "HVN",
+      "name": "Dự án đầu tư 50 tàu bay thân hẹp Boeing B737-8",
+      "kind": "long_term_contract",
+      "location": null,
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "HĐQT phê duyệt Báo cáo nghiên cứu khả thi và Dự án đầu tư 50 tàu bay thân hẹp ngày 17/05/2025; Vietnam Airlines chọn Boeing và ký hợp đồng mua 50 tàu B737-8 ngày 31/05/2025, lịch giao trong giai đoạn 2030 - 2032.",
+      "why_it_matters_vi": "Tàu thân hẹp phục vụ đường bay nội địa và quốc tế tầm ngắn, phần lớn mạng bay của hãng. Tàu mới tiết kiệm nhiên liệu hơn và thay dần tàu cũ, giúp hãng tăng số ghế khi nhu cầu tăng.",
+      "affected_factors": [
+        "capacity",
+        "capex",
+        "debt",
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Hãng đã trả tiền đặt cọc trước; khi nhận tàu cần nguồn vốn lớn (vay hoặc thuê), nên nợ, khấu hao và lãi vay tăng, đổi lại số ghế tăng và chi phí nhiên liệu trên mỗi ghế có thể giảm.",
+      "investment": null,
+      "capacity": {
+        "value_text": "50 tàu bay B737-8",
+        "source_ref": "S1"
+      },
+      "timeline": {
+        "value_text": "Lịch giao trong giai đoạn 2030 - 2032",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "17/05/2025: HĐQT phê duyệt dự án (S2)",
+        "31/05/2025: ký hợp đồng với Boeing (S3)",
+        "2030 - 2032: lịch giao tàu (S1)"
+      ],
+      "risks_vi": [
+        "Boeing giao tàu chậm",
+        "Tỷ giá USD tăng làm tăng giá trị khoản đầu tư tính bằng đồng",
+        "Nguồn vốn cho dự án phụ thuộc vào khả năng vay và tình hình tài chính"
+      ],
+      "uncertainties_vi": [
+        "Giá trị hợp đồng không được nêu trong báo cáo (đầu tư: không có số liệu).",
+        "Kế hoạch đội bay tr. 39 dùng số tàu trung bình năm và có thể khác thực tế."
+      ],
+      "explanation": {
+        "what_happened": "Vietnam Airlines ký hợp đồng mua 50 tàu bay Boeing B737-8.",
+        "meaning": "Đây là đơn hàng tàu thân hẹp lớn của hãng, giao trong ba năm 2030 - 2032.",
+        "why_it_matters": "Có thêm 50 tàu cho phép hãng tăng số chuyến bay ngắn và trung bình, nơi cạnh tranh với các hãng giá rẻ.",
+        "affected_factor": "Số ghế, chi đầu tư, nợ vay, chi phí nhiên liệu.",
+        "when": "Tàu giao trong giai đoạn 2030 - 2032, nên tác động chủ yếu sau năm 2030.",
+        "confirmed": "Phê duyệt ngày 17/05/2025, ký hợp đồng ngày 31/05/2025 và lịch giao do Vietnam Airlines công bố.",
+        "uncertain": "Giá trị hợp đồng và cách thu xếp vốn.",
+        "risks": "Chậm giao tàu, tỷ giá, khả năng huy động vốn."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025-05-17",
+          "source_ref": "S2",
+          "note": "board approved the feasibility study and the project; purchase contract signed 2025-05-31 (S3), deliveries 2030-2032"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HVN_AR2025",
+          "page": 67,
+          "quote": "Boeing được lựa chọn là nhà thầu cung cấp tàu bay thuộc Dự án đầu tư 50 tàu bay thân hẹp của VNA, với loại tàu bay B737-8, có lịch giao trong giai đoạn 2030 - 2032."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HVN_AR2025",
+          "page": 33,
+          "quote": "HĐQT đã ban hành NQ số 770/NQ-HĐQT và QĐ số 966/QĐ-HĐQT/TCTHK ngày 17/05/2025, phê duyệt Báo cáo nghiên cứu khả thi và Dự án đầu tư 50 tàu bay thân hẹp"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "HVN_AR2025",
+          "page": 33,
+          "quote": "khẩn trương đàm phán và ký kết hợp đồng mua 50 tàu bay B737-8 có lịch giao trong giai đoạn 2030 - 2032 với Boeing vào ngày 31/05/2025."
+        }
+      ]
+    },
+    {
+      "development_id": "HVN-LONG-THANH-MRO",
+      "ticker": "HVN",
+      "name": "Cơ sở bảo dưỡng tàu bay (Hangar) của Vietnam Airlines / VAECO tại Long Thành",
+      "kind": "infrastructure_project",
+      "location": "Cảng hàng không quốc tế Long Thành (Đồng Nai); Hangar 3 tại Nội Bài",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Vietnam Airlines tiếp tục đầu tư cơ sở bảo dưỡng tại Long Thành: giai đoạn 1 (Hangar 1 Long Thành) dự kiến hoàn thành trong quý 3 năm 2026, giai đoạn 2 (Hangar 2 Long Thành) và Hangar 3 tại Nội Bài dự kiến hoàn thành trong năm 2028.",
+      "why_it_matters_vi": "Bảo dưỡng tàu bay là chi phí lớn của hãng bay. Có hangar riêng tại sân bay mới giúp tự làm nhiều hạng mục bảo dưỡng, giảm thuê ngoài và chủ động lịch khai thác.",
+      "affected_factors": [
+        "costs",
+        "capex",
+        "competitive_position"
+      ],
+      "effect_vi": "Chi đầu tư tăng trong thời gian xây dựng; sau khi hoàn thành có thể giảm chi phí bảo dưỡng thuê ngoài, nhưng tăng khấu hao.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "Hangar 1 Long Thành: quý 3 năm 2026; Hangar 2 Long Thành và Hangar 3 NBA: năm 2028",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Quý 3/2026: dự kiến hoàn thành Hangar 1 Long Thành (S1)",
+        "2028: dự kiến hoàn thành Hangar 2 Long Thành và Hangar 3 Nội Bài (S1)"
+      ],
+      "risks_vi": [
+        "Chậm tiến độ xây dựng",
+        "Phụ thuộc tiến độ khai thác của sân bay Long Thành",
+        "Vốn đầu tư không được công bố nên khó đánh giá hiệu quả"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu vốn đầu tư và công suất của các hangar.",
+        "Trạng thái sau quý 3 năm 2026 chưa được kiểm tra bằng công bố mới hơn."
+      ],
+      "explanation": {
+        "what_happened": "Vietnam Airlines đặt kế hoạch hoàn thành hangar bảo dưỡng đầu tiên tại Long Thành trong quý 3 năm 2026.",
+        "meaning": "Hangar là nhà xưởng để bảo dưỡng tàu bay; VAECO là công ty bảo dưỡng của tập đoàn.",
+        "why_it_matters": "Tự bảo dưỡng giúp giảm chi phí và đảm bảo tàu sẵn sàng khi Long Thành trở thành sân bay chính phía Nam.",
+        "affected_factor": "Chi phí bảo dưỡng, chi đầu tư và khấu hao.",
+        "when": "Giai đoạn 1 trong quý 3 năm 2026, giai đoạn 2 trong năm 2028 (kế hoạch).",
+        "confirmed": "Kế hoạch tiến độ do Vietnam Airlines nêu trong báo cáo thường niên.",
+        "uncertain": "Vốn đầu tư, công suất và tiến độ thực tế.",
+        "risks": "Chậm tiến độ, phụ thuộc sân bay Long Thành."
+      },
+      "status_history": [
+        {
+          "status": "UNDER_CONSTRUCTION",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "report says investment and construction continue; completion targets are plans"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HVN_AR2025",
+          "page": 49,
+          "quote": "Tiếp tục triển khai đầu tư xây dựng Hangar 3 NBA và cơ sở bảo dưỡng tại Long Thành, đảm bảo hoàn thành giai đoạn 1 (Hangar 1 Long Thành) trong quý 3 năm 2026, giai đoạn 2 (Hangar 2 Long Thành) hoàn thành trong năm 2028, Hangar 3 tại NBA hoàn thành trong năm 2028."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HVN_AR2025",
+          "page": 7,
+          "quote": "Tổng công ty triển khai đồng thời nhiều dự án trọng điểm như tổ hợp bảo dưỡng kỹ thuật tàu bay, dịch vụ mặt đất, suất ăn hàng không"
+        }
+      ]
+    },
+    {
+      "development_id": "MVN-LACH-HUYEN-BERTHS-3-4",
+      "ticker": "MVN",
+      "name": "Bến container số 3 và 4 - Cảng cửa ngõ quốc tế Hải Phòng (Lạch Huyện)",
+      "kind": "infrastructure_project",
+      "location": "Lạch Huyện, Hải Phòng",
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "VIMC đầu tư 2 bến container dài tổng cộng 750m, tiếp nhận tàu đến 100,000 DWT, cùng 01 bến sà lan; tổng vốn đầu tư 6,950 tỷ đồng, công suất khoảng 1.1 triệu TEU/năm. Báo cáo ghi đã hoàn thành toàn bộ xây dựng trong năm 2025, đang hoàn tất thủ tục pháp lý, nghiệm thu phòng cháy và kiểm toán nhà nước, dự kiến khai thác chính thức trong quý 1 năm 2026; ở phần khác báo cáo cho biết bến đã khai thác một phần từ tháng Tư năm 2025.",
+      "why_it_matters_vi": "Lạch Huyện là khu cảng nước sâu của Hải Phòng, nơi tàu container lớn có thể cập. Cảng biển là mảng cốt lõi của VIMC; thêm công suất xếp dỡ ở vị trí này giúp tăng sản lượng và doanh thu cảng.",
+      "affected_factors": [
+        "capacity",
+        "revenue",
+        "capex",
+        "debt",
+        "costs"
+      ],
+      "effect_vi": "Sản lượng container qua bến mới có thể làm tăng doanh thu khai thác cảng; khoản đầu tư lớn được tài trợ phần lớn bằng nợ dài hạn, nên chi phí lãi vay và khấu hao tăng.",
+      "investment": {
+        "value_text": "6,950 tỷ đồng",
+        "source_ref": "S1"
+      },
+      "capacity": {
+        "value_text": "Approximately 1.1 million TEUs/year",
+        "source_ref": "S2"
+      },
+      "timeline": {
+        "value_text": "Completed all construction work in 2025; plans to commence operations in the first quarter of 2026",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "Tháng 4/2025: khai thác một phần (S4)",
+        "2025: hoàn thành toàn bộ xây dựng (S3)",
+        "Quý 1/2026: dự kiến khai thác chính thức sau khi xong thủ tục (S3)"
+      ],
+      "risks_vi": [
+        "Cạnh tranh với các bến khác tại Lạch Huyện và Hải Phòng làm giảm sản lượng hoặc giá xếp dỡ",
+        "Chậm hoàn tất thủ tục pháp lý và nghiệm thu",
+        "Nợ dài hạn tăng làm tăng chi phí lãi vay"
+      ],
+      "uncertainties_vi": [
+        "Hai phần của báo cáo khác nhau: khai thác một phần từ tháng Tư năm 2025 (tr. 44) và dự kiến khai thác chính thức trong quý 1 năm 2026 (tr. 32).",
+        "Tỷ lệ sở hữu của VIMC trong pháp nhân khai thác bến chưa kiểm tra.",
+        "Báo cáo tiếng Anh; số liệu viết theo kiểu Anh (dấu phẩy ngăn hàng nghìn)."
+      ],
+      "explanation": {
+        "what_happened": "VIMC xây xong 2 bến container số 3 và 4 tại cảng nước sâu Lạch Huyện.",
+        "meaning": "Bến container là nơi tàu cập để xếp dỡ container; hai bến mới thêm khoảng 1.1 triệu TEU mỗi năm.",
+        "why_it_matters": "Doanh thu cảng tăng theo số container xếp dỡ; bến nước sâu đón được tàu lớn đi thẳng các tuyến xa.",
+        "affected_factor": "Sản lượng và doanh thu cảng; chi phí lãi vay và khấu hao của khoản đầu tư 6,950 tỷ đồng.",
+        "when": "Khai thác một phần từ năm 2025, khai thác chính thức dự kiến trong quý đầu năm 2026.",
+        "confirmed": "Quy mô, vốn đầu tư, công suất và việc hoàn thành xây dựng do VIMC công bố trong báo cáo thường niên.",
+        "uncertain": "Ngày khai thác chính thức và tốc độ lấp đầy công suất.",
+        "risks": "Cạnh tranh cảng, thủ tục pháp lý, chi phí nợ vay."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-04",
+          "source_ref": "S4",
+          "note": "partially put into operation; construction completed in 2025 and full commercial operation planned for Q1 2026 (S3)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MVN_AR2025_EN",
+          "page": 32,
+          "quote": "Total investment: 6,950 VND billion."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MVN_AR2025_EN",
+          "page": 32,
+          "quote": "Capacity: Approximately 1.1 million TEUs/year."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "MVN_AR2025_EN",
+          "page": 32,
+          "quote": "Implementation status: Completed all construction work in 2025; currently finalizing legal procedures, fire safety acceptance, and state audit, with plans to commence operations in the first quarter of 2026."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "MVN_AR2025_EN",
+          "page": 44,
+          "quote": "Lach Huyen Port, with berths 3 and 4, was partially put into operation in April 2025, continuously setting new productivity records"
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "MVN_AR2025_EN",
+          "page": 32,
+          "quote": "Construction of 2 container terminals with a total length of 750m, capable of receiving vessels with a deadweight tonnage of up to 100,000 DWT; 01 barge terminal capable of receiving 100-160 TEU vessels"
+        }
+      ]
+    },
+    {
+      "development_id": "MVN-CAN-GIO-TRANSSHIPMENT-PORT",
+      "ticker": "MVN",
+      "name": "Cảng trung chuyển quốc tế Cần Giờ (TP. Hồ Chí Minh)",
+      "kind": "infrastructure_project",
+      "location": "Cần Giờ, TP. Hồ Chí Minh",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Dự án cảng trung chuyển quốc tế Cần Giờ có diện tích 571 ha, tổng vốn đầu tư ước tính 113,537.7 tỷ đồng, công suất 16.9 triệu TEU/năm. Tháng Một năm 2025 Thủ tướng chấp thuận chủ trương đầu tư (Quyết định 148/QD-TTg); VIMC đang hoàn thiện hồ sơ đề xuất, báo cáo nghiên cứu khả thi (95%) và báo cáo đánh giá tác động môi trường (40%).",
+      "why_it_matters_vi": "Đây là dự án lớn hơn nhiều lần quy mô hiện tại của VIMC. Nếu triển khai, cảng trung chuyển sẽ nhận container từ tàu mẹ để chuyển tiếp sang tàu khác, cạnh tranh với Singapore, và có thể thay đổi quy mô doanh thu dài hạn của VIMC.",
+      "affected_factors": [
+        "capex",
+        "debt",
+        "capacity",
+        "revenue",
+        "competitive_position"
+      ],
+      "effect_vi": "Trong nhiều năm tới tác động chính là chi phí chuẩn bị đầu tư và nhu cầu vốn rất lớn (có thể là nợ vay hoặc vốn đối tác); doanh thu chỉ đến khi cảng được xây và khai thác.",
+      "investment": {
+        "value_text": "Estimated at 113,537.7 VND billion",
+        "source_ref": "S1"
+      },
+      "capacity": {
+        "value_text": "16.9 million TEUs/year",
+        "source_ref": "S3"
+      },
+      "timeline": null,
+      "milestones": [
+        "Tháng 1/2025: Thủ tướng chấp thuận chủ trương đầu tư (S1)",
+        "Đang hoàn thiện báo cáo nghiên cứu khả thi và ĐTM (S1)",
+        "Thủ tục lựa chọn nhà đầu tư đang thực hiện; tiến độ chậm hơn dự kiến (S2)"
+      ],
+      "risks_vi": [
+        "Vướng mắc pháp lý làm dự án tiếp tục chậm",
+        "Nhu cầu vốn rất lớn so với quy mô tài sản của VIMC",
+        "Tác động môi trường tại khu dự trữ sinh quyển Cần Giờ"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu thời gian khởi công hay khai thác.",
+        "Cơ cấu vốn và tỷ lệ của VIMC trong dự án (có đối tác hay không) chưa được nêu trong trích dẫn.",
+        "Báo cáo tự nói tiến độ chậm hơn kỳ vọng do vướng thủ tục pháp lý."
+      ],
+      "explanation": {
+        "what_happened": "Thủ tướng đã chấp thuận chủ trương đầu tư cảng trung chuyển Cần Giờ; VIMC đang chuẩn bị hồ sơ khả thi.",
+        "meaning": "Cảng trung chuyển là nơi container được chuyển từ tàu này sang tàu khác, không chỉ xuất nhập khẩu của Việt Nam.",
+        "why_it_matters": "Công suất thiết kế 16.9 triệu TEU/năm là rất lớn; nếu thành công, cảng có thể trở thành nguồn doanh thu chính lâu dài.",
+        "affected_factor": "Nhu cầu vốn và nợ vay trong nhiều năm; doanh thu cảng dài hạn.",
+        "when": "Chưa có ngày khởi công; hiện ở giai đoạn chuẩn bị đầu tư.",
+        "confirmed": "Quy mô, vốn ước tính, công suất và quyết định chủ trương đầu tư do VIMC công bố trong báo cáo thường niên.",
+        "uncertain": "Thời gian khởi công, cơ cấu vốn, kết quả đánh giá môi trường.",
+        "risks": "Pháp lý, nhu cầu vốn lớn, môi trường."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025-01",
+          "source_ref": "S4",
+          "note": "Prime Minister approved the investment policy (Decision No. 148/QD-TTg); feasibility study still in preparation"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MVN_AR2025_EN",
+          "page": 32,
+          "quote": "Total investment: Estimated at 113,537.7 VND billion."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "MVN_AR2025_EN",
+          "page": 32,
+          "quote": "Capacity: 16.9 million TEUs/year."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "MVN_AR2025_EN",
+          "page": 32,
+          "quote": "Implementation status: In January 2025, the Prime Minister approved the investment policy (Decision No. 148/QD-TTg). Currently finalizing the proposal dossier, feasibility study report (95% complete), and environmental impact assessment report (40% complete)."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "MVN_AR2025_EN",
+          "page": 32,
+          "quote": "Scale: Area of 571 ha; total length of the main wharf is approximately 7.0 km, barge terminal is 2.0 km."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MVN_AR2025_EN",
+          "page": 44,
+          "quote": "Although the progress of the Can Gio project is slower than expected due to legal procedure obstacles, these remain key projects expected to create a strategic breakthrough for VIMC"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "ticker": "GMD",
+      "outcome": "FOUND",
+      "documents": [
+        "GMD_AR2025"
+      ],
+      "note": "FY2025 annual report searched (dự án, giai đoạn, Gemalink, Nam Đình Vũ, kênh Hà Nam, đầu tư, kế hoạch 2026). AGM 2026 documents not searched. Not included: Hà Nam channel upgrade (completed 2024, maintenance only), barge fleet additions, planned divestment of the Cambodian forestry project (2026 intention, no figures beyond area)."
+    },
+    {
+      "ticker": "HAH",
+      "outcome": "FOUND",
+      "documents": [
+        "HAH_AR2025"
+      ],
+      "note": "FY2025 annual report searched (đóng mới, đội tàu, TEU, đầu tư, định hướng, cảng). AGM 2026 documents not searched. Not included: two second-hand vessels acquired in 2025 (already operating), intention to buy 1-2 second-hand vessels (no commitment)."
+    },
+    {
+      "ticker": "VJC",
+      "outcome": "FOUND",
+      "documents": [
+        "VJC_AR2025"
+      ],
+      "note": "FY2025 annual report searched (tàu bay, đơn hàng, A330NEO, 737-8, Long Thành, hangar, dự án, đầu tư, kế hoạch 2026). AGM 2026 documents not searched. Not included: Rolls-Royce / CFM engine agreements (supporting the orders), Da Nang hangar (land-use approval pending, about 50 billion VND), Vietjet Aviation Technology Centre phase 2, private bond issue of 3,000 billion VND."
+    },
+    {
+      "ticker": "HVN",
+      "outcome": "FOUND",
+      "documents": [
+        "HVN_AR2025"
+      ],
+      "note": "FY2025 annual report searched (tăng vốn, cổ phiếu, tàu bay thân hẹp, đội bay, Long Thành, hangar, đầu tư, kế hoạch). AGM 2026 documents not searched. Not included: fleet plan 2026-2030 (average-aircraft table, plan only), Long Thanh ground-service / catering projects (no figures), cargo-aircraft project."
+    },
+    {
+      "ticker": "MVN",
+      "outcome": "FOUND",
+      "documents": [
+        "MVN_AR2025_EN"
+      ],
+      "note": "FY2025 annual report (English) searched (Lach Huyen, Can Gio, Lien Chieu, berth, total investment, vessel, investment plan). AGM 2026 documents not searched. Not included (max 3 per ticker): Lien Chieu port (investor selection, no figures), VIMC Dinh Vu port (1,490.57 billion), Ninh Giang inland port (1,496 billion), Da Nang logistics centre, smaller Quy Nhon projects."
+    }
+  ],
+  "not_completed": [
+    {
+      "ticker": "ACV",
+      "reason": "FY2025 annual report PDF not obtainable: acv.vn / vietnamairport.vn investor pages render by JavaScript (no document links fetchable) and web searches found only press coverage. The 2026 AGM document set found (static2.vietstock.vn mirror, saved as data/company_documents/ACV_AGM2026.pdf, SHA-256 4d7ed3f461a24183b96e73593df8cc71e57c65824dc1f86516d1428a266701fe) holds only procedures, ballots and nomination forms, no business or project content. Long Thanh airport phase 1 therefore not recorded; needs the annual report or AGM business report."
+    }
+  ]
+}

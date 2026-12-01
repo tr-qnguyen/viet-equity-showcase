@@ -1,0 +1,55 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-25",
+ "method": "SAB: completes reconciliation_results_20261125c.json (total assets p7 and operating cash flow p12 viewed).",
+ "line_checks": [
+  {
+   "id": "SAB-2025-balance_sheet-total_assets-ocr-visual",
+   "ticker": "SAB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "SAB_AFS2025_r3",
+   "pdf_page": 7,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125e.json",
+   "method": "page image viewed (consolidated, FY2025, unit VND); printed number equals the stored value to the VND; FY2025 column"
+  },
+  {
+   "id": "SAB-2024-balance_sheet-total_assets-ocr-visual",
+   "ticker": "SAB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "SAB_AFS2025_r3",
+   "pdf_page": 7,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125e.json",
+   "method": "page image viewed (consolidated, FY2025, unit VND); printed number equals the stored value to the VND; prior-year column"
+  },
+  {
+   "id": "SAB-2025-cash_flow-net_cash_inflows_outflows_from_operating_activities-ocr-visual",
+   "ticker": "SAB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "SAB_AFS2025_r3",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125e.json",
+   "method": "page image viewed (consolidated, FY2025, unit VND); printed number equals the stored value to the VND; FY2025 column"
+  },
+  {
+   "id": "SAB-2024-cash_flow-net_cash_inflows_outflows_from_operating_activities-ocr-visual",
+   "ticker": "SAB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "SAB_AFS2025_r3",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125e.json",
+   "method": "page image viewed (consolidated, FY2025, unit VND); printed number equals the stored value to the VND; prior-year column"
+  }
+ ]
+}

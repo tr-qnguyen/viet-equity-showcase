@@ -1,0 +1,47 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-26",
+ "document_sha256": "6da0133e8c8f1c978575b3d5e000be07c2ccb914b3752c3cbcb44cd56bd0ac26",
+ "method": "scanned PDF: RapidOCR (isolated venv) then page images of pdf pp.13-14 VIEWED: consolidated interim statement of financial position (HỢP NHẤT GIỮA NIÊN ĐỘ, B01a-DN/HN), unit VND, comparative column 'Ngày 01 tháng 01 năm 2026' (= 31 Dec 2025): liabilities (300) 266.325.310.635.901 and equity (400) 25.480.341.454.325 equal the stored values digit for digit; total assets is taken from the printed total of resources (440) 291.805.652.090.226, equal to total assets by the balance identity (the asset-side page was not viewed). Comparative column of a reviewed interim report approved 13 Nov 2026, NOT the audited annual statement. Balance sheet only",
+ "line_checks": [
+  {
+   "id": "BVH-2025-balance_sheet-total_assets-s13",
+   "ticker": "BVH",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "BVH_Q3-2026_consol_reviewed_r3",
+   "pdf_page": 14,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126h.json",
+   "stored": 291805652090226.0,
+   "printed_in_vnd": 291805652090226
+  },
+  {
+   "id": "BVH-2025-balance_sheet-liabilities-s13",
+   "ticker": "BVH",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "BVH_Q3-2026_consol_reviewed_r3",
+   "pdf_page": 13,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126h.json",
+   "stored": 266325310635901.0,
+   "printed_in_vnd": 266325310635901
+  },
+  {
+   "id": "BVH-2025-balance_sheet-owners_equity-s13",
+   "ticker": "BVH",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "BVH_Q3-2026_consol_reviewed_r3",
+   "pdf_page": 14,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126h.json",
+   "stored": 25480341454325.0,
+   "printed_in_vnd": 25480341454325
+  }
+ ]
+}

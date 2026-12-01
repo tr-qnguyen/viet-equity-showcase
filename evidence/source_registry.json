@@ -1,0 +1,1281 @@
+{
+ "schema": "source-registry-1",
+ "documents": [
+  {
+   "document_id": "BCM_AR2025",
+   "ticker": "BCM",
+   "title": "Becamex - Báo cáo thường niên 2025 (công bố thông tin)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/BCM_Baocaothuongnien_2025.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://becamex.com.vn/quan-he-co-dong/",
+   "publication_date": "2026-04-20",
+   "publication_date_basis": "digital signature date 20/04/2026 on the company's disclosure cover page (page 1); copy hosted by Vietstock, the company IR page did not give a direct file link",
+   "file_name": "BCM_AR2025.pdf",
+   "sha256": "b5a5e444d38e09555dfad9092ac09749ae5f8bef62fc27f5162de199565b0d30",
+   "packs": [
+    "developments_real_estate.json"
+   ],
+   "developments": [
+    "BCM-CAY-TRUONG-BAU-BANG-2-IP",
+    "BCM-SOCIAL-WORKER-HOUSING",
+    "BCM-VSIP-NATIONWIDE-EXPANSION"
+   ],
+   "quotes": 7,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "BID_AR2025",
+   "ticker": "BID",
+   "title": "BIDV Báo cáo thường niên 2025 (kèm công văn CBTT số 2752/BIDV-TK&QHCĐ)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1874289",
+   "host": "mobiv2.fireant.vn",
+   "source_page_url": "https://bidv.com.vn/",
+   "publication_date": "2026-04-17",
+   "publication_date_basis": "Date of the bank's information-disclosure letter on page 1 (Hà Nội, 17/4/2026) and of BIDV's digital signature in the PDF. The file is the bank-signed disclosure copy attached to a FireAnt news item; it was not downloaded from bidv.com.vn.",
+   "file_name": "BID_AR2025.pdf",
+   "sha256": "c95251ea276f8ea9138d58b4d95e45d90cfa8d341b0acabfaf9774f96d2ee586",
+   "packs": [
+    "developments_banks_a.json"
+   ],
+   "developments": [
+    "BID-PRIVATE-PLACEMENT-2025"
+   ],
+   "quotes": 4,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "BMI_AR2025",
+   "ticker": "BMI",
+   "title": "Tổng Công ty cổ phần Bảo Minh - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://new.bsc.com.vn/News/NewsAttachedFile/1310064",
+   "host": "new.bsc.com.vn",
+   "source_page_url": "https://www.baominh.com.vn/",
+   "publication_date": "2026-04-20",
+   "publication_date_basis": "date in the attached file name '20260420 - BMI - CBTT v.v Bao cao thuong nien nam 2025 (TV - TA)_da ky.pdf' (BSC copy of the signed disclosure; not taken from baominh.com.vn)",
+   "file_name": "BMI_AR2025.pdf",
+   "sha256": "cef57d134031d7938d274568645a9bb067fe65669399130666ae8444127fd2a1",
+   "packs": [
+    "developments_financials.json"
+   ],
+   "developments": [
+    "BMI-AXA-STRATEGIC-SUPPORT",
+    "BMI-DISTRIBUTION-PARTNERSHIPS-2025"
+   ],
+   "quotes": 6,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "BSR_AR2025",
+   "ticker": "BSR",
+   "title": "Công ty cổ phần Lọc hóa dầu Bình Sơn - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/BSR_Baocaothuongnien_2025.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://finance.vietstock.vn/BSR/tai-tai-lieu.htm",
+   "publication_date": "2026-04-16",
+   "publication_date_basis": "digital signature date on page 1 ('Ký ngày: 16/04/2026'); copy from the Vietstock document mirror, not the company site",
+   "file_name": "BSR_AR2025.pdf",
+   "sha256": "72589dbb10cb4fb93e3d3af2f8b880ce6308db76fd2da7f3a11c63768310f0f5",
+   "packs": [
+    "developments_energy.json"
+   ],
+   "developments": [
+    "BSR-DUNG-QUAT-UPGRADE-EXPANSION"
+   ],
+   "quotes": 3,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "BVH_IR2025",
+   "ticker": "BVH",
+   "title": "Tập đoàn Bảo Việt - Báo cáo tích hợp 2025 (Kiến tạo vị thế - Dẫn lối tương lai)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1875183",
+   "host": "mobiv2.fireant.vn",
+   "source_page_url": "https://baoviet.com.vn/",
+   "publication_date": "2026-04-20",
+   "publication_date_basis": "date in the attached file name '20260420 - BVH - Bao cao tich hop 2025 VN signed.pdf' (FireAnt copy of the signed disclosure; not compared with the 145 MB company-site file BVH_IR2025_VN.pdf)",
+   "file_name": "BVH_IR2025.pdf",
+   "sha256": "d1a16801d984a3f547f88f87361ebb1c6007a44f144299f251a0161b83807c92",
+   "packs": [
+    "developments_financials.json"
+   ],
+   "developments": [
+    "BVH-INSURANCE-LAW-RBC"
+   ],
+   "quotes": 3,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "BWE_PROSPECTUS2026_EN",
+   "ticker": "BWE",
+   "title": "Binh Duong Water - Environment Corporation JSC (BIWASE) - Prospectus, public offering of additional shares (English version, signed)",
+   "document_type": "prospectus",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://biwase.com.vn/Data/Sites/1/media/quan-he-co-dong/bat-thuong/bao-cao-khac/2026/20260703-bwe-prospectus-of-binh-duong-water-evironment-corp.-jsc_signed.pdf",
+   "host": "biwase.com.vn",
+   "source_page_url": "https://biwase.com.vn/en-US/shareholder/information-disclosure",
+   "publication_date": "2026-07-03",
+   "publication_date_basis": "digital signature date on page 1 (2026-07-03) and the file name on the company site",
+   "file_name": "BWE_PROSPECTUS2026.pdf",
+   "sha256": "54ebb1eb0dc31a990f05bf37a325cbcdc866be37ee7e3a7ac2c50a3713908275",
+   "packs": [
+    "developments_energy.json"
+   ],
+   "developments": [
+    "BWE-PHU-QUOC-APEC-PROJECTS",
+    "BWE-PUBLIC-OFFERING-2026",
+    "BWE-WASTE-TO-ENERGY-24MW"
+   ],
+   "quotes": 7,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "CTG_AR2025_EN",
+   "ticker": "CTG",
+   "title": "VietinBank Annual Report 2025 (English)",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://investor.vietinbank.vn/documents/20126/32acccd3-8a3d-7828-3cd8-9b47d97eb9b4?download=true",
+   "host": "investor.vietinbank.vn",
+   "source_page_url": "https://investor.vietinbank.vn/en/annualreports.aspx",
+   "publication_date": null,
+   "publication_date_basis": "Publication date not stated in the file; FY2025 report published in 2026 (it cites a licence dated 14 January 2026 and shareholder lists as of 15 January 2026).",
+   "file_name": "CTG_AR2025_EN.pdf",
+   "sha256": "79f9e8b004138519238e9b24ae1778863cc89706ff5eeeab3f429235b42dae63",
+   "packs": [
+    "developments_banks_a.json"
+   ],
+   "developments": [
+    "CTG-STOCK-DIVIDEND-CAPITAL-INCREASE"
+   ],
+   "quotes": 4,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "DBD_AR2025",
+   "ticker": "DBD",
+   "title": "Bidiphar - Báo cáo thường niên năm 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://bidiphar.com/wp-content/uploads/2026/04/bao-cao-thuong-nien-nam-2025-1776174082.pdf",
+   "host": "bidiphar.com",
+   "source_page_url": "https://bidiphar.com/bao-cao-thuong-nien-nam-2025/",
+   "publication_date": "2026-04-14",
+   "publication_date_basis": "Upload folder 2026/04 and Unix timestamp 1776174082 in the file name (14 April 2026); not checked against a disclosure notice.",
+   "file_name": "DBD_AR2025.pdf",
+   "sha256": "506d09cf21402ecffae136397e1ae06214df11bcd732bdb962fb678d80239cbc",
+   "packs": [
+    "developments_materials_health.json"
+   ],
+   "developments": [
+    "DBD-EU-GMP-ONCOLOGY-SVI"
+   ],
+   "quotes": 2,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "DGW_AR2025",
+   "ticker": "DGW",
+   "title": "Digiworld - Báo cáo thường niên 2025 (Thập kỷ vút bay)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/vietstock/2026/4/14/20260413___dgw___bao_cao_thuong_nien_2025__signed_.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://static2.vietstock.vn/vietstock/2026/4/14/20260413___dgw___bao_cao_thuong_nien_2025__signed_.pdf",
+   "publication_date": "2026-04-13",
+   "publication_date_basis": "date in the disclosed file name (20260413); signed company PDF, copy hosted by Vietstock (company IR page not checked)",
+   "file_name": "DGW_AR2025.pdf",
+   "sha256": "8dc06310aa2fba313fc5045399856ba18986ce7e104397c5b73db0154952b608",
+   "packs": [
+    "developments_consumer.json"
+   ],
+   "developments": [
+    "DGW-HOLDINGS-RESTRUCTURING",
+    "DGW-PRIVATE-LABEL"
+   ],
+   "quotes": 5,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "DHG_AR2025",
+   "ticker": "DHG",
+   "title": "DHG Pharma - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://dhgpharma.com.vn/sites/default/files/2026-04/VN-Annual-Report-2025.pdf",
+   "host": "dhgpharma.com.vn",
+   "source_page_url": "https://dhgpharma.com.vn",
+   "publication_date": null,
+   "publication_date_basis": "Exact date not stated; the file is in the company's upload folder 2026-04 (April 2026).",
+   "file_name": "DHG_AR2025.pdf",
+   "sha256": "3a834bf068c3f53e75881bf90a8040540be91db3ac5a020e5df63d2bb18a77b0",
+   "packs": [
+    "developments_materials_health.json"
+   ],
+   "developments": [
+    "DHG-BETALACTAM-EU-GMP"
+   ],
+   "quotes": 4,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "DPM_AR2025",
+   "ticker": "DPM",
+   "title": "PVFCCo - Phú Mỹ - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://dpm.vn/public_folder/files_upload/202608/20260412-dpm-ar2025---vn---final-1pdf1786088933.pdf",
+   "host": "dpm.vn",
+   "source_page_url": "https://dpm.vn/bao-cao-thuong-nien/bao-cao-thuong-nien-2025-1335",
+   "publication_date": "2026-04-12",
+   "publication_date_basis": "Date prefix 20260412 in the official file name; a secondary source says the report was posted on dpm.vn from 13/04/2026 (not checked against the disclosure notice).",
+   "file_name": "DPM_AR2025.pdf",
+   "sha256": "060712c6690b73e1884f4b9fed06f41465f55fa13de8d6fbbcf79c54d11b486a",
+   "packs": [
+    "developments_materials_health.json"
+   ],
+   "developments": [
+    "DPM-H2O2-PLANT",
+    "DPM-NSRP-CHEMICALS-MOU"
+   ],
+   "quotes": 7,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "FPT_AR2025_EN",
+   "ticker": "FPT",
+   "title": "FPT Annual Report 2025 (includes the audited consolidated financial statements, Form B 09-DN/HN)",
+   "document_type": "annual_report_with_audited_consolidated_financial_statements",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://fpt.com/api/media/20260408_FPT_Annual_Report_2025_d4fb4dadf6.pdf",
+   "host": "fpt.com",
+   "source_page_url": "https://fpt.com/en/ir/information-disclosures",
+   "publication_date": "2026-04-08",
+   "publication_date_basis": "digital signature date of the PDF and file name",
+   "file_name": "FPT_AR2025.pdf",
+   "sha256": "909a76ca955cbec346784343da54c1f330065bed1ac837308953de3ae500d396",
+   "packs": [
+    "developments_fy2025.json",
+    "developments_financials.json",
+    "developments_tech_holding.json"
+   ],
+   "developments": [
+    "FOX-EPL-BROADCAST-RIGHTS",
+    "FOX-FORNIX-HCM02-DATA-CENTER",
+    "FOX-STATE-OWNER-TO-MPS",
+    "FPT-AI-FACTORY",
+    "FPT-CHIP-TESTING-PACKAGING-PLANT",
+    "FPT-FORNIX-HCM02-DATA-CENTER"
+   ],
+   "quotes": 11,
+   "local_copy": true,
+   "retrieved_at": "2026-11-19"
+  },
+  {
+   "document_id": "FRT_AR2025",
+   "ticker": "FRT",
+   "title": "FPT Retail - Báo cáo thường niên 2025 (Công nghệ tiên phong - Nâng tầm sức khỏe)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://new.bsc.com.vn/News/NewsAttachedFile/1308340",
+   "host": "new.bsc.com.vn",
+   "source_page_url": "https://new.bsc.com.vn/News/NewsAttachedFile/1308340",
+   "publication_date": null,
+   "publication_date_basis": "unknown: copy of the company's annual report attached to a disclosure item on the BSC securities website; the company's own IR copy was not located",
+   "file_name": "FRT_AR2025.pdf",
+   "sha256": "cdbacbde852d80078a11c7aa8cb4a7f15fe588e9b4d2821a1373c69e313bfbbc",
+   "packs": [
+    "developments_consumer.json"
+   ],
+   "developments": [
+    "FRT-LONG-CHAU-NETWORK",
+    "FRT-LONG-CHAU-STRATEGIC-INVESTOR"
+   ],
+   "quotes": 6,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "GMD_AR2025",
+   "ticker": "GMD",
+   "title": "Gemadept - Báo cáo thường niên 2025 (Bond to Beyond)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://www.gemadept.com.vn/wp-content/uploads/2026/04/20260418_GMD-AR_VN_SmartPDF01.pdf",
+   "host": "www.gemadept.com.vn",
+   "source_page_url": "https://www.gemadept.com.vn/co-dong/bao-cao-thuong-nien",
+   "publication_date": "2026-04-18",
+   "publication_date_basis": "date prefix 20260418 in the file name on the company's annual-report page (upload folder 2026/04); not a stated publication date",
+   "file_name": "GMD_AR2025.pdf",
+   "sha256": "19f18cccab1d93cd8b2db5713d2c82440fce3b5719fceaa0d152a05ec8f25f6a",
+   "packs": [
+    "developments_transport.json"
+   ],
+   "developments": [
+    "GMD-GEMALINK-PHASE2",
+    "GMD-NAM-DINH-VU-PHASE3"
+   ],
+   "quotes": 9,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "GVR_AR2025",
+   "ticker": "GVR",
+   "title": "Tập đoàn Công nghiệp Cao su Việt Nam - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://vrg.vn/wp-content/uploads/2026/04/Bao-cao-thuong-nien-2025.pdf",
+   "host": "vrg.vn",
+   "source_page_url": "https://vrg.vn/quan-he-co-dong/bao-cao-thuong-nien/",
+   "publication_date": null,
+   "publication_date_basis": "Exact date not stated in the file; upload folder 2026/04; a secondary source lists the disclosure as 19/04/2026 (not checked).",
+   "file_name": "GVR_AR2025.pdf",
+   "sha256": "bec46feaabb2d8865d2b6a7ab10b27821d68de7ef0ad516d86dfd21d4084542e",
+   "packs": [
+    "developments_materials_health.json"
+   ],
+   "developments": [
+    "GVR-HIEP-THANH-IP-PHASE1",
+    "GVR-RENEWABLE-ON-RUBBER-LAND"
+   ],
+   "quotes": 5,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "HAH_AR2025",
+   "ticker": "HAH",
+   "title": "Công ty CP Vận tải và Xếp dỡ Hải An - Báo cáo thường niên năm 2025 (song ngữ Việt - Anh)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://haiants.vn/files/Quan_he_co_dong/Bao-cao-thuong-nien/HAH-Bao-cao-thuong-nien-nam-2025.pdf",
+   "host": "haiants.vn",
+   "source_page_url": "https://haiants.vn/bao-cao-thuong-nien-q11.html",
+   "publication_date": "2026-03-06",
+   "publication_date_basis": "posting date 06-03-2026 shown on the company's annual-report page",
+   "file_name": "HAH_AR2025.pdf",
+   "sha256": "93e996178136ae1f6f3b8deeaf2387a8345007d3695c090ad386489965d7fa19",
+   "packs": [
+    "developments_transport.json"
+   ],
+   "developments": [
+    "HAH-GREEN-SHIPPING-7100TEU",
+    "HAH-NEWBUILD-3000TEU"
+   ],
+   "quotes": 7,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "HCM_AR2025",
+   "ticker": "HCM",
+   "title": "HSC - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/vietstock/2026/4/3/20260403___hcm___bao_cao_thuong_nien_nam_2025.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://www.hsc.com.vn/",
+   "publication_date": "2026-04-03",
+   "publication_date_basis": "date in the file path of the Vietstock mirror of the company's disclosure (copy not taken from hsc.com.vn; not compared with the company-site file)",
+   "file_name": "HCM_AR2025.pdf",
+   "sha256": "e4a6eb013764cdf89175611342532a9b7a83977fb70f22746bc622d91b935b3a",
+   "packs": [
+    "developments_financials.json"
+   ],
+   "developments": [
+    "HCM-CAPITAL-RAISE-2025",
+    "HCM-MARKET-UPGRADE-PLATFORM"
+   ],
+   "quotes": 6,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "HDB_AGM2026MIN_EN",
+   "ticker": "HDB",
+   "title": "HDBank 2026 Annual General Meeting of Shareholders - Minutes No. 01/2026/BB-DHDCD (English translation, with enclosures)",
+   "document_type": "agm_document",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://cdn.hdbank.com.vn/hdbank-file/investor/editor/GuksLqpVq3xfYmimRG4V20260521104838/012026BBHDHDCDENGfull_1779335423637.pdf",
+   "host": "cdn.hdbank.com.vn",
+   "source_page_url": "https://hdbank.com.vn/",
+   "publication_date": "2026-05-21",
+   "publication_date_basis": "Upload timestamp 20260521 in the CDN folder name; the AGM itself was held on April 24, 2026 (p2).",
+   "file_name": "HDB_AGM2026MIN_EN.pdf",
+   "sha256": "386a9c8eb04276edda8fcc2cef2ef3a75597c37751138b78a0209a95ae7464ff",
+   "packs": [
+    "developments_banks_b.json"
+   ],
+   "developments": [
+    "HDB-HDS-SUBSIDIARY"
+   ],
+   "quotes": 2,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "HDB_AR2025_EN",
+   "ticker": "HDB",
+   "title": "HDBank Annual Report 2025 - A Rising Era, A Global Presence",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://cdn.hdbank.com.vn/hdbank/bctn/2025/v1/assets/pdf/AR-HDBANK-2025.pdf",
+   "host": "cdn.hdbank.com.vn",
+   "source_page_url": "https://cdn.hdbank.com.vn/hdbank/bctn/2025/v1/index-EN.html",
+   "publication_date": null,
+   "publication_date_basis": "Not printed in the PDF; the server's Last-Modified header is 2026-06-29 (may be a later upload than the first publication).",
+   "file_name": "HDB_AR2025_EN.pdf",
+   "sha256": "cc1e823b74c62f3575e0d75758906dd859b974b8266c7286e0e38f9ba89eeffd",
+   "packs": [
+    "developments_banks_b.json"
+   ],
+   "developments": [
+    "HDB-DONGA-VIKKI-TRANSFER",
+    "HDB-HDS-SUBSIDIARY"
+   ],
+   "quotes": 5,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "HDB_BODREPORT2026_EN",
+   "ticker": "HDB",
+   "title": "Report of HDBank's Board of Directors on 2025 performance and orientations for 2026 (2026 AGM document, English translation)",
+   "document_type": "agm_document",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://cdn.hdbank.com.vn/hdbank-file/investor/editor/V5NhaEk819q9aCAhX1yS20260403152909/1ENGBODReport_1775208791102.pdf",
+   "host": "cdn.hdbank.com.vn",
+   "source_page_url": "https://hdbank.com.vn/",
+   "publication_date": "2026-04-03",
+   "publication_date_basis": "Upload timestamp 20260403 in the CDN folder name and Last-Modified header 2026-04-03; AGM proposals of the same set are dated April 03, 2026.",
+   "file_name": "HDB_BODREPORT2026_EN.pdf",
+   "sha256": "995b0d08d4cb4fc31870478aa044b838946d792ae1a211d30b19e2b531025f8c",
+   "packs": [
+    "developments_banks_b.json"
+   ],
+   "developments": [
+    "HDB-DONGA-VIKKI-TRANSFER"
+   ],
+   "quotes": 2,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "HPG_AR2025_EN",
+   "ticker": "HPG",
+   "title": "Hoa Phat Group Annual Report 2025 - Growing With Strength, Building To Last",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/04/annual-report-2025-hpg.pdf",
+   "host": "file.hoaphat.com.vn",
+   "source_page_url": "https://www.hoaphat.com.vn/investor-relations/annual-report",
+   "publication_date": null,
+   "publication_date_basis": "not verified; the file is stored under the /2026/04/ upload folder",
+   "file_name": "HPG_AR2025_en.pdf",
+   "sha256": "7793d056c095a62b2df55e104b9b97591d258cc32be2a3fa0a87e16e2dc37579",
+   "packs": [
+    "developments_fy2025.json",
+    "developments_financials.json",
+    "developments_tech_holding.json"
+   ],
+   "developments": [
+    "HPG-DQ-RAIL-SPECIAL-STEEL",
+    "HPG-DQ2-STEEL-COMPLEX",
+    "HPG-LONG-AN-PIPE",
+    "HPG-NEW-INDUSTRIAL-PARKS",
+    "HPG-PHU-YEN-STEEL"
+   ],
+   "quotes": 9,
+   "local_copy": true,
+   "retrieved_at": "2026-11-19"
+  },
+  {
+   "document_id": "HSG_AGM2026_EN",
+   "ticker": "HSG",
+   "title": "Hoa Sen Group - Documents of the Annual General Meeting of Shareholders for FY 2024-2025 (held in FY 2025-2026)",
+   "document_type": "agm_document",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://hoasengroup.vn/wp-content/uploads/2026/02/document-agm-fy-2025-2026.pdf",
+   "host": "hoasengroup.vn",
+   "source_page_url": "https://hoasengroup.vn",
+   "publication_date": null,
+   "publication_date_basis": "Exact date not stated; the file is in the company's upload folder 2026/02 (February 2026), before the AGM. HSG's fiscal year runs from 1 October to 30 September. The FY2024-2025 annual report itself was not obtained.",
+   "file_name": "HSG_AGM2026.pdf",
+   "sha256": "66de6cb26e1fd24f22f4d30273b474cfda5e5a3e2882c94bc4da4336d94548f9",
+   "packs": [
+    "developments_materials_health.json"
+   ],
+   "developments": [
+    "HSG-HOA-SEN-HOME-SPINOFF",
+    "HSG-MAG-SHIELD-ZAM",
+    "HSG-PLASTICS-STRATEGIC-INVESTOR"
+   ],
+   "quotes": 7,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "HVN_AR2025",
+   "ticker": "HVN",
+   "title": "Vietnam Airlines - Báo cáo thường niên 2025 (tiếng Việt)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://www.vietnamairlines.com/content/dam/vna/vna-footer/investor-relations/bao-cao-thuong-nien/2026/BCTN2025.TIENGVIET.pdf",
+   "host": "www.vietnamairlines.com",
+   "source_page_url": "https://www.vietnamairlines.com/vn/vi/vietnam-airlines/investor-relations",
+   "publication_date": null,
+   "publication_date_basis": "unknown: the file sits in the company's 2026 annual-report folder; no posting date was seen",
+   "file_name": "HVN_AR2025.pdf",
+   "sha256": "c0ba4d56554819079a127ef286e65234b4c4a36fc5e227edb5aac7ec6b02ad3c",
+   "packs": [
+    "developments_transport.json"
+   ],
+   "developments": [
+    "HVN-50-B737-8-ORDER",
+    "HVN-CAPITAL-RAISE-2025",
+    "HVN-LONG-THANH-MRO"
+   ],
+   "quotes": 8,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "IMP_AR2025",
+   "ticker": "IMP",
+   "title": "Imexpharm - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://www.imexpharm.com/Data/Sites/1/media/ir/ar-sr-2025/imp_bao_cao_thuong_nien_2025_vn.pdf",
+   "host": "www.imexpharm.com",
+   "source_page_url": "https://www.imexpharm.com/nha-dau-tu/bao-cao-thuong-nien-phat-trien-ben-vung/bao-cao-thuong-nien",
+   "publication_date": null,
+   "publication_date_basis": "Exact date not stated; downloaded 2026-11-22 from the company's investor page.",
+   "file_name": "IMP_AR2025.pdf",
+   "sha256": "a1a6c7d6a3ae07d551e3fd7eb0f031b1c9b9fb4e0817dded3bd5e86f5d3883ee",
+   "packs": [
+    "developments_materials_health.json"
+   ],
+   "developments": [
+    "IMP-CAT-KHANH-PHARMA-COMPLEX"
+   ],
+   "quotes": 3,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "KBC_AR2025_EN",
+   "ticker": "KBC",
+   "title": "Kinh Bac City Development Holding Corporation - Annual Report 2025 (English)",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://kinhbaccity.vn/Pic/files/20260407-kbc-bao-cao-thuong-nien-2025-eng.pdf",
+   "host": "kinhbaccity.vn",
+   "source_page_url": "https://kinhbaccity.vn/en/bao-cao-thuong-nien.htm",
+   "publication_date": "2026-04-07",
+   "publication_date_basis": "date prefix 20260407 in the official file name on the company website",
+   "file_name": "KBC_AR2025_EN.pdf",
+   "sha256": "1dd111e7aaa192ea94fd132ac0bcf5405b1be2fa08c7305933827236baf7ac1e",
+   "packs": [
+    "developments_real_estate.json"
+   ],
+   "developments": [
+    "KBC-NEW-IP-APPROVALS-2025",
+    "KBC-TRANG-CAT-TRANG-DUE-3",
+    "KBC-TRUMP-INTERNATIONAL-HUNG-YEN"
+   ],
+   "quotes": 8,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "KDH_AR2025",
+   "ticker": "KDH",
+   "title": "Khang Điền - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://www.khangdien.com.vn/wp-content/uploads/2026/04/20260407-kdh-ar2025-vn.pdf",
+   "host": "www.khangdien.com.vn",
+   "source_page_url": "https://www.khangdien.com.vn/co-dong/bao-cao-thuong-nien",
+   "publication_date": "2026-04-07",
+   "publication_date_basis": "date prefix 20260407 in the official file name on the company IR page",
+   "file_name": "KDH_AR2025.pdf",
+   "sha256": "03698765ac1f16df3684ddc14c2ce892fc69472de0f8799323577acf062f48f1",
+   "packs": [
+    "developments_real_estate.json"
+   ],
+   "developments": [
+    "KDH-GLADIA-BY-THE-WATERS",
+    "KDH-LAND-BANK-PIPELINE-2026-2028",
+    "KDH-LE-MINH-XUAN-IP-EXPANSION"
+   ],
+   "quotes": 13,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "MBB_AGM2026_MINUTES",
+   "ticker": "MBB",
+   "title": "Minutes of the 2026 General Shareholders Meeting, Military Commercial Joint Stock Bank (English)",
+   "document_type": "agm_minutes",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/vietstock/2026/4/23/20260418___mbb___minutes_of_the_2026_general_meeting_of_shareholders.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://en.vietstock.vn/2026/04/mbb-minutes-of-the-2026-general-meeting-of-shareholders-962-631117.htm",
+   "publication_date": "2026-04-18",
+   "publication_date_basis": "Date of MB's digital signature in the PDF (2026-04-18), the day of the meeting. Bank-signed disclosure copy hosted by Vietstock. The text layer is OCR with artefacts (e.g. '35o/o', dates like '1810412026'); quotes copied as extracted.",
+   "file_name": "MBB_AGM2026_MINUTES.pdf",
+   "sha256": "5aeee8ad15d1b65dc90614a1e3c26fbe7ee83fb4f03cebc49795ba55d7851e9f",
+   "packs": [
+    "developments_banks_a.json"
+   ],
+   "developments": [
+    "MBB-CHARTER-CAPITAL-INCREASE-2026",
+    "MBB-MANDATORY-TRANSFER-PLAN"
+   ],
+   "quotes": 4,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "MCH_AR2025",
+   "ticker": "MCH",
+   "title": "Masan Consumer Corporation - Annual Report 2025",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/vietstock/2026/3/24/20260322___mch___2025_annual_report.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://en.vietstock.vn/2026/03/mch-2025-annual-report-962-629963.htm",
+   "publication_date": "2026-03-22",
+   "publication_date_basis": "date in the disclosed file name (20260322); copy of the company's filed PDF hosted by Vietstock (company IR site refused automated access)",
+   "file_name": "MCH_AR2025.pdf",
+   "sha256": "e4828306ad4742ebaacaa6d490de9bc58b963a2db6185d58e428a380ee4c3f6e",
+   "packs": [
+    "developments_consumer.json"
+   ],
+   "developments": [
+    "MCH-GO-GLOBAL",
+    "MCH-HOSE-LISTING",
+    "MCH-RETAIL-SUPREME"
+   ],
+   "quotes": 6,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "MSN_AR2025",
+   "ticker": "MSN",
+   "title": "Masan Group - Báo cáo Thường niên 2025 (bản ký)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/vietstock/2026/4/2/20260402___msn___bao_cao_thuong_nien_2025___signed.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://www.masangroup.com/",
+   "publication_date": "2026-04-02",
+   "publication_date_basis": "Date in the file name of the signed company disclosure as re-hosted by Vietstock (masangroup.com refused automated access, HTTP 403); not an exchange timestamp. Page footers still print 'Annual Report 2024' (template), but the content covers FY2025.",
+   "file_name": "MSN_AR2025.pdf",
+   "sha256": "64e6c585268886845979e10d2928f67be7e3ba1d62e9991dfab88edd54c402ca",
+   "packs": [
+    "developments_tech_holding.json"
+   ],
+   "developments": [
+    "MSN-MCH-RETAIL-SUPREME",
+    "MSN-MHT-RESTRUCTURING",
+    "MSN-WCM-STORE-EXPANSION"
+   ],
+   "quotes": 11,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "MVN_AR2025_EN",
+   "ticker": "MVN",
+   "title": "Vietnam Maritime Corporation (VIMC) - Annual Report 2025 (English)",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://drive.google.com/file/d/1aQwWQv-2wFb0QNo6lbwJrSck-l38R_Jt/view?usp=sharing",
+   "host": "drive.google.com",
+   "source_page_url": "https://vimc.co/en/annual-report-2025/",
+   "publication_date": "2026-04-08",
+   "publication_date_basis": "digital signature time 08/04/2026 printed on page 1; the file is linked (Google Drive) from the company's annual-report-2025 page",
+   "file_name": "MVN_AR2025.pdf",
+   "sha256": "8dde32e482fcbd82f5bbaae859c236fbfce5e2a63fbd5c1be2ac6ea6d464c023",
+   "packs": [
+    "developments_transport.json"
+   ],
+   "developments": [
+    "MVN-CAN-GIO-TRANSSHIPMENT-PORT",
+    "MVN-LACH-HUYEN-BERTHS-3-4"
+   ],
+   "quotes": 10,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "MWG_AR2025",
+   "ticker": "MWG",
+   "title": "Công ty Cổ phần Đầu tư Thế Giới Di Động - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/MWG_Baocaothuongnien_2025.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://mwg.vn/bao-cao",
+   "publication_date": null,
+   "publication_date_basis": "unknown: the company's report page renders its list by script and could not be read; the file is the company's digitally signed PDF as filed with HOSE, copy hosted by Vietstock",
+   "file_name": "MWG_AR2025.pdf",
+   "sha256": "d986f81125cf2af44d75e7f1f06b7201984bce401af2084994502365a6340d6d",
+   "packs": [
+    "developments_consumer.json"
+   ],
+   "developments": [
+    "MWG-BHX-EXPANSION",
+    "MWG-DMX-LISTING-PLAN",
+    "MWG-ERABLUE-INDONESIA"
+   ],
+   "quotes": 12,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "NLG_AR2025",
+   "ticker": "NLG",
+   "title": "Nam Long - Báo cáo thường niên 2025 (công bố thông tin)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/vietstock/2026/4/3/20260403___nlg___cbtt_bao_cao_thuong_nien_2025.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://www.namlongvn.com/quan-he-nha-dau-tu/",
+   "publication_date": "2026-04-03",
+   "publication_date_basis": "date 20260403 in the file name of the company's disclosure (CBTT); copy hosted by Vietstock because the company IR page did not yet list the FY2025 annual report",
+   "file_name": "NLG_AR2025.pdf",
+   "sha256": "a59b3a046b5cbb6da1ca465ca5e7abc323d87d8c976f1fbaa01480f076993173",
+   "packs": [
+    "developments_real_estate.json"
+   ],
+   "developments": [
+    "NLG-AN-ZEN-NORTH-EXPANSION",
+    "NLG-IZUMI-CITY",
+    "NLG-WATERPOINT"
+   ],
+   "quotes": 10,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "PLX_AR2025",
+   "ticker": "PLX",
+   "title": "Tập đoàn Xăng dầu Việt Nam (Petrolimex) - Báo cáo thường niên 2025 (kèm công bố thông tin 0859/PLX-TCKT)",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/PLX_Baocaothuongnien_2025.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://finance.vietstock.vn/PLX/tai-tai-lieu.htm",
+   "publication_date": "2026-04-20",
+   "publication_date_basis": "date of the disclosure letter on page 1 ('ngày 20 tháng 04 năm 2026'); copy from the Vietstock document mirror, not the company site",
+   "file_name": "PLX_AR2025.pdf",
+   "sha256": "0dabb3c2bb3124d89cfa5a72e3497e51caf6d972300099493d0600e1d6894344",
+   "packs": [
+    "developments_energy.json"
+   ],
+   "developments": [
+    "PLX-EV-CHARGING-GREEN-ENERGY",
+    "PLX-EXPRESSWAY-REST-STOPS",
+    "PLX-RETAIL-NETWORK-CAPEX-2026"
+   ],
+   "quotes": 7,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "PNJ_AR2025",
+   "ticker": "PNJ",
+   "title": "PNJ - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/vietstock/2026/4/8/20260407___pnj___bao_cao_thuong_nien_2025__file_nhe__signed.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://static2.vietstock.vn/vietstock/2026/4/8/20260407___pnj___bao_cao_thuong_nien_2025__file_nhe__signed.pdf",
+   "publication_date": "2026-04-07",
+   "publication_date_basis": "date in the disclosed file name (20260407); digitally signed company PDF, copy hosted by Vietstock (company IR page not checked)",
+   "file_name": "PNJ_AR2025.pdf",
+   "sha256": "9ac06f4c8a2da3a5daf05577a064e94418bd352b92508afeb574259555baeb2b",
+   "packs": [
+    "developments_consumer.json"
+   ],
+   "developments": [
+    "PNJ-DECREE-232-GOLD",
+    "PNJ-FACTORY1-EXPANSION"
+   ],
+   "quotes": 6,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "POW_AGM2026_BOARD_EN",
+   "ticker": "POW",
+   "title": "PV Power AGM 2026 - Proposal 1080/TTR-DLDK: Board of Directors' report 2025 and orientation 2026 (English version, OCR text layer)",
+   "document_type": "agm_document",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://pvpower.vn/pow-media/to-ir/1080---En---To-trinh-Bao-cao-cua-HDQT-ve-quan-tri-va-ket-qua-hoat-dong-cua-HDQT-va-tung-thanh-vien-HDQT-nam-2025-phuong-huong-hoat-dong-nam-2026.pdf",
+   "host": "pvpower.vn",
+   "source_page_url": "https://pvpower.vn/",
+   "publication_date": "2026-05-19",
+   "publication_date_basis": "issue date stamped on every page ('Ngày ban hành: 19/05/2026')",
+   "file_name": "POW_AGM2026_BoardReport.pdf",
+   "sha256": "5c6729b2fd9a70b359e4076a645884ed65e8b88af38472507174aa97e9269600",
+   "packs": [
+    "developments_energy.json"
+   ],
+   "developments": [
+    "POW-LNG-PIPELINE-QN-QL-VA3",
+    "POW-NHON-TRACH-3-4-LNG"
+   ],
+   "quotes": 6,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "POW_IR_PR2025",
+   "ticker": "POW",
+   "title": "PV Power - Thông cáo nhà đầu tư năm 2025 (tình hình kinh doanh năm 2025, kế hoạch 2026)",
+   "document_type": "investor_presentation",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://pvpower.vn/pow-media/to-ir/v--thong-cao-ndt-2025---15-1-26.pdf",
+   "host": "pvpower.vn",
+   "source_page_url": "https://pvpower.vn/",
+   "publication_date": "2026-01-15",
+   "publication_date_basis": "date in the file name on the company site ('15 1 26'); not printed in the document",
+   "file_name": "POW_IR_PR2025.pdf",
+   "sha256": "0a28c46e36703360ae32350629a7b18f61a076ca836d0b13f5693516733047d2",
+   "packs": [
+    "developments_energy.json"
+   ],
+   "developments": [
+    "POW-NHON-TRACH-3-4-LNG"
+   ],
+   "quotes": 1,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "REE_AR2025",
+   "ticker": "REE",
+   "title": "Công ty Cổ phần Cơ Điện Lạnh (REE) - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/REE_Baocaothuongnien_2025.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://finance.vietstock.vn/REE/tai-tai-lieu.htm",
+   "publication_date": "2026-03-16",
+   "publication_date_basis": "digital signature date on page 1 ('Ký ngày: 16/3/2026'); copy from the Vietstock document mirror, not the company site",
+   "file_name": "REE_AR2025.pdf",
+   "sha256": "f5968a088daf57eaa3d0503c8a1a7a88da9e637709c813ee2a6b1c3bf18be49d",
+   "packs": [
+    "developments_energy.json"
+   ],
+   "developments": [
+    "REE-ETOWN-6-OFFICE",
+    "REE-THU-DUC-4-WATER-PLANT"
+   ],
+   "quotes": 4,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "SAB_AR2025",
+   "ticker": "SAB",
+   "title": "SABECO - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://stsbcwebsitemedia.blob.core.windows.net/media/baocaothuongnien/2025/2025AR_VN%20v2.pdf",
+   "host": "stsbcwebsitemedia.blob.core.windows.net",
+   "source_page_url": "http://www.sabeco.com.vn/co-dong/bao-cao-thuong-nien/2025-8",
+   "publication_date": "2026-04-20",
+   "publication_date_basis": "HTTP Last-Modified of the file linked from the company's annual-report page (2026-04-20); no publication date printed on the cover",
+   "file_name": "SAB_AR2025.pdf",
+   "sha256": "a2c1fd8d3f74f63c9cdcbbead41d69ec659456c8503a0bb9346f70efa62cc4a4",
+   "packs": [
+    "developments_consumer.json"
+   ],
+   "developments": [
+    "SAB-CHUONG-DUONG-NHON-TRACH3-TRANSFER",
+    "SAB-SABIBECO-ACQUISITION"
+   ],
+   "quotes": 6,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "SSI_AR2025_EN",
+   "ticker": "SSI",
+   "title": "SSI 2025 Annual Report",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2025_EN.pdf",
+   "host": "www.ssi.com.vn",
+   "source_page_url": "https://www.ssi.com.vn/en/investor-relation/information-disclosure/detail/disclosure-of-the-2025-annual-report-and-2025-sustainable-development-report",
+   "publication_date": "2026-04-15",
+   "publication_date_basis": "official disclosure notice",
+   "file_name": "SSI_AR2025_en.pdf",
+   "sha256": "127d05c1be4c32cbcdcb1cb9a3d4d5e3f5b5c4dbfa3a0fd92094903fa76346af",
+   "packs": [
+    "developments_fy2025.json",
+    "developments_financials.json",
+    "developments_tech_holding.json"
+   ],
+   "developments": [
+    "SSI-MARKET-UPGRADE-FTSE",
+    "SSI-PRIVATE-PLACEMENT-2025",
+    "SSI-SSIAM-FUND-EXPANSION"
+   ],
+   "quotes": 10,
+   "local_copy": true,
+   "retrieved_at": "2026-11-19"
+  },
+  {
+   "document_id": "STB_AR2025",
+   "ticker": "STB",
+   "title": "Sacombank - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://www.sacombank.com.vn/content/dam/sacombank/cf/nha-dau-tu/bao-cao-thuong-nien/bao-cao-thuong-nien-2025.pdf",
+   "host": "www.sacombank.com.vn",
+   "source_page_url": "https://www.sacombank.com.vn/",
+   "publication_date": null,
+   "publication_date_basis": "Exact publication date not printed in the PDF; the report covers FY2025 and sets 2026 targets, so it was published in 2026 (before the FY2025 AGM of 22 April 2026 per the bank's AGM notice; not independently verified).",
+   "file_name": "STB_AR2025.pdf",
+   "sha256": "db45cf57543d2c914045b57976c4c9654fc2157243d08e71b845495918b1b3a3",
+   "packs": [
+    "developments_banks_b.json"
+   ],
+   "developments": [
+    "STB-RESTRUCTURING-PLAN"
+   ],
+   "quotes": 7,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "TCB_AR2025_EN",
+   "ticker": "TCB",
+   "title": "Techcombank Annual Report 2025",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng.pdf",
+   "host": "techcombank.com",
+   "source_page_url": "https://techcombank.com/en/investors/annual-report/2025/home",
+   "publication_date": null,
+   "publication_date_basis": "Exact publication date not stated in the file; FY2025 report published in 2026 (covers events to 31/12/2025 and 2026 plans).",
+   "file_name": "TCB_AR2025_EN.pdf",
+   "sha256": "ea78f199e26c3db2df60d03f12bc41bccd69b456fcae4a08d601da07c837c675",
+   "packs": [
+    "developments_banks_a.json"
+   ],
+   "developments": [
+    "TCB-TCBS-IPO-LISTING",
+    "TCB-TECHCOM-LIFE"
+   ],
+   "quotes": 8,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "VHC_AR2025_EN",
+   "ticker": "VHC",
+   "title": "Vinh Hoan Corporation - Annual Report 2025",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://www.vinhhoan.com/wp-content/uploads/2026/04/VHC_AR2025_EN.pdf",
+   "host": "www.vinhhoan.com",
+   "source_page_url": "https://www.vinhhoan.com/investor-annual-reports/",
+   "publication_date": "2026-04-20",
+   "publication_date_basis": "HTTP Last-Modified of the file on the company website (2026-04-20); upload folder 2026/04",
+   "file_name": "VHC_AR2025.pdf",
+   "sha256": "d4fa8fb13efe72c3f7120899715d3d28ecb681d399473f76314fddd8ef81ffb8",
+   "packs": [
+    "developments_consumer.json"
+   ],
+   "developments": [
+    "VHC-FEEDONE-EXPANSION",
+    "VHC-HOAN-NGOC-RICE-FACILITY",
+    "VHC-US-ANTIDUMPING-REVOCATION"
+   ],
+   "quotes": 5,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "VHM_AR2025_EN",
+   "ticker": "VHM",
+   "title": "Vinhomes Annual Report 2025 (English)",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://storage.googleapis.com/vinhomes-data-02/ENG_Vinhomes%20AR%202025_260411_Compressed_compressed.pdf",
+   "host": "storage.googleapis.com",
+   "source_page_url": "https://vinhomes.vn/en/investor-relations",
+   "publication_date": "2026-04-11",
+   "publication_date_basis": "date code 260411 in the official file name; the IR page itself refused automated access (HTTP 403), so not confirmed on the page",
+   "file_name": "VHM_AR2025_EN.pdf",
+   "sha256": "113566209833dc160f7e93fcc98d541ba088f57b5bdf3c67289491e45c5a09f1",
+   "packs": [
+    "developments_real_estate.json"
+   ],
+   "developments": [
+    "VHM-GREEN-PARADISE-CAN-GIO",
+    "VHM-HAPPY-HOME-SOCIAL-HOUSING",
+    "VHM-NATIONWIDE-GROUNDBREAKINGS-2025",
+    "VHM-UNBILLED-BACKLOG-2025"
+   ],
+   "quotes": 14,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "VIC_AR2025_EN",
+   "ticker": "VIC",
+   "title": "Vingroup Annual Report 2025 (English, chapters 1-6)",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://ircdn.vingroup.net/storage/Uploads/0_Bao%20cao%20thuong%20nien/2025/ENG%20Vingroup%20AR25_Chap%201-6_260507.pdf",
+   "host": "ircdn.vingroup.net",
+   "source_page_url": "https://ir.vingroup.net/",
+   "publication_date": null,
+   "publication_date_basis": "Not stated in the document; the file name suffix 260507 suggests a version dated 2026-05-07 (unconfirmed).",
+   "file_name": "VIC_AR2025_EN.pdf",
+   "sha256": "e01d878880aab14f07f332a2827f6002092647f609ded0673a24007cdde4d5fb",
+   "packs": [
+    "developments_tech_holding.json"
+   ],
+   "developments": [
+    "VIC-GREEN-PARADISE-CAN-GIO",
+    "VIC-VINENERGO-RENEWABLES",
+    "VIC-VINFAST-NEW-PLANTS",
+    "VIC-VINMETAL-STEEL",
+    "VIC-VINSPEED-RAILWAYS"
+   ],
+   "quotes": 14,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "VJC_AR2025",
+   "ticker": "VJC",
+   "title": "Vietjet - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://ir.vietjetair.com/File_Upload/thong-tin-tai-chinh/bao-cao-thuong-nien-parent/bao-cao-thuong-nien/20260417_VJC_AR2025_VN_Final%201.pdf",
+   "host": "ir.vietjetair.com",
+   "source_page_url": "https://ir.vietjetair.com/Home/Menu/bao-cao-thuong-nien",
+   "publication_date": "2026-04-17",
+   "publication_date_basis": "date 17/04/2026 shown on the company's IR annual-report page (also the file-name prefix)",
+   "file_name": "VJC_AR2025.pdf",
+   "sha256": "e4f6880df939b8a0a229a7f307311e73f6c8583730cb44a39c30823f52e686c6",
+   "packs": [
+    "developments_transport.json"
+   ],
+   "developments": [
+    "VJC-A321NEO-100-ORDER",
+    "VJC-A330NEO-WIDEBODY",
+    "VJC-BOEING-737-8-ORDER",
+    "VJC-LONG-THANH-HANGAR"
+   ],
+   "quotes": 16,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "VND_AGM2026_BOM",
+   "ticker": "VND",
+   "title": "VNDIRECT - Báo cáo của Ban Điều hành tại Đại hội đồng cổ đông thường niên năm 2026",
+   "document_type": "agm_document",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://www.vndirect.com.vn/cmsupload/beta/4.-Bao-cao-ban-dieu-hanh-VNDIRECT-2026.pdf",
+   "host": "www.vndirect.com.vn",
+   "source_page_url": "https://www.vndirect.com.vn/",
+   "publication_date": null,
+   "publication_date_basis": "not verified; the document date is left blank (draft for the 2026 AGM); server Last-Modified 22 April 2026",
+   "file_name": "VND_AGM2026_BOM.pdf",
+   "sha256": "8c30b065bb5e81e4cbdf6f8e9c344e5bf9bbf73bb97b9bdf4a900dd23627b1d9",
+   "packs": [
+    "developments_financials.json"
+   ],
+   "developments": [
+    "VND-MARKET-UPGRADE-INSTITUTIONAL"
+   ],
+   "quotes": 2,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "VND_AR2025",
+   "ticker": "VND",
+   "title": "VNDIRECT - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://www.vndirect.com.vn/cmsupload/beta/BCTN240426-1_21mb.pdf",
+   "host": "www.vndirect.com.vn",
+   "source_page_url": "https://www.vndirect.com.vn/",
+   "publication_date": null,
+   "publication_date_basis": "not verified; the file name suggests 24 April 2026 and the server reports Last-Modified 18 May 2026",
+   "file_name": "VND_AR2025.pdf",
+   "sha256": "72d17cf312aabfc04e53d342d597102f54d4a3484fb58ae051480a4b9e86c66f",
+   "packs": [
+    "developments_financials.json"
+   ],
+   "developments": [
+    "VND-MARKET-UPGRADE-INSTITUTIONAL",
+    "VND-VNDNEXT-TRANSFORMATION"
+   ],
+   "quotes": 6,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "VNM_AR2025_EN",
+   "ticker": "VNM",
+   "title": "Vinamilk 2025 Annual Report - 50 Years Delivering With Care",
+   "document_type": "annual_report",
+   "language": "en",
+   "fiscal_year": 2025,
+   "source_url": "https://d8um25gjecm9v.cloudfront.net/cms/20260319_VNM_Annual_Report_2025_940e8c2f57.pdf",
+   "host": "d8um25gjecm9v.cloudfront.net",
+   "source_page_url": "https://www.vinamilk.com.vn/en/investor/reports/annual",
+   "publication_date": "2026-03-19",
+   "publication_date_basis": "date shown on the official annual-report listing and in the file name",
+   "file_name": "VNM_AR2025.pdf",
+   "sha256": "5ad4ab596cd755c432c5784e3d34926c8c5ce8038a638191a35c25c7eb2d31e1",
+   "packs": [
+    "developments_fy2025.json",
+    "developments_financials.json",
+    "developments_tech_holding.json"
+   ],
+   "developments": [
+    "VNM-HUNG-YEN-DAIRY-FACTORY",
+    "VNM-TAY-NINH-DAIRY-FACTORY",
+    "VNM-TAY-NINH-FARMS-2-3"
+   ],
+   "quotes": 6,
+   "local_copy": true,
+   "retrieved_at": "2026-11-19"
+  },
+  {
+   "document_id": "VPB_AR2025",
+   "ticker": "VPB",
+   "title": "VPBank Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://static2.vietstock.vn/vietstock/2026/3/30/20260330___vpb___bao_cao_thuong_nien_2025.pdf",
+   "host": "static2.vietstock.vn",
+   "source_page_url": "https://www.vpbank.com.vn/-/media/vpbank-latest/5nha-dau-tu/bao-cao-thuong-nien/2025/annual-report-2025.pdf",
+   "publication_date": "2026-03-30",
+   "publication_date_basis": "Date of VPBank's digital signature in the PDF (2026.03.30) and of the Vietstock disclosure path. The PDF is the bank-signed disclosure copy hosted by Vietstock; the bank's own copy (source_page_url) is about 100 MB and was not downloaded.",
+   "file_name": "VPB_AR2025.pdf",
+   "sha256": "04eb8758f8e21ce1dfbe6125e521a92ece897df8b933ceac426e6f94cea834cf",
+   "packs": [
+    "developments_banks_a.json"
+   ],
+   "developments": [
+    "VPB-GPBANK-MANDATORY-TRANSFER",
+    "VPB-VPBANKS-IPO-LISTING"
+   ],
+   "quotes": 9,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "document_id": "VRE_AR2025",
+   "ticker": "VRE",
+   "title": "Vincom Retail - Báo cáo thường niên 2025",
+   "document_type": "annual_report",
+   "language": "vi",
+   "fiscal_year": 2025,
+   "source_url": "https://ir.vincom.com.vn/wp-content/uploads/2026/04/Bao-cao-thuong-nien-2025.pdf",
+   "host": "ir.vincom.com.vn",
+   "source_page_url": "https://ir.vincom.com.vn/bao-cao-thuong-nien",
+   "publication_date": "2026-04-04",
+   "publication_date_basis": "HTTP Last-Modified of the official file (2026-04-04) and upload folder 2026/04; not stated on the IR page",
+   "file_name": "VRE_AR2025.pdf",
+   "sha256": "f69e806db995909938c5b62eea16cfc0050d59c01390ba4b7b82697cf563edee",
+   "packs": [
+    "developments_real_estate.json"
+   ],
+   "developments": [
+    "VRE-MALL-PIPELINE",
+    "VRE-NEW-MALLS-2025",
+    "VRE-VINCOM-COLLECTION"
+   ],
+   "quotes": 7,
+   "local_copy": true,
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "note": "Only documents cited by at least one development. host = where the PDF was downloaded from; a mirror host (e.g. static2.vietstock.vn) holds a copy of the company's own signed filing."
+}

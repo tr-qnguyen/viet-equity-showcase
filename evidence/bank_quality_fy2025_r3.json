@@ -1,0 +1,235 @@
+{
+ "items": [
+  {
+   "ticker": "VCB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "value": 0.97,
+   "unit": "%",
+   "basis": "consolidated",
+   "source_url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2453884/20260416%20-%20VCB%20-%202025%20Annual%20Report.pdf",
+   "pdf_file": "data/company_documents/VCB_AR2025_en_r3.pdf",
+   "page": 12,
+   "quote": "Non-performing Loan (NPL) Ratio 0.97% 0.97%",
+   "publication_date": null,
+   "note": "Table p16 lists CAR and NPL rows without (*); the (*) note (standalone) is attached to LDR and liquidity rows only. Circular 31/2024 is named on p82 for loan classification.",
+   "sha256": "50c28252cec4fdfe4bfaf01deb2adb10e7a80880f5c1fb0789a0287efa6c2fb4",
+   "verified_with": "pdftotext -raw",
+   "pack": "r3",
+   "scope_quote": "Figures are based on the audited consolidated financial statements.",
+   "scope_page": 16,
+   "definition_quote": "Bad debts are debts in Groups 3, 4 and 5.",
+   "definition_page": 84,
+   "resolves": "VCB:npl_ratio:unknown"
+  },
+  {
+   "ticker": "VCB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "value": 11.56,
+   "unit": "%",
+   "basis": "consolidated",
+   "source_url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2453884/20260416%20-%20VCB%20-%202025%20Annual%20Report.pdf",
+   "pdf_file": "data/company_documents/VCB_AR2025_en_r3.pdf",
+   "page": 23,
+   "quote": "capital adequacy ratio (CAR) stood at 11.56%",
+   "publication_date": null,
+   "note": "p16 and p12 tables print CAR 12.16% (2024) 11.56% (2025). Circular number for CAR not printed on these pages.",
+   "sha256": "50c28252cec4fdfe4bfaf01deb2adb10e7a80880f5c1fb0789a0287efa6c2fb4",
+   "verified_with": "pdftotext -layout",
+   "pack": "r3",
+   "scope_quote": "Figures are based on the audited consolidated financial statements.",
+   "scope_page": 16,
+   "definition_quote": "Basel II standards. As at 31 December 2025, the capital adequacy ratio (CAR) stood at",
+   "definition_page": 23,
+   "resolves": "VCB:car:unknown"
+  },
+  {
+   "ticker": "SHB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "value": 1.95,
+   "unit": "%",
+   "basis": "unknown",
+   "source_url": "https://www.shb.com.vn/wp-content/uploads/2026/04/260420_SHB_BCTN_2025_EN_Web.pdf",
+   "pdf_file": "data/company_documents/SHB_AR2025_EN_r2.pdf",
+   "page": 86,
+   "quote": "Non-performing loan ratio (As stipulated in Circular 31/NHNN) % 2.40 1.95",
+   "publication_date": null,
+   "note": "Consolidated vs separate not printed for the ratio (same report prints consolidated and standalone credit balances on p90 but does not attach either to this ratio).",
+   "sha256": "54132b89b7746a5be614484e643fed182b0129fd15800ef68920cb737ed5cfa1",
+   "verified_with": "pdftotext -layout",
+   "pack": "r3",
+   "definition_quote": "By the end of 2025, SHB's NPL ratio stood at 1.95% (in accordance with Circular No. 31/2024-NHNN)",
+   "definition_page": 94,
+   "resolves": null
+  },
+  {
+   "ticker": "SHB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "value": 12.62,
+   "unit": "%",
+   "basis": "unknown",
+   "source_url": "https://www.shb.com.vn/wp-content/uploads/2026/04/260420_SHB_BCTN_2025_EN_Web.pdf",
+   "pdf_file": "data/company_documents/SHB_AR2025_EN_r2.pdf",
+   "page": 86,
+   "quote": "Capital Adequacy Ratio % 11.82 12.62",
+   "publication_date": null,
+   "note": "p95 chart 2021-2025 prints 12.62% for 2025 and p50 prints 12.62%; p102 prints 12.59%. Conflict stays unresolved; p95 cites Circular 41/2016/TT-NHNN for the 8% threshold.",
+   "sha256": "54132b89b7746a5be614484e643fed182b0129fd15800ef68920cb737ed5cfa1",
+   "verified_with": "pdftotext -raw",
+   "pack": "r3",
+   "definition_quote": "Under Basel II standards (>=",
+   "definition_page": 95,
+   "resolves": null
+  },
+  {
+   "ticker": "ACB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "value": 0.97,
+   "unit": "%",
+   "basis": "unknown",
+   "source_url": "https://acb.com.vn/acbwebsite/files/ESG%202025_VN_042026.pdf",
+   "pdf_file": "data/company_documents/ACB_ESG2025_VN_r2.pdf",
+   "page": 64,
+   "quote": "T L N XU NH�M 3 - NH�M 5 0,97%",
+   "publication_date": null,
+   "note": "Printed label is NPL ratio for debt groups 3-5 (diacritics lost in text layer). Scope and circular not printed.",
+   "sha256": "7f1af5be1aa911206cfc7a5b37ecaf72b4066d2befa2f42053482fd7f11995f8",
+   "verified_with": "pdftotext -layout",
+   "pack": "r3",
+   "definition_quote": "T L N XU NH�M 3 - NH�M 5 0,97%",
+   "definition_page": 64,
+   "resolves": null
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "metric": "casa_ratio",
+   "value": 25.5,
+   "unit": "%",
+   "basis": "unknown",
+   "source_url": "https://investor.vietinbank.vn/documents/20126/32acccd3-8a3d-7828-3cd8-9b47d97eb9b4?download=true",
+   "pdf_file": "data/company_documents/CTG_AR2025_EN.pdf",
+   "page": 11,
+   "quote": "end-of-period CASA ratio reached a record high at 25,5%",
+   "publication_date": null,
+   "sha256": "79f9e8b004138519238e9b24ae1778863cc89706ff5eeeab3f429235b42dae63",
+   "verified_with": "pdftotext -raw",
+   "pack": "r3",
+   "definition_quote": "end-of-period CASA ratio reached a record high at 25,5%",
+   "definition_page": 11,
+   "note": "Period end printed as end-of-period 2025 report; scope not printed.",
+   "resolves": null
+  }
+ ],
+ "not_completed": [
+  {
+   "ticker": "TCB",
+   "metric": "npl_ratio",
+   "reason": "Same AR: p28 NPL sentence sits in a paragraph that begins with consolidated credit balance but states no scope for the NPL ratio; no NPL definition, circular or CAR standard printed on the cited pages (Circular 31 appears only in the p156 policy note, not tied to the ratio)."
+  },
+  {
+   "ticker": "TCB",
+   "metric": "casa_ratio",
+   "reason": "Same AR: p28 NPL sentence sits in a paragraph that begins with consolidated credit balance but states no scope for the NPL ratio; no NPL definition, circular or CAR standard printed on the cited pages (Circular 31 appears only in the p156 policy note, not tied to the ratio)."
+  },
+  {
+   "ticker": "STB",
+   "metric": "npl_ratio",
+   "reason": "STB_AR2025_EN_r2 p20 / p24 print no scope, NPL definition, circular or CAR standard; the Vietnamese AR has no usable text layer."
+  },
+  {
+   "ticker": "STB",
+   "metric": "car",
+   "reason": "STB_AR2025_EN_r2 p20 / p24 print no scope, NPL definition, circular or CAR standard; the Vietnamese AR has no usable text layer."
+  },
+  {
+   "ticker": "VCB",
+   "metric": "nim",
+   "reason": "p12 table is headed audited financial statements without a scope; scope note on p16 does not cover NIM; left unknown."
+  },
+  {
+   "ticker": "CTG",
+   "metric": "loan_loss_coverage",
+   "reason": "p44 prints consolidated and separate NPL ratios but states no scope for the 158.8% coverage ratio."
+  },
+  {
+   "ticker": "ACB",
+   "metric": "loan_loss_coverage",
+   "reason": "ESG report p64 prints no scope, circular or CAR standard (only a minimum of 8% per regulation); no official text-layer annual report found."
+  },
+  {
+   "ticker": "ACB",
+   "metric": "car",
+   "reason": "ESG report p64 prints no scope, circular or CAR standard (only a minimum of 8% per regulation); no official text-layer annual report found."
+  },
+  {
+   "ticker": "VIB",
+   "metric": "npl_ratio",
+   "reason": "Only the performance presentation chart labels exist (EN and VN both chart text; VN page also prints a second series 1,20%); no official text-layer annual report or note found; scope not printed."
+  },
+  {
+   "ticker": "VIB",
+   "metric": "npl_amount",
+   "reason": "Only the performance presentation chart labels exist (EN and VN both chart text; VN page also prints a second series 1,20%); no official text-layer annual report or note found; scope not printed."
+  },
+  {
+   "ticker": "BID",
+   "metric": "npl_ratio",
+   "reason": "Web search returned only aggregator and broker pages; bidv.com.vn is behind a captcha (not bypassed); no HOSE/HNX/SSC-hosted FY2025 report found."
+  },
+  {
+   "ticker": "BID",
+   "metric": "car",
+   "reason": "Web search returned only aggregator and broker pages; bidv.com.vn is behind a captcha (not bypassed); no HOSE/HNX/SSC-hosted FY2025 report found."
+  },
+  {
+   "ticker": "BID",
+   "metric": "casa_ratio",
+   "reason": "Web search returned only aggregator and broker pages; bidv.com.vn is behind a captcha (not bypassed); no HOSE/HNX/SSC-hosted FY2025 report found."
+  },
+  {
+   "ticker": "BID",
+   "metric": "nim",
+   "reason": "Web search returned only aggregator and broker pages; bidv.com.vn is behind a captcha (not bypassed); no HOSE/HNX/SSC-hosted FY2025 report found."
+  },
+  {
+   "ticker": "TPB",
+   "metric": "npl_ratio",
+   "reason": "Web search found no official TPBank FY2025 PDF with text layer on tpb.vn, HOSE, HNX or SSC; only broker and news pages (not used)."
+  },
+  {
+   "ticker": "TPB",
+   "metric": "car",
+   "reason": "Web search found no official TPBank FY2025 PDF with text layer on tpb.vn, HOSE, HNX or SSC; only broker and news pages (not used)."
+  },
+  {
+   "ticker": "TPB",
+   "metric": "casa_ratio",
+   "reason": "Web search found no official TPBank FY2025 PDF with text layer on tpb.vn, HOSE, HNX or SSC; only broker and news pages (not used)."
+  },
+  {
+   "ticker": "TPB",
+   "metric": "nim",
+   "reason": "Web search found no official TPBank FY2025 PDF with text layer on tpb.vn, HOSE, HNX or SSC; only broker and news pages (not used)."
+  },
+  {
+   "ticker": "NVB",
+   "metric": "npl_ratio",
+   "reason": "No official NVB- or exchange-hosted copy found; items stay SOURCE_RESTRICTED (24hmoney host)."
+  },
+  {
+   "ticker": "NVB",
+   "metric": "npl_amount",
+   "reason": "No official NVB- or exchange-hosted copy found; items stay SOURCE_RESTRICTED (24hmoney host)."
+  },
+  {
+   "ticker": "LPB",
+   "metric": "npl_ratio",
+   "reason": "No official LPBank- or exchange-hosted copy found; items stay SOURCE_RESTRICTED (Vietstock host)."
+  }
+ ]
+}

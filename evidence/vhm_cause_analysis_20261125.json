@@ -1,0 +1,25 @@
+{
+ "schema": "vhm-cause-analysis-1",
+ "ticker": "VHM",
+ "fiscal_year": 2025,
+ "checked": "2026-11-25",
+ "status": "DIFFERENCE_DECOMPOSED_CAUSE_NOT_CONFIRMED",
+ "inputs": {
+  "production": "data/financial_data.db balance_sheet VHM 2025 (read only; fetched 2026-11-23 from VCI, public_date 2026-03-24)",
+  "audited": "evidence/vhm_line_reconciliation_20261125.json (VHM_AR2025_EN.pdf pp.90-91 text layer, 23 of 23 audited subtotals equal the sum of their parts)"
+ },
+ "decomposition_million_vnd": {
+  "current_assets": {"production": 498687482, "audited": 496890087, "difference": 1797395},
+  "non_current_assets": {"production": 296016829, "audited": 290967180, "difference": 5049649},
+  "total_assets": {"production": 794704311, "audited": 787857267, "difference": 6847044},
+  "current_liabilities": {"production": 345920687, "audited": 343090159, "difference": 2830528},
+  "non_current_liabilities": {"production": 199566917, "audited": 195550401, "difference": 4016516},
+  "total_liabilities": {"production": 545487604, "audited": 538640560, "difference": 6847044},
+  "owners_equity": {"production": 249216707, "audited": 249216707, "difference": 0}
+ },
+ "checks": "assets difference = 1,797,395 + 5,049,649 = 6,847,044; liabilities difference = 2,830,528 + 4,016,516 = 6,847,044; equity equal. 37 production lines (incl. cash, short-term investments, receivables, fixed assets, investment properties, long-term investments, accrued expenses, other payables) have no equal value among the audited lines.",
+ "what_this_shows": "The gap is spread over many lines on both sides of the balance sheet and leaves equity unchanged, which is the pattern of a different version of the same statements (a reclassification / presentation change), not a single wrong cell and not a unit error.",
+ "hypothesis_not_verified": "VCI may hold the unaudited Q4 2025 consolidated statements that Vinhomes published at the end of January 2026 (a web search found reports of that publication but no source printing total assets 794,704,311); the audited annual report and the restated comparative in the Q1 2026 report both print 787,857,267. No local official document prints 794,704,311, so the origin of the production figure cannot be confirmed.",
+ "consequence": "Production VHM FY2025 balance sheet stays INVALID in data_readiness; the screener now reports VHM NOT_EVALUABLE (AUDIT_MISMATCH); AI items must not cite the 2025 balance sheet inputs. Correcting production to the audited values needs a backup and the owner's approval (same procedure as the VCB restore of 2026-11-23); not done.",
+ "to_confirm": "Obtain the Q4 2025 unaudited consolidated balance sheet from the company or HOSE (official source) and compare its total assets with 794,704,311."
+}

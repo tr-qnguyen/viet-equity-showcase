@@ -1,0 +1,176 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-26",
+ "document_sha256": "8d8c19e7fd650f3cb7d4149c650e456ed5ac5c6e1ca97b72a4448c5524dfb6c5",
+ "method": "OCR rows of the page image (digit strings equal to the stored values) of THD_FS_2023_r6.pdf: page found automatically as a page printing both stored values in the column order given by the page header; unit VND; the sheet of cropped rows rendered from the page image must be looked at before promotion; auditor's opinion type not assessed; PAGE IMAGES (cropped rows + header bands) VIEWED 2026-11-26: 7 lines read on the sheet (scanned PDF, OCR located the rows, rendered row crops and header bands viewed): Thaiholdings consolidated statements FY2023 (Bảng cân đối kế toán hợp nhất 31/12/2023 | 01/01/2023, Báo cáo kết quả hoạt động kinh doanh hợp nhất and lưu chuyển tiền tệ Năm 2023 | Năm 2022), VND; total assets 6.755.725.776.131 / 8.284.133.210.091, liabilities 584.092.477.936 / 2.335.856.051.194, equity 6.171.633.298.195 / 5.948.277.158.897, net revenue 1.870.236.357.826 / 4.112.639.747.243, profit after tax 224.505.007.760 / 310.304.758.682, profit of the parent's shareholders (line 61, visible on the profit crop) 176.502.985.687 / 250.304.464.317, operating cash flow 1.197.609.119.365 / 2.005.410.723.960; FY2023 and FY2022; an auditor's report is in the same file (pdf p.4, 7, 8)",
+ "comparative_differences": [
+  {
+   "item_id": "total_assets",
+   "table": "balance_sheet",
+   "year": 2022,
+   "stored": 8274995107649,
+   "printed_in_comparative_column": 8284133210091,
+   "page": 9,
+   "difference": 9138102442
+  },
+  {
+   "item_id": "owners_equity",
+   "table": "balance_sheet",
+   "year": 2022,
+   "stored": 5939139056455,
+   "printed_in_comparative_column": 5948277158897,
+   "page": 10,
+   "difference": 9138102442
+  },
+  {
+   "item_id": "net_profit_loss_after_tax",
+   "table": "income_statement",
+   "year": 2022,
+   "stored": 301166656240,
+   "printed_in_comparative_column": 310304758682,
+   "page": 11,
+   "difference": 9138102442
+  },
+  {
+   "item_id": "attributable_to_parent_company",
+   "table": "income_statement",
+   "year": 2022,
+   "stored": 243941909147,
+   "printed_in_comparative_column": 250304464317,
+   "page": 10,
+   "difference": 6362555170
+  }
+ ],
+ "line_checks": [
+  {
+   "id": "THD-2023-balance_sheet-total_assets-s14",
+   "ticker": "THD",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "THD_FS_2023_r6",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126w.json",
+   "stored": 6755725776131.0,
+   "printed_in_vnd": 6755725776131
+  },
+  {
+   "id": "THD-2023-balance_sheet-liabilities-s14",
+   "ticker": "THD",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "THD_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126w.json",
+   "stored": 584092477936.0,
+   "printed_in_vnd": 584092477936
+  },
+  {
+   "id": "THD-2022-balance_sheet-liabilities-s14",
+   "ticker": "THD",
+   "fiscal_year": 2022,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "THD_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126w.json",
+   "stored": 2335856051194.0,
+   "printed_in_vnd": 2335856051194
+  },
+  {
+   "id": "THD-2023-balance_sheet-owners_equity-s14",
+   "ticker": "THD",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "THD_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126w.json",
+   "stored": 6171633298195.0,
+   "printed_in_vnd": 6171633298195
+  },
+  {
+   "id": "THD-2023-income_statement-net_sales-s14",
+   "ticker": "THD",
+   "fiscal_year": 2023,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "THD_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126w.json",
+   "stored": 1870236357826.0,
+   "printed_in_vnd": 1870236357826
+  },
+  {
+   "id": "THD-2022-income_statement-net_sales-s14",
+   "ticker": "THD",
+   "fiscal_year": 2022,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "THD_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126w.json",
+   "stored": 4112639747243.0,
+   "printed_in_vnd": 4112639747243
+  },
+  {
+   "id": "THD-2023-income_statement-net_profit_loss_after_tax-s14",
+   "ticker": "THD",
+   "fiscal_year": 2023,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "THD_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126w.json",
+   "stored": 224505007760.0,
+   "printed_in_vnd": 224505007760
+  },
+  {
+   "id": "THD-2023-income_statement-attributable_to_parent_company-s14",
+   "ticker": "THD",
+   "fiscal_year": 2023,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "document_id": "THD_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126w.json",
+   "stored": 176502985687.0,
+   "printed_in_vnd": 176502985687
+  },
+  {
+   "id": "THD-2023-cash_flow-net_cash_inflows_outflows_from_operating_activities-s14",
+   "ticker": "THD",
+   "fiscal_year": 2023,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "THD_FS_2023_r6",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126w.json",
+   "stored": 1197609119365.0,
+   "printed_in_vnd": 1197609119365
+  },
+  {
+   "id": "THD-2022-cash_flow-net_cash_inflows_outflows_from_operating_activities-s14",
+   "ticker": "THD",
+   "fiscal_year": 2022,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "THD_FS_2023_r6",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126w.json",
+   "stored": 2005410723960.0,
+   "printed_in_vnd": 2005410723960
+  }
+ ]
+}

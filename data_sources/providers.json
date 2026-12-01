@@ -1,0 +1,405 @@
+{
+  "checked_at": "2026-11-22",
+  "note": "Research summary, not legal advice. 'verified' = read on the provider's own page on checked_at; 'unverified' = not found / not readable. authorization: AUTHORIZED | REQUIRES_CREDENTIALS | REQUIRES_CONTRACT | UNAUTHORIZED | UNRESEARCHED.",
+  "providers": [
+    {
+      "id": "VCI_VNSTOCK",
+      "name": "Vietcap (VCI) internal endpoints through vnstock 4.0.5",
+      "domains": [
+        "statements_annual",
+        "statements_quarterly",
+        "prices_daily",
+        "corporate_actions",
+        "shares",
+        "ownership",
+        "management",
+        "subsidiaries",
+        "insider_transactions",
+        "news",
+        "classification"
+      ],
+      "coverage_observed": "Probe 2026-11-22 (VNM, HPG): annual 2018-2025 (8 years), quarterly 2018-Q1 to 2026-Q3 (35 quarters) with raw limit=200; daily prices from 2014-06-20 (provider-adjusted); events (DIV, ISS, insider / major shareholder trades, AGM) 10 years; 93 shareholders, officers, subsidiaries; 50 news headlines without original URL.",
+      "update_frequency": "daily (prices), on filing (statements)",
+      "api": "undocumented internal endpoints (iq.vietcap.com.vn, trading.vietcap.com.vn) called by vnstock",
+      "limits": "vnai Guest tier 20 requests / minute; the process is ended on the limit",
+      "known_limitations": [
+        "statement scope (consolidated / separate) not given",
+        "audit status not given",
+        "prices adjusted by an undocumented method; no raw series",
+        "news items have no original URL",
+        "rights-issue price not in events",
+        "semiannual statements not provided"
+      ],
+      "cost": "free",
+      "licence": "vnstock Community licence: personal, study and research use only; 'Vnstock không xác lập hoặc chuyển giao quyền đối với nội dung được truy xuất từ nguồn' (vnstocks.com/policies/license, verified). No VCI data licence for these endpoints found (unverified). News images are served from cdn.fiingroup.vn: the content appears to originate from FiinGroup (observed).",
+      "public_display": "not permitted by any document found",
+      "authorization": "UNAUTHORIZED",
+      "legal_risk": "vnstock stopped generations 4 and 5 from 10/11/2026 citing the decree. Decree 363/2026/ND-CP (signed 19/09/2026 by Hồ Quốc Dũng, effective 11/11/2026; text read 2026-11-22 from the third-party transcription luatnguyen.vn, NOT the official gazette: vanban.chinhphu.vn search is a postback form, vbpl.vn returned a script shell). Art. 13 'Vi phạm quy định về kết nối, chia sẻ, điều phối dữ liệu', khoản 3: 'Phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng đối với một trong những hành vi sau đây:' điểm c: 'Sử dụng kết nối dữ liệu, giao diện lập trình ứng dụng (API) dữ liệu, nền tảng chia sẻ dữ liệu để thu thập, sao chép, trích xuất dữ liệu trái phép.' khoản 5 điểm c: 'Buộc xóa, tiêu hủy dữ liệu đã thu thập, sao chép, trích xuất trái phép...'. Art. 6 khoản 2: 'Mức phạt tiền đối với tổ chức bằng 02 lần mức phạt tiền đối với cá nhân.' Art. 2 applies to Vietnamese and foreign bodies, organisations and individuals. The decree does NOT define 'trái phép' in the text read: whether using an undocumented endpoint without the data owner's permission is 'trái phép' depends on the Luật Dữ liệu 60/2024/QH15 and the owner's terms - REQUIRES PROFESSIONAL (legal) CONFIRMATION.",
+      "evidence": [
+        "https://vnstocks.com/policies/license",
+        "https://vnstocks.com/",
+        "https://github.com/thinh-vu/vnstock/blob/main/LICENSE.md",
+        "https://luatvietnam.vn/linh-vuc-khac/su-dung-api-de-thu-thap-sao-chep-trich-xuat-du-lieu-trai-phep-bi-phat-bao-nhieu-883-113336-article.html"
+      ],
+      "permissions": {
+        "access": "UNVERIFIED",
+        "automated_collection": "NO",
+        "local_storage": "UNVERIFIED",
+        "derived_metrics": "UNVERIFIED",
+        "public_display": "NO",
+        "redistribution": "NO"
+      }
+    },
+    {
+      "id": "VNSTOCK_GEN6",
+      "name": "vnstock generation 6 (vnstock-oapi connector to a broker's Open API)",
+      "domains": [
+        "depends on the broker API"
+      ],
+      "coverage_observed": "not released / not installed on 2026-11-22",
+      "api": "connector to 'Open API chính thức của nguồn bạn chọn' with the user's own key",
+      "cost": "Community free (personal / study / research); Extended tiers Bronze-Diamond (prices not readable) allow 'công việc của chính bạn, kể cả việc có thu nhập'; a product whose main value is letting third parties retrieve data needs a written agreement",
+      "licence": "software licence only; no data rights",
+      "public_display": "depends on the broker's terms",
+      "authorization": "REQUIRES_CREDENTIALS",
+      "evidence": [
+        "https://vnstocks.com/",
+        "https://vnstocks.com/policies/license"
+      ],
+      "permissions": {
+        "access": "REQUIRES_CREDENTIALS",
+        "automated_collection": "REQUIRES_CREDENTIALS",
+        "local_storage": "UNVERIFIED",
+        "derived_metrics": "UNVERIFIED",
+        "public_display": "UNVERIFIED",
+        "redistribution": "NO"
+      }
+    },
+    {
+      "id": "SSI_FASTCONNECT_DATA",
+      "name": "SSI FastConnect Data API (official broker API)",
+      "domains": [
+        "prices_daily",
+        "shares",
+        "classification",
+        "indices"
+      ],
+      "coverage_observed": "spec only (no key): DailyStockPrice with ClosePrice AND ClosePriceAdjusted, RefPrice, ceiling / floor, matched volume / value; DailyOhlc; SecuritiesDetails (ListedShare, Exchange, ISIN); IndexComponents. Paging pageIndex 1-10 x pageSize <= 1000.",
+      "historical_depth": "not stated",
+      "update_frequency": "daily / realtime streaming",
+      "api": "https://fc-data.ssi.com.vn/api/v2/Market/<Name> (connection guide says /v2.0/Market: conflict); POST AccessToken {consumerID, consumerSecret}",
+      "limits": "per connection key, number not stated; key valid 1 year",
+      "cost": "not stated",
+      "licence": "no data-usage, redistribution or commercial terms found in the docs",
+      "public_display": "unknown: must be confirmed with SSI in writing",
+      "authorization": "REQUIRES_WRITTEN_CONFIRMATION",
+      "owner_action": "open / use an SSI account, register FastConnect Data at the counter or through the account executive, set SSI_FC_CONSUMER_ID / SSI_FC_CONSUMER_SECRET, and ask SSI whether storing and publicly displaying prices and derived metrics is permitted",
+      "evidence": [
+        "https://guide.ssi.com.vn/ssi-products/fastconnect-data/api-specs.md",
+        "https://guide.ssi.com.vn/ssi-products/general-information.md",
+        "https://guide.ssi.com.vn/ssi-products/service-registration.md"
+      ],
+      "permissions": {
+        "access": "REQUIRES_CREDENTIALS",
+        "automated_collection": "REQUIRES_CREDENTIALS",
+        "local_storage": "REQUIRES_WRITTEN_CONFIRMATION",
+        "derived_metrics": "REQUIRES_WRITTEN_CONFIRMATION",
+        "public_display": "REQUIRES_WRITTEN_CONFIRMATION",
+        "redistribution": "REQUIRES_WRITTEN_CONFIRMATION"
+      },
+      "owner_actions": [
+        "Credentials alone are not enough: written confirmation that storage, derived metrics and public display are allowed."
+      ]
+    },
+    {
+      "id": "EXCHANGE_HOSE_HNX",
+      "name": "HOSE / HNX information services (exchange market-data licensing) and disclosure portals",
+      "domains": [
+        "prices_daily",
+        "corporate_actions",
+        "news",
+        "classification"
+      ],
+      "coverage_observed": "hsx.vn returned no readable content to the fetcher (JavaScript site)",
+      "licence": "unverified; in most markets the exchange owns price data and licenses vendors / redistributors",
+      "public_display": "likely requires an exchange or licensed-vendor agreement for prices (unverified)",
+      "authorization": "UNVERIFIED",
+      "owner_action": "ask HOSE / HNX (or a licensed vendor) for the data-vendor terms for end-of-day prices on a public website; disclosures can be linked by URL (curated packs)",
+      "permissions": {
+        "access": "YES",
+        "automated_collection": "UNVERIFIED",
+        "local_storage": "UNVERIFIED",
+        "derived_metrics": "UNVERIFIED",
+        "public_display": "UNVERIFIED",
+        "redistribution": "REQUIRES_CONTRACT"
+      }
+    },
+    {
+      "id": "FIINGROUP",
+      "name": "FiinGroup (FiinPro / data feed)",
+      "domains": [
+        "statements_annual",
+        "statements_quarterly",
+        "prices_daily",
+        "corporate_actions",
+        "ownership",
+        "management",
+        "news",
+        "classification"
+      ],
+      "coverage_observed": "not researched (search returned nothing usable)",
+      "licence": "commercial contract (unverified)",
+      "authorization": "REQUIRES_CONTRACT",
+      "owner_action": "request a quote / licence that covers storage, derived metrics and public display",
+      "permissions": {
+        "access": "REQUIRES_CONTRACT",
+        "automated_collection": "REQUIRES_CONTRACT",
+        "local_storage": "REQUIRES_CONTRACT",
+        "derived_metrics": "REQUIRES_CONTRACT",
+        "public_display": "REQUIRES_CONTRACT",
+        "redistribution": "REQUIRES_CONTRACT"
+      }
+    },
+    {
+      "id": "COMPANY_FILINGS",
+      "name": "Company filings and investor-relations documents (audited / reviewed statements, annual reports, AGM documents)",
+      "domains": [
+        "statements_annual",
+        "statements_semiannual",
+        "statements_quarterly",
+        "statement_scope",
+        "audit_status",
+        "segments",
+        "ownership",
+        "management",
+        "related_parties",
+        "auditor",
+        "official_documents"
+      ],
+      "coverage_observed": "5 tickers already curated (evidence/official_fy2025.json; 7 documents, 150 claims)",
+      "update_frequency": "on filing (annual within 90 days, semiannual within 45 days, quarterly within 30 days of period end: Circular 96/2020 as amended, verify the current text)",
+      "api": "none: PDF download + curated JSON pack (CuratedFileAdapter / company_evidence.py)",
+      "cost": "free; manual work",
+      "licence": "statutory public disclosure; reuse of facts with citation and a link is the conservative practice; copying whole documents is not needed",
+      "public_display": "facts with citation: likely acceptable (legal confirmation recommended)",
+      "authorization": "AUTHORIZED",
+      "note": "the only source of consolidated vs separate scope, audit status, auditor opinion and related-party notes",
+      "permissions": {
+        "access": "YES",
+        "automated_collection": "YES_MANUAL",
+        "local_storage": "YES",
+        "derived_metrics": "YES",
+        "public_display": "YES",
+        "redistribution": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "SBV_GSO",
+      "name": "State Bank of Vietnam (policy rates, central exchange rate) and General Statistics Office / NSO (CPI, IIP, GDP, retail sales)",
+      "domains": [
+        "macro"
+      ],
+      "api": "none found; published tables / press releases -> curated packs",
+      "licence": "public government publications; site terms unverified",
+      "authorization": "AUTHORIZED",
+      "note": "curated with source URL per value",
+      "permissions": {
+        "access": "YES",
+        "automated_collection": "YES_MANUAL",
+        "local_storage": "YES",
+        "derived_metrics": "YES",
+        "public_display": "YES",
+        "redistribution": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "WORLD_BANK_API",
+      "name": "World Bank Indicators API v2",
+      "domains": [
+        "macro"
+      ],
+      "coverage_observed": "Vietnam annual indicators (CPI inflation, GDP growth, lending rate, official exchange rate ...); annual, lagging",
+      "api": "https://api.worldbank.org/v2/country/VNM/indicator/<ID>?format=json&per_page=...",
+      "limits": "'reasonable request volume'",
+      "cost": "free",
+      "licence": "per dataset: many catalog entries CC BY 4.0 (e.g. Global Economic Monitor, verified); the general terms say non-commercial use where no dataset licence applies and 'you may not use the APIs to facilitate commercial uses of the Materials' (verified)",
+      "public_display": "per dataset licence, with attribution",
+      "authorization": "AUTHORIZED",
+      "owner_action": "confirm the licence of each series in data_sources/macro_series.json on its catalog page before publishing",
+      "evidence": [
+        "https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures",
+        "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+        "https://datacatalog.worldbank.org/search/dataset/0037798"
+      ],
+      "permissions": {
+        "access": "YES",
+        "automated_collection": "YES",
+        "local_storage": "YES",
+        "derived_metrics": "YES",
+        "public_display": "YES",
+        "redistribution": "YES"
+      },
+      "permissions_note": "YES only for indicators whose dataset licence is CC BY 4.0 (attribution); check per series."
+    },
+    {
+      "id": "EIA_OPEN_DATA",
+      "name": "U.S. Energy Information Administration Open Data API",
+      "domains": [
+        "commodities"
+      ],
+      "coverage_observed": "Brent / WTI, natural gas, electricity (US / global benchmarks)",
+      "api": "https://api.eia.gov/v2/ (free API key, registration)",
+      "licence": "'U.S. government publications are in the public domain' (verified); attribution with publication date requested; no endorsement",
+      "public_display": "permitted with attribution",
+      "authorization": "REQUIRES_CREDENTIALS",
+      "owner_action": "register a free EIA API key",
+      "evidence": [
+        "https://www.eia.gov/opendata/",
+        "https://www.eia.gov/about/copyrights_reuse.php",
+        "https://www.eia.gov/opendata/terms-of-service.php"
+      ],
+      "permissions": {
+        "access": "REQUIRES_CREDENTIALS",
+        "automated_collection": "REQUIRES_CREDENTIALS",
+        "local_storage": "YES",
+        "derived_metrics": "YES",
+        "public_display": "YES",
+        "redistribution": "YES"
+      }
+    },
+    {
+      "id": "WORLD_BANK_PINK_SHEET",
+      "name": "World Bank Commodity Price Data (Pink Sheet), monthly",
+      "domains": [
+        "commodities"
+      ],
+      "coverage_observed": "monthly prices: crude oil, coal, natural gas, iron ore, rubber, sugar, fertilizers, metals (no Vietnamese steel price)",
+      "api": "monthly .xlsx download",
+      "licence": "not confirmed (the catalog page read was another dataset)",
+      "authorization": "UNVERIFIED",
+      "permissions": {
+        "access": "YES",
+        "automated_collection": "UNVERIFIED",
+        "local_storage": "UNVERIFIED",
+        "derived_metrics": "UNVERIFIED",
+        "public_display": "UNVERIFIED",
+        "redistribution": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "PRESS",
+      "name": "News media (CafeF, Vietstock, VnExpress ...)",
+      "domains": [
+        "news"
+      ],
+      "licence": "copyrighted content; terms per site unverified",
+      "public_display": "headline + link at most (owner / legal decision); full text must not be stored or republished",
+      "authorization": "UNVERIFIED",
+      "permissions": {
+        "access": "YES",
+        "automated_collection": "UNVERIFIED",
+        "local_storage": "UNVERIFIED",
+        "derived_metrics": "NOT_APPLICABLE",
+        "public_display": "UNVERIFIED",
+        "redistribution": "NO"
+      }
+    },
+    {
+      "id": "VNEXPRESS_RSS",
+      "name": "VnExpress RSS (Kinh doanh)",
+      "domains": [
+        "news"
+      ],
+      "api": "https://vnexpress.net/rss/kinh-doanh.rss",
+      "cost": "free",
+      "licence": "'Các nguồn kênh tin được cung cấp miễn phí cho các cá nhân và các tổ chức phi lợi nhuận.' Attribution requested; VnExpress may ask to stop at any time (https://vnexpress.net/rss, read 2026-11-22).",
+      "public_display": "not covered for commercial use; written confirmation needed",
+      "authorization": "REQUIRES_WRITTEN_CONFIRMATION",
+      "permissions": {
+        "access": "YES",
+        "automated_collection": "YES_PERSONAL_NONPROFIT",
+        "local_storage": "UNVERIFIED",
+        "derived_metrics": "NOT_APPLICABLE",
+        "public_display": "REQUIRES_WRITTEN_CONFIRMATION",
+        "redistribution": "NO"
+      },
+      "notes": "Collected for the personal local trial only (headline, link, feed summary). Business feed is general: most items are rejected by the relevance filter.",
+      "evidence": [
+        "https://vnexpress.net/rss"
+      ]
+    },
+    {
+      "id": "VIETSTOCK_RSS",
+      "name": "Vietstock RSS",
+      "domains": [
+        "news"
+      ],
+      "api": "https://en.vietstock.vn/rss (feeds per category)",
+      "cost": "free",
+      "licence": "RSS described as 'a utility for readers'; no terms of use found (read 2026-11-22).",
+      "public_display": "unknown",
+      "authorization": "UNVERIFIED",
+      "permissions": {
+        "access": "YES",
+        "automated_collection": "UNVERIFIED",
+        "local_storage": "UNVERIFIED",
+        "derived_metrics": "UNVERIFIED",
+        "public_display": "UNVERIFIED",
+        "redistribution": "UNVERIFIED"
+      },
+      "evidence": [
+        "https://en.vietstock.vn/rss"
+      ]
+    },
+    {
+      "id": "CAFEF",
+      "name": "CafeF (VCCorp)",
+      "domains": [
+        "news"
+      ],
+      "api": "none found",
+      "cost": "free",
+      "licence": "No RSS and no terms link found on https://cafef.vn (read 2026-11-22); '© Copyright 2007 - 2026 - Công ty Cổ phần VCCorp.'",
+      "public_display": "unknown",
+      "authorization": "UNVERIFIED",
+      "permissions": {
+        "access": "YES",
+        "automated_collection": "NO",
+        "local_storage": "UNVERIFIED",
+        "derived_metrics": "NOT_APPLICABLE",
+        "public_display": "UNVERIFIED",
+        "redistribution": "NO"
+      },
+      "evidence": [
+        "https://cafef.vn/"
+      ]
+    }
+  ],
+  "authorization_states": [
+    "AUTHORIZED",
+    "REQUIRES_CREDENTIALS",
+    "REQUIRES_CONTRACT",
+    "REQUIRES_WRITTEN_CONFIRMATION",
+    "UNAUTHORIZED",
+    "UNVERIFIED"
+  ],
+  "permission_values": [
+    "YES",
+    "YES_PERSONAL_NONPROFIT",
+    "YES_MANUAL",
+    "NO",
+    "UNVERIFIED",
+    "REQUIRES_CREDENTIALS",
+    "REQUIRES_CONTRACT",
+    "REQUIRES_WRITTEN_CONFIRMATION",
+    "NOT_APPLICABLE"
+  ],
+  "permission_keys": [
+    "access",
+    "automated_collection",
+    "local_storage",
+    "derived_metrics",
+    "public_display",
+    "redistribution"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-26",
+ "document_sha256": "250b636f918e273c64a119dd603d08610139d42d0b86fe11f43a62690125c28e",
+ "method": "text layer (no OCR) of PLX_FS_2023_r6.pdf: page found automatically as a page printing both stored values in the column order given by the page header; unit VND; the sheet of cropped rows rendered from the page image must be looked at before promotion; auditor's opinion type not assessed; PAGE IMAGES (cropped rows + header bands) VIEWED 2026-11-26: 4 lines read on the sheet (text layer, row crops rendered from the page images and viewed): Petrolimex consolidated statements FY2023 (Mẫu B 01 / B 02 - DN/HN), VND, columns 31/12/2023 | 1/1/2023 and 2023 | 2022; total assets 79.675.619.099.330 / 74.475.615.486.233 is the printed value of 'Tổng cộng nguồn vốn' (equal to total assets by the balance identity; the asset-side page was not viewed), equity 29.202.107.178.831 / 27.782.610.644.219, net revenue 273.979.175.973.479 / 304.063.811.426.444, shareholders of the parent 2.833.906.727.712 / 1.449.740.967.084; liabilities, profit after tax and operating cash flow were not matched and are not promoted (the stored FY2022 profit 1.902.233.337.751 does not occur in the report, see comparative_differences); FY2023 and FY2022; no auditor's report text found in this file (text layer / OCR not searched for it)",
+ "line_checks": [
+  {
+   "id": "PLX-2023-balance_sheet-total_assets-s14",
+   "ticker": "PLX",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "PLX_FS_2023_r6",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zl.json",
+   "stored": 79675619099330.0,
+   "printed_in_vnd": 79675619099330
+  },
+  {
+   "id": "PLX-2022-balance_sheet-total_assets-s14",
+   "ticker": "PLX",
+   "fiscal_year": 2022,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "PLX_FS_2023_r6",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zl.json",
+   "stored": 74475615486233.0,
+   "printed_in_vnd": 74475615486233
+  },
+  {
+   "id": "PLX-2023-balance_sheet-owners_equity-s14",
+   "ticker": "PLX",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "PLX_FS_2023_r6",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zl.json",
+   "stored": 29202107178831.0,
+   "printed_in_vnd": 29202107178831
+  },
+  {
+   "id": "PLX-2022-balance_sheet-owners_equity-s14",
+   "ticker": "PLX",
+   "fiscal_year": 2022,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "PLX_FS_2023_r6",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zl.json",
+   "stored": 27782610644219.0,
+   "printed_in_vnd": 27782610644219
+  },
+  {
+   "id": "PLX-2023-income_statement-net_sales-s14",
+   "ticker": "PLX",
+   "fiscal_year": 2023,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "PLX_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zl.json",
+   "stored": 273979175973479.0,
+   "printed_in_vnd": 273979175973479
+  },
+  {
+   "id": "PLX-2022-income_statement-net_sales-s14",
+   "ticker": "PLX",
+   "fiscal_year": 2022,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "PLX_FS_2023_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zl.json",
+   "stored": 304063811426444.0,
+   "printed_in_vnd": 304063811426444
+  },
+  {
+   "id": "PLX-2023-income_statement-attributable_to_parent_company-s14",
+   "ticker": "PLX",
+   "fiscal_year": 2023,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "document_id": "PLX_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zl.json",
+   "stored": 2833906727712.0,
+   "printed_in_vnd": 2833906727712
+  },
+  {
+   "id": "PLX-2022-income_statement-attributable_to_parent_company-s14",
+   "ticker": "PLX",
+   "fiscal_year": 2022,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "document_id": "PLX_FS_2023_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zl.json",
+   "stored": 1449740967084.0,
+   "printed_in_vnd": 1449740967084
+  }
+ ]
+}

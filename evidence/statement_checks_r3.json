@@ -1,0 +1,556 @@
+{
+ "schema": "statement-checks-1",
+ "purpose": "Round 3: reconcile VCI statement values (total assets, liabilities, equity, total operating income, profit after tax, parent profit, operating cash flow) with audited consolidated statements of VCB, STB, HDB, SHB, FY2024-2025. printed_value in the document unit (VND million), negative for numbers printed in brackets. Differences are reported by statement_reconcile.py, never adjusted. Statements are read from the companies' annual reports (official files), not from stand-alone audited statement files.",
+ "curated": "2026-11-23 from pdftotext output of the checksummed local PDFs; not reviewed by the owner. Run with --pack evidence/statement_documents_r3.json. Lines not printed in the statements were not written: STB, HDB and SHB print no total operating income line (the stored value is a VCI sum); STB prints no parent / non-controlling split line.",
+ "vhm_note": "VHM: no standalone audited FY2025 consolidated financial statements PDF was found (vinhomes.vn IR pages refused automated access with HTTP 403; web search found only the annual report already used in r2 and press releases). The question whether the audited statements print total assets 787,857,267 or 794,704,311 million VND remains unanswered by this round.",
+ "not_completed": [
+  {
+   "ticker": "MBB",
+   "reason": "HTTP 403 on the company investor-relations page (not retried); no other official URL found."
+  },
+  {
+   "ticker": "GAS",
+   "reason": "Official PV GAS IR page (pvgas.com.vn, FY2025 consolidated file listed as 20260130 - GAS - Bao cao tai chinh nam 2025 HN) returned HTTP 403 (not retried); the local GAS_FS2025_consol_audited_r3.pdf (earlier download) has no text layer (about 5 kB of text)."
+  },
+  {
+   "ticker": "MWG",
+   "reason": "mwg.vn/bao-cao listed no FY2025 statements (no data for the year); earlier IR URLs 404; no official PDF URL found."
+  },
+  {
+   "ticker": "SSI",
+   "reason": "Official file https://www.ssi.com.vn/upload/files/IR/20260327_SSI_Bao_cao_tai_chinh_hop_nhat_nam_2025_da_kiem_toan.pdf downloaded (data/company_documents/SSI_AFS2025_r3.pdf, sha256 406da3dfc1130da4c47b4e08c81c7ab1fd82a8e0bbe225af08b6fcb62cb91625) but it is image-only (102 characters of text); no check can be verified."
+  },
+  {
+   "ticker": "CTG",
+   "reason": "Official VietinBank IR files (EN and VN versions of the FY2025 audited consolidated statements) downloaded (CTG_AFS2025_en_imageonly_r3.pdf, CTG_AFS2025_r3.pdf) but both are image-only (85 characters of text)."
+  },
+  {
+   "ticker": "VPB",
+   "reason": "Official annual report 2025 downloaded (data/company_documents/VPB_AFS2025_r3.pdf); the financial statements chapter (PDF pages 122-170) is image-only. The standalone FY2025 audited statements URL on vpbank.com.vn was not found (IR page 404)."
+  },
+  {
+   "ticker": "MSN",
+   "reason": "HTTP 403 on masangroup.com investor page (not retried); no official FY2025 audited statements URL found."
+  },
+  {
+   "ticker": "BCM",
+   "reason": "Official file https://becamex.com.vn/wp-content/uploads/2026/03/BAO-CAO-TAI-CHINH-HOP-NHAT-KIEM-TOAN-2025.pdf downloaded (data/company_documents/BCM_AFS2025_r3.pdf) but the statements pages are image-only."
+  },
+  {
+   "ticker": "SAB",
+   "reason": "Official file http://sabeco.com.vn/Data/Sites/1/media/co%20dong/bao%20cao%20tai%20chinh/2026/2026-03-26/2025FS-CONSO-EN.pdf downloaded (data/company_documents/SAB_AFS2025_r3.pdf) but it is image-only (74 characters of text)."
+  },
+  {
+   "ticker": "POW",
+   "reason": "HTTP 404 and 403 on pvpower.vn pages; no official FY2025 audited statements URL found."
+  },
+  {
+   "ticker": "VRE",
+   "reason": "Official file https://ir.vincom.com.vn/wp-content/uploads/2026/03/Audited-Consolidated-Financial-Statements-2025-1.pdf downloaded (data/company_documents/VRE_AFS2025_r3.pdf) but it is image-only (50 characters of text)."
+  }
+ ],
+ "documents": [
+  {
+   "document_id": "VCB_AR2025_EN",
+   "unit": "VND million",
+   "statement_scope": "CONSOLIDATED"
+  },
+  {
+   "document_id": "STB_AR2025",
+   "unit": "VND million",
+   "statement_scope": "CONSOLIDATED"
+  },
+  {
+   "document_id": "HDB_AR2025",
+   "unit": "VND million",
+   "statement_scope": "CONSOLIDATED"
+  },
+  {
+   "document_id": "SHB_AR2025",
+   "unit": "VND million",
+   "statement_scope": "CONSOLIDATED"
+  }
+ ],
+ "line_checks": [
+  {
+   "id": "VCB-2025-bs-total_assets",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 77,
+   "label": "TOTAL ASSETS",
+   "printed_value": 2442279166,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "VCB-2024-bs-total_assets",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 77,
+   "label": "TOTAL ASSETS",
+   "printed_value": 2085873522,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "VCB-2025-bs-total_liabilities",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 77,
+   "label": "TOTAL LIABILITIES",
+   "printed_value": 2217720440,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "VCB-2024-bs-total_liabilities",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 77,
+   "label": "TOTAL LIABILITIES",
+   "printed_value": 1889664354,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "VCB-2025-bs-owners_equity",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 77,
+   "label": "TOTAL OWNERS",
+   "printed_value": 224558726,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "VCB-2024-bs-owners_equity",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 77,
+   "label": "TOTAL OWNERS",
+   "printed_value": 196209168,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "VCB-2025-is-total_operating_income",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 78,
+   "label": "TOTAL OPERATING INCOME",
+   "printed_value": 72454622,
+   "table": "income_statement",
+   "item_id": "total_operating_income",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "VCB-2024-is-total_operating_income",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 78,
+   "label": "TOTAL OPERATING INCOME",
+   "printed_value": 68578496,
+   "table": "income_statement",
+   "item_id": "total_operating_income",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "VCB-2025-is-net_profit_loss_after_tax",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 78,
+   "label": "NET PROFIT AFTER TAX",
+   "printed_value": 35197940,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "VCB-2024-is-net_profit_loss_after_tax",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 78,
+   "label": "NET PROFIT AFTER TAX",
+   "printed_value": 33853117,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "VCB-2025-is-attributable_to_parent_company",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 78,
+   "label": "Net profit attributable to the Bank",
+   "printed_value": 35177663,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "VCB-2024-is-attributable_to_parent_company",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 78,
+   "label": "Net profit attributable to the Bank",
+   "printed_value": 33831386,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "VCB-2025-cf-net_cash_from_operating_activities",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 79,
+   "label": "Net cash flows from operating activities",
+   "printed_value": 116230551,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "VCB-2024-cf-net_cash_from_operating_activities",
+   "document_id": "VCB_AR2025_EN",
+   "pdf_page": 79,
+   "label": "Net cash flows from operating activities",
+   "printed_value": 59122831,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "STB-2025-bs-total_assets",
+   "document_id": "STB_AR2025",
+   "pdf_page": 91,
+   "label": "TỔNG TÀI SẢN",
+   "printed_value": 917119803,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "STB-2024-bs-total_assets",
+   "document_id": "STB_AR2025",
+   "pdf_page": 91,
+   "label": "TỔNG TÀI SẢN",
+   "printed_value": 748094546,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "STB-2025-bs-total_liabilities",
+   "document_id": "STB_AR2025",
+   "pdf_page": 92,
+   "label": "TỔNG NỢ PHẢI TRẢ",
+   "printed_value": 857253059,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "STB-2024-bs-total_liabilities",
+   "document_id": "STB_AR2025",
+   "pdf_page": 92,
+   "label": "TỔNG NỢ PHẢI TRẢ",
+   "printed_value": 693122476,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "STB-2025-bs-owners_equity",
+   "document_id": "STB_AR2025",
+   "pdf_page": 92,
+   "label": "TỔNG VỐN CHỦ SỞ HỮU",
+   "printed_value": 59866744,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "STB-2024-bs-owners_equity",
+   "document_id": "STB_AR2025",
+   "pdf_page": 92,
+   "label": "TỔNG VỐN CHỦ SỞ HỮU",
+   "printed_value": 54972070,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "STB-2025-is-net_profit_loss_after_tax",
+   "document_id": "STB_AR2025",
+   "pdf_page": 93,
+   "label": "Lợi nhuận sau thuế TNDN",
+   "printed_value": 5939111,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "STB-2024-is-net_profit_loss_after_tax",
+   "document_id": "STB_AR2025",
+   "pdf_page": 93,
+   "label": "Lợi nhuận sau thuế TNDN",
+   "printed_value": 10087495,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "STB-2025-cf-net_cash_from_operating_activities",
+   "document_id": "STB_AR2025",
+   "pdf_page": 94,
+   "label": "LƯU CHUYỂN TIỀN THUẦN TỪ HOẠT ĐỘNG KINH DOANH",
+   "printed_value": 92478004,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "STB-2024-cf-net_cash_from_operating_activities",
+   "document_id": "STB_AR2025",
+   "pdf_page": 94,
+   "label": "LƯU CHUYỂN TIỀN THUẦN TỪ HOẠT ĐỘNG KINH DOANH",
+   "printed_value": 38365249,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "HDB-2025-bs-total_assets",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 104,
+   "label": "TOTAL ASSETS",
+   "printed_value": 931103945,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "HDB-2024-bs-total_assets",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 104,
+   "label": "TOTAL ASSETS",
+   "printed_value": 697366458,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "HDB-2025-bs-total_liabilities",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 104,
+   "label": "TOTAL LIABILITIES",
+   "printed_value": 852818423,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "HDB-2024-bs-total_liabilities",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 104,
+   "label": "TOTAL LIABILITIES",
+   "printed_value": 640709197,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "HDB-2025-bs-owners_equity",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 104,
+   "label": "Owners’ equity",
+   "printed_value": 78285522,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "HDB-2024-bs-owners_equity",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 104,
+   "label": "Owners’ equity",
+   "printed_value": 56657261,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "HDB-2025-is-net_profit_loss_after_tax",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 105,
+   "label": "Profit after tax",
+   "printed_value": 17073622,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "HDB-2024-is-net_profit_loss_after_tax",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 105,
+   "label": "Profit after tax",
+   "printed_value": 13247648,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "HDB-2025-is-attributable_to_parent_company",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 105,
+   "label": "Net profit attributable to the owners of the Bank",
+   "printed_value": 16524388,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "HDB-2024-is-attributable_to_parent_company",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 105,
+   "label": "Net profit attributable to the owners of the Bank",
+   "printed_value": 12762953,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "HDB-2025-cf-net_cash_from_operating_activities",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 106,
+   "label": "Net cash flows from operating activities",
+   "printed_value": 75411390,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "HDB-2024-cf-net_cash_from_operating_activities",
+   "document_id": "HDB_AR2025",
+   "pdf_page": 106,
+   "label": "Net cash flows from operating activities",
+   "printed_value": -7384473,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "SHB-2025-bs-total_assets",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 187,
+   "label": "TỔNG TÀI SẢN CÓ",
+   "printed_value": 892008709,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "SHB-2024-bs-total_assets",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 187,
+   "label": "TỔNG TÀI SẢN CÓ",
+   "printed_value": 747478069,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "SHB-2025-bs-total_liabilities",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 188,
+   "label": "TỔNG NỢ PHẢI TRẢ",
+   "printed_value": 823877771,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "SHB-2024-bs-total_liabilities",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 188,
+   "label": "TỔNG NỢ PHẢI TRẢ",
+   "printed_value": 689410725,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "SHB-2025-bs-owners_equity",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 188,
+   "label": "Vốn và các quỹ",
+   "printed_value": 68130938,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "SHB-2024-bs-owners_equity",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 188,
+   "label": "Vốn và các quỹ",
+   "printed_value": 58067344,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "SHB-2025-is-net_profit_loss_after_tax",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 190,
+   "label": "Lợi nhuận sau thuế TNDN",
+   "printed_value": 11960295,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "SHB-2024-is-net_profit_loss_after_tax",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 190,
+   "label": "Lợi nhuận sau thuế TNDN",
+   "printed_value": 9321949,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "SHB-2025-is-attributable_to_parent_company",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 190,
+   "label": "Lợi nhuận thuần của chủ sở hữu",
+   "printed_value": 11960295,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "SHB-2024-is-attributable_to_parent_company",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 190,
+   "label": "Lợi nhuận thuần của chủ sở hữu",
+   "printed_value": 9321949,
+   "table": "income_statement",
+   "item_id": "attributable_to_parent_company",
+   "fiscal_year": 2024
+  },
+  {
+   "id": "SHB-2025-cf-net_cash_from_operating_activities",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 191,
+   "label": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+   "printed_value": 34917817,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "fiscal_year": 2025
+  },
+  {
+   "id": "SHB-2024-cf-net_cash_from_operating_activities",
+   "document_id": "SHB_AR2025",
+   "pdf_page": 191,
+   "label": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+   "printed_value": 11949125,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "fiscal_year": 2024
+  }
+ ]
+}

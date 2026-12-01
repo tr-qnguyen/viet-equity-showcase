@@ -1,0 +1,837 @@
+{
+  "checked_at": "2026-11-22",
+  "note": "Reference data for the news pipeline (foundation_news.py). Company aliases are common names written from general knowledge, NOT verified against registration documents: owner review. Industry and macro exposure lists are analytical assignments (owner review): a ticker is linked to an industry / macro event ONLY through these lists, with the stated transmission channel. Codes in ambiguous_codes are also ordinary words / abbreviations, so a bare code match does not identify the company. Industry keywords are industry-wide terms (not a bare 'ngân hàng'): a headline about one unnamed bank must not link every bank. Matching keeps Vietnamese diacritics.",
+  "ambiguous_codes": [
+    "ACV",
+    "BID",
+    "BMI",
+    "BWE",
+    "CTR",
+    "FOX",
+    "FRT",
+    "GAS",
+    "GEE",
+    "HAH",
+    "HCM",
+    "IMP",
+    "MCH",
+    "POW",
+    "REE",
+    "SAB",
+    "THD",
+    "VEA",
+    "VGI",
+    "VND"
+  ],
+  "companies": {
+    "ACB": [
+      "Ngân hàng Á Châu",
+      "Asia Commercial Bank"
+    ],
+    "ACV": [
+      "Tổng công ty Cảng hàng không Việt Nam",
+      "Airports Corporation of Vietnam"
+    ],
+    "BCM": [
+      "Becamex",
+      "Becamex IDC"
+    ],
+    "BID": [
+      "BIDV",
+      "Ngân hàng Đầu tư và Phát triển Việt Nam"
+    ],
+    "BMI": [
+      "Bảo Minh",
+      "Bao Minh Insurance"
+    ],
+    "BMP": [
+      "Nhựa Bình Minh",
+      "Binh Minh Plastics"
+    ],
+    "BSR": [
+      "Lọc hóa dầu Bình Sơn",
+      "Binh Son Refining",
+      "Nhà máy lọc dầu Dung Quất"
+    ],
+    "BVH": [
+      "Bảo Việt",
+      "Tập đoàn Bảo Việt",
+      "Bao Viet Holdings"
+    ],
+    "BWE": [
+      "Biwase",
+      "Nước - Môi trường Bình Dương"
+    ],
+    "CTG": [
+      "VietinBank",
+      "Ngân hàng Công Thương"
+    ],
+    "CTR": [
+      "Viettel Construction",
+      "Công trình Viettel"
+    ],
+    "DBD": [
+      "Bidiphar",
+      "Dược - Trang thiết bị y tế Bình Định"
+    ],
+    "DGC": [
+      "Hóa chất Đức Giang",
+      "Duc Giang Chemicals"
+    ],
+    "DGW": [
+      "Digiworld",
+      "Thế Giới Số"
+    ],
+    "DHG": [
+      "Dược Hậu Giang",
+      "DHG Pharma"
+    ],
+    "DPM": [
+      "Đạm Phú Mỹ",
+      "PVFCCo"
+    ],
+    "FOX": [
+      "FPT Telecom"
+    ],
+    "FPT": [
+      "Tập đoàn FPT",
+      "FPT Corporation",
+      "FPT Software"
+    ],
+    "FRT": [
+      "FPT Retail",
+      "FPT Shop",
+      "Long Châu"
+    ],
+    "GAS": [
+      "PV GAS",
+      "PV Gas",
+      "Tổng công ty Khí Việt Nam"
+    ],
+    "GEE": [
+      "Gelex Electric",
+      "Thiết bị điện Gelex"
+    ],
+    "GMD": [
+      "Gemadept"
+    ],
+    "GVR": [
+      "Tập đoàn Công nghiệp Cao su Việt Nam",
+      "Vietnam Rubber Group"
+    ],
+    "HAH": [
+      "Hải An",
+      "Vận tải và Xếp dỡ Hải An",
+      "Hai An Transport"
+    ],
+    "HCM": [
+      "Chứng khoán HSC",
+      "HSC Securities",
+      "Chứng khoán TP.HCM"
+    ],
+    "HDB": [
+      "HDBank",
+      "Ngân hàng Phát triển TP.HCM"
+    ],
+    "HPG": [
+      "Hòa Phát",
+      "Hoa Phat",
+      "Tập đoàn Hòa Phát"
+    ],
+    "HSG": [
+      "Hoa Sen",
+      "Tập đoàn Hoa Sen"
+    ],
+    "HVN": [
+      "Vietnam Airlines",
+      "Tổng công ty Hàng không Việt Nam"
+    ],
+    "IMP": [
+      "Imexpharm"
+    ],
+    "KBC": [
+      "Kinh Bắc",
+      "Tổng công ty Phát triển Đô thị Kinh Bắc"
+    ],
+    "KDH": [
+      "Khang Điền",
+      "Nhà Khang Điền"
+    ],
+    "KSF": [],
+    "LPB": [
+      "LPBank",
+      "Ngân hàng Lộc Phát",
+      "LienVietPostBank"
+    ],
+    "MBB": [
+      "MB Bank",
+      "Ngân hàng Quân đội",
+      "MBBank"
+    ],
+    "MCH": [
+      "Masan Consumer",
+      "Hàng tiêu dùng Masan"
+    ],
+    "MSB": [
+      "Ngân hàng Hàng Hải",
+      "Maritime Bank"
+    ],
+    "MSN": [
+      "Masan Group",
+      "Tập đoàn Masan"
+    ],
+    "MSR": [
+      "Masan High-Tech Materials",
+      "Masan Tài nguyên",
+      "Núi Pháo"
+    ],
+    "MVN": [
+      "VIMC",
+      "Tổng công ty Hàng hải Việt Nam",
+      "Vinalines"
+    ],
+    "MWG": [
+      "Thế Giới Di Động",
+      "Mobile World",
+      "Bách Hóa Xanh",
+      "Điện Máy Xanh"
+    ],
+    "NLG": [
+      "Nam Long",
+      "Đầu tư Nam Long"
+    ],
+    "NT2": [
+      "Điện lực Dầu khí Nhơn Trạch 2",
+      "Nhơn Trạch 2"
+    ],
+    "NVB": [
+      "NCB",
+      "Ngân hàng Quốc Dân"
+    ],
+    "PLX": [
+      "Petrolimex",
+      "Tập đoàn Xăng dầu Việt Nam"
+    ],
+    "PNJ": [
+      "Vàng bạc Đá quý Phú Nhuận",
+      "Phu Nhuan Jewelry"
+    ],
+    "POW": [
+      "PV Power",
+      "Tổng công ty Điện lực Dầu khí"
+    ],
+    "REE": [
+      "Cơ điện lạnh REE",
+      "REE Corporation"
+    ],
+    "SAB": [
+      "Sabeco",
+      "Bia - Rượu - Nước giải khát Sài Gòn"
+    ],
+    "SHB": [
+      "Ngân hàng Sài Gòn - Hà Nội",
+      "SHBank"
+    ],
+    "SSB": [
+      "SeABank",
+      "Ngân hàng Đông Nam Á"
+    ],
+    "SSI": [
+      "Chứng khoán SSI",
+      "SSI Securities"
+    ],
+    "STB": [
+      "Sacombank",
+      "Ngân hàng Sài Gòn Thương Tín"
+    ],
+    "TCB": [
+      "Techcombank",
+      "Ngân hàng Kỹ Thương"
+    ],
+    "TCX": [
+      "Chứng khoán Kỹ Thương",
+      "Techcom Securities",
+      "TCBS"
+    ],
+    "THD": [
+      "Thaiholdings"
+    ],
+    "TPB": [
+      "TPBank",
+      "Ngân hàng Tiên Phong"
+    ],
+    "VCB": [
+      "Vietcombank",
+      "Ngân hàng Ngoại thương"
+    ],
+    "VCK": [
+      "Chứng khoán VPBank",
+      "VPBankS"
+    ],
+    "VEA": [
+      "VEAM",
+      "Tổng công ty Máy động lực và Máy nông nghiệp"
+    ],
+    "VGI": [
+      "Viettel Global",
+      "Đầu tư Quốc tế Viettel"
+    ],
+    "VHC": [
+      "Vĩnh Hoàn",
+      "Vinh Hoan"
+    ],
+    "VHM": [
+      "Vinhomes"
+    ],
+    "VIB": [
+      "Ngân hàng Quốc tế",
+      "VIB Bank"
+    ],
+    "VIC": [
+      "Vingroup",
+      "Tập đoàn Vingroup",
+      "VinFast"
+    ],
+    "VJC": [
+      "Vietjet",
+      "Vietjet Air"
+    ],
+    "VND": [
+      "VNDirect",
+      "Chứng khoán VNDirect"
+    ],
+    "VNM": [
+      "Vinamilk",
+      "Sữa Việt Nam"
+    ],
+    "VPB": [
+      "VPBank",
+      "Ngân hàng Việt Nam Thịnh Vượng"
+    ],
+    "VPL": [
+      "Vinpearl"
+    ],
+    "VPX": [],
+    "VRE": [
+      "Vincom Retail"
+    ]
+  },
+  "industries": {
+    "steel": {
+      "keywords": [
+        "thép",
+        "quặng sắt",
+        "than cốc",
+        "phôi thép",
+        "thép cuộn cán nóng",
+        "HRC",
+        "steel",
+        "iron ore"
+      ],
+      "tickers": {
+        "HPG": "selling_price",
+        "HSG": "selling_price"
+      }
+    },
+    "fertilizer_chemicals": {
+      "keywords": [
+        "phân bón",
+        "phân đạm",
+        "urê",
+        "hóa chất",
+        "phốt pho",
+        "fertilizer",
+        "urea"
+      ],
+      "tickers": {
+        "DPM": "selling_price",
+        "DGC": "selling_price"
+      }
+    },
+    "rubber": {
+      "keywords": [
+        "cao su",
+        "rubber"
+      ],
+      "tickers": {
+        "GVR": "selling_price"
+      }
+    },
+    "plastic_pipes": {
+      "keywords": [
+        "ống nhựa",
+        "nhựa PVC",
+        "hạt nhựa"
+      ],
+      "tickers": {
+        "BMP": "input_cost"
+      }
+    },
+    "banking": {
+      "keywords": [
+        "ngành ngân hàng",
+        "hệ thống ngân hàng",
+        "các ngân hàng thương mại",
+        "nợ xấu",
+        "lãi suất cho vay",
+        "lãi suất huy động"
+      ],
+      "tickers": {
+        "ACB": "demand",
+        "BID": "demand",
+        "CTG": "demand",
+        "HDB": "demand",
+        "LPB": "demand",
+        "MBB": "demand",
+        "MSB": "demand",
+        "NVB": "demand",
+        "SHB": "demand",
+        "SSB": "demand",
+        "STB": "demand",
+        "TCB": "demand",
+        "TPB": "demand",
+        "VCB": "demand",
+        "VIB": "demand",
+        "VPB": "demand"
+      }
+    },
+    "securities_brokerage": {
+      "keywords": [
+        "công ty chứng khoán",
+        "môi giới chứng khoán",
+        "cho vay ký quỹ",
+        "dư nợ margin",
+        "nâng hạng thị trường",
+        "thanh khoản thị trường chứng khoán"
+      ],
+      "tickers": {
+        "SSI": "demand",
+        "VND": "demand",
+        "HCM": "demand",
+        "TCX": "demand",
+        "VCK": "demand",
+        "VPX": "demand"
+      }
+    },
+    "insurance": {
+      "keywords": [
+        "ngành bảo hiểm",
+        "doanh nghiệp bảo hiểm",
+        "phí bảo hiểm",
+        "bảo hiểm nhân thọ"
+      ],
+      "tickers": {
+        "BVH": "demand",
+        "BMI": "demand"
+      }
+    },
+    "residential_property": {
+      "keywords": [
+        "bất động sản nhà ở",
+        "căn hộ",
+        "nhà ở",
+        "quỹ đất",
+        "Luật Đất đai",
+        "pháp lý dự án",
+        "tín dụng bất động sản"
+      ],
+      "tickers": {
+        "VHM": "demand",
+        "KDH": "demand",
+        "NLG": "demand",
+        "VIC": "segment_exposure"
+      }
+    },
+    "industrial_parks": {
+      "keywords": [
+        "khu công nghiệp",
+        "bất động sản công nghiệp",
+        "vốn FDI",
+        "thu hút FDI"
+      ],
+      "tickers": {
+        "KBC": "demand",
+        "BCM": "demand",
+        "GVR": "segment_exposure"
+      }
+    },
+    "retail_malls": {
+      "keywords": [
+        "trung tâm thương mại",
+        "mặt bằng bán lẻ"
+      ],
+      "tickers": {
+        "VRE": "demand"
+      }
+    },
+    "oil_gas": {
+      "keywords": [
+        "dầu khí",
+        "xăng dầu",
+        "giá xăng",
+        "khí đốt",
+        "LNG",
+        "lọc dầu",
+        "khí thiên nhiên"
+      ],
+      "tickers": {
+        "GAS": "selling_price",
+        "PLX": "selling_price",
+        "BSR": "selling_price"
+      }
+    },
+    "power": {
+      "keywords": [
+        "giá điện",
+        "nhiệt điện",
+        "thủy điện",
+        "điện khí",
+        "Quy hoạch điện VIII",
+        "EVN",
+        "điện gió",
+        "điện mặt trời"
+      ],
+      "tickers": {
+        "POW": "selling_price",
+        "NT2": "selling_price",
+        "REE": "segment_exposure",
+        "GEE": "demand"
+      }
+    },
+    "water": {
+      "keywords": [
+        "nước sạch",
+        "cấp nước",
+        "giá nước"
+      ],
+      "tickers": {
+        "BWE": "selling_price"
+      }
+    },
+    "aviation": {
+      "keywords": [
+        "hàng không",
+        "sân bay",
+        "đường bay",
+        "hãng bay",
+        "Long Thành",
+        "nhiên liệu bay"
+      ],
+      "tickers": {
+        "VJC": "demand",
+        "HVN": "demand",
+        "ACV": "demand"
+      }
+    },
+    "ports_shipping": {
+      "keywords": [
+        "cảng biển",
+        "vận tải biển",
+        "cước container",
+        "giá cước vận tải",
+        "logistics cảng"
+      ],
+      "tickers": {
+        "GMD": "demand",
+        "HAH": "selling_price",
+        "MVN": "demand"
+      }
+    },
+    "consumer_staples": {
+      "keywords": [
+        "sữa",
+        "bia",
+        "đồ uống",
+        "hàng tiêu dùng nhanh",
+        "FMCG",
+        "thuế tiêu thụ đặc biệt"
+      ],
+      "tickers": {
+        "VNM": "demand",
+        "SAB": "demand",
+        "MCH": "demand",
+        "MSN": "segment_exposure"
+      }
+    },
+    "electronics_retail": {
+      "keywords": [
+        "bán lẻ điện máy",
+        "điện thoại di động",
+        "sức mua tiêu dùng",
+        "tiêu dùng nội địa"
+      ],
+      "tickers": {
+        "MWG": "demand",
+        "FRT": "demand",
+        "DGW": "demand"
+      }
+    },
+    "jewelry_gold": {
+      "keywords": [
+        "trang sức",
+        "giá vàng",
+        "vàng miếng",
+        "thị trường vàng"
+      ],
+      "tickers": {
+        "PNJ": "input_cost"
+      }
+    },
+    "seafood": {
+      "keywords": [
+        "cá tra",
+        "thủy sản",
+        "xuất khẩu thủy sản",
+        "seafood"
+      ],
+      "tickers": {
+        "VHC": "demand"
+      }
+    },
+    "pharma": {
+      "keywords": [
+        "dược phẩm",
+        "ngành dược",
+        "đấu thầu thuốc",
+        "bảo hiểm y tế",
+        "nhà thuốc"
+      ],
+      "tickers": {
+        "DHG": "demand",
+        "IMP": "demand",
+        "DBD": "demand",
+        "FRT": "segment_exposure"
+      }
+    },
+    "telecom_infra": {
+      "keywords": [
+        "viễn thông",
+        "5G",
+        "hạ tầng viễn thông",
+        "trạm BTS",
+        "băng thông",
+        "cáp quang"
+      ],
+      "tickers": {
+        "CTR": "demand",
+        "VGI": "demand",
+        "FOX": "demand",
+        "FPT": "segment_exposure"
+      }
+    },
+    "it_services": {
+      "keywords": [
+        "chuyển đổi số",
+        "phần mềm",
+        "gia công phần mềm",
+        "dịch vụ công nghệ thông tin",
+        "bán dẫn",
+        "trung tâm dữ liệu",
+        "trí tuệ nhân tạo"
+      ],
+      "tickers": {
+        "FPT": "demand"
+      }
+    },
+    "automotive_ev": {
+      "keywords": [
+        "ô tô điện",
+        "xe điện",
+        "xe máy điện",
+        "thị trường ô tô"
+      ],
+      "tickers": {
+        "VIC": "segment_exposure",
+        "VEA": "segment_exposure"
+      }
+    },
+    "hospitality": {
+      "keywords": [
+        "lượng khách quốc tế",
+        "khách du lịch quốc tế",
+        "nghỉ dưỡng"
+      ],
+      "tickers": {
+        "VPL": "demand",
+        "VIC": "segment_exposure"
+      }
+    }
+  },
+  "macro_topics": {
+    "policy_rate": {
+      "keywords": [
+        "lãi suất điều hành",
+        "lãi suất tái cấp vốn",
+        "Ngân hàng Nhà nước tăng lãi suất",
+        "Ngân hàng Nhà nước giảm lãi suất",
+        "refinancing rate"
+      ],
+      "frameworks": {
+        "bank": "interest_margin",
+        "real_estate": "interest_expense",
+        "securities": "demand"
+      },
+      "tickers": {}
+    },
+    "exchange_rate": {
+      "keywords": [
+        "tỷ giá",
+        "USD/VND",
+        "tỷ giá trung tâm",
+        "đồng Việt Nam mất giá"
+      ],
+      "frameworks": {},
+      "tickers": {
+        "HVN": "exchange_rate",
+        "VJC": "exchange_rate",
+        "BSR": "exchange_rate",
+        "VHC": "exchange_rate",
+        "VNM": "exchange_rate"
+      }
+    },
+    "oil_price": {
+      "keywords": [
+        "giá dầu",
+        "dầu Brent",
+        "dầu thô",
+        "OPEC"
+      ],
+      "frameworks": {},
+      "tickers": {
+        "GAS": "selling_price",
+        "PLX": "selling_price",
+        "BSR": "selling_price",
+        "HVN": "input_cost",
+        "VJC": "input_cost"
+      }
+    },
+    "trade_tariffs": {
+      "keywords": [
+        "thuế quan",
+        "thuế đối ứng",
+        "chống bán phá giá",
+        "phòng vệ thương mại",
+        "tariff"
+      ],
+      "frameworks": {},
+      "tickers": {
+        "HPG": "regulation",
+        "HSG": "regulation",
+        "VHC": "demand"
+      }
+    },
+    "credit_growth": {
+      "keywords": [
+        "tăng trưởng tín dụng",
+        "room tín dụng",
+        "hạn mức tín dụng"
+      ],
+      "frameworks": {
+        "bank": "demand"
+      },
+      "tickers": {}
+    },
+    "public_investment": {
+      "keywords": [
+        "đầu tư công",
+        "giải ngân vốn đầu tư công",
+        "đường sắt tốc độ cao",
+        "cao tốc Bắc - Nam"
+      ],
+      "frameworks": {},
+      "tickers": {
+        "HPG": "demand",
+        "BMP": "demand",
+        "CTR": "demand"
+      }
+    },
+    "market_upgrade": {
+      "keywords": [
+        "nâng hạng thị trường",
+        "FTSE Russell",
+        "thị trường mới nổi",
+        "về một sàn",
+        "hợp nhất sàn"
+      ],
+      "frameworks": {
+        "securities": "demand"
+      },
+      "tickers": {}
+    },
+    "electricity_tariff": {
+      "keywords": [
+        "giá bán lẻ điện",
+        "điều chỉnh giá điện"
+      ],
+      "frameworks": {},
+      "tickers": {
+        "POW": "selling_price",
+        "NT2": "selling_price",
+        "REE": "selling_price"
+      }
+    },
+    "inflation_growth": {
+      "keywords": [
+        "lạm phát",
+        "chỉ số giá tiêu dùng",
+        "CPI",
+        "tăng trưởng GDP"
+      ],
+      "frameworks": {},
+      "tickers": {}
+    },
+    "land_property_policy": {
+      "keywords": [
+        "nhà hình thành trong tương lai",
+        "thu tiền giữ chỗ",
+        "đất bỏ hoang",
+        "thuế đất",
+        "Luật Kinh doanh bất động sản",
+        "bảng giá đất"
+      ],
+      "frameworks": {
+        "real_estate": "regulation"
+      },
+      "tickers": {}
+    },
+    "carbon_emissions": {
+      "keywords": [
+        "hạn ngạch phát thải",
+        "thải CO2",
+        "phát thải khí nhà kính",
+        "thị trường carbon",
+        "tín chỉ carbon"
+      ],
+      "frameworks": {},
+      "tickers": {
+        "HPG": "regulation",
+        "HSG": "regulation",
+        "POW": "regulation",
+        "NT2": "regulation",
+        "BSR": "regulation"
+      }
+    },
+    "consumption_stimulus": {
+      "keywords": [
+        "kích cầu tiêu dùng",
+        "giảm thuế giá trị gia tăng",
+        "giảm thuế VAT"
+      ],
+      "frameworks": {
+        "retail_consumer": "demand"
+      },
+      "tickers": {}
+    },
+    "dung_quat_zone": {
+      "keywords": [
+        "Khu kinh tế Dung Quất",
+        "Dung Quất"
+      ],
+      "frameworks": {},
+      "tickers": {
+        "HPG": "regulation",
+        "BSR": "regulation"
+      }
+    }
+  }
+}

@@ -1,0 +1,493 @@
+{
+ "schema": "bank-quality-metadata-1",
+ "created": "2026-11-26",
+ "rule": "A figure may be compared with another bank's figure only if BOTH rows are eligible and have identical metric, framework, scope, period_end and unit. Missing metadata = not eligible. No numeric tolerance ever makes two scopes or definitions equivalent. `framework` is the canonical regulation id (Vietnamese and English names of the same circular are one framework); `framework_as_printed` keeps the wording of the source. An eligible row carries `value_checked` (the stored value its metadata was read for); a different stored value makes it not eligible until re-read.",
+ "rows": [
+  {
+   "ticker": "BID",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "separate",
+   "unit": "%",
+   "period_end": "2025-12-31",
+   "framework": "Circular 31/2024/TT-NHNN",
+   "scope_stated_in_source": true,
+   "scope_evidence": "table row 'Tỷ lệ nợ xấu theo Thông tư 31/2024/TT-NHNN'; note: 'là số liệu khối NHTM' (commercial-bank block, not the group); AR2025 p.38, image viewed 2026-11-26",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": true,
+   "reasons_not_eligible": [],
+   "annotation": "manual",
+   "framework_as_printed": "Thông tư 31/2024/TT-NHNN",
+   "value_checked": 1.26
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "metric": "nim",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": true,
+   "scope_evidence": "the stored quote names the scope",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": true,
+   "scope_evidence": "the stored quote names the scope",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "the same page ties Circular 31/2024 only to the separate figure; the consolidated 1.1% has no stated framework (p.44, image viewed 2026-11-26)"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "separate",
+   "unit": "%",
+   "period_end": "2025-12-31",
+   "framework": "Circular 31/2024/TT-NHNN",
+   "scope_stated_in_source": true,
+   "scope_evidence": "headline '1% (ON A SEPARATE BASIS, AS PER CIRCULAR 31/2024/TT-NHNN)' and text 'As of December 31, 2025 ... The NPL ratio calculated in accordance with Circular 31/2024/TT-NHNN dated June 30, 2024 by the SBV (on a separate basis) was 1%'; CTG_AR2025_EN.pdf p.44, image viewed 2026-11-26",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": true,
+   "reasons_not_eligible": [],
+   "annotation": "manual",
+   "framework_as_printed": "Circular 31/2024/TT-NHNN dated June 30, 2024 by the SBV",
+   "value_checked": 1.0,
+   "evidence": {
+    "source_url": "https://investor.vietinbank.vn/documents/20126/32acccd3-8a3d-7828-3cd8-9b47d97eb9b4?download=true",
+    "pdf_file": "data/company_documents/CTG_AR2025_EN.pdf",
+    "pdf_sha256": "79f9e8b004138519238e9b24ae1778863cc89706ff5eeeab3f429235b42dae63",
+    "page": 44,
+    "quotes": [
+     "1% (ON A SEPARATE BASIS, AS PER CIRCULAR 31/2024/TT-NHNN)",
+     "As of December 31, 2025, VietinBank's consolidated NPL ratio remained low at 1.1%. The NPL ratio calculated in accordance with Circular 31/2024/TT-NHNN dated June 30, 2024 by the SBV (on a separate basis) was 1%."
+    ],
+    "stored_quote": "(on a separate basis) was 1%",
+    "checked": "pdftotext page text + rendered page image viewed 2026-11-26; sha256 recomputed from the local file",
+    "reader": "assistant (not independently reviewed)"
+   }
+  },
+  {
+   "ticker": "HDB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": true,
+   "scope_evidence": "the stored quote names the scope",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "HDB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": true,
+   "scope_evidence": "the stored quote names the scope",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": false,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "HDB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "separate",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": true,
+   "scope_evidence": "the stored quote names the scope",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": false,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": "2025-12-31",
+   "framework": "Circular 41/2016/TT-NHNN (Basel II)",
+   "scope_stated_in_source": true,
+   "scope_evidence": "column 'Hợp nhất' of Bảng 2 in the Báo cáo công bố tỷ lệ an toàn vốn, as of 31/12/2025",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": true,
+   "reasons_not_eligible": [],
+   "annotation": "manual",
+   "framework_as_printed": "Thông tư 41/2016/TT-NHNN (Basel II)",
+   "value_checked": 11.87
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "separate",
+   "unit": "%",
+   "period_end": "2025-12-31",
+   "framework": "Circular 41/2016/TT-NHNN (Basel II)",
+   "scope_stated_in_source": true,
+   "scope_evidence": "column 'Riêng lẻ' of the same table",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": true,
+   "reasons_not_eligible": [],
+   "annotation": "manual",
+   "framework_as_printed": "Thông tư 41/2016/TT-NHNN (Basel II)",
+   "value_checked": 11.87
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": "2025-12-31",
+   "framework": "Circular 41/2016/TT-NHNN (Basel II)",
+   "scope_stated_in_source": true,
+   "scope_evidence": "column header 'Consolidated' of Table 02 in the bank's Capital Adequacy Disclosure per Circular 41/2016, file dated 20251231",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": true,
+   "reasons_not_eligible": [],
+   "annotation": "manual",
+   "value_checked": 11.02
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "separate",
+   "unit": "%",
+   "period_end": "2025-12-31",
+   "framework": "Circular 41/2016/TT-NHNN (Basel II)",
+   "scope_stated_in_source": true,
+   "scope_evidence": "column header 'Single' of the same table",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": true,
+   "reasons_not_eligible": [],
+   "annotation": "manual",
+   "value_checked": 11.11
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": "Basel II",
+   "scope_stated_in_source": false,
+   "scope_evidence": null,
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "scope not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": false,
+   "scope_evidence": null,
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "scope not stated in the verified quote",
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2025,
+   "metric": "npl_amount",
+   "basis": "separate",
+   "unit": "VND billion",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": false,
+   "scope_evidence": null,
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "scope not stated in the verified quote",
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "separate",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": false,
+   "scope_evidence": null,
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "scope not stated in the verified quote",
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "SHB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": "Circular 31/SBV",
+   "scope_stated_in_source": false,
+   "scope_evidence": null,
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "scope not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": "2025-12-31",
+   "framework": null,
+   "scope_stated_in_source": true,
+   "scope_evidence": "the stored quote names the scope",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": true,
+   "scope_evidence": "the stored quote names the scope",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "TCB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": false,
+   "scope_evidence": null,
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": false,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "scope not stated in the verified quote",
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "VCB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": false,
+   "scope_evidence": null,
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "scope not stated in the verified quote",
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "VCB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": false,
+   "scope_evidence": null,
+   "page_text_mentions_scope": false,
+   "page_text_mentions_framework": false,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "scope not stated in the verified quote",
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": true,
+   "scope_evidence": "the stored quote names the scope",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "the document is ambiguous about the framework: p.63 table 'CAR in accordance with Circular 41 / Basel II, % 14.35%', but p.38 says VPBank 'implemented Basel III standards in measuring required capital' and registered IRB under Circular 14/2025 (read 2026-11-26)"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": true,
+   "scope_evidence": "the stored quote names the scope",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "basis": "separate",
+   "unit": "%",
+   "period_end": null,
+   "framework": null,
+   "scope_stated_in_source": true,
+   "scope_evidence": "the stored quote names the scope",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": false,
+   "reasons_not_eligible": [
+    "definition / regulatory framework not stated in the verified quote"
+   ],
+   "annotation": "automatic from the stored quote"
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "consolidated",
+   "unit": "%",
+   "period_end": "2025-12-31",
+   "framework": "Circular 41/2016/TT-NHNN (Basel II)",
+   "scope_stated_in_source": true,
+   "scope_evidence": "column header 'Hợp nhất' of Bảng 2",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": true,
+   "reasons_not_eligible": [],
+   "annotation": "manual",
+   "framework_as_printed": "Thông tư 41/2016/TT-NHNN và Thông tư 22/2023/TT-NHNN",
+   "value_checked": 9.18
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "basis": "separate",
+   "unit": "%",
+   "period_end": "2025-12-31",
+   "framework": "Circular 41/2016/TT-NHNN (Basel II)",
+   "scope_stated_in_source": true,
+   "scope_evidence": "column header 'Riêng lẻ' of Bảng 2",
+   "page_text_mentions_scope": true,
+   "page_text_mentions_framework": true,
+   "eligible_for_cross_bank_comparison": true,
+   "reasons_not_eligible": [],
+   "annotation": "manual",
+   "framework_as_printed": "Thông tư 41/2016/TT-NHNN và Thông tư 22/2023/TT-NHNN",
+   "value_checked": 9.05
+  }
+ ],
+ "updated": "2026-11-26 (session 2): CTG separate NPL made eligible (framework + period end on p.44); VPB CAR framework conflict recorded"
+}

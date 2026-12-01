@@ -1,0 +1,127 @@
+{
+ "schema": "scope-verification-pack-1",
+ "prepared": "2026-11-24",
+ "note": "second batch, from evidence/scope_candidates_r6.json after independent checks by the main session",
+ "items": [
+  {
+   "ticker": "GAS",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "GAS_FS2025_consol_audited_r3.pdf",
+   "page": 9,
+   "evidence": "audited FY2025 consolidated balance sheet (scan read by OCR; production values equal the printed total assets, liabilities and equity; page header and total assets confirmed on the rendered image)",
+   "page_header": [
+    "BANG CAN DOI KE TOAN HOP NHAT (OCR of page heading; auditor opinion p8 refers to \"bao cao tai chinh hop nhat\")"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; OCR-read scan"
+  },
+  {
+   "ticker": "SSI",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "SSI_AFS2025_r3.pdf",
+   "page": 10,
+   "evidence": "audited FY2025 consolidated balance sheet B01-CTCK/HN (scan read by OCR; printed values equal production; heading confirmed on the rendered image)",
+   "page_header": [
+    "BAO CAO TINH HINH TAI CHINH HOP NHAT B01-CTCK/HN"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; OCR-read scan"
+  },
+  {
+   "ticker": "VNM",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "VNM_CFS2025_audited.pdf",
+   "page": 8,
+   "evidence": "audited FY2025 consolidated balance sheet (scan read by OCR; printed values equal production)",
+   "page_header": [
+    "Vietnam Dairy Products Joint Stock Company and its subsidiaries / Consolidated statement of financial position as at 31 December 2025"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; OCR-read scan; heading read from the OCR text only"
+  },
+  {
+   "ticker": "VIB",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "VIB_consolidated_audited_FY2025_r5.pdf",
+   "page": 8,
+   "evidence": "audited FY2025 consolidated statement of financial position (scan read by OCR, million VND; total assets and equity equal production)",
+   "page_header": [
+    "BAO CAO TINH HINH TAI CHINH HOP NHAT"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; OCR-read scan; two items only; heading read from the OCR text only"
+  },
+  {
+   "ticker": "MWG",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "MWG_AR2025.pdf",
+   "page": 80,
+   "evidence": "annual report 2025 consolidated balance sheet (text layer: printed values equal production)",
+   "page_header": [
+    "BNG CN I K TON HP NHT [text layer, diacritics lost; reads BANG CAN DOI KE TOAN HOP NHAT] vao ngay 31 thang 12 nam 2025"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; text layer without diacritics; heading read as the consolidated balance sheet"
+  },
+  {
+   "ticker": "POW",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "VALUE_MATCH",
+   "document": "POW_AGM2026_BusinessReport.pdf",
+   "page": 8,
+   "evidence": "AGM 2026 business report p8: production equals the Consolidated column, not the Parent Company column",
+   "page_header": [
+    "Balance sheet table, columns \"Parent Company | Consolidated\", under \"The 2025 financial statements of PV Power (Parent and Consolidated Company)\""
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; report table, not the audited statement"
+  },
+  {
+   "ticker": "HPG",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "OPENING_COLUMN_MATCH",
+   "document": "HPG_Q3_2026.pdf",
+   "page": 4,
+   "evidence": "the 31/12/2025 column of the consolidated Q3 2026 balance sheet equals production total assets and equity (one digit garbled in the text layer)",
+   "page_header": [
+    "BAO CAO TINH HINH TAI CHINH HOP NHAT (TIEP THEO), Tai ngay 30 thang 09 nam 2026 (read visually)"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; audited statements are image-only and were not read"
+  },
+  {
+   "ticker": "HVN",
+   "scope": "CONSOLIDATED",
+   "fiscal_years": [
+    2025
+   ],
+   "method": "OPENING_COLUMN_MATCH",
+   "document": "HVN_Q2-2026_r3.pdf",
+   "page": 2,
+   "evidence": "the 31/12/2025 comparative column of the consolidated Q2 2026 balance sheet equals production total assets, liabilities and equity exactly",
+   "page_header": [
+    "BAO CAO TAI CHINH HOP NHAT GIUA NIEN DO Quy 2 Nam 2026 (page 1 title, OCR text layer)"
+   ],
+   "limits": "proves the FY2025 balance sheet scope only; the Q3 2026 report restates the opening column (differs from production), so production holds the figures as first published"
+  }
+ ]
+}

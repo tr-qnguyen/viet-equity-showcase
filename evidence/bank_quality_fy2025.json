@@ -1,0 +1,410 @@
+{
+ "items": [
+  {
+   "ticker": "HDB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "value": 16.72,
+   "unit": "%",
+   "basis": "consolidated",
+   "source_url": "https://cdn.hdbank.com.vn/hdbank/bctn/2025/v1/assets/pdf/AR-HDBANK-2025.pdf",
+   "pdf_file": "data/company_documents/HDB_AR2025_EN.pdf",
+   "sha256": "cc1e823b74c62f3575e0d75758906dd859b974b8266c7286e0e38f9ba89eeffd",
+   "page": 29,
+   "quote": "consolidated CAR of 16.72%"
+  },
+  {
+   "ticker": "TCB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "value": 14.6,
+   "unit": "%",
+   "basis": "consolidated",
+   "source_url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng.pdf",
+   "pdf_file": "data/company_documents/TCB_AR2025_EN.pdf",
+   "sha256": "ea78f199e26c3db2df60d03f12bc41bccd69b456fcae4a08d601da07c837c675",
+   "page": 129,
+   "quote": "Capital adequacy ratio (%) 14.35% 15.40% 14.60%"
+  },
+  {
+   "ticker": "TCB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "value": 1.13,
+   "unit": "%",
+   "basis": "unknown",
+   "source_url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng.pdf",
+   "pdf_file": "data/company_documents/TCB_AR2025_EN.pdf",
+   "sha256": "ea78f199e26c3db2df60d03f12bc41bccd69b456fcae4a08d601da07c837c675",
+   "page": 28,
+   "quote": "while NPLs lowered to 1.13%"
+  },
+  {
+   "ticker": "TCB",
+   "fiscal_year": 2025,
+   "metric": "casa_ratio",
+   "value": 40.4,
+   "unit": "%",
+   "basis": "unknown",
+   "source_url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng.pdf",
+   "pdf_file": "data/company_documents/TCB_AR2025_EN.pdf",
+   "sha256": "ea78f199e26c3db2df60d03f12bc41bccd69b456fcae4a08d601da07c837c675",
+   "page": 27,
+   "quote": "resulted in a CASA ratio of 40.4%"
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "value": 2.06,
+   "unit": "%",
+   "basis": "consolidated",
+   "source_url": null,
+   "pdf_file": "data/company_documents/SSB_AR2025.pdf",
+   "sha256": "b79ae4967cce318c1462d084d5ce35d5a01d45be5a79e2a0321dab25c331f7e8",
+   "page": 119,
+   "quote": "Individual and consolidated non-performing loan ratio: 2.06%"
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2025,
+   "metric": "car",
+   "value": 13.39,
+   "unit": "%",
+   "basis": "consolidated",
+   "source_url": null,
+   "pdf_file": "data/company_documents/SSB_AR2025.pdf",
+   "sha256": "b79ae4967cce318c1462d084d5ce35d5a01d45be5a79e2a0321dab25c331f7e8",
+   "page": 22,
+   "quote": "The consolidated capital adequacy ratio as of December 31, 2025 is 13.39%."
+  }
+ ],
+ "not_completed": [
+  {
+   "ticker": "ACB",
+   "metric": "npl_ratio",
+   "reason": "ACB_AR2025.pdf text layer unusable (about 334 characters in first pages, no FY2025 figure extracted)"
+  },
+  {
+   "ticker": "ACB",
+   "metric": "car",
+   "reason": "ACB_AR2025.pdf text layer unusable for this search"
+  },
+  {
+   "ticker": "ACB",
+   "metric": "casa_ratio",
+   "reason": "ACB_AR2025.pdf text layer unusable for this search"
+  },
+  {
+   "ticker": "ACB",
+   "metric": "nim",
+   "reason": "ACB_AR2025.pdf text layer unusable for this search"
+  },
+  {
+   "ticker": "BID",
+   "metric": "npl_ratio",
+   "reason": "BID_AR2025.pdf Vietnamese text layer corrupted (font encoding); no English figure located"
+  },
+  {
+   "ticker": "BID",
+   "metric": "car",
+   "reason": "CAR 17.8% appears on p38 but the text layer is garbled; not quotable exactly, not used"
+  },
+  {
+   "ticker": "BID",
+   "metric": "casa_ratio",
+   "reason": "BID p51 quote (average CASA 17.52%) is not a FY2025 ratio of the bank at year-end; not used"
+  },
+  {
+   "ticker": "BID",
+   "metric": "nim",
+   "reason": "BID NIM target text only (p48), no FY2025 actual value located"
+  },
+  {
+   "ticker": "CTG",
+   "metric": "npl_ratio",
+   "reason": "CTG NPL 1.1% figure located (p44/p63) but its basis and exact printed line could not be quoted exactly; not used"
+  },
+  {
+   "ticker": "CTG",
+   "metric": "car",
+   "reason": "no CAR value located in this run"
+  },
+  {
+   "ticker": "HDB",
+   "metric": "nim",
+   "reason": "HDB p18 says 'over 4.8%' (not a point value); not used"
+  },
+  {
+   "ticker": "HDB",
+   "metric": "casa_ratio",
+   "reason": "no CASA ratio located in this run"
+  },
+  {
+   "ticker": "HDB",
+   "metric": "npl_amount",
+   "reason": "HDB p40 NPL table column layout ambiguous; amount not assigned"
+  },
+  {
+   "ticker": "TCB",
+   "metric": "nim",
+   "reason": "TCB p129 table (3.67%) conflicts with p26 text (3.8%); not used"
+  },
+  {
+   "ticker": "LPB",
+   "metric": "npl_ratio",
+   "reason": "LPB_AR2025.pdf text layer unusable (about 811 characters in first pages)"
+  },
+  {
+   "ticker": "LPB",
+   "metric": "car",
+   "reason": "LPB_AR2025.pdf text layer unusable"
+  },
+  {
+   "ticker": "LPB",
+   "metric": "casa_ratio",
+   "reason": "LPB_AR2025.pdf text layer unusable"
+  },
+  {
+   "ticker": "LPB",
+   "metric": "nim",
+   "reason": "LPB_AR2025.pdf text layer unusable"
+  },
+  {
+   "ticker": "MBB",
+   "metric": "npl_ratio",
+   "reason": "no FY2025 annual report in data/company_documents (only AGM minutes); not downloaded in this run"
+  },
+  {
+   "ticker": "MBB",
+   "metric": "car",
+   "reason": "no FY2025 annual report in data/company_documents; not downloaded in this run"
+  },
+  {
+   "ticker": "MBB",
+   "metric": "casa_ratio",
+   "reason": "no FY2025 annual report in data/company_documents; not downloaded in this run"
+  },
+  {
+   "ticker": "MBB",
+   "metric": "nim",
+   "reason": "no FY2025 annual report in data/company_documents; not downloaded in this run"
+  },
+  {
+   "ticker": "MSB",
+   "metric": "npl_ratio",
+   "reason": "no FY2025 annual report in data/company_documents (AGM documents only); not downloaded"
+  },
+  {
+   "ticker": "MSB",
+   "metric": "car",
+   "reason": "no FY2025 annual report in data/company_documents (AGM documents only); not downloaded"
+  },
+  {
+   "ticker": "MSB",
+   "metric": "casa_ratio",
+   "reason": "no FY2025 annual report in data/company_documents (AGM documents only); not downloaded"
+  },
+  {
+   "ticker": "MSB",
+   "metric": "nim",
+   "reason": "no FY2025 annual report in data/company_documents (AGM documents only); not downloaded"
+  },
+  {
+   "ticker": "NVB",
+   "metric": "npl_ratio",
+   "reason": "NVB_AR2025.pdf shows NPL amounts (13,907 / 8,417) but no ratio located; not used"
+  },
+  {
+   "ticker": "NVB",
+   "metric": "car",
+   "reason": "no CAR value located in this run"
+  },
+  {
+   "ticker": "NVB",
+   "metric": "casa_ratio",
+   "reason": "CASA balance only (VND 11,473 bn), no ratio located"
+  },
+  {
+   "ticker": "NVB",
+   "metric": "nim",
+   "reason": "no NIM value located in this run"
+  },
+  {
+   "ticker": "SHB",
+   "metric": "npl_ratio",
+   "reason": "only a share offering document is in data/company_documents; no FY2025 annual report; not downloaded"
+  },
+  {
+   "ticker": "SHB",
+   "metric": "car",
+   "reason": "only a share offering document is in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "SHB",
+   "metric": "casa_ratio",
+   "reason": "only a share offering document is in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "SHB",
+   "metric": "nim",
+   "reason": "only a share offering document is in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "STB",
+   "metric": "npl_ratio",
+   "reason": "STB_AR2025.pdf Vietnamese-only text layer with stripped diacritics; no ratio located"
+  },
+  {
+   "ticker": "STB",
+   "metric": "car",
+   "reason": "STB_AR2025.pdf text layer unusable for this search"
+  },
+  {
+   "ticker": "STB",
+   "metric": "casa_ratio",
+   "reason": "STB_AR2025.pdf text layer unusable for this search"
+  },
+  {
+   "ticker": "STB",
+   "metric": "nim",
+   "reason": "STB_AR2025.pdf text layer unusable for this search"
+  },
+  {
+   "ticker": "VCB",
+   "metric": "npl_ratio",
+   "reason": "no VCB FY2025 document in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "VCB",
+   "metric": "car",
+   "reason": "no VCB FY2025 document in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "VCB",
+   "metric": "casa_ratio",
+   "reason": "no VCB FY2025 document in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "VCB",
+   "metric": "nim",
+   "reason": "no VCB FY2025 document in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "TPB",
+   "metric": "npl_ratio",
+   "reason": "no TPB FY2025 document in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "TPB",
+   "metric": "car",
+   "reason": "no TPB FY2025 document in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "TPB",
+   "metric": "casa_ratio",
+   "reason": "no TPB FY2025 document in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "TPB",
+   "metric": "nim",
+   "reason": "no TPB FY2025 document in data/company_documents; not downloaded"
+  },
+  {
+   "ticker": "VIB",
+   "metric": "npl_ratio",
+   "reason": "VIB_AR2025.pdf text layer unusable (about 354 characters in first pages)"
+  },
+  {
+   "ticker": "VIB",
+   "metric": "car",
+   "reason": "VIB_AR2025.pdf text layer unusable"
+  },
+  {
+   "ticker": "VIB",
+   "metric": "casa_ratio",
+   "reason": "VIB_AR2025.pdf text layer unusable"
+  },
+  {
+   "ticker": "VIB",
+   "metric": "nim",
+   "reason": "VIB_AR2025.pdf text layer unusable"
+  },
+  {
+   "ticker": "VPB",
+   "metric": "npl_ratio",
+   "reason": "VPB NPL 2.03% line on p55 has an ambiguous year/basis header; not used"
+  },
+  {
+   "ticker": "VPB",
+   "metric": "car",
+   "reason": "VPB p63 14,35% consolidated CAR text layer lost diacritics; exact quote not verified, not used"
+  },
+  {
+   "ticker": "VPB",
+   "metric": "casa_ratio",
+   "reason": "no CASA ratio located in this run"
+  },
+  {
+   "ticker": "VPB",
+   "metric": "nim",
+   "reason": "no NIM value located in this run"
+  },
+  {
+   "ticker": "SSB",
+   "metric": "nim",
+   "reason": "no NIM value located in this run"
+  },
+  {
+   "ticker": "SSB",
+   "metric": "casa_ratio",
+   "reason": "no CASA ratio located in this run"
+  },
+  {
+   "ticker": "SSB",
+   "metric": "npl_amount",
+   "reason": "not in scope of located figures"
+  }
+ ],
+ "rejected_quote_not_found_on_page": [
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "metric": "nim",
+   "value": 2.6,
+   "unit": "%",
+   "basis": "consolidated",
+   "source_url": null,
+   "pdf_file": "data/company_documents/CTG_AR2025_EN.pdf",
+   "sha256": "79f9e8b004138519238e9b24ae1778863cc89706ff5eeeab3f429235b42dae63",
+   "page": 45,
+   "quote": "VietinBank’s consolidated NIM in 2025 reached 2.6%"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "metric": "casa_ratio",
+   "value": 25.5,
+   "unit": "%",
+   "basis": "unknown",
+   "source_url": null,
+   "pdf_file": "data/company_documents/CTG_AR2025_EN.pdf",
+   "sha256": "79f9e8b004138519238e9b24ae1778863cc89706ff5eeeab3f429235b42dae63",
+   "page": 43,
+   "quote": "VietinBank’s CASA ratio stood at 25.5%"
+  },
+  {
+   "ticker": "HDB",
+   "fiscal_year": 2025,
+   "metric": "npl_ratio",
+   "value": 1.66,
+   "unit": "%",
+   "basis": "consolidated",
+   "source_url": "https://cdn.hdbank.com.vn/hdbank/bctn/2025/v1/assets/pdf/AR-HDBANK-2025.pdf",
+   "pdf_file": "data/company_documents/HDB_AR2025_EN.pdf",
+   "sha256": "cc1e823b74c62f3575e0d75758906dd859b974b8266c7286e0e38f9ba89eeffd",
+   "page": 57,
+   "quote": "The consolidated NPL ratio was well-controlled at 1.66% (with HDBank’s standalone NPL at 1.50%)"
+  }
+ ]
+}

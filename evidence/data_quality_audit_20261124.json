@@ -1,0 +1,347 @@
+{
+ "schema": "data-quality-audit-1",
+ "summary": {
+  "PASS": 14,
+  "WARN": 6,
+  "FAIL": 0
+ },
+ "checks": [
+  {
+   "name": "annual_period_type",
+   "status": "PASS",
+   "count": 0,
+   "detail": "all stored annual rows are period_type ANNUAL",
+   "examples": []
+  },
+  {
+   "name": "annual_missing_or_zero_key_items",
+   "status": "PASS",
+   "count": 0,
+   "detail": "total assets / equity present and non-zero",
+   "examples": []
+  },
+  {
+   "name": "annual_balance_identity",
+   "status": "PASS",
+   "count": 0,
+   "detail": "assets = liabilities + equity (1 VND tolerance); banks have no liabilities item and drop out of the join",
+   "examples": []
+  },
+  {
+   "name": "annual_nci_zero_unconfirmed",
+   "status": "WARN",
+   "count": 51,
+   "detail": "stored NCI of exactly 0 is accepted only with audit evidence (parent_metrics.AUDIT_NCI_ZERO)",
+   "examples": [
+    "STB 2025",
+    "STB 2024",
+    "STB 2023",
+    "STB 2022",
+    "ACB 2025",
+    "ACB 2024",
+    "ACB 2023",
+    "ACB 2022",
+    "LPB 2025",
+    "LPB 2024"
+   ]
+  },
+  {
+   "name": "annual_universe_coverage",
+   "status": "PASS",
+   "count": 0,
+   "detail": "50 of 50 tickers have a balance sheet",
+   "examples": []
+  },
+  {
+   "name": "interim_traceability",
+   "status": "PASS",
+   "count": 0,
+   "detail": "every interim value has document sha256, page and source URL",
+   "examples": []
+  },
+  {
+   "name": "interim_period_semantics",
+   "status": "PASS",
+   "count": 0,
+   "detail": "balance sheet POINT_IN_TIME, Q standalone, H1 / 9M cumulative",
+   "examples": []
+  },
+  {
+   "name": "interim_units",
+   "status": "PASS",
+   "count": 0,
+   "detail": "interim values are stored in VND",
+   "examples": []
+  },
+  {
+   "name": "interim_accounting_identities",
+   "status": "PASS",
+   "count": 0,
+   "detail": "assets = liabilities + equity; profit identities; cash-flow identities",
+   "examples": []
+  },
+  {
+   "name": "duplicate_current_keys",
+   "status": "PASS",
+   "count": 0,
+   "detail": "one current value per statement key",
+   "examples": []
+  },
+  {
+   "name": "interim_audit_status_unknown",
+   "status": "WARN",
+   "count": 2,
+   "detail": "periods whose audit / review status the document does not state",
+   "examples": [
+    "TCB H1",
+    "TCB Q2"
+   ]
+  },
+  {
+   "name": "developments_thin_tickers",
+   "status": "PASS",
+   "count": 0,
+   "detail": "tickers of the 50 with at most one development (a record is not depth)",
+   "examples": []
+  },
+  {
+   "name": "development_sources_without_publication_date",
+   "status": "WARN",
+   "count": 1,
+   "detail": "a development source should carry its publication date",
+   "examples": [
+    "153 of 480 sources"
+   ]
+  },
+  {
+   "name": "news_displayable_events",
+   "status": "WARN",
+   "count": 1,
+   "detail": "at least one curated news event may be shown publicly",
+   "examples": [
+    "0 curated events with display permission"
+   ]
+  },
+  {
+   "name": "development_sources_verified_on_page",
+   "status": "PASS",
+   "count": 0,
+   "detail": "every development source quote verified on the page",
+   "examples": []
+  },
+  {
+   "name": "news_duplicate_titles",
+   "status": "PASS",
+   "count": 0,
+   "detail": "no two events share a title",
+   "examples": []
+  },
+  {
+   "name": "news_events_have_sources",
+   "status": "PASS",
+   "count": 0,
+   "detail": "every news event links at least one source",
+   "examples": []
+  },
+  {
+   "name": "news_curated_coverage",
+   "status": "WARN",
+   "count": 1,
+   "detail": "enough curated events to call news coverage usable",
+   "examples": [
+    "2 curated events"
+   ]
+  },
+  {
+   "name": "ai_fact_sheet_current",
+   "status": "PASS",
+   "count": 0,
+   "detail": "every draft's fact sheet equals the one rebuilt from production",
+   "examples": []
+  },
+  {
+   "name": "ai_drafts_blind_to_newer_inputs",
+   "status": "WARN",
+   "count": 46,
+   "detail": "newer interim statements, developments or scope evidence the draft's fact sheet does not read",
+   "examples": [
+    "ACB: developments, scope verification",
+    "ACV: interim statements, scope verification",
+    "BCM: scope verification",
+    "BID: developments, scope verification",
+    "BSR: interim statements, developments, scope verification",
+    "BVH: interim statements, developments, scope verification",
+    "CTG: developments, scope verification",
+    "FOX: interim statements, scope verification",
+    "FPT: scope verification",
+    "GAS: developments, scope verification"
+   ]
+  }
+ ],
+ "drafts_blind_to_newer_inputs": {
+  "ACB": [
+   "developments",
+   "scope verification"
+  ],
+  "ACV": [
+   "interim statements",
+   "scope verification"
+  ],
+  "BCM": [
+   "scope verification"
+  ],
+  "BID": [
+   "developments",
+   "scope verification"
+  ],
+  "BSR": [
+   "interim statements",
+   "developments",
+   "scope verification"
+  ],
+  "BVH": [
+   "interim statements",
+   "developments",
+   "scope verification"
+  ],
+  "CTG": [
+   "developments",
+   "scope verification"
+  ],
+  "FOX": [
+   "interim statements",
+   "scope verification"
+  ],
+  "FPT": [
+   "scope verification"
+  ],
+  "GAS": [
+   "developments",
+   "scope verification"
+  ],
+  "GEE": [
+   "interim statements",
+   "scope verification"
+  ],
+  "GMD": [
+   "interim statements",
+   "scope verification"
+  ],
+  "GVR": [
+   "scope verification"
+  ],
+  "HDB": [
+   "scope verification"
+  ],
+  "HPG": [
+   "scope verification"
+  ],
+  "HVN": [
+   "interim statements",
+   "scope verification"
+  ],
+  "KSF": [
+   "interim statements"
+  ],
+  "LPB": [
+   "interim statements"
+  ],
+  "MCH": [
+   "interim statements"
+  ],
+  "MSB": [
+   "interim statements",
+   "scope verification"
+  ],
+  "MSN": [
+   "scope verification"
+  ],
+  "MSR": [
+   "interim statements",
+   "scope verification"
+  ],
+  "MVN": [
+   "interim statements"
+  ],
+  "MWG": [
+   "scope verification"
+  ],
+  "NVB": [
+   "interim statements",
+   "scope verification"
+  ],
+  "PLX": [
+   "scope verification"
+  ],
+  "POW": [
+   "scope verification"
+  ],
+  "SAB": [
+   "scope verification"
+  ],
+  "SHB": [
+   "developments",
+   "scope verification"
+  ],
+  "SSB": [
+   "interim statements",
+   "scope verification"
+  ],
+  "SSI": [
+   "scope verification"
+  ],
+  "STB": [
+   "developments",
+   "scope verification"
+  ],
+  "TCB": [
+   "interim statements",
+   "scope verification"
+  ],
+  "TCX": [
+   "interim statements"
+  ],
+  "THD": [
+   "interim statements",
+   "developments",
+   "scope verification"
+  ],
+  "TPB": [
+   "developments"
+  ],
+  "VCB": [
+   "scope verification"
+  ],
+  "VCK": [
+   "interim statements"
+  ],
+  "VEA": [
+   "interim statements",
+   "scope verification"
+  ],
+  "VGI": [
+   "interim statements",
+   "scope verification"
+  ],
+  "VIB": [
+   "scope verification"
+  ],
+  "VIC": [
+   "interim statements",
+   "scope verification"
+  ],
+  "VJC": [
+   "scope verification"
+  ],
+  "VNM": [
+   "scope verification"
+  ],
+  "VPL": [
+   "interim statements",
+   "scope verification"
+  ],
+  "VRE": [
+   "scope verification"
+  ]
+ }
+}

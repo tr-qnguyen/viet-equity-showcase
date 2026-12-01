@@ -1,0 +1,1126 @@
+{
+ "pack_id": "developments_r6_a_v1",
+ "prepared_at": "2026-11-24",
+ "prepared_by": "research agent r6_a (owner review pending)",
+ "scope_note": "Depth pass for ACB, BID, BSR, BVH from local official PDFs (text layer only). Items are the companies' own statements of plans, programmes or completed steps; status and timing are as stated in each document. PDF page numbers are page indexes of the checksummed local copies.",
+ "documents": [
+  {
+   "id": "ACB_ESG2025_R6",
+   "ticker": "ACB",
+   "fiscal_year": 2025,
+   "document_type": "other",
+   "language": "vi",
+   "title": "ACB - Báo cáo phát triển bền vững 2025 (bản tiếng Việt)",
+   "source_url": "https://acb.com.vn/acbwebsite/files/ESG%202025_VN_042026.pdf",
+   "source_page_url": "https://acb.com.vn/en/investor-relations",
+   "publication_date": null,
+   "publication_date_basis": "The report prints 'Ngày phát hành báo cáo 06 tháng 04 năm 2026' (PDF page 12); left null because this is the issue date printed in the report, not an exchange or website posting date.",
+   "file_name": "ACB_ESG2025_VN_r2.pdf",
+   "sha256": "7f1af5be1aa911206cfc7a5b37ecaf72b4066d2befa2f42053482fd7f11995f8"
+  },
+  {
+   "id": "BID_AR2025_R6",
+   "ticker": "BID",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "BIDV Báo cáo thường niên 2025 (kèm công văn CBTT số 2752/BIDV-TK&QHCĐ)",
+   "source_url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1874289",
+   "source_page_url": "https://bidv.com.vn/",
+   "publication_date": "2026-04-17",
+   "publication_date_basis": "Date of the bank's information-disclosure letter on page 1 (Hà Nội, 17/4/2026) and of BIDV's digital signature in the PDF. The file is the bank-signed disclosure copy attached to a FireAnt news item; it was not downloaded from bidv.com.vn.",
+   "file_name": "BID_AR2025.pdf",
+   "sha256": "c95251ea276f8ea9138d58b4d95e45d90cfa8d341b0acabfaf9774f96d2ee586"
+  },
+  {
+   "id": "BSR_AR2025_R6",
+   "ticker": "BSR",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "Công ty cổ phần Lọc hóa dầu Bình Sơn - Báo cáo thường niên 2025",
+   "source_url": "https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/BSR_Baocaothuongnien_2025.pdf",
+   "source_page_url": "https://finance.vietstock.vn/BSR/tai-tai-lieu.htm",
+   "publication_date": "2026-04-16",
+   "publication_date_basis": "digital signature date on page 1 ('Ký ngày: 16/04/2026'); copy from the Vietstock document mirror, not the company site",
+   "file_name": "BSR_AR2025.pdf",
+   "sha256": "72589dbb10cb4fb93e3d3af2f8b880ce6308db76fd2da7f3a11c63768310f0f5"
+  },
+  {
+   "id": "BVH_IR2025_R6",
+   "ticker": "BVH",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "Tập đoàn Bảo Việt - Báo cáo tích hợp 2025 (Kiến tạo vị thế - Dẫn lối tương lai)",
+   "source_url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1875183",
+   "source_page_url": "https://baoviet.com.vn/",
+   "publication_date": "2026-04-20",
+   "publication_date_basis": "date in the attached file name '20260420 - BVH - Bao cao tich hop 2025 VN signed.pdf' (FireAnt copy of the signed disclosure; not compared with the company-site file)",
+   "file_name": "BVH_IR2025.pdf",
+   "sha256": "d1a16801d984a3f547f88f87361ebb1c6007a44f144299f251a0161b83807c92"
+  }
+ ],
+ "developments": [
+  {
+   "development_id": "ACB-ESG-STRATEGY-2026-2030",
+   "ticker": "ACB",
+   "name": "Chiến lược Phát triển bền vững giai đoạn 2026-2030",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "LONG_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "ACB nêu trong báo cáo phát triển bền vững rằng ngân hàng đã thông qua Chiến lược Phát triển bền vững 5 năm, giai đoạn 2026-2030, gắn với bốn trụ cột Kinh tế, Môi trường, Xã hội và Quản trị.",
+   "why_it_matters_vi": "Chiến lược gắn các yếu tố môi trường, xã hội, quản trị với mục tiêu kinh doanh và quản lý rủi ro; kết quả triển khai ảnh hưởng đến chi phí tuân thủ và danh mục tín dụng của ngân hàng.",
+   "affected_factors": [
+    "costs",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu chưa nêu số vốn, chỉ tiêu tài chính hay mức đóng góp vào lợi nhuận của chiến lược.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "giai đoạn 2026-2030",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Chiến lược Phát triển bền vững 5 năm giai đoạn 2026-2030 được thông qua"
+   ],
+   "risks_vi": [
+    "Chiến lược có thể được điều chỉnh trong quá trình triển khai"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo nêu chiến lược sẽ được rà soát và điều chỉnh trong quá trình triển khai; không có số liệu tài chính đi kèm."
+   ],
+   "explanation": {
+    "what_happened": "ACB nêu trong báo cáo phát triển bền vững rằng ngân hàng đã thông qua Chiến lược Phát triển bền vững 5 năm, giai đoạn 2026-2030, gắn với bốn trụ cột Kinh tế, Môi trường, Xã hội và Quản trị.",
+    "meaning": "Đây là định hướng dài hạn đã được thông qua, chưa phải kết quả đã đạt được.",
+    "why_it_matters": "Chiến lược gắn các yếu tố môi trường, xã hội, quản trị với mục tiêu kinh doanh và quản lý rủi ro; kết quả triển khai ảnh hưởng đến chi phí tuân thủ và danh mục tín dụng của ngân hàng.",
+    "affected_factor": "costs, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo nêu chiến lược sẽ được rà soát và điều chỉnh trong quá trình triển khai; không có số liệu tài chính đi kèm.",
+    "risks": "Chiến lược có thể được điều chỉnh trong quá trình triển khai"
+   },
+   "status_history": [
+    {
+     "status": "APPROVED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Chiến lược Phát triển bền vững 5 năm giai đoạn 2026-2030 được thông qua"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "ACB_ESG2025_R6",
+     "page": 13,
+     "quote": "thông qua Chiến lược Phát triển bền vững 5 năm, giai đoạn 2026-2030"
+    }
+   ]
+  },
+  {
+   "development_id": "ACB-TARGETS-2030-ROE-CASA-FEE",
+   "ticker": "ACB",
+   "name": "Mục tiêu đến năm 2030: ROE bình quân trên 20%, CASA trên 30%, tỷ trọng thu thuần phí trên 20%",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "LONG_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "ACB nêu định hướng đến năm 2030: duy trì ROE bình quân trên 20%, nâng tỷ lệ tiền gửi không kỳ hạn (CASA) trên 30% và tăng tỷ trọng thu thuần phí trên 20%.",
+   "why_it_matters_vi": "Ba chỉ tiêu này cho biết ngân hàng muốn cải thiện cơ cấu nguồn vốn và nguồn thu; so sánh với kết quả thực tế từng năm cho thấy mức độ tiến gần mục tiêu.",
+   "affected_factors": [
+    "profit",
+    "margin",
+    "competitive_position"
+   ],
+   "effect_vi": "Đây là mục tiêu của ngân hàng, chưa phải kết quả; tài liệu không nêu mức hiện tại của từng chỉ tiêu trong cùng đoạn.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "đến năm 2030",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Mục tiêu đến năm 2030 được nêu trong báo cáo phát triển bền vững"
+   ],
+   "risks_vi": [
+    "Mục tiêu có thể không đạt nếu điều kiện thị trường thay đổi"
+   ],
+   "uncertainties_vi": [
+    "Tài liệu không nêu cách tính chi tiết hay lộ trình theo từng năm; đạt hay không phụ thuộc điều kiện thị trường."
+   ],
+   "explanation": {
+    "what_happened": "ACB nêu định hướng đến năm 2030: duy trì ROE bình quân trên 20%, nâng tỷ lệ tiền gửi không kỳ hạn (CASA) trên 30% và tăng tỷ trọng thu thuần phí trên 20%.",
+    "meaning": "Mục tiêu dài hạn do ngân hàng đề ra, không phải dự báo hay cam kết kết quả.",
+    "why_it_matters": "Ba chỉ tiêu này cho biết ngân hàng muốn cải thiện cơ cấu nguồn vốn và nguồn thu; so sánh với kết quả thực tế từng năm cho thấy mức độ tiến gần mục tiêu.",
+    "affected_factor": "profit, margin, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Tài liệu không nêu cách tính chi tiết hay lộ trình theo từng năm; đạt hay không phụ thuộc điều kiện thị trường.",
+    "risks": "Mục tiêu có thể không đạt nếu điều kiện thị trường thay đổi"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Mục tiêu đến năm 2030 được nêu trong báo cáo phát triển bền vững"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "ACB_ESG2025_R6",
+     "page": 64,
+     "quote": "Định hướng đến năm 2030, ACB đặt mục tiêu duy trì ROE bình quân trên 20%, nâng tỷ lệ tiền gửi không kỳ hạn (CASA) trên 30% và tăng tỷ trọng thu thuần phí trên 20%"
+    }
+   ]
+  },
+  {
+   "development_id": "ACB-IRB-CREDIT-RISK-CAPITAL",
+   "ticker": "ACB",
+   "name": "Dự án xây dựng nền tảng tính vốn cho rủi ro tín dụng theo phương pháp IRB",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "ACB nêu tiếp tục triển khai dự án xây dựng nền tảng tính vốn cho rủi ro tín dụng theo IRB, nằm trong lộ trình áp dụng các chuẩn mực Basel tiên tiến.",
+   "why_it_matters_vi": "Nền tảng này liên quan đến cách ngân hàng đo lường rủi ro tín dụng và tính vốn, ảnh hưởng đến hệ số an toàn vốn và khả năng cấp tín dụng.",
+   "affected_factors": [
+    "capex",
+    "costs"
+   ],
+   "effect_vi": "Tài liệu chưa nêu chi phí, thời điểm hoàn thành hay tác động đến hệ số an toàn vốn.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Tiếp tục triển khai dự án nền tảng tính vốn rủi ro tín dụng theo IRB"
+   ],
+   "risks_vi": [
+    "Báo cáo không nêu tiến độ hoặc thời điểm hoàn thành"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu thời điểm hoàn thành, chi phí hay việc cơ quan quản lý đã chấp thuận phương pháp IRB."
+   ],
+   "explanation": {
+    "what_happened": "ACB nêu tiếp tục triển khai dự án xây dựng nền tảng tính vốn cho rủi ro tín dụng theo IRB, nằm trong lộ trình áp dụng các chuẩn mực Basel tiên tiến.",
+    "meaning": "Dự án đang trong giai đoạn triển khai, chưa phải hệ thống đã đưa vào tính vốn chính thức.",
+    "why_it_matters": "Nền tảng này liên quan đến cách ngân hàng đo lường rủi ro tín dụng và tính vốn, ảnh hưởng đến hệ số an toàn vốn và khả năng cấp tín dụng.",
+    "affected_factor": "capex, costs",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo không nêu thời điểm hoàn thành, chi phí hay việc cơ quan quản lý đã chấp thuận phương pháp IRB.",
+    "risks": "Báo cáo không nêu tiến độ hoặc thời điểm hoàn thành"
+   },
+   "status_history": [
+    {
+     "status": "UNDER_CONSTRUCTION",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Dự án tiếp tục được triển khai trong năm báo cáo"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "ACB_ESG2025_R6",
+     "page": 58,
+     "quote": "ACB tiếp tục triển khai dự án xây dựng nền tảng tính vốn cho rủi ro tín dụng theo IRB, đánh dấu bước tiến quan trọng trong lộ trình áp dụng các chuẩn mực Basel tiên tiến tại Việt Nam"
+    }
+   ]
+  },
+  {
+   "development_id": "ACB-ACB-ONE-ECOSYSTEM",
+   "ticker": "ACB",
+   "name": "Hệ sinh thái ngân hàng số ACB ONE, ACB ONE BIZ và ACB ONE PRO theo từng phân khúc khách hàng",
+   "kind": "new_segment",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "ACB nêu hệ sinh thái ACB ONE được thiết kế tối ưu trải nghiệm cho từng phân khúc: ACB ONE cho khách hàng cá nhân, ACB ONE BIZ và ACB ONE PRO cho khách hàng doanh nghiệp.",
+   "why_it_matters_vi": "Nền tảng số theo phân khúc ảnh hưởng đến khả năng giữ chân khách hàng, thu phí dịch vụ và chi phí vận hành của ngân hàng.",
+   "affected_factors": [
+    "revenue",
+    "costs",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu không nêu số lượng người dùng, doanh thu hay chi phí đầu tư của hệ sinh thái trong đoạn này.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Hệ sinh thái ACB ONE được mô tả theo ba nền tảng trong báo cáo"
+   ],
+   "risks_vi": [
+    "Báo cáo không nêu kết quả kinh doanh của các nền tảng"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu thời điểm đưa từng nền tảng vào vận hành."
+   ],
+   "explanation": {
+    "what_happened": "ACB nêu hệ sinh thái ACB ONE được thiết kế tối ưu trải nghiệm cho từng phân khúc: ACB ONE cho khách hàng cá nhân, ACB ONE BIZ và ACB ONE PRO cho khách hàng doanh nghiệp.",
+    "meaning": "Mô tả cách ngân hàng tổ chức nền tảng số; tài liệu không xác nhận mức độ hoàn thiện hay kết quả kinh doanh.",
+    "why_it_matters": "Nền tảng số theo phân khúc ảnh hưởng đến khả năng giữ chân khách hàng, thu phí dịch vụ và chi phí vận hành của ngân hàng.",
+    "affected_factor": "revenue, costs, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Đoạn trích không nêu thời điểm đưa từng nền tảng vào vận hành.",
+    "risks": "Báo cáo không nêu kết quả kinh doanh của các nền tảng"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Hệ sinh thái ACB ONE được mô tả theo ba nền tảng trong báo cáo"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "ACB_ESG2025_R6",
+     "page": 54,
+     "quote": "Hệ sinh thái ACB ONE nay được thiết kế tối ưu trải nghiệm cho từng phân khúc khách hàng, với ACB ONE dành cho khách hàng cá nhân, ACB ONE BIZ và ACB ONE PRO dành cho khách hàng doanh nghiệp"
+    }
+   ]
+  },
+  {
+   "development_id": "BID-STRATEGY-2026-2030-LON-MANH-XANH",
+   "ticker": "BID",
+   "name": "Chiến lược phát triển kinh doanh giai đoạn 2026-2030: định vị Lớn - Mạnh - Xanh",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "LONG_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BIDV nêu bước sang năm 2026 đặt ra định hướng chiến lược mới giai đoạn 2026-2030 với định vị Lớn – Mạnh – Xanh, và sẽ triển khai Chiến lược phát triển kinh doanh giai đoạn này sau khi được phê duyệt.",
+   "why_it_matters_vi": "Chiến lược quyết định hướng tăng trưởng tín dụng, cơ cấu thu nhập và nhu cầu vốn của ngân hàng trong nhiều năm.",
+   "affected_factors": [
+    "revenue",
+    "capex",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu chưa nêu chỉ tiêu tài chính cụ thể của chiến lược 2026-2030.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "giai đoạn 2026-2030",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Chiến lược 2026-2030 sẽ được triển khai sau khi được phê duyệt"
+   ],
+   "risks_vi": [
+    "Chiến lược chưa được nêu là đã phê duyệt"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu cơ quan phê duyệt, thời điểm phê duyệt hay nội dung chỉ tiêu chi tiết."
+   ],
+   "explanation": {
+    "what_happened": "BIDV nêu bước sang năm 2026 đặt ra định hướng chiến lược mới giai đoạn 2026-2030 với định vị Lớn – Mạnh – Xanh, và sẽ triển khai Chiến lược phát triển kinh doanh giai đoạn này sau khi được phê duyệt.",
+    "meaning": "Chiến lược ở trạng thái chờ phê duyệt theo tài liệu; chưa phải kế hoạch đã có hiệu lực.",
+    "why_it_matters": "Chiến lược quyết định hướng tăng trưởng tín dụng, cơ cấu thu nhập và nhu cầu vốn của ngân hàng trong nhiều năm.",
+    "affected_factor": "revenue, capex, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo không nêu cơ quan phê duyệt, thời điểm phê duyệt hay nội dung chỉ tiêu chi tiết.",
+    "risks": "Chiến lược chưa được nêu là đã phê duyệt"
+   },
+   "status_history": [
+    {
+     "status": "AWAITING_APPROVAL",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "Chiến lược 2026-2030 sẽ được triển khai sau khi được phê duyệt"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BID_AR2025_R6",
+     "page": 53,
+     "quote": "Triển khai Chiến lược phát triển kinh doanh giai đoạn 2026-2030 sau khi được phê duyệt"
+    }
+   ]
+  },
+  {
+   "development_id": "BID-NETWORK-RESTRUCTURING-2025",
+   "ticker": "BID",
+   "name": "Sắp xếp mạng lưới: 16 chi nhánh và 94 phòng giao dịch trong năm 2025",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BIDV nêu đã hoàn thành sắp xếp 16 chi nhánh (chấm dứt hoạt động 08 chi nhánh, chuyển đổi 4 chi nhánh thành phòng giao dịch, nâng cấp hoạt động 4 chi nhánh theo mô hình chuyên biệt) và 94 phòng giao dịch.",
+   "why_it_matters_vi": "Sắp xếp mạng lưới ảnh hưởng đến chi phí vận hành, năng suất lao động và khả năng phục vụ khách hàng tại địa bàn.",
+   "affected_factors": [
+    "costs",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu không nêu mức tiết kiệm chi phí cụ thể từ việc sắp xếp.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Hoàn thành sắp xếp 16 chi nhánh và 94 phòng giao dịch trong năm báo cáo"
+   ],
+   "risks_vi": [
+    "Tài liệu không nêu tác động tài chính của việc sắp xếp"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu chi phí sắp xếp hay mức tiết giảm chi phí."
+   ],
+   "explanation": {
+    "what_happened": "BIDV nêu đã hoàn thành sắp xếp 16 chi nhánh (chấm dứt hoạt động 08 chi nhánh, chuyển đổi 4 chi nhánh thành phòng giao dịch, nâng cấp hoạt động 4 chi nhánh theo mô hình chuyên biệt) và 94 phòng giao dịch.",
+    "meaning": "Đây là việc đã hoàn thành theo báo cáo của ngân hàng; tác động tài chính chưa được nêu.",
+    "why_it_matters": "Sắp xếp mạng lưới ảnh hưởng đến chi phí vận hành, năng suất lao động và khả năng phục vụ khách hàng tại địa bàn.",
+    "affected_factor": "costs, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo không nêu chi phí sắp xếp hay mức tiết giảm chi phí.",
+    "risks": "Tài liệu không nêu tác động tài chính của việc sắp xếp"
+   },
+   "status_history": [
+    {
+     "status": "COMPLETED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Hoàn thành sắp xếp 16 chi nhánh và 94 phòng giao dịch trong năm báo cáo"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BID_AR2025_R6",
+     "page": 47,
+     "quote": "hoàn thành sắp xếp đối với 16 chi nhánh (chấm dứt hoạt động 08 Chi nhánh, chuyển đổi 4 Chi nhánh thành Phòng giao dịch (PGD), nâng cấp hoạt động 4 Chi nhánh theo mô hình chuyên biệt) và 94 Phòng giao dịch"
+    }
+   ]
+  },
+  {
+   "development_id": "BID-GEN-AI-CHATBOT-2026",
+   "ticker": "BID",
+   "name": "Chatbot Gen AI thế hệ mới dự kiến ra mắt năm 2026",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BIDV nêu trọng tâm hỗ trợ khách hàng là Chatbot Gen AI thế hệ mới dự kiến ra mắt năm 2026, cùng trợ lý thoại và tư vấn từ xa qua video.",
+   "why_it_matters_vi": "Công cụ chăm sóc khách hàng bằng AI có thể thay đổi chi phí dịch vụ và trải nghiệm khách hàng của ngân hàng.",
+   "affected_factors": [
+    "costs",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu không nêu chi phí đầu tư hay mục tiêu về số lượng người dùng.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "dự kiến ra mắt năm 2026",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Chatbot Gen AI thế hệ mới được nêu là dự kiến ra mắt năm 2026"
+   ],
+   "risks_vi": [
+    "Thời điểm ra mắt chỉ là dự kiến"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo ghi dự kiến; thời điểm ra mắt có thể thay đổi."
+   ],
+   "explanation": {
+    "what_happened": "BIDV nêu trọng tâm hỗ trợ khách hàng là Chatbot Gen AI thế hệ mới dự kiến ra mắt năm 2026, cùng trợ lý thoại và tư vấn từ xa qua video.",
+    "meaning": "Sản phẩm chưa ra mắt tại thời điểm báo cáo; thời điểm là dự kiến.",
+    "why_it_matters": "Công cụ chăm sóc khách hàng bằng AI có thể thay đổi chi phí dịch vụ và trải nghiệm khách hàng của ngân hàng.",
+    "affected_factor": "costs, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo ghi dự kiến; thời điểm ra mắt có thể thay đổi.",
+    "risks": "Thời điểm ra mắt chỉ là dự kiến"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "Chatbot Gen AI thế hệ mới được nêu là dự kiến ra mắt năm 2026"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BID_AR2025_R6",
+     "page": 45,
+     "quote": "Chatbot Gen AI thế hệ mới dự kiến ra mắt năm 2026"
+    }
+   ]
+  },
+  {
+   "development_id": "BID-CENTRALISATION-TREASURY-REMITTANCE",
+   "ticker": "BID",
+   "name": "Tập trung hóa kho quỹ (hoàn thành giai đoạn 1) và nghiệp vụ chuyển tiền đến năm 2030",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BIDV nêu chuyển đổi vận hành theo hướng chuyên môn hóa và tự động hóa: hoàn thành giai đoạn 1 Đề án Tập trung hóa công tác kho quỹ, mở rộng định giá tài sản tập trung tại 03 cụm địa bàn, triển khai Đề án tập trung hóa nghiệp vụ chuyển tiền đến năm 2030.",
+   "why_it_matters_vi": "Tập trung hóa nghiệp vụ ảnh hưởng đến chi phí vận hành, rủi ro tác nghiệp và năng suất của mạng lưới chi nhánh.",
+   "affected_factors": [
+    "costs",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu không nêu chi phí, tiến độ các giai đoạn sau hay mức tiết kiệm.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "đến năm 2030",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Hoàn thành giai đoạn 1 đề án kho quỹ; triển khai đề án chuyển tiền đến năm 2030"
+   ],
+   "risks_vi": [
+    "Đề án chuyển tiền kéo dài đến năm 2030 nên kết quả chưa xác định"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu các giai đoạn tiếp theo của đề án kho quỹ hay mốc trung gian của đề án chuyển tiền."
+   ],
+   "explanation": {
+    "what_happened": "BIDV nêu chuyển đổi vận hành theo hướng chuyên môn hóa và tự động hóa: hoàn thành giai đoạn 1 Đề án Tập trung hóa công tác kho quỹ, mở rộng định giá tài sản tập trung tại 03 cụm địa bàn, triển khai Đề án tập trung hóa nghiệp vụ chuyển tiền đến năm 2030.",
+    "meaning": "Giai đoạn 1 của đề án kho quỹ đã hoàn thành; đề án chuyển tiền đang triển khai đến năm 2030, chưa hoàn tất.",
+    "why_it_matters": "Tập trung hóa nghiệp vụ ảnh hưởng đến chi phí vận hành, rủi ro tác nghiệp và năng suất của mạng lưới chi nhánh.",
+    "affected_factor": "costs, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo không nêu các giai đoạn tiếp theo của đề án kho quỹ hay mốc trung gian của đề án chuyển tiền.",
+    "risks": "Đề án chuyển tiền kéo dài đến năm 2030 nên kết quả chưa xác định"
+   },
+   "status_history": [
+    {
+     "status": "UNDER_CONSTRUCTION",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Hoàn thành giai đoạn 1 đề án kho quỹ; triển khai đề án chuyển tiền đến năm 2030"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BID_AR2025_R6",
+     "page": 47,
+     "quote": "hoàn thành giai đoạn 1 Đề án Tập trung hóa công tác kho quỹ, mở rộng thêm phạm vi định giá tài sản tập trung tại 03 cụm địa bàn, triển khai Đề án tập trung hóa nghiệp vụ chuyển tiền tại BIDV đến năm 2030"
+    }
+   ]
+  },
+  {
+   "development_id": "BID-RETAIL-TRANSFORMATION-PROJECT",
+   "ticker": "BID",
+   "name": "Dự án chuyển đổi toàn diện ngân hàng bán lẻ",
+   "kind": "new_segment",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BIDV nêu dự án chuyển đổi toàn diện ngân hàng bán lẻ tiếp tục được triển khai đồng bộ, giúp định hình kinh doanh theo phân khúc, đổi mới quản trị bán hàng và đẩy mạnh ứng dụng công nghệ, dữ liệu lớn.",
+   "why_it_matters_vi": "Bán lẻ là mảng ảnh hưởng đến cơ cấu thu nhập, biên lãi thuần và chi phí huy động của ngân hàng; tiến độ dự án cho biết hướng thay đổi mô hình kinh doanh.",
+   "affected_factors": [
+    "revenue",
+    "margin",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu không nêu mục tiêu số liệu, chi phí hay thời điểm hoàn thành của dự án.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Dự án chuyển đổi bán lẻ tiếp tục được triển khai trong năm báo cáo"
+   ],
+   "risks_vi": [
+    "Báo cáo không nêu tiến độ hoặc thời điểm hoàn thành"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu mốc hoàn thành hay chỉ tiêu định lượng của dự án."
+   ],
+   "explanation": {
+    "what_happened": "BIDV nêu dự án chuyển đổi toàn diện ngân hàng bán lẻ tiếp tục được triển khai đồng bộ, giúp định hình kinh doanh theo phân khúc, đổi mới quản trị bán hàng và đẩy mạnh ứng dụng công nghệ, dữ liệu lớn.",
+    "meaning": "Dự án đang triển khai, chưa hoàn tất; tác động tài chính chưa được nêu.",
+    "why_it_matters": "Bán lẻ là mảng ảnh hưởng đến cơ cấu thu nhập, biên lãi thuần và chi phí huy động của ngân hàng; tiến độ dự án cho biết hướng thay đổi mô hình kinh doanh.",
+    "affected_factor": "revenue, margin, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo không nêu mốc hoàn thành hay chỉ tiêu định lượng của dự án.",
+    "risks": "Báo cáo không nêu tiến độ hoặc thời điểm hoàn thành"
+   },
+   "status_history": [
+    {
+     "status": "UNDER_CONSTRUCTION",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Dự án chuyển đổi bán lẻ tiếp tục được triển khai trong năm báo cáo"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BID_AR2025_R6",
+     "page": 47,
+     "quote": "Dự án chuyển đổi toàn diện ngân hàng bán lẻ tiếp tục được triển khai đồng bộ, bài bản, giúp định hình kinh doanh theo phân khúc"
+    }
+   ]
+  },
+  {
+   "development_id": "BSR-CHARTER-CAPITAL-INCREASE-2025",
+   "ticker": "BSR",
+   "name": "Tăng vốn điều lệ từ 31.005 tỷ đồng lên 50.073 tỷ đồng",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BSR nêu trong phần thành tựu của năm: tăng vốn điều lệ từ 31.005 tỷ đồng lên 50.073 tỷ đồng.",
+   "why_it_matters_vi": "Vốn điều lệ lớn hơn thay đổi cơ cấu vốn chủ sở hữu và số cổ phiếu lưu hành, ảnh hưởng đến các chỉ số bình quân trên mỗi cổ phiếu và khả năng tài trợ cho dự án.",
+   "affected_factors": [
+    "debt",
+    "capex"
+   ],
+   "effect_vi": "Tài liệu trong đoạn trích không nêu hình thức tăng vốn, số tiền thu được hay mục đích sử dụng.",
+   "investment": {
+    "value_text": "từ 31.005 tỷ đồng lên 50.073",
+    "source_ref": "S1"
+   },
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Báo cáo ghi nhận tăng vốn điều lệ trong năm báo cáo"
+   ],
+   "risks_vi": [
+    "Tài liệu không nêu mục đích sử dụng vốn tăng thêm"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu hình thức phát hành hay mục đích sử dụng vốn."
+   ],
+   "explanation": {
+    "what_happened": "BSR nêu trong phần thành tựu của năm: tăng vốn điều lệ từ 31.005 tỷ đồng lên 50.073 tỷ đồng.",
+    "meaning": "Đây là việc đã diễn ra theo báo cáo; hình thức và mục đích sử dụng vốn chưa nêu.",
+    "why_it_matters": "Vốn điều lệ lớn hơn thay đổi cơ cấu vốn chủ sở hữu và số cổ phiếu lưu hành, ảnh hưởng đến các chỉ số bình quân trên mỗi cổ phiếu và khả năng tài trợ cho dự án.",
+    "affected_factor": "debt, capex",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Đoạn trích không nêu hình thức phát hành hay mục đích sử dụng vốn.",
+    "risks": "Tài liệu không nêu mục đích sử dụng vốn tăng thêm"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Báo cáo ghi nhận tăng vốn điều lệ trong năm báo cáo"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BSR_AR2025_R6",
+     "page": 8,
+     "quote": "Tăng vốn điều lệ từ 31.005 tỷ đồng lên 50.073"
+    }
+   ]
+  },
+  {
+   "development_id": "BSR-SAF-E10-NEW-PRODUCTS",
+   "ticker": "BSR",
+   "name": "Sản xuất và thử nghiệm nhiên liệu hàng không bền vững (SAF) và xăng sinh học E10 RON95",
+   "kind": "new_segment",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BSR nêu đã sản xuất và thử nghiệm thành công nhiên liệu hàng không bền vững SAF và xăng sinh học E10 RON95.",
+   "why_it_matters_vi": "Sản phẩm mới mở rộng danh mục ngoài xăng dầu truyền thống và liên quan đến chuyển dịch năng lượng; tác động doanh thu phụ thuộc quy mô sản xuất thương mại.",
+   "affected_factors": [
+    "revenue",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu mô tả sản xuất và thử nghiệm; không nêu sản lượng thương mại, giá bán hay doanh thu.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Sản xuất và thử nghiệm thành công SAF và xăng E10 RON95 trong năm báo cáo"
+   ],
+   "risks_vi": [
+    "Tài liệu không nêu doanh thu hay sản lượng thương mại"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu quy mô sản xuất thương mại hay doanh thu từ hai sản phẩm."
+   ],
+   "explanation": {
+    "what_happened": "BSR nêu đã sản xuất và thử nghiệm thành công nhiên liệu hàng không bền vững SAF và xăng sinh học E10 RON95.",
+    "meaning": "Đây là bước sản xuất và thử nghiệm, chưa phải xác nhận về sản lượng hay doanh thu thương mại.",
+    "why_it_matters": "Sản phẩm mới mở rộng danh mục ngoài xăng dầu truyền thống và liên quan đến chuyển dịch năng lượng; tác động doanh thu phụ thuộc quy mô sản xuất thương mại.",
+    "affected_factor": "revenue, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo không nêu quy mô sản xuất thương mại hay doanh thu từ hai sản phẩm.",
+    "risks": "Tài liệu không nêu doanh thu hay sản lượng thương mại"
+   },
+   "status_history": [
+    {
+     "status": "COMPLETED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Sản xuất và thử nghiệm thành công SAF và xăng E10 RON95 trong năm báo cáo"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BSR_AR2025_R6",
+     "page": 8,
+     "quote": "Sản xuất và thử nghiệm thành công SAF (nhiên liệu hàng không bền vững) và xăng sinh học E10 RON95"
+    }
+   ]
+  },
+  {
+   "development_id": "BSR-STRATEGIC-PROJECTS-CRUDE-TANK-GREEN-FUEL",
+   "ticker": "BSR",
+   "name": "Các dự án chiến lược: bể chứa dầu thô mới, nhiên liệu xanh, vật liệu mới",
+   "kind": "infrastructure_project",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BSR nêu các dự án chiến lược như Nâng cấp mở rộng Nhà máy Lọc dầu Dung Quất, đầu tư mới bể chứa dầu thô, phát triển sản xuất nhiên liệu xanh, sản xuất vật liệu mới đã được triển khai đúng tiến độ.",
+   "why_it_matters_vi": "Bể chứa dầu thô, nhiên liệu xanh và vật liệu mới là các hạng mục đầu tư ngoài dự án nâng cấp mở rộng, ảnh hưởng đến vốn đầu tư và cơ cấu sản phẩm trong dài hạn.",
+   "affected_factors": [
+    "capex",
+    "capacity",
+    "revenue"
+   ],
+   "effect_vi": "Tài liệu trong thông điệp lãnh đạo không nêu vốn đầu tư, công suất hay thời điểm hoàn thành của từng hạng mục này.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Các dự án chiến lược được nêu là đã triển khai đúng tiến độ"
+   ],
+   "risks_vi": [
+    "Báo cáo không nêu vốn, công suất hoặc thời điểm hoàn thành từng hạng mục"
+   ],
+   "uncertainties_vi": [
+    "Thông điệp lãnh đạo không nêu chi tiết từng dự án; đúng tiến độ là nhận định của công ty."
+   ],
+   "explanation": {
+    "what_happened": "BSR nêu các dự án chiến lược như Nâng cấp mở rộng Nhà máy Lọc dầu Dung Quất, đầu tư mới bể chứa dầu thô, phát triển sản xuất nhiên liệu xanh, sản xuất vật liệu mới đã được triển khai đúng tiến độ.",
+    "meaning": "Công ty nói các dự án đã được triển khai đúng tiến độ; chưa phải hoàn thành.",
+    "why_it_matters": "Bể chứa dầu thô, nhiên liệu xanh và vật liệu mới là các hạng mục đầu tư ngoài dự án nâng cấp mở rộng, ảnh hưởng đến vốn đầu tư và cơ cấu sản phẩm trong dài hạn.",
+    "affected_factor": "capex, capacity, revenue",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Thông điệp lãnh đạo không nêu chi tiết từng dự án; đúng tiến độ là nhận định của công ty.",
+    "risks": "Báo cáo không nêu vốn, công suất hoặc thời điểm hoàn thành từng hạng mục"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Các dự án chiến lược được nêu là đã triển khai đúng tiến độ"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BSR_AR2025_R6",
+     "page": 11,
+     "quote": "Các dự án chiến lược như Nâng cấp mở rộng Nhà máy Lọc dầu Dung Quất, đầu tư mới bể chứa dầu thô, phát triển sản xuất nhiên liệu xanh, sản xuất vật liệu mới đã được triển khai đúng tiến độ"
+    }
+   ]
+  },
+  {
+   "development_id": "BSR-INTERNATIONAL-LAOS-CAMBODIA",
+   "ticker": "BSR",
+   "name": "Mở rộng kinh doanh quốc tế: thị trường Lào và khảo sát thực địa Campuchia",
+   "kind": "new_segment",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "BSR nêu doanh thu kinh doanh quốc tế đạt 2.045 tỷ đồng, tăng 37% so với 2024; mở rộng thị trường sang Lào và khảo sát thực địa Campuchia.",
+   "why_it_matters_vi": "Thị trường xuất khẩu mới có thể giảm phụ thuộc vào thị trường trong nước; tác động phụ thuộc sản lượng và giá bán thực tế.",
+   "affected_factors": [
+    "revenue",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu không nêu hợp đồng cụ thể, sản lượng xuất khẩu sang Lào hay kế hoạch tại Campuchia sau khảo sát.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Mở rộng thị trường sang Lào, khảo sát thực địa Campuchia trong năm báo cáo"
+   ],
+   "risks_vi": [
+    "Khảo sát Campuchia chưa phải quyết định đầu tư hay ký hợp đồng"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu quy mô hợp đồng hay kế hoạch tại Campuchia sau khảo sát."
+   ],
+   "explanation": {
+    "what_happened": "BSR nêu doanh thu kinh doanh quốc tế đạt 2.045 tỷ đồng, tăng 37% so với 2024; mở rộng thị trường sang Lào và khảo sát thực địa Campuchia.",
+    "meaning": "Việc mở rộng sang Lào đã được nêu; Campuchia mới ở bước khảo sát, chưa có xác nhận triển khai.",
+    "why_it_matters": "Thị trường xuất khẩu mới có thể giảm phụ thuộc vào thị trường trong nước; tác động phụ thuộc sản lượng và giá bán thực tế.",
+    "affected_factor": "revenue, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo không nêu quy mô hợp đồng hay kế hoạch tại Campuchia sau khảo sát.",
+    "risks": "Khảo sát Campuchia chưa phải quyết định đầu tư hay ký hợp đồng"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Mở rộng thị trường sang Lào, khảo sát thực địa Campuchia trong năm báo cáo"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BSR_AR2025_R6",
+     "page": 8,
+     "quote": "Doanh thu kinh doanh quốc tế đạt 2.045 tỷ đồng tăng 37% so với 2024. Mở rộng thị trường sang Lào, khảo sát thực địa Campuchia"
+    }
+   ]
+  },
+  {
+   "development_id": "BVH-STRATEGY-2030-ECOSYSTEM",
+   "ticker": "BVH",
+   "name": "Mục tiêu chiến lược đến năm 2030 và tầm nhìn đến năm 2035: hệ sinh thái số và chuỗi dịch vụ phụ trợ bảo hiểm",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "LONG_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Bảo Việt nêu mục tiêu chiến lược đến 2030: đến 2025 xây dựng cơ bản hệ sinh thái số của Bảo Việt; đến năm 2030 đầu tư được và có lợi nhuận tốt từ chuỗi dịch vụ phụ trợ của ngành bảo hiểm hướng đến hoàn thiện hệ sinh thái Bảo Việt.",
+   "why_it_matters_vi": "Mục tiêu mở rộng sang chuỗi dịch vụ phụ trợ cho biết hướng đầu tư và nguồn thu mới ngoài bảo hiểm, ảnh hưởng đến vốn đầu tư và cơ cấu lợi nhuận của tập đoàn.",
+   "affected_factors": [
+    "revenue",
+    "capex",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu không nêu số vốn đầu tư, các chuỗi dịch vụ cụ thể hay chỉ tiêu lợi nhuận của mục tiêu này.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "Đến năm 2030",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Mục tiêu chiến lược đến 2030 được nêu trong báo cáo tích hợp"
+   ],
+   "risks_vi": [
+    "Mục tiêu dài hạn không kèm số liệu hay lộ trình theo năm"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu mức độ hoàn thành hệ sinh thái số đến cuối 2025 hay các dịch vụ phụ trợ cụ thể."
+   ],
+   "explanation": {
+    "what_happened": "Bảo Việt nêu mục tiêu chiến lược đến 2030: đến 2025 xây dựng cơ bản hệ sinh thái số của Bảo Việt; đến năm 2030 đầu tư được và có lợi nhuận tốt từ chuỗi dịch vụ phụ trợ của ngành bảo hiểm hướng đến hoàn thiện hệ sinh thái Bảo Việt.",
+    "meaning": "Đây là mục tiêu dài hạn do tập đoàn đặt ra, chưa phải kết quả đã đạt.",
+    "why_it_matters": "Mục tiêu mở rộng sang chuỗi dịch vụ phụ trợ cho biết hướng đầu tư và nguồn thu mới ngoài bảo hiểm, ảnh hưởng đến vốn đầu tư và cơ cấu lợi nhuận của tập đoàn.",
+    "affected_factor": "revenue, capex, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo không nêu mức độ hoàn thành hệ sinh thái số đến cuối 2025 hay các dịch vụ phụ trợ cụ thể.",
+    "risks": "Mục tiêu dài hạn không kèm số liệu hay lộ trình theo năm"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "Mục tiêu chiến lược đến 2030 được nêu trong báo cáo tích hợp"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BVH_IR2025_R6",
+     "page": 28,
+     "quote": "Đến 2025, xây dựng được cơ bản hệ sinh thái số của Bảo Việt để cung cấp các sản phẩm và dịch vụ đa dạng, thân thiện, dễ tiếp cận. - Đến năm 2030, đầu tư được và có lợi nhuận tốt từ chuỗi dịch vụ phụ trợ của ngành bảo hiểm hướng đến hoàn thiện hệ sinh thái Bảo Việt."
+    }
+   ]
+  },
+  {
+   "development_id": "BVH-IT-ROADMAP-2026-2030",
+   "ticker": "BVH",
+   "name": "Kế hoạch 2026 và định hướng đến 2030 về công nghệ thông tin: kiến trúc thống nhất, dữ liệu tập trung, Open API, AI",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Bảo Việt nêu định hướng công nghệ thông tin: thiết lập kiến trúc CNTT thống nhất, dữ liệu tập trung và mô hình kết nối mở để toàn bộ hệ thống vận hành dựa trên một nền tảng chung.",
+   "why_it_matters_vi": "Nền tảng công nghệ chung ảnh hưởng đến chi phí đầu tư CNTT và khả năng phát triển sản phẩm tích hợp giữa các đơn vị thành viên.",
+   "affected_factors": [
+    "capex",
+    "costs",
+    "competitive_position"
+   ],
+   "effect_vi": "Tài liệu không nêu ngân sách, mốc hoàn thành hoặc đơn vị chịu trách nhiệm cho từng hạng mục.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Kế hoạch 2026 và định hướng CNTT đến năm 2030 được nêu trong báo cáo"
+   ],
+   "risks_vi": [
+    "Báo cáo không nêu ngân sách hoặc tiến độ"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu ngân sách hay mốc thời gian chi tiết."
+   ],
+   "explanation": {
+    "what_happened": "Bảo Việt nêu định hướng công nghệ thông tin: thiết lập kiến trúc CNTT thống nhất, dữ liệu tập trung và mô hình kết nối mở để toàn bộ hệ thống vận hành dựa trên một nền tảng chung.",
+    "meaning": "Đây là định hướng, chưa phải hệ thống đã vận hành.",
+    "why_it_matters": "Nền tảng công nghệ chung ảnh hưởng đến chi phí đầu tư CNTT và khả năng phát triển sản phẩm tích hợp giữa các đơn vị thành viên.",
+    "affected_factor": "capex, costs, competitive_position",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo không nêu ngân sách hay mốc thời gian chi tiết.",
+    "risks": "Báo cáo không nêu ngân sách hoặc tiến độ"
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "Kế hoạch 2026 và định hướng CNTT đến năm 2030 được nêu trong báo cáo"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BVH_IR2025_R6",
+     "page": 50,
+     "quote": "Thiết lập kiến trúc CNTT thống nhất, dữ liệu tập trung và mô hình kết nối mở để toàn bộ hệ thống vận hành dựa trên một nền tảng chung"
+    }
+   ]
+  },
+  {
+   "development_id": "BVH-BVI-SHARED-HQ-368-NGO-GIA-TU",
+   "ticker": "BVH",
+   "name": "Đề án trụ sở văn phòng dùng chung: dự án tại 368 Ngô Gia Tự (Long Biên, Hà Nội) và nghiên cứu 17 lô đất",
+   "kind": "real_estate_project",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Định hướng kinh doanh 2026 của Bảo Việt Invest (BVI) nêu BVI phối hợp với BVNT và BHBV nghiên cứu hợp tác đầu tư 17 lô đất BVNT đang thuê và dự án trụ sở hợp lực tại 368 Ngô Gia Tự, Long Biên, Hà Nội.",
+   "why_it_matters_vi": "Đầu tư trụ sở dùng chung ảnh hưởng đến nhu cầu vốn đầu tư bất động sản và chi phí thuê văn phòng của các đơn vị thành viên.",
+   "affected_factors": [
+    "capex",
+    "costs"
+   ],
+   "effect_vi": "Báo cáo ghi việc nghiên cứu và BVI sẽ báo cáo chi tiết sau; chưa có quyết định đầu tư hay vốn.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "trong năm 2026",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Năm 2026 BVI nghiên cứu hợp tác đầu tư trụ sở hợp lực tại 368 Ngô Gia Tự"
+   ],
+   "risks_vi": [
+    "Dự án chưa có quyết định đầu tư nêu trong tài liệu"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo ghi BVI sẽ báo cáo chi tiết sau; không có vốn đầu tư, diện tích hay thời điểm hoàn thành."
+   ],
+   "explanation": {
+    "what_happened": "Định hướng kinh doanh 2026 của Bảo Việt Invest (BVI) nêu BVI phối hợp với BVNT và BHBV nghiên cứu hợp tác đầu tư 17 lô đất BVNT đang thuê và dự án trụ sở hợp lực tại 368 Ngô Gia Tự, Long Biên, Hà Nội.",
+    "meaning": "Mới ở bước nghiên cứu; chưa phải dự án được phê duyệt hay khởi công.",
+    "why_it_matters": "Đầu tư trụ sở dùng chung ảnh hưởng đến nhu cầu vốn đầu tư bất động sản và chi phí thuê văn phòng của các đơn vị thành viên.",
+    "affected_factor": "capex, costs",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo ghi BVI sẽ báo cáo chi tiết sau; không có vốn đầu tư, diện tích hay thời điểm hoàn thành.",
+    "risks": "Dự án chưa có quyết định đầu tư nêu trong tài liệu"
+   },
+   "status_history": [
+    {
+     "status": "PROPOSED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "Năm 2026 BVI nghiên cứu hợp tác đầu tư trụ sở hợp lực tại 368 Ngô Gia Tự"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BVH_IR2025_R6",
+     "page": 153,
+     "quote": "trong năm 2026 trước mắt, BVI sẽ phối hợp với BVNT và BHBV tập trung nghiên cứu hợp tác đầu tư tìm cứu nghiên cứu 17 lô đất mà BVNT đang thuê và có nhu cầu; dự án trụ sở hợp lực tại 368 Ngô Gia Tự, Long Biên, Hà Nội"
+    }
+   ]
+  },
+  {
+   "development_id": "BVH-BVI-CAPITAL-INCREASE-JSC-LISTING",
+   "ticker": "BVH",
+   "name": "Định hướng cho BVI tăng vốn điều lệ, nghiên cứu chuyển đổi công ty cổ phần và niêm yết",
+   "kind": "ma_investment",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Trong định hướng kinh doanh của BVI, Tập đoàn nêu sớm có chỉ đạo chủ trương cho BVI tăng vốn điều lệ và nghiên cứu chuyển đổi mô hình công ty cổ phần, tiến tới niêm yết trên Upcom và HoSE khi đủ điều kiện.",
+   "why_it_matters_vi": "Nếu thực hiện, thay đổi vốn và cơ cấu sở hữu của công ty con ảnh hưởng đến vốn đầu tư của tập đoàn và khả năng huy động vốn của BVI.",
+   "affected_factors": [
+    "capex",
+    "debt"
+   ],
+   "effect_vi": "Tài liệu ghi tiến tới và khi đủ điều kiện; chưa có quyết định hay mốc thời gian.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Định hướng nghiên cứu chuyển đổi công ty cổ phần, tiến tới niêm yết khi đủ điều kiện"
+   ],
+   "risks_vi": [
+    "Niêm yết chỉ được nêu là tiến tới khi đủ điều kiện"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo nêu theo dự thảo các phương án cổ phần hóa đã báo cáo Tập đoàn; không có số vốn hay thời điểm."
+   ],
+   "explanation": {
+    "what_happened": "Trong định hướng kinh doanh của BVI, Tập đoàn nêu sớm có chỉ đạo chủ trương cho BVI tăng vốn điều lệ và nghiên cứu chuyển đổi mô hình công ty cổ phần, tiến tới niêm yết trên Upcom và HoSE khi đủ điều kiện.",
+    "meaning": "Đây là định hướng đề xuất theo dự thảo, chưa phải quyết định đã thực hiện.",
+    "why_it_matters": "Nếu thực hiện, thay đổi vốn và cơ cấu sở hữu của công ty con ảnh hưởng đến vốn đầu tư của tập đoàn và khả năng huy động vốn của BVI.",
+    "affected_factor": "capex, debt",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo nêu theo dự thảo các phương án cổ phần hóa đã báo cáo Tập đoàn; không có số vốn hay thời điểm.",
+    "risks": "Niêm yết chỉ được nêu là tiến tới khi đủ điều kiện"
+   },
+   "status_history": [
+    {
+     "status": "PROPOSED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "Định hướng nghiên cứu chuyển đổi công ty cổ phần, tiến tới niêm yết khi đủ điều kiện"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BVH_IR2025_R6",
+     "page": 154,
+     "quote": "Tập đoàn sớm có chỉ đạo chủ trương cho BVI tăng vốn điều lệ và nghiên cứu chuyển đổi mô hình Công ty cổ phần, tiến tới niêm yết cổ phiếu trên thị trường Upcom và HoSE khi đủ điều kiện"
+    }
+   ]
+  },
+  {
+   "development_id": "BVH-BVNT-30-YEAR-PRODUCT-2026",
+   "ticker": "BVH",
+   "name": "Bảo Việt Nhân thọ nghiên cứu và ra mắt gói sản phẩm đặc biệt kỷ niệm 30 năm thành lập",
+   "kind": "other",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Định hướng kinh doanh của Bảo Việt Nhân thọ (BVNT) nêu đặc biệt nghiên cứu và ra mắt gói sản phẩm đặc biệt kỷ niệm 30 năm thành lập BVNT.",
+   "why_it_matters_vi": "Sản phẩm mới ảnh hưởng đến doanh thu phí bảo hiểm khai thác mới của công ty bảo hiểm nhân thọ trong tập đoàn.",
+   "affected_factors": [
+    "revenue"
+   ],
+   "effect_vi": "Tài liệu không nêu tên sản phẩm, đặc điểm hay mục tiêu doanh thu của gói sản phẩm.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Năm 2026 BVNT nghiên cứu và ra mắt gói sản phẩm kỷ niệm 30 năm"
+   ],
+   "risks_vi": [
+    "Báo cáo không nêu đặc điểm hay thời điểm ra mắt"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu thời điểm ra mắt cụ thể trong năm."
+   ],
+   "explanation": {
+    "what_happened": "Định hướng kinh doanh của Bảo Việt Nhân thọ (BVNT) nêu đặc biệt nghiên cứu và ra mắt gói sản phẩm đặc biệt kỷ niệm 30 năm thành lập BVNT.",
+    "meaning": "Sản phẩm đang ở giai đoạn nghiên cứu và dự kiến ra mắt; chưa phải sản phẩm đã phát hành.",
+    "why_it_matters": "Sản phẩm mới ảnh hưởng đến doanh thu phí bảo hiểm khai thác mới của công ty bảo hiểm nhân thọ trong tập đoàn.",
+    "affected_factor": "revenue",
+    "when": "Theo thời điểm nêu trong tài liệu.",
+    "confirmed": "Nội dung được nêu trong tài liệu chính thức của công ty.",
+    "uncertain": "Báo cáo không nêu thời điểm ra mắt cụ thể trong năm.",
+    "risks": "Báo cáo không nêu đặc điểm hay thời điểm ra mắt"
+   },
+   "status_history": [
+    {
+     "status": "PROPOSED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "Năm 2026 BVNT nghiên cứu và ra mắt gói sản phẩm kỷ niệm 30 năm"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "BVH_IR2025_R6",
+     "page": 146,
+     "quote": "Đặc biệt nghiên cứu và ra mắt gói sản phẩm đặc biệt kỷ niệm 30 năm thành lập BVNT"
+    }
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "ticker": "ACB",
+   "outcome": "FOUND",
+   "documents": [
+    "ACB_ESG2025_R6"
+   ],
+   "note": "ACB_AR2025.pdf is image-only and the 2026 AGM notice has a garbled text layer; developments taken from the sustainability report (text layer, PDF pages 13, 48, 54, 58, 64). ACB's own non-life insurance subsidiary plan appears only in BVH's report (p85), not in an ACB document, so it is not recorded."
+  },
+  {
+   "ticker": "BID",
+   "outcome": "FOUND",
+   "documents": [
+    "BID_AR2025_R6"
+   ],
+   "note": "FY2025 annual report: Board assessment (p47), customer service (p45), 2026 direction (p53). The 2025 private placement is already in the store and is not repeated."
+  },
+  {
+   "ticker": "BSR",
+   "outcome": "FOUND",
+   "documents": [
+    "BSR_AR2025_R6"
+   ],
+   "note": "The local BSR_AR2025.pdf is a 46-page extract; the investment chapter (p28) holds only NCMR preparation, already in the store. BSR_Q3_2026.pdf has no usable text layer."
+  },
+  {
+   "ticker": "BVH",
+   "outcome": "FOUND",
+   "documents": [
+    "BVH_IR2025_R6"
+   ],
+   "note": "Integrated report 2025: strategy p28, IT p50, 2026 direction of subsidiaries p146 / p153-154. Q3 2026 files are financial statements with no developments."
+  }
+ ],
+ "not_completed": [],
+ "review_notes": [
+  "dropped (a dividend is a corporate action, not a development): Cổ tức năm 2025 dự kiến: 13% cổ phiếu và 7% tiền mặt",
+  "Tăng vốn điều lệ từ 31.005 tỷ đồng lên 50.073 tỷ đ: status COMPLETED -> ANNOUNCED (quote states no completion / construction)",
+  "Các dự án chiến lược: bể chứa dầu thô mới, nhiên l: status UNDER_CONSTRUCTION -> ANNOUNCED (quote states no completion / construction)"
+ ]
+}

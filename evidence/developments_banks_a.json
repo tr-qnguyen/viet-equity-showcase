@@ -1,0 +1,772 @@
+{
+  "pack_id": "developments_banks_a_v1",
+  "prepared_at": "2026-11-22",
+  "prepared_by": "research agent banks_a (owner review pending)",
+  "scope_note": "Banks VCB, BID, CTG, TCB, VPB, MBB. Searched: FY2025 annual reports of TCB, VPB, BID, CTG (bank or bank-signed disclosure copies) and the 2026 AGM minutes of MBB (annual report not obtainable); VCB not completed. See each review note. Exchange disclosures and later announcements were not searched systematically. Page numbers are PDF page indexes.",
+  "documents": [
+    {
+      "id": "TCB_AR2025_EN",
+      "ticker": "TCB",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "en",
+      "title": "Techcombank Annual Report 2025",
+      "source_url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng.pdf",
+      "source_page_url": "https://techcombank.com/en/investors/annual-report/2025/home",
+      "publication_date": null,
+      "publication_date_basis": "Exact publication date not stated in the file; FY2025 report published in 2026 (covers events to 31/12/2025 and 2026 plans).",
+      "file_name": "TCB_AR2025_EN.pdf",
+      "sha256": "ea78f199e26c3db2df60d03f12bc41bccd69b456fcae4a08d601da07c837c675"
+    },
+    {
+      "id": "VPB_AR2025",
+      "ticker": "VPB",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "VPBank Báo cáo thường niên 2025",
+      "source_url": "https://static2.vietstock.vn/vietstock/2026/3/30/20260330___vpb___bao_cao_thuong_nien_2025.pdf",
+      "source_page_url": "https://www.vpbank.com.vn/-/media/vpbank-latest/5nha-dau-tu/bao-cao-thuong-nien/2025/annual-report-2025.pdf",
+      "publication_date": "2026-03-30",
+      "publication_date_basis": "Date of VPBank's digital signature in the PDF (2026.03.30) and of the Vietstock disclosure path. The PDF is the bank-signed disclosure copy hosted by Vietstock; the bank's own copy (source_page_url) is about 100 MB and was not downloaded.",
+      "file_name": "VPB_AR2025.pdf",
+      "sha256": "04eb8758f8e21ce1dfbe6125e521a92ece897df8b933ceac426e6f94cea834cf"
+    },
+    {
+      "id": "BID_AR2025",
+      "ticker": "BID",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "BIDV Báo cáo thường niên 2025 (kèm công văn CBTT số 2752/BIDV-TK&QHCĐ)",
+      "source_url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1874289",
+      "source_page_url": "https://bidv.com.vn/",
+      "publication_date": "2026-04-17",
+      "publication_date_basis": "Date of the bank's information-disclosure letter on page 1 (Hà Nội, 17/4/2026) and of BIDV's digital signature in the PDF. The file is the bank-signed disclosure copy attached to a FireAnt news item; it was not downloaded from bidv.com.vn.",
+      "file_name": "BID_AR2025.pdf",
+      "sha256": "c95251ea276f8ea9138d58b4d95e45d90cfa8d341b0acabfaf9774f96d2ee586"
+    },
+    {
+      "id": "CTG_AR2025_EN",
+      "ticker": "CTG",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "en",
+      "title": "VietinBank Annual Report 2025 (English)",
+      "source_url": "https://investor.vietinbank.vn/documents/20126/32acccd3-8a3d-7828-3cd8-9b47d97eb9b4?download=true",
+      "source_page_url": "https://investor.vietinbank.vn/en/annualreports.aspx",
+      "publication_date": null,
+      "publication_date_basis": "Publication date not stated in the file; FY2025 report published in 2026 (it cites a licence dated 14 January 2026 and shareholder lists as of 15 January 2026).",
+      "file_name": "CTG_AR2025_EN.pdf",
+      "sha256": "79f9e8b004138519238e9b24ae1778863cc89706ff5eeeab3f429235b42dae63"
+    },
+    {
+      "id": "MBB_AGM2026_MINUTES",
+      "ticker": "MBB",
+      "fiscal_year": 2025,
+      "document_type": "agm_minutes",
+      "language": "en",
+      "title": "Minutes of the 2026 General Shareholders Meeting, Military Commercial Joint Stock Bank (English)",
+      "source_url": "https://static2.vietstock.vn/vietstock/2026/4/23/20260418___mbb___minutes_of_the_2026_general_meeting_of_shareholders.pdf",
+      "source_page_url": "https://en.vietstock.vn/2026/04/mbb-minutes-of-the-2026-general-meeting-of-shareholders-962-631117.htm",
+      "publication_date": "2026-04-18",
+      "publication_date_basis": "Date of MB's digital signature in the PDF (2026-04-18), the day of the meeting. Bank-signed disclosure copy hosted by Vietstock. The text layer is OCR with artefacts (e.g. '35o/o', dates like '1810412026'); quotes copied as extracted.",
+      "file_name": "MBB_AGM2026_MINUTES.pdf",
+      "sha256": "5aeee8ad15d1b65dc90614a1e3c26fbe7ee83fb4f03cebc49795ba55d7851e9f"
+    }
+  ],
+  "developments": [
+    {
+      "development_id": "TCB-TCBS-IPO-LISTING",
+      "ticker": "TCB",
+      "name": "IPO và niêm yết cổ phiếu Chứng khoán Techcom (TCBS, mã TCX)",
+      "kind": "regulatory_milestone",
+      "location": "HOSE (TP. Hồ Chí Minh)",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Công ty con Chứng khoán Techcom (TCBS) phát hành cổ phiếu lần đầu ra công chúng (IPO) và niêm yết trên HOSE với mã TCX vào tháng Mười năm 2025. Sau các đợt phát hành riêng lẻ và IPO, vốn điều lệ TCBS đạt 23.1 nghìn tỷ đồng và vốn chủ sở hữu 44.1 nghìn tỷ đồng vào cuối năm 2025; Techcombank sở hữu 79.8%.",
+      "why_it_matters_vi": "TCBS là công ty chứng khoán con lớn nhất của Techcombank. Vốn chủ sở hữu lớn hơn cho phép TCBS cho vay ký quỹ (margin) và đầu tư nhiều hơn, từ đó tăng lợi nhuận hợp nhất của Techcombank; đồng thời việc niêm yết làm rõ giá trị thị trường của công ty con.",
+      "affected_factors": [
+        "revenue",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Lợi nhuận của TCBS được hợp nhất vào Techcombank theo tỷ lệ sở hữu; phần thuộc cổ đông thiểu số tăng khi Techcombank không còn sở hữu toàn bộ. Vốn lớn hơn giúp TCBS mở rộng cho vay ký quỹ, nguồn thu lãi chính của công ty chứng khoán.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "IPO and stock exchange listing in October 2025",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Các đợt phát hành riêng lẻ và IPO trong năm 2025 (S2)",
+        "Niêm yết trên HOSE (mã TCX) tháng 10/2025 (S1)",
+        "Vốn điều lệ 23,1 nghìn tỷ, vốn chủ sở hữu 44,1 nghìn tỷ tại 31/12/2025 (S3)"
+      ],
+      "risks_vi": [
+        "Lợi nhuận công ty chứng khoán phụ thuộc mạnh vào thanh khoản và diễn biến thị trường chứng khoán",
+        "Rủi ro tín dụng từ dư nợ cho vay ký quỹ lớn",
+        "Tỷ lệ sở hữu của Techcombank thấp hơn trước nên phần lợi nhuận thuộc ngân hàng mẹ nhỏ hơn tương ứng"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo thường niên không nêu số tiền IPO thu được và tỷ lệ sở hữu trước IPO.",
+        "Ngày niêm yết chính xác không có trong các trích dẫn (chỉ có tháng)."
+      ],
+      "explanation": {
+        "what_happened": "Chứng khoán Techcom (TCBS), công ty con của Techcombank, đã IPO và niêm yết cổ phiếu TCX trên sàn HOSE vào tháng Mười năm 2025.",
+        "meaning": "TCBS bán cổ phiếu mới cho nhà đầu tư bên ngoài để tăng vốn; cổ phiếu của TCBS từ đó được giao dịch công khai trên sàn.",
+        "why_it_matters": "Công ty chứng khoán cho vay ký quỹ dựa trên vốn chủ sở hữu (theo báo cáo, tỷ lệ cho vay ký quỹ trên vốn là 0.99 lần, dưới mức trần 2.0 lần). Vốn lớn hơn nghĩa là có thể cho vay nhiều hơn và thu lãi nhiều hơn.",
+        "affected_factor": "Doanh thu lãi cho vay ký quỹ và phí môi giới của TCBS; lợi nhuận hợp nhất và phần lợi ích cổ đông thiểu số của Techcombank.",
+        "when": "Đã diễn ra trong năm 2025; ảnh hưởng đến kết quả các năm sau.",
+        "confirmed": "Việc IPO, niêm yết vào tháng Mười năm 2025, vốn điều lệ, vốn chủ sở hữu và tỷ lệ sở hữu 79.8% do Techcombank công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Số tiền thu được từ IPO và tốc độ TCBS sử dụng phần vốn mới.",
+        "risks": "Thị trường chứng khoán đi xuống làm giảm giao dịch và tăng rủi ro nợ ký quỹ."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-10",
+          "source_ref": "S1",
+          "note": "IPO and listing on HOSE completed in October 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "TCB_AR2025_EN",
+          "page": 40,
+          "quote": "Following its successful IPO and stock exchange listing in October 2025, TCBS firmly consolidated its position as the securities firm with the largest shareholders’ equity in the market"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "TCB_AR2025_EN",
+          "page": 40,
+          "quote": "In 2025, following successful capital increases through private placements and the IPO, the margin lending-to-equity ratio was maintained at 0.99x, significantly below the regulatory cap of 2.0x set by the State Securities Commission."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "TCB_AR2025_EN",
+          "page": 39,
+          "quote": "Following the successful IPO and listing of TCX shares, TCBS has consolidated its market-leading position with the largest charter capital and shareholders’ equity in the industry, reaching VND 23.1 trillion and VND 44.1 trillion, respectively, as of 31 December 2025."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "TCB_AR2025_EN",
+          "page": 14,
+          "quote": "Techcom Securities (79.8%)"
+        }
+      ]
+    },
+    {
+      "development_id": "TCB-TECHCOM-LIFE",
+      "ticker": "TCB",
+      "name": "Thành lập và ra mắt Bảo hiểm nhân thọ Techcom (Techcom Life)",
+      "kind": "new_segment",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Techcombank thành lập công ty bảo hiểm nhân thọ riêng, Techcom Life (Techcombank sở hữu 80%), được cấp phép và chính thức ra mắt vào tháng Chín năm 2025. Sau giai đoạn thử nghiệm ở một số khu vực, công ty dự kiến triển khai sản phẩm trên hơn 300 chi nhánh Techcombank.",
+      "why_it_matters_vi": "Trước đây ngân hàng chủ yếu thu phí khi bán bảo hiểm của đối tác (bancassurance). Với công ty bảo hiểm riêng, tập đoàn có thể giữ lại cả phần lợi nhuận từ phí bảo hiểm, không chỉ hoa hồng phân phối.",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Ban đầu chi phí thành lập, công nghệ và nhân sự tăng trước khi có doanh thu phí bảo hiểm đáng kể; về dài hạn tạo thêm nguồn thu ngoài lãi cho tập đoàn.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "rolled out across more than 300 Techcombank branches",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "Được cấp phép và ra mắt tháng 9/2025 (S1, S2)",
+        "2026: triển khai trên hơn 300 chi nhánh và ra mắt nhiều sản phẩm mới (S3)"
+      ],
+      "risks_vi": [
+        "Thị trường bảo hiểm nhân thọ Việt Nam đang khó khăn, niềm tin khách hàng thấp",
+        "Chi phí khởi tạo cao, công ty bảo hiểm mới thường lỗ trong những năm đầu",
+        "Rủi ro bán sai sản phẩm qua kênh ngân hàng và rủi ro pháp lý đi kèm"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu vốn điều lệ, số tiền đầu tư hay doanh thu phí của Techcom Life.",
+        "Kế hoạch hơn 300 chi nhánh là mục tiêu cho năm tới, chưa hoàn thành."
+      ],
+      "explanation": {
+        "what_happened": "Techcombank lập công ty bảo hiểm nhân thọ Techcom Life và chính thức ra mắt vào tháng Chín năm 2025.",
+        "meaning": "Ngân hàng tự sở hữu một công ty bảo hiểm thay vì chỉ bán bảo hiểm của công ty khác.",
+        "why_it_matters": "Tập đoàn giữ lại nhiều hơn phần giá trị của mỗi hợp đồng bảo hiểm và có thêm nguồn thu ngoài cho vay, giảm phụ thuộc vào chênh lệch lãi suất.",
+        "affected_factor": "Thu nhập ngoài lãi (phí, phí bảo hiểm) và chi phí hoạt động của tập đoàn.",
+        "when": "Giai đoạn thử nghiệm năm 2025; mở rộng trên hơn 300 chi nhánh theo kế hoạch năm tới.",
+        "confirmed": "Việc cấp phép, ra mắt và tỷ lệ sở hữu 80% do Techcombank công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Quy mô vốn, doanh thu phí và thời điểm công ty có lãi.",
+        "risks": "Thị trường bảo hiểm nhân thọ khó khăn, chi phí khởi đầu cao, rủi ro tư vấn sai."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-09",
+          "source_ref": "S1",
+          "note": "official launch in September 2025 (pilot phase in a few regions)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "TCB_AR2025_EN",
+          "page": 9,
+          "quote": "The official launch of Techcom Life Insurance Joint Stock Company (Techcom Life) in September enabled us to advance our life and health insurance strategy, while our general insurance affiliate, Techcom General Insurance JSC (TCGI), continued to scale."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "TCB_AR2025_EN",
+          "page": 26,
+          "quote": "2025 was also a landmark year for our insurance business, with the licensing and initial operations of Techcom Life - the Bank’s new life insurance subsidiary."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "TCB_AR2025_EN",
+          "page": 48,
+          "quote": "Following a successful pilot phase in few regions in 2025, insurance solutions will be rolled out in a synchronized manner across more than 300 Techcombank branches and distribution channels"
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "TCB_AR2025_EN",
+          "page": 14,
+          "quote": "Techcom Life Insurance (80%)"
+        }
+      ]
+    },
+    {
+      "development_id": "VPB-GPBANK-MANDATORY-TRANSFER",
+      "ticker": "VPB",
+      "name": "Nhận chuyển giao bắt buộc GPBank (nay là Ngân hàng TNHH MTV Kỷ Nguyên Thịnh Vượng)",
+      "kind": "ma_investment",
+      "location": "Hà Nội",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Theo quyết định chuyển giao bắt buộc của Ngân hàng Nhà nước ngày 17/01/2025, VPBank tiếp nhận GPBank, một ngân hàng yếu kém, thành công ty con. Trong năm đầu tái cấu trúc, GPBank đổi thương hiệu, ra mắt nền tảng số và ghi nhận lợi nhuận trước thuế hơn 500 tỷ đồng; huy động khách hàng tăng 48% so với cuối năm 2024.",
+      "why_it_matters_vi": "Một ngân hàng nhận chuyển giao bắt buộc phải bỏ nguồn lực (vốn, nhân sự, công nghệ) để tái cấu trúc ngân hàng yếu kém; đổi lại, thông lệ là được hưởng một số cơ chế hỗ trợ của Nhà nước và có thêm mạng lưới khách hàng. GPBank được định hướng tập trung vào khách hàng doanh nghiệp nhỏ và vừa (SME).",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Kết quả của GPBank được hợp nhất vào VPBank. Nếu tái cấu trúc thành công, GPBank đóng góp thêm thu nhập lãi từ cho vay SME; nếu nợ xấu cũ lớn hơn dự kiến, chi phí dự phòng và chi phí tái cấu trúc có thể làm giảm lợi nhuận tập đoàn.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "quyết định chuyển giao bắt buộc từ NHNN vào ngày 17/01/2025",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "17/01/2025: NHNN quyết định chuyển giao bắt buộc GPBank cho VPBank (S1)",
+        "2025: tái cấu trúc, ra mắt thương hiệu mới và nền tảng GP.DigiPlus (S3)",
+        "2025: lợi nhuận trước thuế hơn 500 tỷ đồng (S2)"
+      ],
+      "risks_vi": [
+        "Chất lượng tài sản cũ của GPBank có thể kém hơn dự kiến, buộc trích lập dự phòng thêm",
+        "Chi phí chuyển đổi hệ thống lõi (core banking) và nhân sự",
+        "Các điều kiện và cơ chế hỗ trợ của phương án chuyển giao không được nêu trong báo cáo"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu chi tiết phương án chuyển giao, cơ chế hỗ trợ hay khoản vốn VPBank bỏ vào GPBank.",
+        "Bảng thông tin công ty con (trang 18) hiển thị vốn điều lệ GPBank là '0 đồng', có thể do lỗi trích xuất bảng; không dùng con số này."
+      ],
+      "explanation": {
+        "what_happened": "Ngân hàng Nhà nước quyết định chuyển giao bắt buộc GPBank cho VPBank ngày 17/01/2025; GPBank trở thành ngân hàng con của VPBank.",
+        "meaning": "Chuyển giao bắt buộc là cách Nhà nước xử lý một ngân hàng yếu kém: giao nó cho một ngân hàng mạnh hơn sở hữu và tái cấu trúc.",
+        "why_it_matters": "VPBank có thêm một ngân hàng con với mạng lưới và khách hàng riêng, nhưng phải gánh việc làm sạch bảng cân đối và hiện đại hóa hệ thống của ngân hàng đó.",
+        "affected_factor": "Thu nhập lãi và chi phí dự phòng hợp nhất; chi phí vận hành và công nghệ trong giai đoạn tái cấu trúc.",
+        "when": "Từ năm 2025; quá trình tái cấu trúc và chuyển đổi core banking còn tiếp diễn.",
+        "confirmed": "Ngày quyết định chuyển giao, kết quả năm đầu (lợi nhuận trước thuế hơn 500 tỷ đồng, huy động tăng 48%) do VPBank công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Chi tiết phương án chuyển giao, quy mô nợ xấu còn lại và lợi ích của các cơ chế hỗ trợ.",
+        "risks": "Nợ xấu cũ, chi phí chuyển đổi hệ thống, cạnh tranh trong phân khúc SME."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-01-17",
+          "source_ref": "S1",
+          "note": "mandatory transfer decided by SBV; restructuring continues"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VPB_AR2025",
+          "page": 12,
+          "quote": "VPBank đã chào đón GPBank chính thức gia nhập hệ sinh thái thông qua quyết định chuyển giao bắt buộc từ NHNN vào ngày 17/01/2025, mở ra dư địa cộng hưởng mới."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VPB_AR2025",
+          "page": 46,
+          "quote": "Lợi nhuận trước thuế đạt hơn 500 tỷ đồng, dư nợ tự thân gấp hơn 2 lần, huy động khách hàng tăng trưởng 48% so với cuối năm 2024, qua đó thể hiện niềm tin của khách hàng và thị trường từng bước được khôi phục."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VPB_AR2025",
+          "page": 46,
+          "quote": "Năm 2025, GPBank chính thức ra mắt bộ nhận diện thương hiệu mới với triết lý “Vì một kỷ nguyên thịnh vượng” và giới thiệu nền tảng ngân hàng số GP.DigiPlus"
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "VPB_AR2025",
+          "page": 46,
+          "quote": "Trên cơ sở đó, GPBank định hướng phát triển phân khúc SME, phát huy hiệu quả năng lực quản trị, nền tảng công nghệ và sự hậu thuẫn từ hệ sinh thái VPBank, từng bước khẳng định vị thế mới trên thị trường."
+        }
+      ]
+    },
+    {
+      "development_id": "VPB-VPBANKS-IPO-LISTING",
+      "ticker": "VPB",
+      "name": "IPO và niêm yết Chứng khoán VPBank (VPBankS) trên HoSE",
+      "kind": "regulatory_milestone",
+      "location": "HoSE (TP. Hồ Chí Minh)",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Công ty con VPBankS hoàn tất IPO trong năm 2025, huy động 12.713 tỷ đồng, và niêm yết gần 1,9 tỷ cổ phiếu trên HoSE. Sau IPO, vốn điều lệ VPBankS là 18.750 tỷ đồng và vốn chủ sở hữu 33.831 tỷ đồng.",
+      "why_it_matters_vi": "Vốn chủ sở hữu lớn hơn cho phép VPBankS mở rộng các mảng cần nhiều vốn như cho vay ký quỹ (margin) và thị trường vốn nợ (DCM), qua đó tăng đóng góp vào lợi nhuận hợp nhất của VPBank.",
+      "affected_factors": [
+        "revenue",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Lợi nhuận VPBankS được hợp nhất theo tỷ lệ sở hữu của VPBank; vốn mới làm tăng khả năng cho vay ký quỹ và đầu tư, nhưng phần lợi nhuận thuộc cổ đông thiểu số cũng tăng.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "IPO của VPBankS trong năm 2025",
+        "source_ref": "S5"
+      },
+      "milestones": [
+        "2025: IPO huy động 12.713 tỷ đồng (S2)",
+        "Niêm yết gần 1,9 tỷ cổ phiếu trên HoSE (S3)",
+        "Mục tiêu dẫn đầu về tổng tài sản và lợi nhuận trước thuế vào năm 2030 (S4)"
+      ],
+      "risks_vi": [
+        "Lợi nhuận công ty chứng khoán phụ thuộc vào thanh khoản và diễn biến thị trường",
+        "Rủi ro tín dụng của dư nợ cho vay ký quỹ",
+        "Mục tiêu năm 2030 chỉ là định hướng của công ty"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tỷ lệ sở hữu của VPBank tại VPBankS sau IPO trong các trích dẫn đã dùng.",
+        "Ngày IPO và ngày niêm yết chính xác không có trong trích dẫn."
+      ],
+      "explanation": {
+        "what_happened": "Công ty chứng khoán con VPBankS bán cổ phiếu ra công chúng lần đầu, thu về 12.713 tỷ đồng, và niêm yết trên HoSE.",
+        "meaning": "VPBankS có thêm vốn từ nhà đầu tư bên ngoài; cổ phiếu VPBankS được giao dịch công khai.",
+        "why_it_matters": "Công ty chứng khoán cho vay ký quỹ và bảo lãnh phát hành dựa trên vốn chủ sở hữu, nên vốn tăng lên 33.831 tỷ đồng mở rộng khả năng kinh doanh.",
+        "affected_factor": "Thu nhập lãi cho vay ký quỹ, phí môi giới và phí thị trường vốn của VPBankS; lợi nhuận hợp nhất của VPBank.",
+        "when": "IPO hoàn tất trong năm 2025; ảnh hưởng đến kết quả các năm sau.",
+        "confirmed": "Số tiền huy động, vốn điều lệ, vốn chủ sở hữu và việc niêm yết do VPBank công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Tốc độ VPBankS sử dụng vốn mới và tỷ lệ sở hữu còn lại của VPBank.",
+        "risks": "Thị trường chứng khoán đi xuống, rủi ro nợ ký quỹ."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025",
+          "source_ref": "S5",
+          "note": "IPO completed and shares listed on HoSE in 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VPB_AR2025",
+          "page": 9,
+          "quote": "VPBankS đã hoàn thành thương vụ IPO kỷ lục với định giá 2,5 tỷ USD, đồng thời niêm yết trên HoSE."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VPB_AR2025",
+          "page": 10,
+          "quote": "Thực hiện thương vụ IPO của VPBankS, huy động 12.713 tỷ đồng."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VPB_AR2025",
+          "page": 45,
+          "quote": "Thương vụ IPO lớn nhất của một công ty chứng khoán tại Việt Nam đã giúp VPBankS nâng vốn điều lệ lên 18.750 tỷ đồng và đưa vốn chủ sở hữu lên 33.831 tỷ đồng, thuộc nhóm dẫn đầu toàn ngành. Thương vụ IPO và niêm yết gần 1,9 tỷ cổ phiếu"
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "VPB_AR2025",
+          "page": 46,
+          "quote": "hướng đếnvị trí dẫn đầu về tổng tài sản và lợi nhuận trước thuế vào năm 2030."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "VPB_AR2025",
+          "page": 12,
+          "quote": "Bên cạnh đó, việc hoàn tất thành công IPO của VPBankS trong năm 2025 không chỉ củng cố nền tảng vốn thông qua việc huy động"
+        }
+      ]
+    },
+    {
+      "development_id": "BID-PRIVATE-PLACEMENT-2025",
+      "ticker": "BID",
+      "name": "Tăng vốn điều lệ qua chào bán cổ phiếu riêng lẻ năm 2025",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 05/03/2025, BIDV hoàn thành tăng vốn điều lệ qua phát hành cổ phiếu riêng lẻ cho 04 nhà đầu tư nước ngoài và 01 nhà đầu tư trong nước, giá chào bán 38.800 đồng/cổ phần. Vốn điều lệ tăng thêm 1.238.466.490.000 đồng, lên 70.213.619.170.000 đồng.",
+      "why_it_matters_vi": "Với ngân hàng, vốn chủ sở hữu quyết định quy mô cho vay tối đa thông qua các tỷ lệ an toàn vốn. Phát hành cổ phiếu mới với giá cao hơn mệnh giá bổ sung vốn để BIDV tiếp tục tăng dư nợ tín dụng.",
+      "affected_factors": [
+        "revenue",
+        "competitive_position"
+      ],
+      "effect_vi": "Vốn tăng cho phép mở rộng cho vay và thu nhập lãi; đồng thời số cổ phiếu tăng làm lợi nhuận được chia cho nhiều cổ phiếu hơn (pha loãng).",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "05/03/2025 Hoàn thành tăng vốn điều lệ",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "07/01/2025: Nghị quyết HĐQT số 31/NQ-BIDV về chào bán riêng lẻ (S4)",
+        "05/03/2025: hoàn thành tăng vốn (S1)"
+      ],
+      "risks_vi": [
+        "Pha loãng lợi nhuận trên mỗi cổ phiếu",
+        "Phần vốn tăng thêm nhỏ so với nhu cầu vốn để tăng trưởng tín dụng nhanh",
+        "Cổ phiếu phát hành riêng lẻ bị hạn chế chuyển nhượng một thời gian"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu tổng số tiền thu được (bao gồm thặng dư vốn) trong các trích dẫn đã dùng.",
+        "Kế hoạch tăng vốn tiếp theo trong giai đoạn chiến lược tới không được tìm thấy trong báo cáo này."
+      ],
+      "explanation": {
+        "what_happened": "BIDV bán thêm cổ phiếu mới cho 05 nhà đầu tư tài chính với giá 38.800 đồng/cổ phần và hoàn tất vào ngày 05/03/2025.",
+        "meaning": "Ngân hàng nhận thêm tiền từ cổ đông mới, làm tăng vốn tự có.",
+        "why_it_matters": "Ngân hàng chỉ được cho vay trong giới hạn tỷ lệ an toàn vốn; có thêm vốn thì có thêm dư địa cho vay để tạo thu nhập lãi.",
+        "affected_factor": "Quy mô tín dụng và thu nhập lãi; số lượng cổ phiếu lưu hành.",
+        "when": "Đã hoàn thành năm 2025.",
+        "confirmed": "Số vốn tăng thêm, vốn điều lệ mới, giá chào bán và ngày hoàn thành do BIDV công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Các đợt tăng vốn tiếp theo và tốc độ tăng trưởng tín dụng thực tế.",
+        "risks": "Pha loãng cổ phiếu; nhu cầu vốn có thể vẫn lớn hơn phần vốn bổ sung."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025-01-07",
+          "source_ref": "S4",
+          "note": "BoD resolution 31/NQ-BIDV on the private placement"
+        },
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-03-05",
+          "source_ref": "S1"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "BID_AR2025",
+          "page": 13,
+          "quote": "05/03/2025 Hoàn thành tăng vốn điều lệ thông qua phát hành cổ phiếu riêng lẻ cho nhà đầu tư"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "BID_AR2025",
+          "page": 40,
+          "quote": "Trong năm 2025, vốn điều lệ của BIDV tăng thêm 1.238.466.490.000 đồng thông qua chào bán riêng lẻ cho các nhà đầu tư tài chính, nâng tổng số vốn điều lệ lên 70.213.619.170.000 đồng."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "BID_AR2025",
+          "page": 40,
+          "quote": "Chào bán riêng lẻ cho 04 nhà đầu tư nước ngoài và 01 nhà đầu tư trong nước (giá chào bán: 38.800 đồng/cổ phần)"
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "BID_AR2025",
+          "page": 39,
+          "quote": "Nhà đầu tư tham gia mua cổ phiếu riêng lẻ theo Nghị quyết Hội đồng Quản trị số 31/NQ-BIDV ngày 07/01/2025"
+        }
+      ]
+    },
+    {
+      "development_id": "CTG-STOCK-DIVIDEND-CAPITAL-INCREASE",
+      "ticker": "CTG",
+      "name": "Tăng vốn điều lệ từ 53.700 lên 77.670 tỷ đồng qua chia cổ tức bằng cổ phiếu",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "VietinBank chia cổ tức bằng cổ phiếu tỷ lệ 44.6% (kèm 4.5% bằng tiền) từ lợi nhuận giữ lại của nhiều năm, nâng vốn điều lệ từ 53.700 tỷ đồng lên 77.670 tỷ đồng. Ủy ban Chứng khoán Nhà nước xác nhận đã nhận báo cáo kết quả phát hành vào tháng Mười Hai năm 2025; giấy phép ngày 14 tháng Một năm 2026 ghi vốn điều lệ 77.669.446 triệu đồng.",
+      "why_it_matters_vi": "Chia cổ tức bằng cổ phiếu không mang tiền mới vào ngân hàng, nhưng chuyển lợi nhuận giữ lại thành vốn điều lệ. Vốn điều lệ cao hơn nâng giới hạn cho vay đối với một khách hàng và củng cố vốn cấp 1, giúp VietinBank tiếp tục tăng dư nợ tín dụng.",
+      "affected_factors": [
+        "revenue",
+        "competitive_position"
+      ],
+      "effect_vi": "Không làm thay đổi tổng vốn chủ sở hữu ngay lập tức; số cổ phiếu tăng mạnh nên lợi nhuận trên mỗi cổ phiếu (EPS) tính trên số cổ phiếu lớn hơn. Dư địa cho vay rộng hơn có thể giúp tăng thu nhập lãi về sau.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "On 26 December 2025, the Bank received Notification No. 9303/UBCK-QLCB",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "18/04/2025: ĐHĐCĐ thông qua Nghị quyết số 29/NQ-ĐHĐCĐ (S3)",
+        "17/10/2025: Nghị quyết HĐQT số 410 về phát hành (S3)",
+        "26/12/2025: UBCKNN xác nhận nhận báo cáo kết quả phát hành (S3)",
+        "14/01/2026: giấy phép cập nhật vốn điều lệ (S4)"
+      ],
+      "risks_vi": [
+        "Cổ đông Nhà nước sở hữu phần lớn cổ phần, nên các đợt tăng vốn tiếp theo phụ thuộc vào phê duyệt của cơ quan Nhà nước",
+        "Số cổ phiếu tăng làm EPS giảm nếu lợi nhuận không tăng tương ứng",
+        "Chia cổ tức bằng cổ phiếu không bổ sung tiền mặt cho ngân hàng"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu kế hoạch tăng vốn tiếp theo đã được phê duyệt."
+      ],
+      "explanation": {
+        "what_happened": "VietinBank phát hành thêm cổ phiếu để trả cổ tức (tỷ lệ 44.6%), nâng vốn điều lệ từ 53.700 tỷ lên 77.670 tỷ đồng.",
+        "meaning": "Lợi nhuận đã tích lũy của ngân hàng được chuyển thành vốn điều lệ; cổ đông nhận thêm cổ phiếu thay vì tiền.",
+        "why_it_matters": "Vốn điều lệ là nền cho các giới hạn an toàn của ngân hàng; vốn lớn hơn cho phép cho vay nhiều hơn và cho vay các khách hàng lớn hơn.",
+        "affected_factor": "Quy mô tín dụng, thu nhập lãi và số lượng cổ phiếu lưu hành.",
+        "when": "Hoàn tất cuối năm 2025; giấy phép cập nhật vốn điều lệ ngày 14 tháng Một năm 2026.",
+        "confirmed": "Tỷ lệ chia cổ tức, vốn điều lệ trước và sau, các nghị quyết và thông báo của UBCKNN do VietinBank nêu trong báo cáo thường niên 2025 và thuyết minh báo cáo tài chính.",
+        "uncertain": "Các đợt tăng vốn tiếp theo và tốc độ tăng trưởng tín dụng.",
+        "risks": "Phụ thuộc phê duyệt của Nhà nước; pha loãng EPS; không có tiền mới."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025-04-18",
+          "source_ref": "S3",
+          "note": "AGM resolution No. 29/NQ-ĐHĐCĐ"
+        },
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-12-26",
+          "source_ref": "S3",
+          "note": "SSC notification on the share issuance result"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "CTG_AR2025_EN",
+          "page": 13,
+          "quote": "Remarkably, VietinBank successfully increased the charter capital from VND 53,700 billion to VND 77,670 billion, consolidating the Bank’s robust financial buffer for the long term."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "CTG_AR2025_EN",
+          "page": 4,
+          "quote": "In 2025, the Bank implemented a profit distribution with a reasonable dividend payout in both cash and shares (4.5% in cash and 44.6% in shares, respectively), thereby ensuring shareholders’ interests and strengthening the Bank’s financial capacity for long-term growth."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "CTG_AR2025_EN",
+          "page": 163,
+          "quote": "According to Resolution No. 29/NQ-ĐHĐCĐ dated 18 April 2025 of the 2025 Annual General Meeting of Shareholders and Resolution No. 410/NQ-HĐQT-NHCT-VPHĐQT1 dated 17 October 2025 of the Board of Directors, the Bank has increased its charter capital by issuing shares to pay dividends from undistributed earnings. On 26 December 2025, the Bank received Notification No. 9303/UBCK-QLCB from the State Securities Commission regarding the receipting of the reporting documents on the share issuance result for dividend payment by the Bank."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "CTG_AR2025_EN",
+          "page": 141,
+          "quote": "In accordance with the latest Establishment and Operation Licence dated 14 January 2026, the Bank’s charter capital is VND 77,669,446 million."
+        }
+      ]
+    },
+    {
+      "development_id": "MBB-CHARTER-CAPITAL-INCREASE-2026",
+      "ticker": "MBB",
+      "name": "Kế hoạch tăng vốn điều lệ năm 2026 (lên khoảng 102 nghìn tỷ đồng)",
+      "kind": "other",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Đại hội đồng cổ đông thường niên 2026 của MB thông qua kế hoạch tăng vốn điều lệ năm 2026 (88.6412% số phiếu có mặt tán thành) và ủy quyền cho HĐQT triển khai. Theo phần thảo luận, vốn điều lệ dự kiến tăng lên khoảng 102 nghìn tỷ đồng.",
+      "why_it_matters_vi": "Vốn điều lệ và vốn tự có quyết định giới hạn cho vay và các tỷ lệ an toàn vốn của ngân hàng. MB đặt mục tiêu tăng trưởng tín dụng cao, nên cần thêm vốn để duy trì tỷ lệ an toàn khi dư nợ tăng.",
+      "affected_factors": [
+        "revenue",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu hoàn tất, vốn lớn hơn cho phép MB tăng dư nợ và thu nhập lãi; số cổ phiếu tăng có thể làm pha loãng lợi nhuận trên mỗi cổ phiếu.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "Charter Capital increase plan in 2026",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "18/04/2026: ĐHĐCĐ thông qua kế hoạch tăng vốn (S1)",
+        "Triển khai trong năm 2026 theo ủy quyền cho HĐQT (S1)"
+      ],
+      "risks_vi": [
+        "Cần phê duyệt của cơ quan quản lý trước khi phát hành",
+        "Pha loãng lợi nhuận trên mỗi cổ phiếu",
+        "Hình thức tăng vốn (cổ tức bằng cổ phiếu, phát hành mới) không nêu trong trích dẫn"
+      ],
+      "uncertainties_vi": [
+        "Biên bản không nêu hình thức, giá phát hành và tiến độ cụ thể; con số khoảng 102 nghìn tỷ đồng đến từ phần thảo luận, không phải nội dung nghị quyết.",
+        "Báo cáo thường niên 2025 của MB không tải được (trang mbbank.com.vn từ chối truy cập tự động) nên không đối chiếu được."
+      ],
+      "explanation": {
+        "what_happened": "Cổ đông MB biểu quyết thông qua kế hoạch tăng vốn điều lệ năm 2026 tại đại hội thường niên.",
+        "meaning": "Ngân hàng được phép phát hành thêm cổ phiếu để tăng vốn điều lệ, dự kiến lên khoảng 102 nghìn tỷ đồng.",
+        "why_it_matters": "Vốn là giới hạn cho tốc độ cho vay của ngân hàng; có thêm vốn thì MB có thể cho vay nhiều hơn mà vẫn đáp ứng tỷ lệ an toàn.",
+        "affected_factor": "Quy mô tín dụng, thu nhập lãi và số lượng cổ phiếu.",
+        "when": "Kế hoạch cho năm 2026; mới ở bước được cổ đông phê duyệt.",
+        "confirmed": "Việc đại hội thông qua kế hoạch (88.6412% phiếu tán thành) ghi trong biên bản đại hội do MB ký số.",
+        "uncertain": "Hình thức, thời điểm phát hành và việc được cơ quan quản lý chấp thuận.",
+        "risks": "Chậm phê duyệt, pha loãng cổ phiếu."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2026-04-18",
+          "source_ref": "S1",
+          "note": "approved by the 2026 AGM; issuance not yet done"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MBB_AGM2026_MINUTES",
+          "page": 5,
+          "quote": "Approve the Charter Capital increase plan in 2026 and the authorization and assignment to the BOD"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "MBB_AGM2026_MINUTES",
+          "page": 5,
+          "quote": "The number of votes for was 4,866,941,903 votes, accounting for 88.6412% of the total votes cast by shareholders present"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "MBB_AGM2026_MINUTES",
+          "page": 9,
+          "quote": "Regarding the plan to increase charter capital submitted to the General Shareholders Meeting, raising its charter capital to approximately VND 102 trillion is expected to be helpful to MB."
+        }
+      ]
+    },
+    {
+      "development_id": "MBB-MANDATORY-TRANSFER-PLAN",
+      "ticker": "MBB",
+      "name": "Triển khai phương án nhận chuyển giao bắt buộc (ưu đãi tăng trưởng tín dụng)",
+      "kind": "regulatory_milestone",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Tại đại hội cổ đông, MB cho biết ngân hàng đặt mục tiêu tăng trưởng thông qua việc thực hiện Phương án chuyển giao bắt buộc, gắn với mức tăng trưởng tín dụng 35% trong 04 năm.",
+      "why_it_matters_vi": "Ngân hàng nhận chuyển giao bắt buộc một ngân hàng yếu kém thường được hưởng cơ chế hỗ trợ như hạn mức tăng trưởng tín dụng cao hơn. Hạn mức tín dụng lớn hơn cho phép MB cho vay nhiều hơn, tức là tăng thu nhập lãi.",
+      "affected_factors": [
+        "revenue",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Dư nợ tăng nhanh hơn mặt bằng chung có thể làm tăng thu nhập lãi; đồng thời MB phải gánh chi phí tái cấu trúc ngân hàng được chuyển giao và rủi ro tín dụng của dư nợ tăng nhanh.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "credit growth of 35o/o over 04 years",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2026: trình bày tại ĐHĐCĐ thường niên 2026 (S1)"
+      ],
+      "risks_vi": [
+        "Tín dụng tăng nhanh có thể làm tăng nợ xấu",
+        "Chi phí và rủi ro tái cấu trúc ngân hàng được chuyển giao",
+        "Cách diễn giải con số 35% (mỗi năm hay cả giai đoạn) chưa rõ từ biên bản"
+      ],
+      "uncertainties_vi": [
+        "Biên bản không nêu tên ngân hàng được chuyển giao; theo thông tin công khai đó là MBV (trước đây là OceanBank), nhưng điều này chưa được xác minh trong gói bằng chứng này.",
+        "Văn bản bị lỗi nhận dạng ký tự ('35o/o'); con số 35% cần đối chiếu với bản tiếng Việt.",
+        "Báo cáo thường niên 2025 không tải được nên không có ngày chuyển giao và số liệu của ngân hàng con."
+      ],
+      "explanation": {
+        "what_happened": "MB cho cổ đông biết ngân hàng đang thực hiện Phương án chuyển giao bắt buộc, gắn với mức tăng trưởng tín dụng 35% trong 04 năm.",
+        "meaning": "Chuyển giao bắt buộc là việc Nhà nước giao một ngân hàng yếu kém cho ngân hàng mạnh hơn tái cấu trúc; đổi lại ngân hàng nhận có thể được hưởng các ưu đãi.",
+        "why_it_matters": "Ở Việt Nam, Ngân hàng Nhà nước giới hạn tốc độ tăng dư nợ của từng ngân hàng; hạn mức cao hơn là lợi thế cạnh tranh trực tiếp về quy mô cho vay.",
+        "affected_factor": "Tốc độ tăng dư nợ, thu nhập lãi và chi phí dự phòng.",
+        "when": "Giai đoạn 04 năm theo phương án; thời điểm bắt đầu không có trong trích dẫn.",
+        "confirmed": "Việc MB thực hiện phương án và con số tăng trưởng tín dụng được nêu trong biên bản đại hội cổ đông thường niên do MB ký số.",
+        "uncertain": "Tên ngân hàng được chuyển giao, thời điểm bắt đầu, nghĩa chính xác của con số 35%.",
+        "risks": "Nợ xấu do tăng trưởng nhanh, chi phí tái cấu trúc."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2026-04-18",
+          "source_ref": "S1",
+          "note": "plan under implementation as stated at the 2026 AGM; start date of the transfer not in this document"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "MBB_AGM2026_MINUTES",
+          "page": 9,
+          "quote": "the Bank aims to achieve growth targets through the implementation of the Mandatory Transfer Plan (credit growth of 35o/o over 04 years)"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "ticker": "TCB",
+      "outcome": "FOUND",
+      "documents": [
+        "TCB_AR2025_EN"
+      ],
+      "note": "FY2025 annual report (English): CEO / chairman letters, milestones p18, management report p24-29, subsidiaries p39-48 searched for IPO, subsidiaries, insurance, licences, capital, acquisitions. MobiFone Digital Payment JSC (MDP) partnership (p18) not included: no figures or status beyond establishment."
+    },
+    {
+      "ticker": "VPB",
+      "outcome": "FOUND",
+      "documents": [
+        "VPB_AR2025"
+      ],
+      "note": "FY2025 annual report (Vietnamese, bank-signed disclosure copy): chairman letter p5-6, history p9-10, overview p12, subsidiaries p18, investments and subsidiaries p45-49 searched for GPBank, IPO, SMBC, capital increases, subsidiaries. SMBC 15% placement and FE CREDIT 49% sale are pre-2025 history and were not added; OPES capital increase to 1.900 tỷ (p49) judged minor."
+    },
+    {
+      "ticker": "BID",
+      "outcome": "FOUND",
+      "documents": [
+        "BID_AR2025"
+      ],
+      "note": "FY2025 annual report (97 pages, Vietnamese): messages p7-8, history p13, organisation p15-17, strategy 2026-2030 p25-26, subsidiaries p36-38, capital changes p39-40 searched for capital raises, transfers of weak banks, subsidiaries, strategic shareholders, listings. No mandatory transfer, new subsidiary or listing in 2025 found; the 2026-2030 strategy has no quantified project and was not added. 2026 AGM documents not searched."
+    },
+    {
+      "ticker": "CTG",
+      "outcome": "FOUND",
+      "documents": [
+        "CTG_AR2025_EN"
+      ],
+      "note": "FY2025 annual report (English, 2025 file from investor.vietinbank.vn): chairman letter p4, history p8-9, highlights p11-13, subsidiaries p59-62, shares p64-66, governance p87, FS notes p141 / p163 searched for mandatory transfers, capital increases, strategic shareholders, new subsidiaries, licences. No mandatory transfer or new subsidiary found; IFC / sandbox opportunities (p13) are general statements and were not added. 2026 AGM documents not searched."
+    },
+    {
+      "ticker": "MBB",
+      "outcome": "FOUND",
+      "documents": [
+        "MBB_AGM2026_MINUTES"
+      ],
+      "note": "FY2025 annual report NOT obtained (mbbank.com.vn returns 403 to automated access; no other official copy found quickly). Only the 2026 AGM minutes (English, OCR text, 10 pages) were searched: resolutions p4-5 and discussion appendix p9. Digital-asset services and the new FDI division (p9) are intentions without figures and were not added."
+    }
+  ],
+  "not_completed": [
+    {
+      "ticker": "VCB",
+      "reason": "No official copy of the FY2025 annual report or the 2026 AGM documents could be obtained quickly: vietcombank.com.vn investor pages gave a 404 / no document links, and searches found only the 2024 report and press articles. Press reports (not primary sources, not used) mention a 2026 AGM plan to issue about 1 billion shares and to set up a subsidiary bank at the Vietnam International Financial Centre; these need the official AGM resolution."
+    }
+  ]
+}

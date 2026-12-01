@@ -1,0 +1,127 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-25",
+ "method": "statement_autocheck.py (text layer, CONFIRMED only) restricted to the new bank line net_interest_income; completes the second income line of STB (profit + net interest income).",
+ "line_checks": [
+  {
+   "ticker": "HDB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_interest_income",
+   "document_id": "HDB_AFS2025_r3",
+   "pdf_page": 105,
+   "line": "I. Net interest income 34,746,190 30,857,076",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "HDB-2025-income_statement-net_interest_income-auto",
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125k.json"
+  },
+  {
+   "ticker": "HDB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_interest_income",
+   "document_id": "HDB_AFS2025_r3",
+   "pdf_page": 105,
+   "line": "I. Net interest income 34,746,190 30,857,076",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "HDB-2024-income_statement-net_interest_income-auto",
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125k.json"
+  },
+  {
+   "ticker": "SHB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_interest_income",
+   "document_id": "SHB_AR2025_EN_r2",
+   "pdf_page": 190,
+   "line": "I. Net interest income 20,214,917 21,255,802",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "SHB-2025-income_statement-net_interest_income-auto",
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125k.json"
+  },
+  {
+   "ticker": "STB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_interest_income",
+   "document_id": "STB_AR2025_EN_r2",
+   "pdf_page": 93,
+   "line": "I Net interest income 26,680,618 24,531,698",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "STB-2025-income_statement-net_interest_income-auto",
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125k.json"
+  },
+  {
+   "ticker": "STB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_interest_income",
+   "document_id": "STB_AR2025_EN_r2",
+   "pdf_page": 93,
+   "line": "I Net interest income 26,680,618 24,531,698",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "STB-2024-income_statement-net_interest_income-auto",
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125k.json"
+  }
+ ]
+}

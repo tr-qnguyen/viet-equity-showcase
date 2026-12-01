@@ -1,0 +1,34 @@
+{
+ "schema": "annual-reconciliation-1",
+ "checked": "2026-11-24",
+ "ticker": "VHM",
+ "status": "MISMATCH_CONFIRMED_BY_TWO_OFFICIAL_SOURCES",
+ "production_fy2025_million_vnd": {
+  "total_assets": 794704311.0,
+  "liabilities": 545487604.0,
+  "owners_equity": 249216707.0
+ },
+ "official_sources": [
+  {
+   "document": "VHM_AR2025_EN.pdf",
+   "pages": "89-93",
+   "statement": "audited consolidated, 31/12/2025",
+   "total_assets_million_vnd": 787857267,
+   "note": "read earlier (evidence/statement_checks_r2.json)"
+  },
+  {
+   "document": "VHM_consolidated_Q1_2026_r5.pdf",
+   "sha256": "4a0929ed9565c637272ee852e47c476dd3586a4d837cf9220f904900a8af3b7c",
+   "pdf_page": 7,
+   "statement": "consolidated interim balance sheet at 31/03/2026, comparative column 31/12/2025 labelled 'Trình bày lại'",
+   "total_assets_million_vnd": 787857267,
+   "current_assets_million_vnd": 496890087,
+   "non_current_assets_million_vnd": 290967180,
+   "read_by": "rendered page image (rotated scan), identity 496,890,087 + 290,967,180 = 787,857,267 holds",
+   "audit_status": "unaudited Q1 report"
+  }
+ ],
+ "difference_million_vnd": 6847044,
+ "conclusion": "The audited annual report and the restated 31/12/2025 comparative agree on 787,857,267; production (VCI) is 6,847,044 higher in assets and liabilities with equal equity. The restatement label does not explain it, because the restated total equals the originally audited total. Production is NOT corrected here (owner rule); treat VHM FY2025 assets, liabilities and the ratios built on them as UNVERIFIED against the audited statements.",
+ "open": "cause inside the VCI figure unknown; the audited annual statements are scans (VHM_consolidated_audited_FY2025_r5.pdf, 220 pages) and were not re-read page by page"
+}

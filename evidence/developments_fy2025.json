@@ -1,0 +1,422 @@
+{
+  "pack_id": "developments_fy2025_v1",
+  "prepared_at": "2026-11-22",
+  "prepared_by": "claude-code (owner review pending)",
+  "scope_note": "Developments found in the FY2025 annual reports of HPG, VNM and FPT only (the documents of evidence/official_fy2025.json). Exchange disclosures, AGM documents and later announcements were NOT searched: a development announced elsewhere may be missing, and statuses are as of each report. SSI and TCB documents were not reviewed for developments. Page numbers are PDF page indexes, as in official_fy2025.json.",
+  "documents_from": ["evidence/official_fy2025.json"],
+  "developments": [
+    {
+      "development_id": "HPG-DQ2-STEEL-COMPLEX",
+      "ticker": "HPG",
+      "name": "Khu liên hợp gang thép Hòa Phát Dung Quất 2",
+      "kind": "factory_capacity",
+      "location": "Dung Quất (Quảng Ngãi)",
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Khu liên hợp sản xuất thép cuộn cán nóng (HRC) thứ hai của Hòa Phát tại Dung Quất, khởi công quý 1/2022. Lò cao số 2 đi vào hoạt động vào tháng Chín năm 2025, được công ty mô tả là hoàn thành dự án.",
+      "why_it_matters_vi": "Thép là mảng chiếm phần lớn doanh thu và lợi nhuận của Hòa Phát. Công suất mới giúp công ty bán nhiều thép cuộn cán nóng hơn, loại thép trước đây Việt Nam phải nhập khẩu một phần.",
+      "affected_factors": ["revenue", "capacity", "costs", "capex", "competitive_position"],
+      "effect_vi": "Sản lượng bán tăng có thể làm tăng doanh thu; chi phí khấu hao và lãi vay của khoản đầu tư lớn cũng tăng, nên lợi nhuận phụ thuộc vào chênh lệch giữa giá thép và giá nguyên liệu (quặng sắt, than cốc).",
+      "investment": {"value_text": "VND 85,000 billion (total estimated investment)", "source_ref": "S1"},
+      "capacity": {"value_text": "5.6 million tons of HRC per year", "source_ref": "S1"},
+      "timeline": {"value_text": "Sept - 2025: blast furnace No. 2 commenced operation", "source_ref": "S2"},
+      "milestones": ["Q1/2022: khởi công (S1)", "Tháng 9/2025: lò cao số 2 hoạt động (S2)", "2026: kế hoạch vận hành ổn định giai đoạn 1 và tiếp tục đầu tư hoàn thiện giai đoạn 2 (S3)"],
+      "risks_vi": ["Giá thép cuộn cán nóng giảm hoặc thép nhập khẩu giá rẻ cạnh tranh", "Giá quặng sắt, than cốc tăng làm giảm biên lợi nhuận", "Vận hành lò cao mới chưa đạt công suất thiết kế"],
+      "uncertainties_vi": ["Báo cáo nêu công suất 5.6 triệu tấn HRC/năm (tr. 19) và 6 triệu tấn thép/năm (tr. 66): hai con số dùng phạm vi khác nhau.", "Báo cáo vừa mô tả dự án đã hoàn thành (tr. 19) vừa đặt kế hoạch 2026 'tiếp tục đầu tư để hoàn thành giai đoạn 2' (tr. 41): phạm vi còn lại của giai đoạn 2 chưa rõ."],
+      "explanation": {
+        "what_happened": "Hòa Phát đưa lò cao số 2 của khu liên hợp Dung Quất 2 vào hoạt động vào tháng Chín năm 2025.",
+        "meaning": "Lò cao là nơi luyện quặng sắt thành gang để làm thép; có thêm lò cao nghĩa là công ty sản xuất được nhiều thép hơn.",
+        "why_it_matters": "Thép là nguồn thu chính của Hòa Phát, nên công suất thép là yếu tố quyết định quy mô doanh thu những năm tới.",
+        "affected_factor": "Sản lượng và doanh thu thép cuộn cán nóng; chi phí khấu hao và lãi vay của dự án.",
+        "when": "Khi khu liên hợp vận hành đủ cả năm; công ty đặt kế hoạch vận hành ổn định giai đoạn 1.",
+        "confirmed": "Ngày khởi công, tổng vốn ước tính và việc lò cao số 2 hoạt động do chính công ty công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Phạm vi còn lại của giai đoạn 2 và mức công suất thực tế đạt được.",
+        "risks": "Giá thép, giá nguyên liệu và cạnh tranh từ thép nhập khẩu."
+      },
+      "status_history": [
+        {"status": "UNDER_CONSTRUCTION", "effective_date": "2022", "source_ref": "S1", "note": "Q1/2022: project commenced"},
+        {"status": "OPERATIONAL", "effective_date": "2025-09", "source_ref": "S2", "note": "blast furnace No. 2 in operation; see uncertainty on Phase 2"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "HPG_AR2025_EN", "page": 19, "quote": "Q1/2022 Hoa Phat Dung Quat 2 Steel Integrated Complex Project was commenced, with a capacity of 5.6 million tons of HRC per year and a total estimated investment of VND 85,000 billion."},
+        {"source_ref": "S2", "document_id": "HPG_AR2025_EN", "page": 19, "quote": "Sept - 2025 Blast furnace No. 2 of the Dung Quat 2 project commenced operation, marking the completion of the Hoa Phat Dung Quat Steel Integrated Complex No.2 Project."},
+        {"source_ref": "S3", "document_id": "HPG_AR2025_EN", "page": 41, "quote": "Stable operation of Phase 1 of the Hoa Phat Dung Quat 2 Steel Integrated Complex project and continued investment to complete Phase 2 of this project"},
+        {"source_ref": "S4", "document_id": "HPG_AR2025_EN", "page": 66, "quote": "The project, launched in Q1/2022, covers an area of 280 hectares with a total investment of approximately VND 85,000 billion. Its designed capacity reaches 6 million tons of steel per year"}
+      ]
+    },
+    {
+      "development_id": "HPG-DQ-RAIL-SPECIAL-STEEL",
+      "ticker": "HPG",
+      "name": "Nhà máy sản xuất ray đường sắt và thép đặc biệt Hòa Phát Dung Quất",
+      "kind": "factory_capacity",
+      "location": "Dung Quất (Quảng Ngãi)",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Nhà máy sản xuất ray đường sắt và thép đặc biệt, khởi công ngày 19 tháng Mười Hai năm 2025, tổng vốn hơn 10.000 tỷ đồng.",
+      "why_it_matters_vi": "Đây là sản phẩm mới, nhắm vào nhu cầu ray cho các dự án đường sắt trọng điểm của Việt Nam; nếu thành công, Hòa Phát có thêm một dòng sản phẩm giá trị cao ngoài thép xây dựng và thép cuộn.",
+      "affected_factors": ["revenue", "capex", "competitive_position"],
+      "effect_vi": "Trong giai đoạn xây dựng, dự án làm tăng chi đầu tư; doanh thu chỉ đến khi nhà máy sản xuất và bán được ray.",
+      "investment": {"value_text": "over VND 10,000 billion", "source_ref": "S1"},
+      "capacity": {"value_text": "700,000 tons per year (designed)", "source_ref": "S1"},
+      "timeline": {"value_text": "The first high-speed rail product is expected to be produced in 2027", "source_ref": "S2"},
+      "milestones": ["Khởi công cuối năm 2025 (S1)", "Sản phẩm ray cao tốc đầu tiên dự kiến năm 2027 (S2)"],
+      "risks_vi": ["Tiến độ các dự án đường sắt của Nhà nước (nhu cầu chính của sản phẩm)", "Sản phẩm phải đạt tiêu chuẩn kỹ thuật quốc tế để được dùng", "Chậm tiến độ xây dựng nhà máy"],
+      "uncertainties_vi": ["Chưa có thông tin về hợp đồng bán ray đã ký."],
+      "explanation": {
+        "what_happened": "Hòa Phát khởi công nhà máy ray đường sắt và thép đặc biệt tại Dung Quất vào cuối năm 2025.",
+        "meaning": "Công ty bắt đầu làm một sản phẩm mới: thanh ray cho đường sắt, kể cả đường sắt tốc độ cao.",
+        "why_it_matters": "Nếu các dự án đường sắt lớn được triển khai, đây có thể là nguồn doanh thu mới, ít phụ thuộc vào chu kỳ giá thép xây dựng.",
+        "affected_factor": "Chi đầu tư trong thời gian xây dựng; doanh thu mới khi nhà máy hoạt động.",
+        "when": "Công ty dự kiến có sản phẩm đầu tiên năm 2027.",
+        "confirmed": "Việc khởi công, tổng vốn và công suất thiết kế do công ty công bố.",
+        "uncertain": "Khách hàng, hợp đồng và thời điểm các dự án đường sắt cần ray.",
+        "risks": "Dự án đường sắt bị lùi, yêu cầu kỹ thuật khắt khe, chậm xây dựng."
+      },
+      "status_history": [
+        {"status": "UNDER_CONSTRUCTION", "effective_date": "2025-12-19", "source_ref": "S1"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "HPG_AR2025_EN", "page": 44, "quote": "On December 19, 2025, Hoa Phat commenced construction of the Hoa Phat Dung Quat Rail and Special Steel Production Plant with a total investment of over VND 10,000 billion and a designed capacity of 700,000 tons per year."},
+        {"source_ref": "S2", "document_id": "HPG_AR2025_EN", "page": 19, "quote": "The first high-speed rail product is expected to be produced in 2027"}
+      ]
+    },
+    {
+      "development_id": "HPG-PHU-YEN-STEEL",
+      "ticker": "HPG",
+      "name": "Khu liên hợp sản xuất gang thép Hòa Phát Phú Yên",
+      "kind": "factory_capacity",
+      "location": "Đắk Lắk (tỉnh Phú Yên cũ)",
+      "priority": "HIGH",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Hòa Phát khởi động ba dự án tại Đắk Lắk với tổng vốn 120.000 tỷ đồng, trọng tâm là khu liên hợp gang thép Phú Yên công suất 6 triệu tấn/năm.",
+      "why_it_matters_vi": "Theo công ty, khi hoàn thành, tổng công suất thép của Hòa Phát lên 22 triệu tấn/năm. Đây là động lực tăng trưởng dài hạn nhưng cũng là khoản đầu tư rất lớn.",
+      "affected_factors": ["capacity", "capex", "debt", "revenue"],
+      "effect_vi": "Nhiều năm chi đầu tư lớn (có thể kéo theo nợ vay tăng) trước khi có doanh thu; lợi ích phụ thuộc vào nhu cầu thép khi dự án xong.",
+      "investment": {"value_text": "VND 120,000 billion (three projects in Dak Lak combined)", "source_ref": "S1"},
+      "capacity": {"value_text": "6 million tons/year", "source_ref": "S1"},
+      "timeline": null,
+      "milestones": ["Năm 2025: khởi động ba dự án tại Đắk Lắk (S1)"],
+      "risks_vi": ["Thu xếp vốn cho khoản đầu tư rất lớn", "Cung thép trong nước có thể vượt cầu khi công suất mới đi vào hoạt động", "Tiến độ thủ tục và xây dựng"],
+      "uncertainties_vi": ["Số 120.000 tỷ đồng là tổng của ba dự án, không riêng khu liên hợp.", "Báo cáo không nêu thời điểm dự kiến hoàn thành.", "'Launched' có thể là khởi công hoặc công bố: trạng thái ghi ở mức Đã công bố."],
+      "explanation": {
+        "what_happened": "Hòa Phát khởi động ba dự án tại Đắk Lắk, trọng tâm là một khu liên hợp gang thép mới công suất 6 triệu tấn/năm.",
+        "meaning": "Đây là nhà máy thép lớn thứ ba theo mô hình khu liên hợp của công ty, nhằm tiếp tục mở rộng quy mô.",
+        "why_it_matters": "Dự án quyết định quy mô của Hòa Phát trong dài hạn, nhưng cần rất nhiều vốn trong nhiều năm.",
+        "affected_factor": "Chi đầu tư, nợ vay và công suất sản xuất.",
+        "when": "Dài hạn; công ty chưa công bố năm hoàn thành trong báo cáo này.",
+        "confirmed": "Tổng vốn của ba dự án và công suất khu liên hợp do công ty công bố.",
+        "uncertain": "Lịch xây dựng, cách thu xếp vốn và vốn riêng của khu liên hợp.",
+        "risks": "Áp lực vốn, cung vượt cầu thép, chậm tiến độ."
+      },
+      "status_history": [
+        {"status": "ANNOUNCED", "effective_date": "2025", "source_ref": "S1"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "HPG_AR2025_EN", "page": 44, "quote": "the Group launched three projects in Dak Lak province with a total investment of VND 120,000 billion, the focus of which is the Hoa Phat Phu Yen Iron and Steel Production Complex, with a capacity of 6 million tons/year. When the project is completed, Hoa Phat’s steel production capacity will reach 22 million tons/year."}
+      ]
+    },
+    {
+      "development_id": "HPG-LONG-AN-PIPE",
+      "ticker": "HPG",
+      "name": "Nhà máy ống thép Long An",
+      "kind": "factory_capacity",
+      "location": "KCN Thuận Đạo, Cần Đước (Long An cũ, nay là Tây Ninh)",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Nhà máy ống thép rộng 14,5 ha, công suất 400.000 tấn/năm, được công ty nêu là sẽ vận hành giai đoạn đầu trong năm 2025.",
+      "why_it_matters_vi": "Bổ sung công suất ống thép ở miền Nam, gần thị trường tiêu thụ, giúp giảm chi phí vận chuyển.",
+      "affected_factors": ["capacity", "revenue", "costs"],
+      "effect_vi": "Quy mô nhỏ so với mảng thép của Hòa Phát; ảnh hưởng chủ yếu đến mảng sản phẩm thép.",
+      "investment": null,
+      "capacity": {"value_text": "400,000 tons per year", "source_ref": "S1"},
+      "timeline": {"value_text": "will also commence its first phase of operation in 2025", "source_ref": "S1"},
+      "milestones": ["Giai đoạn đầu dự kiến vận hành năm 2025 (S1)"],
+      "risks_vi": ["Cạnh tranh trong ngành ống thép"],
+      "uncertainties_vi": ["Báo cáo dùng thì tương lai ('will commence'): chưa xác nhận nhà máy đã vận hành."],
+      "explanation": {
+        "what_happened": "Hòa Phát xây nhà máy ống thép tại Long An cũ, giai đoạn đầu dự kiến vận hành năm 2025.",
+        "meaning": "Công ty tăng năng lực sản xuất ống thép, một sản phẩm làm từ thép của chính mình.",
+        "why_it_matters": "Giúp bán thêm sản phẩm thép đã gia công ở miền Nam.",
+        "affected_factor": "Sản lượng và doanh thu mảng sản phẩm thép.",
+        "when": "Giai đoạn đầu được nêu cho năm 2025.",
+        "confirmed": "Vị trí, diện tích và công suất do công ty công bố.",
+        "uncertain": "Nhà máy đã thực sự vận hành hay chưa.",
+        "risks": "Cạnh tranh giá trong ngành ống thép."
+      },
+      "status_history": [
+        {"status": "ANNOUNCED", "effective_date": "2025", "source_ref": "S1", "note": "report says it will commence operation in 2025; operation not confirmed"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "HPG_AR2025_EN", "page": 39, "quote": "the Long An Steel Pipe Producing Plant project will also commence its first phase of operation in 2025. Located in Thuan Dao Industrial Park, Can Duoc District, former Long An Province (now Tay Ninh Province), the plant covers 14.5 hectares with a capacity of 400,000 tons per year"}
+      ]
+    },
+    {
+      "development_id": "HPG-NEW-INDUSTRIAL-PARKS",
+      "ticker": "HPG",
+      "name": "Bốn khu công nghiệp mới được chấp thuận đầu tư",
+      "kind": "real_estate_project",
+      "location": "Hưng Yên, Hải Phòng, Bắc Ninh",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Mảng bất động sản của Hòa Phát được chấp thuận đầu tư bốn khu công nghiệp mới, nâng tổng số lên bảy khu.",
+      "why_it_matters_vi": "Khu công nghiệp cho thuê đất mang lại doanh thu ngoài mảng thép, nhưng chiếm phần nhỏ so với thép.",
+      "affected_factors": ["revenue", "capex"],
+      "effect_vi": "Cần vốn để làm hạ tầng trước khi cho thuê; doanh thu ghi nhận dần khi bàn giao đất.",
+      "investment": null,
+      "capacity": {"value_text": "total planned land area exceeding 2,200", "source_ref": "S1"},
+      "timeline": null,
+      "milestones": ["Năm 2025: chấp thuận đầu tư bốn khu mới (S1)"],
+      "risks_vi": ["Dòng vốn FDI vào miền Bắc chậm lại", "Chi phí giải phóng mặt bằng"],
+      "uncertainties_vi": ["Báo cáo không nêu vốn đầu tư và lịch cho thuê của từng khu."],
+      "explanation": {
+        "what_happened": "Hòa Phát được chấp thuận đầu tư bốn khu công nghiệp mới tại Hưng Yên, Hải Phòng và Bắc Ninh.",
+        "meaning": "Công ty sẽ làm hạ tầng rồi cho các nhà máy khác thuê đất trong các khu này.",
+        "why_it_matters": "Tạo thêm nguồn thu ổn định ngoài thép, phụ thuộc vào nhu cầu thuê đất của doanh nghiệp FDI.",
+        "affected_factor": "Doanh thu mảng bất động sản công nghiệp; chi đầu tư hạ tầng.",
+        "when": "Trung hạn; doanh thu đến khi đất được cho thuê và bàn giao.",
+        "confirmed": "Việc được chấp thuận đầu tư và tổng số bảy khu do công ty công bố.",
+        "uncertain": "Vốn đầu tư, tiến độ và tỷ lệ lấp đầy của các khu mới.",
+        "risks": "Nhu cầu thuê đất giảm, chi phí giải phóng mặt bằng."
+      },
+      "status_history": [
+        {"status": "APPROVED", "effective_date": "2025", "source_ref": "S1"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "HPG_AR2025_EN", "page": 51, "quote": "received approval for the investment in four new industrial parks in Hung Yen, Hai Phong, and Bac Ninh provinces, bringing the total number of industrial parks to seven with a total planned land area exceeding 2,200"}
+      ]
+    },
+    {
+      "development_id": "VNM-TAY-NINH-DAIRY-FACTORY",
+      "ticker": "VNM",
+      "name": "Dự án nhà máy sữa Tây Ninh",
+      "kind": "factory_capacity",
+      "location": "Tây Ninh",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Nhà máy sữa mới tại Tây Ninh, vốn đầu tư 388 tỷ đồng; đến cuối năm 2025 đã giải ngân 1.6 tỷ đồng và đang xây dựng sau khi có chủ trương đầu tư của tỉnh.",
+      "why_it_matters_vi": "Bổ sung năng lực sản xuất trong nước của Vinamilk, gần vùng nguyên liệu tại Tây Ninh.",
+      "affected_factors": ["capacity", "capex", "costs"],
+      "effect_vi": "Quy mô vốn nhỏ so với Vinamilk; tác động chính là năng lực sản xuất và chi phí vận chuyển nguyên liệu.",
+      "investment": {"value_text": "VND 388 billion", "source_ref": "S1"},
+      "capacity": null,
+      "timeline": null,
+      "milestones": ["Cuối năm 2025: đang xây dựng, giải ngân sẽ tăng trong năm 2026 (S2)"],
+      "risks_vi": ["Chậm giải ngân và thủ tục"],
+      "uncertainties_vi": ["Bảng dự án trong PDF bị trộn cột khi trích xuất: dòng 'Target commercial production' không gán chắc được cho dự án nào, nên thời điểm vận hành ghi UNAVAILABLE."],
+      "explanation": {
+        "what_happened": "Vinamilk đang xây nhà máy sữa Tây Ninh; đến cuối năm 2025 mới giải ngân 1.6 tỷ đồng trên tổng vốn 388 tỷ đồng.",
+        "meaning": "Dự án mới ở giai đoạn đầu, phần lớn vốn chưa được chi.",
+        "why_it_matters": "Thêm năng lực sản xuất trong nước, nhưng quy mô nhỏ so với toàn công ty.",
+        "affected_factor": "Năng lực sản xuất và chi đầu tư.",
+        "when": "Công ty nêu giải ngân sẽ đẩy nhanh trong năm 2026.",
+        "confirmed": "Vốn đầu tư, số đã giải ngân và việc đang xây dựng do công ty công bố.",
+        "uncertain": "Thời điểm nhà máy vận hành thương mại.",
+        "risks": "Chậm thủ tục, chậm giải ngân."
+      },
+      "status_history": [
+        {"status": "APPROVED", "effective_date": "2025", "source_ref": "S2", "note": "provincial investment-policy approval"},
+        {"status": "UNDER_CONSTRUCTION", "effective_date": "2025-12-31", "source_ref": "S2", "note": "status as of December 31, 2025"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "VNM_AR2025_EN", "page": 31, "quote": "Tay Ninh Dairy Factory VND 388 Project billion Disbursement status as of December 31, 2025"},
+        {"source_ref": "S2", "document_id": "VNM_AR2025_EN", "page": 31, "quote": "VND 1.6 billion has been disbursed. Construction is underway following provincial People’s Committee approval of the investment policy, with disbursement to accelerate in 2026."}
+      ]
+    },
+    {
+      "development_id": "VNM-TAY-NINH-FARMS-2-3",
+      "ticker": "VNM",
+      "name": "Cụm trang trại bò sữa Tây Ninh 2 và 3",
+      "kind": "factory_capacity",
+      "location": "Tây Ninh",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Cụm trang trại bò sữa với vốn đầu tư 4,130 tỷ đồng (theo bảng dự án); trang trại 2 đã được điều chỉnh chủ trương đầu tư và giải ngân 15 tỷ đồng, trang trại 3 đang chờ tỉnh xem xét.",
+      "why_it_matters_vi": "Trang trại tự có giúp Vinamilk chủ động nguồn sữa tươi nguyên liệu, giảm phụ thuộc vào sữa bột nhập khẩu và biến động giá nguyên liệu.",
+      "affected_factors": ["capex", "costs", "capacity"],
+      "effect_vi": "Khoản đầu tư lớn nhất trong bảng dự án của Vinamilk; lợi ích là ổn định chi phí và chất lượng nguyên liệu khi trang trại vận hành.",
+      "investment": {"value_text": "VND 4,130 billion", "source_ref": "S1"},
+      "capacity": null,
+      "timeline": null,
+      "milestones": ["Trang trại 2: đã điều chỉnh chủ trương đầu tư (S2)", "Trang trại 3: hồ sơ đề xuất đầu tư chờ tỉnh xem xét (S3)"],
+      "risks_vi": ["Thủ tục phê duyệt trang trại 3", "Dịch bệnh trên đàn bò", "Giá thức ăn chăn nuôi"],
+      "uncertainties_vi": ["Thời điểm sản xuất thương mại không gán chắc được do bảng PDF bị trộn cột: ghi UNAVAILABLE."],
+      "explanation": {
+        "what_happened": "Vinamilk đang triển khai cụm trang trại bò sữa Tây Ninh 2 và 3; trang trại 2 đã được tỉnh điều chỉnh chủ trương đầu tư.",
+        "meaning": "Công ty mở rộng vùng nuôi bò để tự sản xuất sữa tươi nguyên liệu.",
+        "why_it_matters": "Nguyên liệu sữa là chi phí lớn của Vinamilk; tự chủ nguồn sữa giúp chi phí ổn định hơn.",
+        "affected_factor": "Chi phí nguyên liệu và chi đầu tư.",
+        "when": "Trung hạn; chưa xác định được thời điểm vận hành từ báo cáo.",
+        "confirmed": "Vốn đầu tư, số đã giải ngân cho trang trại 2 và tình trạng phê duyệt do công ty công bố.",
+        "uncertain": "Thời điểm phê duyệt trang trại 3 và thời điểm vận hành.",
+        "risks": "Thủ tục kéo dài, dịch bệnh, giá thức ăn chăn nuôi."
+      },
+      "status_history": [
+        {"status": "APPROVED", "effective_date": "2025-12-31", "source_ref": "S2", "note": "Farm 2 investment-policy adjustment approved; Farm 3 pending (S3)"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "VNM_AR2025_EN", "page": 31, "quote": "Tay Ninh 2 and 3 Farm VND 4,130"},
+        {"source_ref": "S2", "document_id": "VNM_AR2025_EN", "page": 31, "quote": "VND 15 billion has been disbursed for Tay Ninh Farm 2. The provincial People’s Committee has approved the investment policy adjustment for Farm 2"},
+        {"source_ref": "S3", "document_id": "VNM_AR2025_EN", "page": 31, "quote": "The Farm 3 investment proposal is pending review by the provincial People’s Committee."}
+      ]
+    },
+    {
+      "development_id": "VNM-HUNG-YEN-DAIRY-FACTORY",
+      "ticker": "VNM",
+      "name": "Dự án nhà máy sữa Hưng Yên (công ty con Vilico)",
+      "kind": "factory_capacity",
+      "location": "Hưng Yên",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Nhà máy sữa tại Hưng Yên của công ty con Vilico, vốn đầu tư 2,083 tỷ đồng, nằm trong danh sách dự án đầu tư lớn của Vinamilk.",
+      "why_it_matters_vi": "Mở rộng năng lực sản xuất của nhóm công ty Vinamilk ở miền Bắc.",
+      "affected_factors": ["capex", "capacity"],
+      "effect_vi": "Chi đầu tư đáng kể; lợi ích chỉ đến khi nhà máy vận hành.",
+      "investment": {"value_text": "VND 2,083 billion", "source_ref": "S1"},
+      "capacity": null,
+      "timeline": null,
+      "milestones": [],
+      "risks_vi": ["Thủ tục đầu tư kéo dài"],
+      "uncertainties_vi": ["Tình trạng giải ngân của dòng này không gán chắc được do bảng PDF bị trộn cột; chỉ ghi nhận dự án có trong danh sách đầu tư lớn."],
+      "explanation": {
+        "what_happened": "Vinamilk liệt kê dự án nhà máy sữa Hưng Yên của công ty con Vilico trong các dự án đầu tư lớn.",
+        "meaning": "Nhóm công ty dự định xây thêm một nhà máy sữa ở miền Bắc.",
+        "why_it_matters": "Có thể tăng năng lực sản xuất gần thị trường miền Bắc.",
+        "affected_factor": "Chi đầu tư và năng lực sản xuất.",
+        "when": "Chưa xác định được từ báo cáo.",
+        "confirmed": "Tên dự án và vốn đầu tư do công ty công bố.",
+        "uncertain": "Tiến độ, giải ngân và thời điểm vận hành.",
+        "risks": "Thủ tục đầu tư kéo dài."
+      },
+      "status_history": [
+        {"status": "ANNOUNCED", "effective_date": "2025-12-31", "source_ref": "S1", "note": "listed among major investment projects; progress text not attributable"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "VNM_AR2025_EN", "page": 31, "quote": "Hung Yen Dairy Factory VND 2,083"}
+      ]
+    },
+    {
+      "development_id": "FPT-FORNIX-HCM02-DATA-CENTER",
+      "ticker": "FPT",
+      "name": "Trung tâm dữ liệu FPT Fornix HCM02",
+      "kind": "infrastructure_project",
+      "location": "Khu Công nghệ cao Sài Gòn (TP.HCM)",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Trung tâm dữ liệu tám tầng, diện tích 10,000 m², 3,600 tủ rack, đã đưa vào hoạt động.",
+      "why_it_matters_vi": "Trung tâm dữ liệu cho thuê chỗ đặt máy chủ là nguồn thu định kỳ của mảng viễn thông; công ty nêu đây là nền tảng cho tăng trưởng doanh thu và lợi nhuận trung và dài hạn.",
+      "affected_factors": ["revenue", "capex", "capacity"],
+      "effect_vi": "Doanh thu tăng dần theo tỷ lệ lấp đầy tủ rack; chi phí khấu hao phát sinh từ khi vận hành.",
+      "investment": null,
+      "capacity": {"value_text": "3,600 rack cabinets", "source_ref": "S1"},
+      "timeline": {"value_text": "was put into operation", "source_ref": "S2"},
+      "milestones": ["Năm 2025: khánh thành, đưa vào hoạt động (S1, S2)"],
+      "risks_vi": ["Tốc độ lấp đầy chậm", "Cạnh tranh từ các trung tâm dữ liệu khác"],
+      "uncertainties_vi": ["Báo cáo không nêu vốn đầu tư và tỷ lệ lấp đầy."],
+      "explanation": {
+        "what_happened": "FPT đưa trung tâm dữ liệu Fornix HCM02 tại Khu Công nghệ cao Sài Gòn vào hoạt động.",
+        "meaning": "Trung tâm dữ liệu là tòa nhà đặt máy chủ cho doanh nghiệp thuê, có điện và làm mát liên tục.",
+        "why_it_matters": "Khách thuê trả phí hằng tháng, nên doanh thu lặp lại và tăng khi có thêm khách.",
+        "affected_factor": "Doanh thu mảng viễn thông và chi phí khấu hao.",
+        "when": "Đã hoạt động; doanh thu tăng dần theo mức lấp đầy.",
+        "confirmed": "Quy mô và việc đưa vào hoạt động do công ty công bố.",
+        "uncertain": "Vốn đầu tư, mức lấp đầy và giá thuê.",
+        "risks": "Lấp đầy chậm, cạnh tranh."
+      },
+      "status_history": [
+        {"status": "OPERATIONAL", "effective_date": "2025", "source_ref": "S2"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "FPT_AR2025_EN", "page": 16, "quote": "The FPT Fornix HCM02 Data Center, located at the Saigon Hi-Tech Park, has a scale of eight floors, with a total area of 10,000 m² and 3,600 rack cabinets."},
+        {"source_ref": "S2", "document_id": "FPT_AR2025_EN", "page": 8, "quote": "A 10,000-square-meter international-standard data center was put into operation, providing a foundation for stable revenue and profit growth in the medium and long term."}
+      ]
+    },
+    {
+      "development_id": "FPT-CHIP-TESTING-PACKAGING-PLANT",
+      "ticker": "FPT",
+      "name": "Nhà máy kiểm thử và đóng gói chip bán dẫn",
+      "kind": "new_segment",
+      "location": null,
+      "priority": "MEDIUM",
+      "horizon": "LONG_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "FPT đã khởi công một nhà máy kiểm thử và đóng gói chip bán dẫn tiên tiến.",
+      "why_it_matters_vi": "Mở rộng từ thiết kế chip sang khâu kiểm thử, đóng gói: một mảng kinh doanh mới, hiện còn nhỏ so với dịch vụ công nghệ thông tin.",
+      "affected_factors": ["capex", "revenue", "competitive_position"],
+      "effect_vi": "Chi đầu tư trước, doanh thu đến khi nhà máy hoạt động và có khách hàng.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": ["Năm 2025: khởi công (S1)"],
+      "risks_vi": ["Công nghệ và khách hàng mới", "Cạnh tranh quốc tế trong ngành bán dẫn"],
+      "uncertainties_vi": ["Báo cáo không nêu địa điểm, vốn, công suất và thời gian hoàn thành."],
+      "explanation": {
+        "what_happened": "FPT khởi công nhà máy kiểm thử và đóng gói chip bán dẫn.",
+        "meaning": "Sau khi chip được thiết kế và sản xuất, cần kiểm tra và đóng vỏ trước khi bán; FPT muốn tự làm khâu này.",
+        "why_it_matters": "Đây là bước mở rộng sang ngành bán dẫn, có thể thành nguồn thu mới trong dài hạn.",
+        "affected_factor": "Chi đầu tư và doanh thu mảng mới.",
+        "when": "Dài hạn; báo cáo chưa nêu ngày hoàn thành.",
+        "confirmed": "Việc khởi công do công ty công bố.",
+        "uncertain": "Quy mô vốn, công suất, khách hàng.",
+        "risks": "Công nghệ mới, cạnh tranh quốc tế."
+      },
+      "status_history": [
+        {"status": "UNDER_CONSTRUCTION", "effective_date": "2025", "source_ref": "S1"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "FPT_AR2025_EN", "page": 18, "quote": "the Corporation has commenced construction of an advanced semiconductor chip testing and packaging plant, contributing to the completion of Vietnam’s national semiconductor ecosystem."}
+      ]
+    },
+    {
+      "development_id": "FPT-AI-FACTORY",
+      "ticker": "FPT",
+      "name": "FPT AI Factory (nhà máy AI tại Việt Nam và Nhật Bản)",
+      "kind": "new_segment",
+      "location": "Việt Nam và Nhật Bản",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Hai 'nhà máy AI' (hạ tầng máy tính hiệu năng cao cho huấn luyện và chạy mô hình AI) xây theo hợp tác với NVIDIA, đã hoạt động và được xếp hạng trong TOP500 siêu máy tính.",
+      "why_it_matters_vi": "Cho phép FPT bán dịch vụ hạ tầng và mô hình AI cho khách hàng, một mảng công ty xếp vào trọng tâm chiến lược.",
+      "affected_factors": ["revenue", "capex", "competitive_position"],
+      "effect_vi": "Doanh thu theo mức sử dụng hạ tầng; chi phí khấu hao thiết bị tính toán lớn.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": ["Năm 2024: hợp tác với NVIDIA để xây hai nhà máy AI (S1)", "Năm 2025: được xếp hạng TOP500 siêu máy tính (S2)"],
+      "risks_vi": ["Thiết bị AI lạc hậu nhanh", "Nhu cầu thuê hạ tầng AI có thể không như kỳ vọng"],
+      "uncertainties_vi": ["Báo cáo không nêu vốn đầu tư và doanh thu riêng của mảng này."],
+      "explanation": {
+        "what_happened": "FPT vận hành hai nhà máy AI tại Việt Nam và Nhật Bản, xây theo hợp tác với NVIDIA.",
+        "meaning": "Đây là các cụm máy chủ cực mạnh để doanh nghiệp thuê huấn luyện và chạy mô hình trí tuệ nhân tạo.",
+        "why_it_matters": "Nếu nhu cầu AI tăng, đây là nguồn thu mới; nhưng thiết bị đắt và mất giá nhanh.",
+        "affected_factor": "Doanh thu dịch vụ AI và chi phí khấu hao.",
+        "when": "Đã hoạt động; quy mô đóng góp chưa được công bố.",
+        "confirmed": "Việc hợp tác, vận hành và xếp hạng TOP500 do công ty công bố.",
+        "uncertain": "Vốn đầu tư, doanh thu và mức sử dụng.",
+        "risks": "Lạc hậu công nghệ, nhu cầu thấp hơn kỳ vọng."
+      },
+      "status_history": [
+        {"status": "ANNOUNCED", "effective_date": "2024", "source_ref": "S1"},
+        {"status": "OPERATIONAL", "effective_date": "2025", "source_ref": "S2"}
+      ],
+      "sources": [
+        {"source_ref": "S1", "document_id": "FPT_AR2025_EN", "page": 31, "quote": "Formed a comprehensive partnership with NVIDIA to build two AI factories in Vietnam and Japan"},
+        {"source_ref": "S2", "document_id": "FPT_AR2025_EN", "page": 14, "quote": "FPT AI Factory in Vietnam and Japan ranked among the TOP500 Supercomputer in the world"}
+      ]
+    }
+  ],
+  "reviews": [
+    {"ticker": "HPG", "outcome": "FOUND", "documents": ["HPG_AR2025_EN"], "note": "FY2025 annual report only (pages 4-66 searched for projects, plants, investments)."},
+    {"ticker": "VNM", "outcome": "FOUND", "documents": ["VNM_AR2025_EN"], "note": "FY2025 annual report only; project table page 31 (columns interleaved in extraction: only unambiguous cells used). Sweetened-condensed-milk line, Vietnam Dairy Factory expansion and Angkormilk farm left out because their status text cannot be attributed."},
+    {"ticker": "FPT", "outcome": "FOUND", "documents": ["FPT_AR2025_EN"], "note": "FY2025 annual report only (highlights pages 6-31)."}
+  ]
+}

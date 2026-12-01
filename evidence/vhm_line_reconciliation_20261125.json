@@ -1,0 +1,672 @@
+{
+ "schema": "vhm-line-reconciliation-1",
+ "ticker": "VHM",
+ "fiscal_year": 2025,
+ "statement": "balance_sheet",
+ "document": "data/company_documents/VHM_AR2025_EN.pdf",
+ "pages": [
+  90,
+  91
+ ],
+ "extraction": "pdftotext -raw (text layer, not OCR)",
+ "composition_checks": "23 of 23 audited subtotals equal the sum of their audited parts (scratch_work/vhm_lines.py)",
+ "audited_lines": {
+  "100": {
+   "label": "A. CURRENT ASSETS",
+   "ending_million": 496890087,
+   "beginning_million": 285478928
+  },
+  "110": {
+   "label": "I. Cash and cash equivalents",
+   "ending_million": 49961891,
+   "beginning_million": 28780123
+  },
+  "111": {
+   "label": "1. Cash",
+   "ending_million": 18741905,
+   "beginning_million": 21633816
+  },
+  "112": {
+   "label": "2. Cash equivalents",
+   "ending_million": 31219986,
+   "beginning_million": 7146307
+  },
+  "120": {
+   "label": "II. Short-term investments",
+   "ending_million": 2259178,
+   "beginning_million": 5391872
+  },
+  "121": {
+   "label": "1. Held-for-trading securities",
+   "ending_million": 0,
+   "beginning_million": 3628250
+  },
+  "123": {
+   "label": "2. Held-to-maturity investments",
+   "ending_million": 2259178,
+   "beginning_million": 1763622
+  },
+  "130": {
+   "label": "III. Current accounts receivable",
+   "ending_million": 219949950,
+   "beginning_million": 168405984
+  },
+  "131": {
+   "label": "1. Short-term trade receivables",
+   "ending_million": 23488063,
+   "beginning_million": 19307872
+  },
+  "132": {
+   "label": "2. Short-term advances to suppliers",
+   "ending_million": 67413379,
+   "beginning_million": 23593399
+  },
+  "135": {
+   "label": "3. Short-term loan receivables",
+   "ending_million": 4404937,
+   "beginning_million": 8429883
+  },
+  "136": {
+   "label": "4. Other short-term receivables",
+   "ending_million": 124910100,
+   "beginning_million": 117395914
+  },
+  "137": {
+   "label": "5. Provision for doubtful short-term receivables",
+   "ending_million": -266529,
+   "beginning_million": -321084
+  },
+  "140": {
+   "label": "IV. Inventories",
+   "ending_million": 131414569,
+   "beginning_million": 54696048
+  },
+  "141": {
+   "label": "1. Inventories",
+   "ending_million": 131520017,
+   "beginning_million": 54753923
+  },
+  "149": {
+   "label": "2. Provision for obsolete inventories",
+   "ending_million": -105448,
+   "beginning_million": -57875
+  },
+  "150": {
+   "label": "V. Other current assets",
+   "ending_million": 93304499,
+   "beginning_million": 28204901
+  },
+  "151": {
+   "label": "1. Short-term prepaid expenses",
+   "ending_million": 1978395,
+   "beginning_million": 1076963
+  },
+  "152": {
+   "label": "2. Value-added tax deductible",
+   "ending_million": 2397303,
+   "beginning_million": 1230545
+  },
+  "153": {
+   "label": "3. Tax and other receivables from the State",
+   "ending_million": 56085,
+   "beginning_million": 53619
+  },
+  "155": {
+   "label": "4. Other current assets",
+   "ending_million": 88872716,
+   "beginning_million": 25843774
+  },
+  "200": {
+   "label": "B. NON-CURRENT ASSETS",
+   "ending_million": 290967180,
+   "beginning_million": 278730432
+  },
+  "210": {
+   "label": "I. Long-term receivables",
+   "ending_million": 71613853,
+   "beginning_million": 107670320
+  },
+  "215": {
+   "label": "1. Long-term loan receivables",
+   "ending_million": 6001345,
+   "beginning_million": 10896805
+  },
+  "216": {
+   "label": "2. Other long-term receivables",
+   "ending_million": 65612508,
+   "beginning_million": 96773515
+  },
+  "220": {
+   "label": "II. Fixed assets",
+   "ending_million": 22356422,
+   "beginning_million": 14622184
+  },
+  "221": {
+   "label": "1. Tangible fixed assets",
+   "ending_million": 21268642,
+   "beginning_million": 13573081
+  },
+  "222": {
+   "label": "Cost",
+   "ending_million": 24605666,
+   "beginning_million": 15982471
+  },
+  "223": {
+   "label": "Accumulated depreciation",
+   "ending_million": -3337024,
+   "beginning_million": -2409390
+  },
+  "224": {
+   "label": "2. Finance leases",
+   "ending_million": 67671,
+   "beginning_million": 51621
+  },
+  "225": {
+   "label": "Cost",
+   "ending_million": 68995,
+   "beginning_million": 54034
+  },
+  "226": {
+   "label": "Accumulated depreciation",
+   "ending_million": -1324,
+   "beginning_million": -2413
+  },
+  "227": {
+   "label": "3. Intangible fixed assets",
+   "ending_million": 1020109,
+   "beginning_million": 997482
+  },
+  "228": {
+   "label": "Cost",
+   "ending_million": 1484761,
+   "beginning_million": 1387968
+  },
+  "229": {
+   "label": "Accumulated amortisation",
+   "ending_million": -464652,
+   "beginning_million": -390486
+  },
+  "230": {
+   "label": "III. Investment properties",
+   "ending_million": 15919397,
+   "beginning_million": 16916463
+  },
+  "231": {
+   "label": "1. Cost",
+   "ending_million": 18724094,
+   "beginning_million": 19137718
+  },
+  "232": {
+   "label": "2. Accumulated depreciation",
+   "ending_million": -2804697,
+   "beginning_million": -2221255
+  },
+  "240": {
+   "label": "IV. Long-term assets in progress",
+   "ending_million": 95922435,
+   "beginning_million": 81990475
+  },
+  "242": {
+   "label": "1. Construction in progress",
+   "ending_million": 95922435,
+   "beginning_million": 81990475
+  },
+  "250": {
+   "label": "V. Long-term investments",
+   "ending_million": 12417414,
+   "beginning_million": 12519070
+  },
+  "252": {
+   "label": "1. Investments in associates",
+   "ending_million": 192819,
+   "beginning_million": 190680
+  },
+  "253": {
+   "label": "2. Investments in other entities",
+   "ending_million": 12222096,
+   "beginning_million": 12294236
+  },
+  "255": {
+   "label": "3. Held-to-maturity investments",
+   "ending_million": 2499,
+   "beginning_million": 34154
+  },
+  "260": {
+   "label": "VI. Other long-term assets",
+   "ending_million": 72737659,
+   "beginning_million": 45011920
+  },
+  "261": {
+   "label": "1. Long-term prepaid expenses",
+   "ending_million": 4100653,
+   "beginning_million": 2875918
+  },
+  "262": {
+   "label": "2. Deferred tax assets",
+   "ending_million": 1000778,
+   "beginning_million": 1182429
+  },
+  "268": {
+   "label": "3. Other long-term assets",
+   "ending_million": 67341923,
+   "beginning_million": 40471695
+  },
+  "269": {
+   "label": "4. Goodwill",
+   "ending_million": 294305,
+   "beginning_million": 481878
+  },
+  "270": {
+   "label": "TOTAL ASSETS",
+   "ending_million": 787857267,
+   "beginning_million": 564209360
+  },
+  "300": {
+   "label": "C. LIABILITIES",
+   "ending_million": 538640560,
+   "beginning_million": 343465385
+  },
+  "310": {
+   "label": "I. Current liabilities",
+   "ending_million": 343090159,
+   "beginning_million": 278532295
+  },
+  "311": {
+   "label": "1. Short-term trade payables",
+   "ending_million": 19961475,
+   "beginning_million": 19959952
+  },
+  "312": {
+   "label": "2. Short-term advances from customers",
+   "ending_million": 87602669,
+   "beginning_million": 40286424
+  },
+  "313": {
+   "label": "3. Statutory obligations",
+   "ending_million": 14181866,
+   "beginning_million": 15274556
+  },
+  "315": {
+   "label": "4. Short-term accrued expenses",
+   "ending_million": 60793730,
+   "beginning_million": 39485587
+  },
+  "318": {
+   "label": "5. Short-term unearned revenues",
+   "ending_million": 316958,
+   "beginning_million": 405254
+  },
+  "319": {
+   "label": "6. Other short-term payables",
+   "ending_million": 116577331,
+   "beginning_million": 128360598
+  },
+  "320": {
+   "label": "7. Short-term loans and finance leases",
+   "ending_million": 43376868,
+   "beginning_million": 34276497
+  },
+  "321": {
+   "label": "8. Short-term provisions",
+   "ending_million": 279262,
+   "beginning_million": 483427
+  },
+  "330": {
+   "label": "II. Non-current liabilities",
+   "ending_million": 195550401,
+   "beginning_million": 64933090
+  },
+  "332": {
+   "label": "1. Long-term advances from customers",
+   "ending_million": 6486026,
+   "beginning_million": 6159308
+  },
+  "333": {
+   "label": "2. Long-term accrued expenses",
+   "ending_million": 66245,
+   "beginning_million": 305477
+  },
+  "336": {
+   "label": "3. Long-term unearned revenues",
+   "ending_million": 364063,
+   "beginning_million": 497493
+  },
+  "337": {
+   "label": "4. Other long-term liabilities",
+   "ending_million": 81470054,
+   "beginning_million": 7221076
+  },
+  "338": {
+   "label": "5. Long-term loans and finance leases",
+   "ending_million": 102945886,
+   "beginning_million": 47015689
+  },
+  "341": {
+   "label": "6. Deferred tax liabilities",
+   "ending_million": 2171919,
+   "beginning_million": 1464041
+  },
+  "342": {
+   "label": "7. Long-term provisions",
+   "ending_million": 2046208,
+   "beginning_million": 2270006
+  },
+  "400": {
+   "label": "D. OWNERS' EQUITY",
+   "ending_million": 249216707,
+   "beginning_million": 220743975
+  },
+  "410": {
+   "label": "I. Capital",
+   "ending_million": 249216707,
+   "beginning_million": 220743975
+  },
+  "411": {
+   "label": "1. Issued share capital",
+   "ending_million": 41074120,
+   "beginning_million": 41074120
+  },
+  "411a": {
+   "label": "Ordinary shares with voting rights",
+   "ending_million": 41074120,
+   "beginning_million": 41074120
+  },
+  "412": {
+   "label": "2. Share premium",
+   "ending_million": -6755610,
+   "beginning_million": -6755610
+  },
+  "420": {
+   "label": "3. Other funds belonging to owners' equity",
+   "ending_million": 1116316,
+   "beginning_million": 1111316
+  },
+  "421": {
+   "label": "4. Undistributed earnings",
+   "ending_million": 202644241,
+   "beginning_million": 167205815
+  },
+  "421a": {
+   "label": "Undistributed earnings by the end of prior period",
+   "ending_million": 167200815,
+   "beginning_million": 133386779
+  },
+  "421b": {
+   "label": "Undistributed earnings of current period",
+   "ending_million": 35443426,
+   "beginning_million": 33819036
+  },
+  "429": {
+   "label": "5. Non-controlling interests",
+   "ending_million": 11137640,
+   "beginning_million": 18108334
+  },
+  "440": {
+   "label": "TOTAL LIABILITIES AND OWNERS' EQUITY",
+   "ending_million": 787857267,
+   "beginning_million": 564209360
+  }
+ },
+ "rows": [
+  {
+   "production_item_id": "current_assets",
+   "production_label": "TÀI SẢN NGẮN HẠN",
+   "production_million": 498687482,
+   "audited_code": "100",
+   "audited_label": "A. CURRENT ASSETS",
+   "audited_million": 496890087,
+   "difference_million": 1797395,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "cash_and_cash_equivalents",
+   "production_label": "Tiền và tương đương tiền",
+   "production_million": 49085427,
+   "audited_code": "110",
+   "audited_label": "I. Cash and cash equivalents",
+   "audited_million": 49961891,
+   "difference_million": -876464,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "cash",
+   "production_label": "Tiền",
+   "production_million": 18634475,
+   "audited_code": "111",
+   "audited_label": "1. Cash",
+   "audited_million": 18741905,
+   "difference_million": -107430,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "cash_equivalents",
+   "production_label": "Các khoản tương đương tiền",
+   "production_million": 30450952,
+   "audited_code": "112",
+   "audited_label": "2. Cash equivalents",
+   "audited_million": 31219986,
+   "difference_million": -769034,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "short_term_investments",
+   "production_label": "Đầu tư ngắn hạn",
+   "production_million": 18349492,
+   "audited_code": "120",
+   "audited_label": "II. Short-term investments",
+   "audited_million": 2259178,
+   "difference_million": 16090314,
+   "label_equivalence": "AMBIGUOUS"
+  },
+  {
+   "production_item_id": "short_term_investments",
+   "production_label": "Đầu tư ngắn hạn",
+   "production_million": 0,
+   "audited_code": "120",
+   "audited_label": "II. Short-term investments",
+   "audited_million": 2259178,
+   "difference_million": -2259178,
+   "label_equivalence": "AMBIGUOUS"
+  },
+  {
+   "production_item_id": "accounts_receivable",
+   "production_label": "Các khoản phải thu",
+   "production_million": 205657031,
+   "audited_code": "130",
+   "audited_label": "III. Current accounts receivable",
+   "audited_million": 219949950,
+   "difference_million": -14292919,
+   "label_equivalence": "AMBIGUOUS"
+  },
+  {
+   "production_item_id": "trade_accounts_receivable",
+   "production_label": "Phải thu khách hàng",
+   "production_million": 22955995,
+   "audited_code": "131",
+   "audited_label": "1. Short-term trade receivables",
+   "audited_million": 23488063,
+   "difference_million": -532068,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "other_receivables",
+   "production_label": "Phải thu khác",
+   "production_million": 115554186,
+   "audited_code": "136",
+   "audited_label": "4. Other short-term receivables",
+   "audited_million": 124910100,
+   "difference_million": -9355914,
+   "label_equivalence": "MEDIUM"
+  },
+  {
+   "production_item_id": "long_term_assets",
+   "production_label": "TÀI SẢN DÀI HẠN",
+   "production_million": 296016829,
+   "audited_code": "200",
+   "audited_label": "B. NON-CURRENT ASSETS",
+   "audited_million": 290967180,
+   "difference_million": 5049649,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "long_term_trade_receivables",
+   "production_label": "Phải thu dài hạn",
+   "production_million": 40722298,
+   "audited_code": "210",
+   "audited_label": "I. Long-term receivables",
+   "audited_million": 71613853,
+   "difference_million": -30891555,
+   "label_equivalence": "AMBIGUOUS"
+  },
+  {
+   "production_item_id": "other_long_term_receivables",
+   "production_label": "Phải thu dài hạn khác",
+   "production_million": 40722298,
+   "audited_code": "210",
+   "audited_label": "I. Long-term receivables",
+   "audited_million": 71613853,
+   "difference_million": -30891555,
+   "label_equivalence": "AMBIGUOUS"
+  },
+  {
+   "production_item_id": "fixed_assets",
+   "production_label": "Tài sản cố định",
+   "production_million": 14052167,
+   "audited_code": "220",
+   "audited_label": "II. Fixed assets",
+   "audited_million": 22356422,
+   "difference_million": -8304255,
+   "label_equivalence": "AMBIGUOUS"
+  },
+  {
+   "production_item_id": "tangible_fixed_assets",
+   "production_label": "GTCL TSCĐ hữu hình",
+   "production_million": 12964387,
+   "audited_code": "221",
+   "audited_label": "1. Tangible fixed assets",
+   "audited_million": 21268642,
+   "difference_million": -8304255,
+   "label_equivalence": "AMBIGUOUS"
+  },
+  {
+   "production_item_id": "investment_properties",
+   "production_label": "Giá trị ròng tài sản đầu tư",
+   "production_million": 24603502,
+   "audited_code": "230",
+   "audited_label": "III. Investment properties",
+   "audited_million": 15919397,
+   "difference_million": 8684105,
+   "label_equivalence": "AMBIGUOUS"
+  },
+  {
+   "production_item_id": "long_term_investments",
+   "production_label": "Đầu tư dài hạn",
+   "production_million": 47877654,
+   "audited_code": "250",
+   "audited_label": "V. Long-term investments",
+   "audited_million": 12417414,
+   "difference_million": 35460240,
+   "label_equivalence": "AMBIGUOUS"
+  },
+  {
+   "production_item_id": "other_long_term_investments",
+   "production_label": "Đầu tư dài hạn khác",
+   "production_million": 41664864,
+   "audited_code": "253",
+   "audited_label": "2. Investments in other entities",
+   "audited_million": 12222096,
+   "difference_million": 29442768,
+   "label_equivalence": "AMBIGUOUS"
+  },
+  {
+   "production_item_id": "total_assets",
+   "production_label": "TỔNG CỘNG TÀI SẢN",
+   "production_million": 794704311,
+   "audited_code": "270",
+   "audited_label": "TOTAL ASSETS",
+   "audited_million": 787857267,
+   "difference_million": 6847044,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "liabilities",
+   "production_label": "NỢ PHẢI TRẢ",
+   "production_million": 545487604,
+   "audited_code": "300",
+   "audited_label": "C. LIABILITIES",
+   "audited_million": 538640560,
+   "difference_million": 6847044,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "current_liabilities",
+   "production_label": "Nợ ngắn hạn",
+   "production_million": 345920687,
+   "audited_code": "310",
+   "audited_label": "I. Current liabilities",
+   "audited_million": 343090159,
+   "difference_million": 2830528,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "long_term_liabilities",
+   "production_label": "Nợ dài hạn",
+   "production_million": 199566917,
+   "audited_code": "330",
+   "audited_label": "II. Non-current liabilities",
+   "audited_million": 195550401,
+   "difference_million": 4016516,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "total_resource",
+   "production_label": "Tổng cộng nguồn vốn",
+   "production_million": 794704311,
+   "audited_code": "440",
+   "audited_label": "TOTAL LIABILITIES AND OWNERS' EQUITY",
+   "audited_million": 787857267,
+   "difference_million": 6847044,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "accrued_expenses",
+   "production_label": "Chi phí phải trả",
+   "production_million": 60154083,
+   "audited_code": "315",
+   "audited_label": "4. Short-term accrued expenses",
+   "audited_million": 60793730,
+   "difference_million": -639647,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "other_payables",
+   "production_label": "Phải trả khác",
+   "production_million": 119401638,
+   "audited_code": "319",
+   "audited_label": "6. Other short-term payables",
+   "audited_million": 116577331,
+   "difference_million": 2824307,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "other_long_term_payables",
+   "production_label": "Phải trả dài hạn khác",
+   "production_million": 85421480,
+   "audited_code": "337",
+   "audited_label": "4. Other long-term liabilities",
+   "audited_million": 81470054,
+   "difference_million": 3951426,
+   "label_equivalence": "HIGH"
+  },
+  {
+   "production_item_id": "long_term_accrued_expenses",
+   "production_label": "Chi phí phải trả dài hạn",
+   "production_million": 131335,
+   "audited_code": "333",
+   "audited_label": "2. Long-term accrued expenses",
+   "audited_million": 66245,
+   "difference_million": 65090,
+   "label_equivalence": "HIGH"
+  }
+ ]
+}

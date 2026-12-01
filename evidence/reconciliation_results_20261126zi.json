@@ -1,0 +1,113 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-26",
+ "document_sha256": "7912f46454ab34139fb9a2cca595e8f41888663897e1184a98c12031bace08e0",
+ "method": "OCR rows of the page image (digit strings equal to the stored values) of BVH_FS_2024_r6.pdf: page found automatically as a page printing both stored values in the column order given by the page header; unit VND; the sheet of cropped rows rendered from the page image must be looked at before promotion; auditor's opinion type not assessed; PAGE IMAGES (cropped rows + header bands) VIEWED 2026-11-26: 4 lines read on the sheet (scanned PDF, OCR located the rows, rendered row crops and header bands viewed): Bao Viet Holdings consolidated statements FY2024 (B01-DN/HN, B03-DN/HN, English), VND, columns 31 December 2024 | 31 December 2023 (restated) and the year ended 2024 | 2023 (restated); total assets 251,286,326,838,124 / 221,159,823,067,196, liabilities 227,720,439,778,201 / 198,879,486,209,991, owners' equity 23,565,887,059,923 / 22,280,336,857,205, operating cash flow 8,419,196,206,078 / 8,476,848,672,394; the stored FY2023 values equal the RESTATED 2023 column of this report (not the original FY2023 report, whose OCR shows different totals, e.g. total assets 221,101,602,593,651); the income-statement lines were not matched and are not promoted; FY2024 and FY2023; an auditor's report is in the same file (pdf p.2)",
+ "comparative_differences": [],
+ "line_checks": [
+  {
+   "id": "BVH-2024-balance_sheet-total_assets-s14",
+   "ticker": "BVH",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "BVH_FS_2024_r6",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zi.json",
+   "stored": 251286326838124.0,
+   "printed_in_vnd": 251286326838124
+  },
+  {
+   "id": "BVH-2023-balance_sheet-total_assets-s14",
+   "ticker": "BVH",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "BVH_FS_2024_r6",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zi.json",
+   "stored": 221159823067196.0,
+   "printed_in_vnd": 221159823067196
+  },
+  {
+   "id": "BVH-2024-balance_sheet-liabilities-s14",
+   "ticker": "BVH",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "BVH_FS_2024_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zi.json",
+   "stored": 227720439778201.0,
+   "printed_in_vnd": 227720439778201
+  },
+  {
+   "id": "BVH-2023-balance_sheet-liabilities-s14",
+   "ticker": "BVH",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "BVH_FS_2024_r6",
+   "pdf_page": 10,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zi.json",
+   "stored": 198879486209991.0,
+   "printed_in_vnd": 198879486209991
+  },
+  {
+   "id": "BVH-2024-balance_sheet-owners_equity-s14",
+   "ticker": "BVH",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "BVH_FS_2024_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zi.json",
+   "stored": 23565887059923.0,
+   "printed_in_vnd": 23565887059923
+  },
+  {
+   "id": "BVH-2023-balance_sheet-owners_equity-s14",
+   "ticker": "BVH",
+   "fiscal_year": 2023,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "BVH_FS_2024_r6",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zi.json",
+   "stored": 22280336857205.0,
+   "printed_in_vnd": 22280336857205
+  },
+  {
+   "id": "BVH-2024-cash_flow-net_cash_inflows_outflows_from_operating_activities-s14",
+   "ticker": "BVH",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "BVH_FS_2024_r6",
+   "pdf_page": 15,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zi.json",
+   "stored": 8419196206078.0,
+   "printed_in_vnd": 8419196206078
+  },
+  {
+   "id": "BVH-2023-cash_flow-net_cash_inflows_outflows_from_operating_activities-s14",
+   "ticker": "BVH",
+   "fiscal_year": 2023,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "BVH_FS_2024_r6",
+   "pdf_page": 15,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261126zi.json",
+   "stored": 8476848672394.0,
+   "printed_in_vnd": 8476848672394
+  }
+ ]
+}

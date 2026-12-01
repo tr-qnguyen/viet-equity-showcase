@@ -1,0 +1,377 @@
+{
+  "pack_id": "developments_banks_b_v1",
+  "prepared_at": "2026-11-22",
+  "prepared_by": "research agent banks_b (owner review pending)",
+  "scope_note": "Developments found in the FY2025 annual reports (published 2026) of the banks in this batch; see each review for what was searched. Page numbers are PDF page indexes (some reports print two pages per PDF page). Statuses are as of each document.",
+  "documents": [
+    {
+      "id": "STB_AR2025",
+      "ticker": "STB",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Sacombank - Báo cáo thường niên 2025",
+      "source_url": "https://www.sacombank.com.vn/content/dam/sacombank/cf/nha-dau-tu/bao-cao-thuong-nien/bao-cao-thuong-nien-2025.pdf",
+      "source_page_url": "https://www.sacombank.com.vn/",
+      "publication_date": null,
+      "publication_date_basis": "Exact publication date not printed in the PDF; the report covers FY2025 and sets 2026 targets, so it was published in 2026 (before the FY2025 AGM of 22 April 2026 per the bank's AGM notice; not independently verified).",
+      "file_name": "STB_AR2025.pdf",
+      "sha256": "db45cf57543d2c914045b57976c4c9654fc2157243d08e71b845495918b1b3a3"
+    },
+    {
+      "id": "HDB_AR2025_EN",
+      "ticker": "HDB",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "en",
+      "title": "HDBank Annual Report 2025 - A Rising Era, A Global Presence",
+      "source_url": "https://cdn.hdbank.com.vn/hdbank/bctn/2025/v1/assets/pdf/AR-HDBANK-2025.pdf",
+      "source_page_url": "https://cdn.hdbank.com.vn/hdbank/bctn/2025/v1/index-EN.html",
+      "publication_date": null,
+      "publication_date_basis": "Not printed in the PDF; the server's Last-Modified header is 2026-06-29 (may be a later upload than the first publication).",
+      "file_name": "HDB_AR2025_EN.pdf",
+      "sha256": "cc1e823b74c62f3575e0d75758906dd859b974b8266c7286e0e38f9ba89eeffd"
+    },
+    {
+      "id": "HDB_BODREPORT2026_EN",
+      "ticker": "HDB",
+      "fiscal_year": 2025,
+      "document_type": "agm_document",
+      "language": "en",
+      "title": "Report of HDBank's Board of Directors on 2025 performance and orientations for 2026 (2026 AGM document, English translation)",
+      "source_url": "https://cdn.hdbank.com.vn/hdbank-file/investor/editor/V5NhaEk819q9aCAhX1yS20260403152909/1ENGBODReport_1775208791102.pdf",
+      "source_page_url": "https://hdbank.com.vn/",
+      "publication_date": "2026-04-03",
+      "publication_date_basis": "Upload timestamp 20260403 in the CDN folder name and Last-Modified header 2026-04-03; AGM proposals of the same set are dated April 03, 2026.",
+      "file_name": "HDB_BODREPORT2026_EN.pdf",
+      "sha256": "995b0d08d4cb4fc31870478aa044b838946d792ae1a211d30b19e2b531025f8c"
+    },
+    {
+      "id": "HDB_AGM2026MIN_EN",
+      "ticker": "HDB",
+      "fiscal_year": 2025,
+      "document_type": "agm_document",
+      "language": "en",
+      "title": "HDBank 2026 Annual General Meeting of Shareholders - Minutes No. 01/2026/BB-DHDCD (English translation, with enclosures)",
+      "source_url": "https://cdn.hdbank.com.vn/hdbank-file/investor/editor/GuksLqpVq3xfYmimRG4V20260521104838/012026BBHDHDCDENGfull_1779335423637.pdf",
+      "source_page_url": "https://hdbank.com.vn/",
+      "publication_date": "2026-05-21",
+      "publication_date_basis": "Upload timestamp 20260521 in the CDN folder name; the AGM itself was held on April 24, 2026 (p2).",
+      "file_name": "HDB_AGM2026MIN_EN.pdf",
+      "sha256": "386a9c8eb04276edda8fcc2cef2ef3a75597c37751138b78a0209a95ae7464ff"
+    }
+  ],
+  "developments": [
+    {
+      "development_id": "STB-RESTRUCTURING-PLAN",
+      "ticker": "STB",
+      "name": "Đề án tái cơ cấu Sacombank (sau sáp nhập Ngân hàng Phương Nam)",
+      "kind": "regulatory_milestone",
+      "location": "Việt Nam",
+      "priority": "CRITICAL",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Đề án tái cơ cấu được Ngân hàng Nhà nước phê duyệt và bắt đầu triển khai năm 2017. Đến năm 2025, Sacombank đã xử lý 86,2% nợ xấu và tài sản tồn đọng (81.928 tỷ đồng) và xử lý toàn bộ 21.576 tỷ đồng lãi dự thu được khoanh. Bước cuối cùng là xử lý lô cổ phiếu liên quan đến ông Trầm Bê, đang chờ Ngân hàng Nhà nước phê duyệt.",
+      "why_it_matters_vi": "Trong thời gian tái cơ cấu, ngân hàng phải dành lợi nhuận để trích lập dự phòng cho nợ tồn đọng và bị hạn chế tăng vốn. Khi đề án hoàn tất, ngân hàng có thể được tăng vốn và chia cổ tức, và lợi nhuận ít bị chi phí dự phòng của nợ cũ kéo xuống.",
+      "affected_factors": [
+        "profit",
+        "costs",
+        "cash_flow",
+        "competitive_position"
+      ],
+      "effect_vi": "Chi phí dự phòng cho nợ tồn đọng làm giảm lợi nhuận trong giai đoạn cuối (lợi nhuận trước thuế năm 2025 giảm 40%); sau khi đề án hoàn tất, ngân hàng có thể tăng vốn để mở rộng cho vay và trả cổ tức từ lợi nhuận giữ lại.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "Năm 2026: năm cột mốc để khép lại hành trình tái cơ cấu (mục tiêu)",
+        "source_ref": "S5"
+      },
+      "milestones": [
+        "2017: Đề án được NHNN phê duyệt, năm đầu triển khai (S1)",
+        "Đến 2025: xử lý 86,2% nợ xấu và tài sản tồn đọng, xử lý hết lãi dự thu được khoanh (S3, S4)",
+        "Bước cuối: xử lý lô cổ phiếu liên quan ông Trầm Bê, chờ NHNN phê duyệt (S2)",
+        "2026: mục tiêu hoàn tất tái cơ cấu (S5)"
+      ],
+      "risks_vi": [
+        "Ngân hàng Nhà nước chưa phê duyệt phương án xử lý lô cổ phiếu liên quan ông Trầm Bê, làm việc hoàn tất đề án bị kéo dài",
+        "Nợ xấu mới tăng (năm 2025 nợ xấu tăng đột biến) tiếp tục đòi hỏi trích lập dự phòng",
+        "Phương án xử lý lô cổ phiếu có thể ảnh hưởng đến cơ cấu cổ đông"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu phương án và thời điểm cụ thể để xử lý lô cổ phiếu liên quan ông Trầm Bê.",
+        "Năm 2026 là mục tiêu của ngân hàng, chưa phải kết quả đã đạt."
+      ],
+      "explanation": {
+        "what_happened": "Sacombank đã thực hiện đề án tái cơ cấu từ năm 2017 và đến năm 2025 đã xử lý phần lớn nợ xấu, tài sản tồn đọng và lãi dự thu được khoanh.",
+        "meaning": "Tái cơ cấu là kế hoạch được Ngân hàng Nhà nước duyệt để một ngân hàng yếu xử lý nợ xấu và các vi phạm cũ; trong thời gian này ngân hàng chịu nhiều hạn chế, ví dụ chưa thể tăng vốn.",
+        "why_it_matters": "Nợ xấu cũ buộc ngân hàng trích dự phòng, tức là ghi nhận trước một khoản chi phí cho khoản vay có thể không thu hồi được; điều này làm lợi nhuận giảm. Hoàn tất đề án giúp gỡ hạn chế về vốn.",
+        "affected_factor": "Chi phí dự phòng rủi ro tín dụng, lợi nhuận, khả năng tăng vốn điều lệ và chia cổ tức.",
+        "when": "Ngân hàng đặt mục tiêu năm 2026 là năm khép lại hành trình tái cơ cấu.",
+        "confirmed": "Tỷ lệ xử lý 86,2% nợ xấu và tài sản tồn đọng, việc xử lý hết 21.576 tỷ đồng lãi dự thu, và việc chờ phê duyệt cho lô cổ phiếu cuối cùng do chính ngân hàng công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Thời điểm Ngân hàng Nhà nước phê duyệt và cách xử lý lô cổ phiếu liên quan ông Trầm Bê.",
+        "risks": "Phê duyệt chậm, nợ xấu mới tăng, ảnh hưởng của việc xử lý lô cổ phiếu đến cổ đông."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2017",
+          "source_ref": "S1",
+          "note": "Đề án approved by the SBV; 2017 first year of implementation. Final step (Tram Be shares) awaiting SBV approval per S2."
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "STB_AR2025",
+          "page": 7,
+          "quote": "2017 THÁCH THỨC Năm đầu tiên triển khai Đề án Tái cơ cấu sau sáp nhập đã được Ngân hàng Nhà nước phê duyệt với sự chuyển giao trách nhiệm, hiệu quả và đồng hành."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "STB_AR2025",
+          "page": 36,
+          "quote": "cuối cùng để hoàn tất toàn diện Đề án là việc xử lý lô cổ phiếu liên quan đến ông Trầm Bê, SACOMBANK đang tích cực phối hợp và chờ phê duyệt từ Ngân hàng Nhà nước."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "STB_AR2025",
+          "page": 36,
+          "quote": "Xử lý giảm 86,2% nợ xấu và tài sản tồn đọng (81.928 tỷ đồng), nhờ đó giảm tỷ trọng trong tổng tài sản từ 28,1% xuống còn 1,4%."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "STB_AR2025",
+          "page": 36,
+          "quote": "Hoàn tất xử lý toàn bộ 21.576 tỷ đồng lãi dự thu được khoanh thuộc Đề án"
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "STB_AR2025",
+          "page": 41,
+          "quote": "Năm 2026 được dự báo sẽ tiếp tục đối mặt với nhiều khó khăn và thách thức, nhưng đây cũng là năm cột mốc quan trọng để SACOMBANK khép lại hành trình tái cơ cấu."
+        },
+        {
+          "source_ref": "S6",
+          "document_id": "STB_AR2025",
+          "page": 20,
+          "quote": "Đang trong giai đoạn cuối của quá trình tái cơ cấu, năm 2025 SACOMBANK phải đối mặt với nhiều thách thức, trong đó ghi nhận nợ xấu tăng đột biến khiến lợi nhuận trước thuế giảm 40% so với cùng kỳ, chỉ đạt 52% kế hoạch."
+        },
+        {
+          "source_ref": "S7",
+          "document_id": "STB_AR2025",
+          "page": 36,
+          "quote": "Vượt qua những biến động hậu sáp nhập và hạn chế về nguồn lực do chưa thể tăng vốn, Ngân hàng không chỉ phục hồi mạnh mẽ năng lực kinh doanh mà còn xử lý dứt điểm phần lớn nợ tồn đọng và hoàn tất mọi nghĩa vụ tài chính."
+        }
+      ]
+    },
+    {
+      "development_id": "HDB-DONGA-VIKKI-TRANSFER",
+      "ticker": "HDB",
+      "name": "Nhận chuyển giao bắt buộc Ngân hàng Đông Á (nay là Ngân hàng số Vikki)",
+      "kind": "ma_investment",
+      "location": "Việt Nam",
+      "priority": "CRITICAL",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 17 tháng Một năm 2025, HDBank nhận quyết định chuyển giao bắt buộc Ngân hàng Đông Á (DongA Bank) từ Ngân hàng Nhà nước. Trong vòng một tháng, DongA Bank được đổi thương hiệu thành Ngân hàng số Vikki. Theo HDBank, trong năm đầu Vikki đã có lãi và có hơn 2,1 triệu lượt tải ứng dụng; việc chuyển giao bắt buộc vẫn đang được thực hiện.",
+      "why_it_matters_vi": "Vikki trở thành một phần của hệ sinh thái HDBank (cùng HD SAISON và Chứng khoán HD), giúp mở rộng nhóm khách hàng số và bán lẻ. Đồng thời HDBank phải hỗ trợ một ngân hàng đang được tái cơ cấu, nên kết quả hợp nhất chịu ảnh hưởng của chất lượng tài sản và chi phí của Vikki.",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Thêm khách hàng và tiền gửi từ ngân hàng số có thể tăng thu nhập lãi và phí; ngược lại, chi phí tái cơ cấu và nợ xấu cũ của DongA Bank có thể làm tăng chi phí hoạt động và dự phòng.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "Mandatory transfer of DongA Bank on January 17, 2025",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "17/01/2025: nhận quyết định chuyển giao bắt buộc DongA Bank (S1)",
+        "Trong vòng một tháng: đổi thương hiệu thành Vikki Digital Bank (S2)",
+        "Năm đầu: Vikki có lãi, hơn 2,1 triệu lượt tải ứng dụng (S3)",
+        "2026: HĐQT tiếp tục chỉ đạo phương án chuyển giao bắt buộc và hỗ trợ Vikki trong giai đoạn tái cơ cấu (S5)"
+      ],
+      "risks_vi": [
+        "Chất lượng tài sản tồn đọng của DongA Bank có thể cần thêm dự phòng",
+        "Chi phí hỗ trợ Vikki trong giai đoạn tái cơ cấu làm giảm lợi nhuận hợp nhất",
+        "Phụ thuộc vào chính sách và phê duyệt của Chính phủ và Ngân hàng Nhà nước"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không công bố giá trị khoản hỗ trợ, các ưu đãi đi kèm phương án chuyển giao bắt buộc hay kết quả tài chính chi tiết của Vikki.",
+        "Báo cáo của HĐQT nói việc chuyển giao bắt buộc vẫn đang được thực hiện, chưa hoàn tất."
+      ],
+      "explanation": {
+        "what_happened": "Ngân hàng Nhà nước giao HDBank nhận chuyển giao bắt buộc Ngân hàng Đông Á, một ngân hàng yếu; ngân hàng này được đổi tên thành Ngân hàng số Vikki.",
+        "meaning": "Chuyển giao bắt buộc là cách Nhà nước xử lý ngân hàng yếu: một ngân hàng khỏe hơn nhận quản lý và tái cơ cấu ngân hàng đó.",
+        "why_it_matters": "HDBank có thêm một ngân hàng số và khách hàng mới, nhưng cũng nhận trách nhiệm xử lý các vấn đề cũ của DongA Bank.",
+        "affected_factor": "Thu nhập lãi và phí từ khách hàng của Vikki; chi phí hoạt động và dự phòng rủi ro trong giai đoạn tái cơ cấu.",
+        "when": "Từ ngày 17 tháng Một năm 2025; quá trình tái cơ cấu Vikki vẫn tiếp tục.",
+        "confirmed": "Ngày nhận chuyển giao, việc đổi tên thành Vikki và việc Vikki có lãi năm đầu do HDBank công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Quy mô nợ xấu còn lại, giá trị hỗ trợ và thời điểm kết thúc giai đoạn tái cơ cấu.",
+        "risks": "Nợ xấu cũ, chi phí hỗ trợ, phụ thuộc chính sách của Nhà nước."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025-01-17",
+          "source_ref": "S1",
+          "note": "SBV decision on the mandatory transfer handed over; rebranded within one month (S2); transfer still being implemented per S4"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HDB_AR2025_EN",
+          "page": 19,
+          "quote": "HDBank was trusted and selected by the Government and the State Bank of Vietnam to undertake the mandatory transfer of DongA Bank on January 17, 2025."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HDB_AR2025_EN",
+          "page": 19,
+          "quote": "Within just one month, DongA Bank was fully rebranded as Vikki Digital Bank - a next-generation digital bank model driven by technology and a customer-centric approach."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "HDB_AR2025_EN",
+          "page": 19,
+          "quote": "In its first year, Vikki Bank saw a powerful revival, turned a profit, and gained over 2.1 million app downloads, demonstrating immense growth potential in the digital and retail banking sectors."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "HDB_BODREPORT2026_EN",
+          "page": 3,
+          "quote": "The compulsory transfer of Vikki Digital Bank is being implemented under strict governance and risk‑containment measures, with the objective of safeguarding HDBank’s interests while supporting system stability."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "HDB_BODREPORT2026_EN",
+          "page": 5,
+          "quote": "To direct the implementation of tasks related to the compulsory transfer plan and supporting Vikki Digital Bank during its restructuring phase in accordance with the policies of the Government and the State Bank of Vietnam."
+        },
+        {
+          "source_ref": "S6",
+          "document_id": "HDB_AR2025_EN",
+          "page": 5,
+          "quote": "Alongside HDBank, HD Saison, and HD Securities, Vikki has become an integral part of a broader platform that now serves more than 34 million customers."
+        }
+      ]
+    },
+    {
+      "development_id": "HDB-HDS-SUBSIDIARY",
+      "ticker": "HDB",
+      "name": "Tăng sở hữu tại Công ty Chứng khoán HD (HDS) để trở thành công ty con",
+      "kind": "ma_investment",
+      "location": "TP. Hồ Chí Minh",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "HDBank đang sở hữu 30% Công ty Chứng khoán HD (vốn điều lệ 1.461 tỷ đồng). Đại hội đồng cổ đông thường niên năm 2026 đã thông qua chủ trương đầu tư tăng sở hữu tại HDS để HDS trở thành công ty con của HDBank, với tỷ lệ tán thành 92,08%.",
+      "why_it_matters_vi": "Khi HDS là công ty con, kết quả của mảng chứng khoán được hợp nhất vào báo cáo của HDBank, giúp đa dạng nguồn thu ngoài cho vay (môi giới, tư vấn, đầu tư chứng khoán).",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "competitive_position"
+      ],
+      "effect_vi": "Doanh thu và lợi nhuận của HDS sẽ được hợp nhất thay vì chỉ ghi nhận theo phần sở hữu; HDBank cần bỏ thêm vốn để mua thêm cổ phần.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "Approved at the AGM opened April 24, 2026",
+        "source_ref": "S3"
+      },
+      "milestones": [
+        "Sở hữu hiện tại 30% (S1)",
+        "24/04/2026: ĐHĐCĐ thông qua chủ trương tăng sở hữu (S2, S3)"
+      ],
+      "risks_vi": [
+        "Lợi nhuận mảng chứng khoán biến động mạnh theo thị trường",
+        "Giá và thời điểm mua thêm cổ phần chưa được công bố",
+        "Cần phê duyệt của cơ quan quản lý"
+      ],
+      "uncertainties_vi": [
+        "Biên bản chỉ ghi chủ trương được thông qua; tỷ lệ sở hữu mục tiêu, giá trị đầu tư và thời điểm thực hiện không có trong các tài liệu đã đọc.",
+        "Phương án tăng vốn điều lệ được thông qua cùng đại hội nhưng chi tiết không có trong bản tiếng Anh đã đọc."
+      ],
+      "explanation": {
+        "what_happened": "Cổ đông HDBank thông qua chủ trương mua thêm cổ phần của Công ty Chứng khoán HD để công ty này trở thành công ty con.",
+        "meaning": "Công ty con là công ty mà ngân hàng nắm quyền kiểm soát; khi đó toàn bộ doanh thu, chi phí của công ty con được cộng vào báo cáo hợp nhất.",
+        "why_it_matters": "Ngân hàng có thêm một mảng kinh doanh chứng khoán trong hệ sinh thái, bán chéo cho khách hàng ngân hàng.",
+        "affected_factor": "Doanh thu phí và đầu tư chứng khoán hợp nhất; vốn đầu tư bỏ ra để mua thêm cổ phần.",
+        "when": "Chủ trương được thông qua tại đại hội ngày 24 tháng Tư năm 2026; thời điểm thực hiện chưa rõ.",
+        "confirmed": "Tỷ lệ sở hữu 30% hiện tại và nghị quyết đại hội thông qua chủ trương (92,08% số phiếu).",
+        "uncertain": "Tỷ lệ sở hữu mục tiêu, giá mua, thời điểm hoàn tất.",
+        "risks": "Thị trường chứng khoán biến động, phê duyệt của cơ quan quản lý."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2026-04-24",
+          "source_ref": "S2",
+          "note": "investment policy approved by the AGM (opened April 24, 2026, S3)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HDB_AR2025_EN",
+          "page": 25,
+          "quote": "Charter capital VND 1,461 billion Ownership ratio: 30%"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HDB_AGM2026MIN_EN",
+          "page": 6,
+          "quote": "4.11. Proposal No. 11/2026/TT-HDQT dated April 23, 2026 on the policy for investment to increase HDBank’s ownership in HD Securities Corporation to make it a subsidiary of HDBank was approved with 92.08% of the total voting shares of attending shareholders."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "HDB_AGM2026MIN_EN",
+          "page": 2,
+          "quote": "At the time of opening the General Meeting, at 09:07, April 24, 2026"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "ticker": "STB",
+      "outcome": "FOUND",
+      "documents": [
+        "STB_AR2025"
+      ],
+      "note": "Searched the FY2025 annual report (restructuring report p36, 2026 targets p41, investments p34, subsidiaries, digital banking). The restructuring plan is the only qualifying development; digital-banking items are ongoing operations. AGM 2026 documents not downloaded."
+    },
+    {
+      "ticker": "HDB",
+      "outcome": "FOUND",
+      "documents": [
+        "HDB_AR2025_EN",
+        "HDB_BODREPORT2026_EN",
+        "HDB_AGM2026MIN_EN"
+      ],
+      "note": "Searched the FY2025 annual report (EN), the BOD report to the 2026 AGM and the 2026 AGM minutes for DongA/Vikki, M&A, subsidiaries, strategic investors, capital increase. A charter-capital increase plan (Proposal 12/2026) was approved at the 2026 AGM, but its size/method is not in the English documents read, so it is not recorded as a development. Green bond USD 100 million (AR p19) considered routine funding."
+    }
+  ],
+  "not_completed": [
+    {
+      "ticker": "ACB",
+      "reason": "FY2025 annual report (CBTT copy https://static2.vietstock.vn/vietstock/2026/3/20/20260319___acb___cbtt_bctn_2025__vie_.pdf, signed 2026-03-19) is image-only: no extractable text, quotes cannot be verified. 2026 AGM notice also image/OCR-garbled. Also searched (text OK) the ESG report 2025 (acb.com.vn) and the audited consolidated FS 2025 (acb.com.vn): no qualifying development stated. Press reports a planned non-life insurance subsidiary and charter-capital increase (2026 AGM) but no readable primary document was obtained."
+    },
+    {
+      "ticker": "LPB",
+      "reason": "FY2025 annual report (https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/LPB_Baocaothuongnien_2025.pdf, signed 2026-04-20) has a broken font encoding: pdftotext output is garbled, quotes cannot be verified. No LPBank-hosted copy found."
+    },
+    {
+      "ticker": "VIB",
+      "reason": "FY2025 annual report (https://static2.vietstock.vn/data/HOSE/2025/BCTN/VN/VIB_Baocaothuongnien_2025.pdf, signed 2026-03-20) is image-only (no text). vib.com.vn annual-report page is script-rendered; no direct PDF link found."
+    },
+    {
+      "ticker": "SHB",
+      "reason": "FY2025 annual report not obtained: no PDF found by search; shb.com.vn/BCTN2025/ returns 403; vietstock static pattern 404."
+    }
+  ]
+}

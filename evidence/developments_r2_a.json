@@ -1,0 +1,1018 @@
+{
+ "pack_id": "developments_r2_a_v1",
+ "prepared_at": "2026-11-23",
+ "prepared_by": "research agent r2_a (owner review pending)",
+ "scope_note": "Annual reports (VPL, GEE, MSR, VGI) and 2026 AGM board / executive reports (ACV; its annual report PDF has no text layer) searched. THD and KSF annual reports could not be read or found. Statuses are as of each document; AGM documents of VPL, GEE, MSR, VGI were not searched. Page numbers are PDF page indexes.",
+ "documents": [
+  {
+   "id": "VPL_AR2025",
+   "ticker": "VPL",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "Vinpearl - Báo cáo thường niên 2025",
+   "source_url": "https://static2.vietstock.vn/vietstock/2026/3/31/20260330___vpl___bao_cao_thuong_nien_2025_vie.pdf",
+   "source_page_url": "https://vinpearl.com/en/bao-cao-thuong-nien",
+   "publication_date": "2026-03-30",
+   "publication_date_basis": "date prefix 20260330 in the Vietstock file name (disclosure copy of the company report); not a stated publication date",
+   "file_name": "VPL_AR2025.pdf",
+   "sha256": "6f605d18dd207ae82521d655e90c58a947bde16f5ba56d9d49e0e1aa85bb8bc8"
+  },
+  {
+   "id": "GEE_AR2025",
+   "ticker": "GEE",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "vi",
+   "title": "CTCP Điện lực GELEX - Báo cáo thường niên 2025",
+   "source_url": "https://static2.vietstock.vn/vietstock/2026/4/6/20260405___gee___bao_cao_thuong_nien_2025_kyso.pdf",
+   "source_page_url": "https://simplize.vn/co-phieu/GEE/bao-cao",
+   "publication_date": "2026-04-05",
+   "publication_date_basis": "date prefix 20260405 in the Vietstock file name (signed disclosure copy); not a stated publication date",
+   "file_name": "GEE_AR2025.pdf",
+   "sha256": "c9c501b9e3e91ae6acadf739d164bea213351eb1102f1e22b94ae42a1bbf903b"
+  },
+  {
+   "id": "MSR_AR2025_EN",
+   "ticker": "MSR",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "en",
+   "title": "Masan High-Tech Materials - Annual Report 2025 (English)",
+   "source_url": "https://masanhightechmaterials.com/wp-content/uploads/2026/04/EN_AnnualReport_2025.pdf",
+   "source_page_url": "https://masanhightechmaterials.com/",
+   "publication_date": "2026-04-01",
+   "publication_date_basis": "upload folder 2026/04 on the company site; exact day not stated, 2026-04-01 is a placeholder for the month",
+   "file_name": "MSR_AR2025_EN.pdf",
+   "sha256": "c6183db7548765522cb9e6db84d0866a6cb081bc72219b6468ae3510472e813b"
+  },
+  {
+   "id": "VGI_AR2025_EN",
+   "ticker": "VGI",
+   "fiscal_year": 2025,
+   "document_type": "annual_report",
+   "language": "en",
+   "title": "Viettel Global - Annual Report 2025 (English)",
+   "source_url": "https://viettelglobal.vn/",
+   "source_page_url": "https://viettelglobal.vn/",
+   "publication_date": "2026-04-24",
+   "publication_date_basis": "digital signature of Viettel Global in the PDF dated 2026.04.24; the original download URL of this file was not recorded (file saved earlier in data/company_documents), source_url is only the company host",
+   "file_name": "VGI_AR2025_EN.pdf",
+   "sha256": "e02cfa412255cdc76e0fb9505271485cadc90c9e0e5a250297dbd2ca4af4590c"
+  },
+  {
+   "id": "ACV_AGM2026_BCKD",
+   "ticker": "ACV",
+   "fiscal_year": 2025,
+   "document_type": "agm_document",
+   "language": "vi",
+   "title": "ACV - Báo cáo kết quả sản xuất kinh doanh năm 2025, kế hoạch năm 2026 (tài liệu ĐHĐCĐ 2026)",
+   "source_url": "https://acv.vn/",
+   "source_page_url": "https://acv.vn/",
+   "publication_date": "2026-04-01",
+   "publication_date_basis": "no date in the file; AGM 2026 document set; the original download URL was not recorded (file saved earlier), source_url is only the company host; 2026-04-01 is a placeholder for the month",
+   "file_name": "ACV_AGM2026_BCKD.pdf",
+   "sha256": "4a4bc4a339a6609c4760d76d0524b931524f2b32ba2dccf4fedb910be52798bf"
+  },
+  {
+   "id": "ACV_AGM2026_HDQT",
+   "ticker": "ACV",
+   "fiscal_year": 2025,
+   "document_type": "agm_document",
+   "language": "vi",
+   "title": "ACV - Báo cáo hoạt động năm 2025 và định hướng năm 2026 của Hội đồng quản trị (tài liệu ĐHĐCĐ 2026)",
+   "source_url": "https://acv.vn/",
+   "source_page_url": "https://acv.vn/",
+   "publication_date": "2026-04-01",
+   "publication_date_basis": "no date in the file; AGM 2026 document set; the original download URL was not recorded (file saved earlier), source_url is only the company host; 2026-04-01 is a placeholder for the month",
+   "file_name": "ACV_AGM2026_HDQT.pdf",
+   "sha256": "6283b9b381d25cba1ea50c7ca8fd6b130f484282b90da046ea35da3f777c0d64"
+  }
+ ],
+ "developments": [
+  {
+   "development_id": "VPL-VINWONDERS-VU-YEN",
+   "ticker": "VPL",
+   "name": "VinWonders Vũ Yên",
+   "kind": "other",
+   "location": "Đảo Vũ Yên (Hải Phòng)",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Công viên giải trí và vườn thú VinWonders Vũ Yên trên đảo Vũ Yên, Hải Phòng, quy mô gần 20 ha, đã khai trương và thu hút 128 nghìn lượt khách trong hai tháng đầu.",
+   "why_it_matters_vi": "Vinpearl kiếm tiền từ khách sạn và vui chơi giải trí; một cơ sở mới ở miền Bắc thêm chỗ để bán vé và phòng nghỉ trong cùng một điểm đến.",
+   "affected_factors": [
+    "revenue",
+    "capacity",
+    "costs",
+    "cash_flow"
+   ],
+   "effect_vi": "Có thêm lượt khách và doanh thu từ cơ sở mới; đồng thời chi phí vận hành và khấu hao của cơ sở cũng tăng, nên lợi nhuận phụ thuộc vào việc lượng khách có duy trì sau giai đoạn đầu.",
+   "investment": null,
+   "capacity": {
+    "value_text": "gần 20 ha",
+    "source_ref": "S1"
+   },
+   "timeline": null,
+   "milestones": [
+    "Khai trương VinWonders Vũ Yên (S1)"
+   ],
+   "risks_vi": [
+    "Lượng khách giảm sau giai đoạn mới khai trương",
+    "Chi phí vận hành, khấu hao của cơ sở mới cao",
+    "Du lịch phụ thuộc mùa vụ và thời tiết"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo chỉ nêu lượt khách hai tháng đầu, chưa nêu doanh thu hay vốn đầu tư riêng của cơ sở này."
+   ],
+   "explanation": {
+    "what_happened": "VinWonders Vũ Yên khai trương và đón 128 nghìn lượt khách trong hai tháng đầu.",
+    "meaning": "Đây là tổ hợp công viên giải trí và vườn thú, quy mô gần 20 ha, lớn nhất miền Bắc theo công ty.",
+    "why_it_matters": "Thêm một điểm đến giúp Vinpearl bán nhiều vé và dịch vụ hơn ở miền Bắc.",
+    "affected_factor": "Doanh thu vé và dịch vụ; chi phí vận hành và khấu hao.",
+    "when": "Hiệu quả cả năm sẽ rõ khi cơ sở hoạt động đủ mùa.",
+    "confirmed": "Việc khai trương và số lượt khách hai tháng đầu do công ty công bố.",
+    "uncertain": "Doanh thu và lợi nhuận riêng của cơ sở này chưa được công bố.",
+    "risks": "Khách giảm sau giai đoạn đầu, chi phí cố định cao."
+   },
+   "status_history": [
+    {
+     "status": "OPERATIONAL",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "khai trương; số lượt khách trong hai tháng đầu theo báo cáo"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "VPL_AR2025",
+     "page": 7,
+     "quote": "VinWonders Vũ Yên là tổ hợp công viên giải trí và vườn thú lớn nhất miền Bắc với quy mô gần 20 ha, đã thu hút 128 nghìn lượt khách chỉ trong hai tháng đầu khai trương."
+    }
+   ]
+  },
+  {
+   "development_id": "VPL-ALL-IN-ONE-CLUSTERS-2030",
+   "ticker": "VPL",
+   "name": "Mở rộng cụm điểm đến all-in-one tại Hạ Long, Cần Giờ, Tuyên Quang",
+   "kind": "real_estate_project",
+   "location": "Hạ Long, Cần Giờ, Tuyên Quang",
+   "priority": "MEDIUM",
+   "horizon": "LONG_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Hướng tới năm 2030, Vinpearl dự kiến mở rộng mô hình cụm điểm đến tích hợp tại Hạ Long, Cần Giờ và Tuyên Quang.",
+   "why_it_matters_vi": "Mô hình cụm gộp khách sạn và vui chơi trong cùng điểm đến giúp khách chi tiêu nhiều hơn tại chỗ; các địa điểm mới là nguồn tăng trưởng dài hạn nếu được triển khai.",
+   "affected_factors": [
+    "revenue",
+    "capacity",
+    "capex",
+    "debt"
+   ],
+   "effect_vi": "Nếu triển khai, doanh thu có thể tăng nhờ thêm điểm đến, nhưng cần vốn đầu tư lớn trước, làm tăng chi phí khấu hao và nhu cầu vốn.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "Hướng tới tầm nhìn đến năm 2030",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Tầm nhìn đến năm 2030 (S1)"
+   ],
+   "risks_vi": [
+    "Đây mới là dự kiến, chưa có cam kết về tiến độ",
+    "Cần vốn đầu tư lớn, có thể tăng nợ",
+    "Phụ thuộc phê duyệt và điều kiện thị trường du lịch"
+   ],
+   "uncertainties_vi": [
+    "Báo cáo không nêu vốn đầu tư, quy mô hay thời điểm khởi công cho từng địa điểm."
+   ],
+   "explanation": {
+    "what_happened": "Vinpearl dự kiến mở rộng mô hình cụm điểm đến tại Hạ Long, Cần Giờ và Tuyên Quang.",
+    "meaning": "Cụm điểm đến là nơi khách sạn, công viên giải trí và dịch vụ nằm chung một khu.",
+    "why_it_matters": "Đây là hướng tăng trưởng dài hạn của công ty.",
+    "affected_factor": "Doanh thu dài hạn, vốn đầu tư, nợ vay.",
+    "when": "Tầm nhìn đến năm 2030.",
+    "confirmed": "Ý định mở rộng do công ty nêu trong báo cáo thường niên.",
+    "uncertain": "Quy mô, vốn, tiến độ và cấp phép chưa được nêu.",
+    "risks": "Chậm tiến độ, thiếu vốn, nhu cầu du lịch giảm."
+   },
+   "status_history": [
+    {
+     "status": "PROPOSED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "dự kiến, chưa có thông tin cấp phép hay khởi công"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "VPL_AR2025",
+     "page": 25,
+     "quote": "Hướng tới tầm nhìn đến năm 2030, Vinpearl dự kiến tiếp tục mở rộng mô hình cụm điểm đến “all-in-one” tại các địa bàn tiềm năng như Hạ Long, Cần Giờ và Tuyên Quang."
+    }
+   ]
+  },
+  {
+   "development_id": "GEE-EEMC-47PCT-ACQUISITION",
+   "ticker": "GEE",
+   "name": "Nhận chuyển nhượng 47% cổ phần EEMC (Thiết bị điện Đông Anh)",
+   "kind": "ma_investment",
+   "location": "Việt Nam",
+   "priority": "HIGH",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "GELEX Electric nhận chuyển nhượng 47% cổ phần Tổng Công ty Thiết bị điện Đông Anh (EEMC) từ THIBIDI, tổng giá trị đầu tư 1.211 tỷ đồng.",
+   "why_it_matters_vi": "Mua thêm một nhà sản xuất thiết bị điện giúp mở rộng quy mô trong mảng chính của công ty, nhưng cũng chiếm một khoản vốn đáng kể.",
+   "affected_factors": [
+    "revenue",
+    "profit",
+    "cash_flow",
+    "competitive_position"
+   ],
+   "effect_vi": "Có thể làm tăng doanh thu và lợi nhuận hợp nhất của mảng thiết bị điện khi EEMC đóng góp kết quả; khoản tiền bỏ ra làm giảm tiền mặt hoặc tăng nợ.",
+   "investment": {
+    "value_text": "1.211 tỷ đồng",
+    "source_ref": "S1"
+   },
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Nhận chuyển nhượng 47% cổ phần EEMC (S1)"
+   ],
+   "risks_vi": [
+    "Giá mua cao so với lợi nhuận thực tế của EEMC",
+    "Khó khăn khi hợp nhất hoạt động",
+    "Biến động nhu cầu thiết bị điện"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu ngày hoàn tất giao dịch, và không nêu tỷ lệ sở hữu cuối cùng sau giao dịch."
+   ],
+   "explanation": {
+    "what_happened": "GELEX Electric nhận chuyển nhượng 47% cổ phần EEMC từ THIBIDI với tổng giá trị đầu tư 1.211 tỷ đồng.",
+    "meaning": "Công ty mua thêm cổ phần một nhà sản xuất thiết bị điện.",
+    "why_it_matters": "Mở rộng quy mô mảng thiết bị điện, mảng tạo phần lớn doanh thu của công ty.",
+    "affected_factor": "Doanh thu, lợi nhuận hợp nhất; tiền mặt hoặc nợ.",
+    "when": "Kết quả đóng góp sẽ thể hiện trong các kỳ báo cáo sau giao dịch.",
+    "confirmed": "Giao dịch và giá trị 1.211 tỷ đồng do công ty công bố trong báo cáo thường niên.",
+    "uncertain": "Ngày hoàn tất và mức đóng góp của EEMC.",
+    "risks": "Giá mua cao, tích hợp khó."
+   },
+   "status_history": [
+    {
+     "status": "COMPLETED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "báo cáo ghi là đã nhận chuyển nhượng; ngày cụ thể không nêu"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "GEE_AR2025",
+     "page": 43,
+     "quote": "Nhận chuyển nhượng 47% cổ phần Tổng Công ty Thiết bị điện Đông Anh - CTCP (EEMC) từ Công ty Cổ phần Thiết bị điện THIBIDI với tổng giá trị đầu tư 1.211 tỷ đồng."
+    }
+   ]
+  },
+  {
+   "development_id": "GEE-MEE-EMIC-STAKE-INCREASE",
+   "ticker": "GEE",
+   "name": "Tăng tỷ lệ sở hữu tại MEE và EMIC",
+   "kind": "ma_investment",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "GELEX Electric tăng tỷ lệ sở hữu tại MEE (máy biến áp truyền tải) từ 66,79% lên 80,84% và tại EMIC (thiết bị đo điện) từ 74,99% lên 90,00%.",
+   "why_it_matters_vi": "Nắm tỷ lệ cao hơn nghĩa là phần lợi nhuận của hai công ty con này thuộc về cổ đông của GELEX Electric nhiều hơn, thay vì chia cho cổ đông thiểu số.",
+   "affected_factors": [
+    "profit",
+    "cash_flow",
+    "competitive_position"
+   ],
+   "effect_vi": "Phần lợi nhuận thuộc công ty mẹ có thể tăng khi tỷ lệ sở hữu tăng, nhưng khoản tiền mua thêm cổ phần làm giảm tiền mặt.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "MEE lên 80,84% (S1)",
+    "EMIC lên 90,00% (S1)"
+   ],
+   "risks_vi": [
+    "Giá mua thêm cổ phần cao",
+    "Lợi nhuận hai công ty con biến động"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu số tiền chi cho từng giao dịch tăng sở hữu."
+   ],
+   "explanation": {
+    "what_happened": "GELEX Electric nâng sở hữu tại MEE lên 80,84% và EMIC lên 90,00%.",
+    "meaning": "Công ty mẹ nắm giữ nhiều cổ phần hơn trong hai công ty con.",
+    "why_it_matters": "Phần lợi nhuận quy về công ty mẹ tăng lên với cùng một mức lợi nhuận của công ty con.",
+    "affected_factor": "Lợi nhuận thuộc công ty mẹ; tiền mặt.",
+    "when": "Ảnh hưởng thể hiện trong các kỳ báo cáo sau.",
+    "confirmed": "Tỷ lệ sở hữu trước và sau do công ty công bố.",
+    "uncertain": "Số tiền chi và ngày giao dịch.",
+    "risks": "Giá mua cao, lợi nhuận công ty con giảm."
+   },
+   "status_history": [
+    {
+     "status": "COMPLETED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "báo cáo ghi là đã tăng tỷ lệ sở hữu"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "GEE_AR2025",
+     "page": 43,
+     "quote": "Tăng tỷ lệ sở hữu tại Công ty Cổ phần Sản xuất Máy biến áp Truyền tải MEE từ 66,79% lên 80,84%; • Tăng tỷ lệ sở hữu tại Công ty Cổ phần Thiết bị đo điện EMIC từ 74,99% lên 90,00%"
+    }
+   ]
+  },
+  {
+   "development_id": "GEE-POWER-GENERATION-DIVESTMENT",
+   "ticker": "GEE",
+   "name": "Thoái vốn khỏi các dự án nguồn phát điện và Hạ tầng GELEX",
+   "kind": "ma_investment",
+   "location": "Việt Nam",
+   "priority": "MEDIUM",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "GELEX Electric hoàn tất thoái vốn khỏi các dự án nguồn phát điện và chuyển nhượng toàn bộ phần vốn tại Công ty Cổ phần Hạ tầng GELEX, để tập trung nguồn lực cho các ngành hàng chiến lược.",
+   "why_it_matters_vi": "Công ty bán mảng phát điện để dồn vốn vào thiết bị điện; mảng phát điện không còn đóng góp, nhưng vốn được giải phóng cho mảng chính.",
+   "affected_factors": [
+    "revenue",
+    "profit",
+    "cash_flow",
+    "debt"
+   ],
+   "effect_vi": "Doanh thu và lợi nhuận từ nguồn phát điện sẽ không còn trong các kỳ sau; tiền thu về có thể giảm nợ hoặc đầu tư vào thiết bị điện.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Hoàn tất thoái vốn (S1)"
+   ],
+   "risks_vi": [
+    "Mất nguồn thu ổn định của mảng phát điện",
+    "Hiệu quả sử dụng tiền thu về chưa rõ"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu giá trị thoái vốn hay lãi lỗ từ giao dịch."
+   ],
+   "explanation": {
+    "what_happened": "GELEX Electric hoàn tất thoái vốn khỏi các dự án nguồn phát điện và bán toàn bộ vốn tại Hạ tầng GELEX.",
+    "meaning": "Công ty rút khỏi mảng phát điện để tập trung vào các ngành hàng chiến lược.",
+    "why_it_matters": "Cơ cấu doanh thu và lợi nhuận chuyển sang mảng thiết bị điện.",
+    "affected_factor": "Doanh thu, lợi nhuận, nợ.",
+    "when": "Đã hoàn tất theo báo cáo.",
+    "confirmed": "Việc hoàn tất thoái vốn do công ty công bố.",
+    "uncertain": "Giá trị giao dịch và cách dùng tiền thu về.",
+    "risks": "Mất nguồn thu từ phát điện."
+   },
+   "status_history": [
+    {
+     "status": "COMPLETED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "báo cáo ghi là đã hoàn tất"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "GEE_AR2025",
+     "page": 43,
+     "quote": "Công ty đã hoàn tất việc thoái vốn khỏi các dự án nguồn phát điện và chuyển nhượng toàn bộ phần vốn tại Công ty Cổ phần Hạ tầng GELEX, nhằm tập trung nguồn lực cho các ngành hàng chiến lược."
+    }
+   ]
+  },
+  {
+   "development_id": "MSR-NUI-PHAO-MINING-LICENCE-EXPANSION",
+   "ticker": "MSR",
+   "name": "Mở rộng moong khai thác Núi Pháo theo giấy phép điều chỉnh",
+   "kind": "energy_mining_asset",
+   "location": "Núi Pháo (Thái Nguyên)",
+   "priority": "CRITICAL",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Quyết định số 639/QD-BNNMT ngày 13 tháng Hai năm 2026 sửa đổi giấy phép khai thác: moong khai thác mở rộng từ 90ha lên 151,8ha và được khai thác thêm 14,6 triệu tấn quặng.",
+   "why_it_matters_vi": "Quặng chứa vonfram là nguồn thu chính của Masan High-Tech Materials; có thêm trữ lượng được phép khai thác giúp mỏ tiếp tục có quặng để chế biến.",
+   "affected_factors": [
+    "revenue",
+    "costs",
+    "capacity",
+    "margin"
+   ],
+   "effect_vi": "Sản lượng vonfram về sau có thể ổn định hoặc tăng nhờ có quặng; chuyển sang khai thác kết hợp lộ thiên và hầm lò có thể làm thay đổi chi phí.",
+   "investment": null,
+   "capacity": {
+    "value_text": "14.6 million tons of tungsten-polymetallic ore",
+    "source_ref": "S2"
+   },
+   "timeline": null,
+   "milestones": [
+    "Quyết định điều chỉnh giấy phép ngày 13/02/2026 (S1)"
+   ],
+   "risks_vi": [
+    "Chi phí khai thác hầm lò cao hơn lộ thiên",
+    "Giá vonfram giảm",
+    "Rủi ro kỹ thuật khi chuyển sang khai thác hầm lò"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu chi phí đầu tư để triển khai khai thác kết hợp."
+   ],
+   "explanation": {
+    "what_happened": "Bộ cấp phép cho mở rộng moong khai thác Núi Pháo từ 90ha lên 151,8ha và thêm 14,6 triệu tấn quặng.",
+    "meaning": "Mỏ được phép khai thác thêm quặng vonfram ở phía Tây (lộ thiên) và phía Đông (hầm lò).",
+    "why_it_matters": "Quặng là đầu vào của toàn bộ doanh thu vonfram, nên trữ lượng được phép khai thác quyết định sản lượng về sau.",
+    "affected_factor": "Sản lượng vonfram, chi phí khai thác.",
+    "when": "Quyết định ngày 13 tháng Hai năm 2026.",
+    "confirmed": "Quyết định và các con số do công ty nêu trong báo cáo thường niên.",
+    "uncertain": "Tiến độ và chi phí chuyển sang khai thác kết hợp.",
+    "risks": "Giá vonfram, chi phí hầm lò, rủi ro kỹ thuật."
+   },
+   "status_history": [
+    {
+     "status": "APPROVED",
+     "effective_date": "2026-02",
+     "source_ref": "S1",
+     "note": "quyết định sửa đổi giấy phép ngày 13/02/2026"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "MSR_AR2025_EN",
+     "page": 4,
+     "quote": "Decision No. 639/QD-BNNMT dated 13 February 2026 of the Ministry of Agriculture and Environment amending a number of articles in the Mining License No. 1710/GP-BTNMT dated 21 September 2010."
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "MSR_AR2025_EN",
+     "page": 4,
+     "quote": "Accordingly, the mining pit will be expanded from 90ha to 151.8ha, and an additional reserves of 14.6 million tons of tungsten-polymetallic ore will be permitted for further extraction"
+    }
+   ]
+  },
+  {
+   "development_id": "MSR-NUI-PHAO-INVESTMENT-ADJUSTMENT",
+   "ticker": "MSR",
+   "name": "Điều chỉnh chủ trương đầu tư dự án Núi Pháo",
+   "kind": "regulatory_milestone",
+   "location": "Thái Nguyên",
+   "priority": "HIGH",
+   "horizon": "LONG_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Quyết định số 38/QĐ-UBND ngày 10 tháng Một năm 2025 của UBND tỉnh Thái Nguyên chấp thuận điều chỉnh đầu tư: tổng vốn đầu tư tăng lên 11.640.738.163.000 đồng và thời hạn dự án kéo dài đến năm 2044.",
+   "why_it_matters_vi": "Thời hạn dự án dài hơn cho phép công ty khai thác và chế biến lâu hơn trên cùng nền hạ tầng đã đầu tư.",
+   "affected_factors": [
+    "capex",
+    "revenue",
+    "capacity"
+   ],
+   "effect_vi": "Kéo dài vòng đời dự án giúp duy trì doanh thu lâu hơn; vốn đầu tư tăng làm tăng khấu hao.",
+   "investment": {
+    "value_text": "VND 11,640,738,163,000",
+    "source_ref": "S1"
+   },
+   "capacity": null,
+   "timeline": {
+    "value_text": "03/02/2044",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Quyết định ngày 10/01/2025 (S1)"
+   ],
+   "risks_vi": [
+    "Chi phí và giá vonfram quyết định hiệu quả của vốn đầu tư"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu phần vốn tăng thêm so với trước đây."
+   ],
+   "explanation": {
+    "what_happened": "UBND tỉnh Thái Nguyên chấp thuận điều chỉnh đầu tư dự án Núi Pháo.",
+    "meaning": "Tổng vốn đầu tư được nâng lên và thời hạn dự án kéo dài đến năm 2044.",
+    "why_it_matters": "Cho phép công ty vận hành mỏ lâu hơn.",
+    "affected_factor": "Vốn đầu tư, thời hạn doanh thu.",
+    "when": "Thời hạn đến ngày 03/02/2044.",
+    "confirmed": "Quyết định do công ty trích dẫn trong báo cáo thường niên.",
+    "uncertain": "Cách vốn tăng thêm được sử dụng.",
+    "risks": "Giá vonfram và chi phí."
+   },
+   "status_history": [
+    {
+     "status": "APPROVED",
+     "effective_date": "2025-01",
+     "source_ref": "S1",
+     "note": "Quyết định số 38/QĐ-UBND"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "MSR_AR2025_EN",
+     "page": 4,
+     "quote": "Decision No. 38/QĐ-UBND dated 10 January 2025 of Thai Nguyen Provincial Peoples’ Committee approving for the adjusment of investment scheme for Nui Phao Project, accordingly the total investment capital will be increased to VND 11,640,738,163,000 and the project duration will be extended to 03/02/2044."
+    }
+   ]
+  },
+  {
+   "development_id": "MSR-NUI-PHAO-EXPANSION-AND-NUI-CHIEM-AREAS",
+   "ticker": "MSR",
+   "name": "Khu mở rộng Núi Pháo và khu Núi Chiêm trong quy hoạch khoáng sản quốc gia",
+   "kind": "energy_mining_asset",
+   "location": "Thái Nguyên",
+   "priority": "MEDIUM",
+   "horizon": "LONG_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Công ty đã được đưa khu mở rộng Núi Pháo (42,9 ha) và khu Núi Chiêm (984,3 ha) vào quy hoạch khoáng sản quốc gia; đây là cơ sở để xin giấy phép thăm dò các khu này.",
+   "why_it_matters_vi": "Được vào quy hoạch là bước đầu để có thêm tài nguyên trong tương lai, nhưng chưa có giấy phép thăm dò.",
+   "affected_factors": [
+    "revenue",
+    "capacity"
+   ],
+   "effect_vi": "Nếu sau này có giấy phép và trữ lượng, công ty có thêm nguồn quặng; hiện chưa có tác động.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Đưa vào quy hoạch quốc gia (S1)"
+   ],
+   "risks_vi": [
+    "Có thể không xin được giấy phép thăm dò",
+    "Chưa biết trữ lượng thực tế"
+   ],
+   "uncertainties_vi": [
+    "Chưa có giấy phép thăm dò; công ty chỉ nêu đây là bước tiếp theo."
+   ],
+   "explanation": {
+    "what_happened": "Khu mở rộng Núi Pháo và khu Núi Chiêm được đưa vào quy hoạch khoáng sản quốc gia.",
+    "meaning": "Đây là điều kiện cần để xin giấy phép thăm dò hai khu này.",
+    "why_it_matters": "Mở ra khả năng có thêm trữ lượng trong dài hạn.",
+    "affected_factor": "Trữ lượng và công suất dài hạn.",
+    "when": "Chưa có mốc thời gian cho giấy phép thăm dò.",
+    "confirmed": "Việc đưa vào quy hoạch do công ty nêu.",
+    "uncertain": "Giấy phép thăm dò và trữ lượng.",
+    "risks": "Không được cấp phép hoặc trữ lượng thấp."
+   },
+   "status_history": [
+    {
+     "status": "AWAITING_APPROVAL",
+     "effective_date": "2025-11",
+     "source_ref": "S1",
+     "note": "đã vào quy hoạch, chưa có giấy phép thăm dò"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "MSR_AR2025_EN",
+     "page": 4,
+     "quote": "the Company also successfully applied for the inclusion of Nui Phao Expansion area (total area: 42.9ha), and Nui Chiem area (total area: 984.3ha) in the national Master Plan"
+    }
+   ]
+  },
+  {
+   "development_id": "VGI-5G-SPECTRUM-ROLLOUT",
+   "ticker": "VGI",
+   "name": "Cấp thêm tần số 4G/5G và triển khai 5G tại các thị trường",
+   "kind": "infrastructure_project",
+   "location": "Burundi, Tanzania, Lào, Campuchia, Timor-Leste",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Các thị trường Burundi, Tanzania, Lào, Campuchia, Timor-Leste được cấp thêm tần số 4G/5G, đưa tổng số thị trường có 5G lên sáu.",
+   "why_it_matters_vi": "Có tần số 5G cho phép nhà mạng bán gói dữ liệu giá trị cao hơn, nhưng cần đầu tư thiết bị mạng.",
+   "affected_factors": [
+    "revenue",
+    "capex",
+    "competitive_position"
+   ],
+   "effect_vi": "Doanh thu dữ liệu có thể tăng khi khách chuyển lên 5G; chi phí đầu tư mạng và khấu hao tăng.",
+   "investment": null,
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Cấp thêm tần số trong năm báo cáo (S1)"
+   ],
+   "risks_vi": [
+    "Đầu tư mạng lớn trong khi thu nhập người dùng thấp",
+    "Cạnh tranh gay gắt từ các nhà mạng khác",
+    "Rủi ro tỷ giá"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu vốn đầu tư cho 5G."
+   ],
+   "explanation": {
+    "what_happened": "Các thị trường được cấp thêm tần số 4G/5G, đưa số thị trường có 5G lên sáu.",
+    "meaning": "Nhà mạng được phép phát sóng 5G trong dải tần mới.",
+    "why_it_matters": "Là cơ sở để bán dịch vụ dữ liệu tốc độ cao.",
+    "affected_factor": "Doanh thu dữ liệu; vốn đầu tư mạng.",
+    "when": "Triển khai thương mại tại các thị trường đã được cấp tần số.",
+    "confirmed": "Việc cấp tần số và số thị trường do công ty nêu.",
+    "uncertain": "Tiến độ triển khai và vốn đầu tư.",
+    "risks": "Chi phí mạng cao, cạnh tranh."
+   },
+   "status_history": [
+    {
+     "status": "APPROVED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "tần số được cấp trong năm"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "VGI_AR2025_EN",
+     "page": 22,
+     "quote": "additional 4G/5G spectrum was allocated in markets (Burundi, Tanzania, Laos, Cambodia, Timor-Leste), bringing the total number of 5G-enabled markets to six."
+    }
+   ]
+  },
+  {
+   "development_id": "VGI-HALOTEL-INVESTMENT",
+   "ticker": "VGI",
+   "name": "Đầu tư 106 triệu USD vào Halotel",
+   "kind": "ma_investment",
+   "location": "Tanzania",
+   "priority": "HIGH",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Báo cáo nêu khoản đầu tư 106 triệu USD vào Halotel, được mô tả là tạo bước đột phá trong phát triển kinh doanh.",
+   "why_it_matters_vi": "Vốn bơm vào mạng viễn thông giúp mở rộng vùng phủ và dung lượng, có thể tăng số thuê bao và doanh thu.",
+   "affected_factors": [
+    "capex",
+    "revenue",
+    "cash_flow"
+   ],
+   "effect_vi": "Tăng doanh thu nếu thuê bao tăng; làm tăng khấu hao và có thể giảm dòng tiền chuyển về Việt Nam trong ngắn hạn.",
+   "investment": {
+    "value_text": "USD 106 million",
+    "source_ref": "S1"
+   },
+   "capacity": null,
+   "timeline": null,
+   "milestones": [
+    "Khoản đầu tư vào Halotel (S1)"
+   ],
+   "risks_vi": [
+    "Rủi ro tỷ giá và chính sách địa phương",
+    "Hiệu quả đầu tư chưa rõ"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu khoản đầu tư dùng cho hạng mục nào, và không nêu mốc hoàn thành."
+   ],
+   "explanation": {
+    "what_happened": "Viettel Global đầu tư 106 triệu USD vào Halotel.",
+    "meaning": "Đây là vốn đưa vào công ty viễn thông thành viên.",
+    "why_it_matters": "Giúp mở rộng mạng và phát triển kinh doanh của Halotel.",
+    "affected_factor": "Vốn đầu tư, doanh thu.",
+    "when": "Khoản đầu tư thực hiện trong năm báo cáo.",
+    "confirmed": "Số tiền do công ty công bố.",
+    "uncertain": "Hạng mục cụ thể và hiệu quả.",
+    "risks": "Tỷ giá, chính sách địa phương."
+   },
+   "status_history": [
+    {
+     "status": "COMPLETED",
+     "effective_date": "2025",
+     "source_ref": "S1",
+     "note": "báo cáo ghi khoản đầu tư đã thực hiện"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "VGI_AR2025_EN",
+     "page": 22,
+     "quote": "A bold investment of $106 million USD was made in Halotel, creating a breakthrough in business development."
+    }
+   ]
+  },
+  {
+   "development_id": "VGI-DATA-CENTER-CLOUD",
+   "ticker": "VGI",
+   "name": "Hạ tầng số: trung tâm dữ liệu và nền tảng điện toán đám mây",
+   "kind": "new_segment",
+   "location": "Các thị trường của Viettel Global",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Công ty đặt mục tiêu bắt đầu hạ tầng số, gồm trung tâm dữ liệu và nền tảng đám mây đạt chuẩn quốc tế, trong năm 2026 để sẵn sàng kinh doanh từ năm 2027.",
+   "why_it_matters_vi": "Đây là mảng mới ngoài viễn thông truyền thống, nhằm đa dạng hóa nguồn thu.",
+   "affected_factors": [
+    "revenue",
+    "capex"
+   ],
+   "effect_vi": "Chưa có doanh thu trước năm 2027; chi phí đầu tư phát sinh trước.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "started in 2026 to be ready for business operations from 2027",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Bắt đầu năm 2026 (S1)",
+    "Kinh doanh từ năm 2027 (S1)"
+   ],
+   "risks_vi": [
+    "Vốn lớn, chưa có khách hàng bảo đảm",
+    "Cạnh tranh với các nhà cung cấp hiện có"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu vốn, địa điểm hay công suất."
+   ],
+   "explanation": {
+    "what_happened": "Công ty dự kiến bắt đầu hạ tầng số năm 2026 để kinh doanh từ năm 2027.",
+    "meaning": "Trung tâm dữ liệu là nơi đặt máy chủ; đám mây cho thuê năng lực tính toán.",
+    "why_it_matters": "Mở thêm nguồn thu ngoài thuê bao viễn thông.",
+    "affected_factor": "Doanh thu mới, vốn đầu tư.",
+    "when": "Năm 2026 bắt đầu, năm 2027 kinh doanh.",
+    "confirmed": "Mục tiêu do công ty nêu.",
+    "uncertain": "Quy mô, vốn và khách hàng.",
+    "risks": "Đầu tư lớn, cạnh tranh."
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "mục tiêu trong định hướng năm 2026; chưa có thông tin triển khai"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "VGI_AR2025_EN",
+     "page": 30,
+     "quote": "digital infrastructure, including internationally standardized data centers and cloud platforms, needs to be started in 2026 to be ready for business operations from 2027."
+    }
+   ]
+  },
+  {
+   "development_id": "VGI-LOGISTICS-INDOCHINA",
+   "ticker": "VGI",
+   "name": "Lĩnh vực mới: logistics khu vực Đông Dương",
+   "kind": "new_segment",
+   "location": "Đông Dương",
+   "priority": "MEDIUM",
+   "horizon": "MEDIUM_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Năm 2026 được công ty xác định là năm khởi động có kiểm soát lĩnh vực mới: logistics khu vực Đông Dương.",
+   "why_it_matters_vi": "Logistics tận dụng hạ tầng và mạng phân phối sẵn có để tạo nguồn thu mới ngoài viễn thông.",
+   "affected_factors": [
+    "revenue",
+    "costs"
+   ],
+   "effect_vi": "Có thể bổ sung doanh thu trong dài hạn; giai đoạn đầu có thể chưa có lãi.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "2026 will be a year of controlled launch",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "Khởi động năm 2026 (S1)"
+   ],
+   "risks_vi": [
+    "Lĩnh vực mới, chưa có kinh nghiệm",
+    "Cạnh tranh với doanh nghiệp logistics hiện có"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu vốn, quy mô hay mục tiêu doanh thu."
+   ],
+   "explanation": {
+    "what_happened": "Công ty dự kiến khởi động lĩnh vực logistics khu vực Đông Dương trong năm 2026.",
+    "meaning": "Logistics là vận chuyển và phân phối hàng hóa.",
+    "why_it_matters": "Đa dạng hóa nguồn thu.",
+    "affected_factor": "Doanh thu mới.",
+    "when": "Năm 2026.",
+    "confirmed": "Ý định do công ty nêu.",
+    "uncertain": "Quy mô và kết quả.",
+    "risks": "Rủi ro lĩnh vực mới."
+   },
+   "status_history": [
+    {
+     "status": "ANNOUNCED",
+     "effective_date": "2026",
+     "source_ref": "S1",
+     "note": "khởi động có kiểm soát theo định hướng năm 2026"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "VGI_AR2025_EN",
+     "page": 30,
+     "quote": "2026 will be a year of controlled \"launch\" for a new field: Logistics in the Indochina region."
+    }
+   ]
+  },
+  {
+   "development_id": "ACV-LONG-THANH-AIRPORT-PHASE1",
+   "ticker": "ACV",
+   "name": "Cảng hàng không quốc tế Long Thành giai đoạn 1",
+   "kind": "infrastructure_project",
+   "location": "Long Thành (Đồng Nai)",
+   "priority": "CRITICAL",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Dự án thành phần 3 (các công trình thiết yếu trong cảng) thuộc Cảng hàng không quốc tế Long Thành giai đoạn 1 thực hiện chuyến bay kỹ thuật đầu tiên ngày 19/12/2025; công ty phấn đấu hoàn thành đưa vào khai thác cuối năm 2026.",
+   "why_it_matters_vi": "Sân bay mới tăng mạnh năng lực đón khách của ACV, và ACV thu phí từ hãng bay và khách; đồng thời vốn đầu tư lớn làm tăng khấu hao và nợ.",
+   "affected_factors": [
+    "revenue",
+    "capacity",
+    "capex",
+    "costs",
+    "debt"
+   ],
+   "effect_vi": "Doanh thu có thể tăng khi sân bay khai thác, nhưng chi phí khấu hao và vận hành cũng tăng khi sân bay bắt đầu hoạt động.",
+   "investment": null,
+   "capacity": null,
+   "timeline": {
+    "value_text": "phấn đấu hoàn thành đưa vào khai thác cuối năm 2026",
+    "source_ref": "S2"
+   },
+   "milestones": [
+    "Chuyến bay kỹ thuật đầu tiên ngày 19/12/2025 (S1)",
+    "Mục tiêu khai thác cuối năm 2026 (S2)"
+   ],
+   "risks_vi": [
+    "Chậm tiến độ thi công",
+    "Chi phí khấu hao và vận hành tăng khi khai thác",
+    "Rủi ro quản trị: lãnh đạo chủ chốt bị cơ quan chức năng điều tra liên quan đến dự án"
+   ],
+   "uncertainties_vi": [
+    "Mốc cuối năm 2026 là mục tiêu phấn đấu, chưa phải cam kết.",
+    "Đoạn trích không nêu tổng mức đầu tư."
+   ],
+   "explanation": {
+    "what_happened": "Dự án thành phần 3 của Long Thành giai đoạn 1 thực hiện chuyến bay kỹ thuật đầu tiên ngày 19/12/2025.",
+    "meaning": "Chuyến bay kỹ thuật là chuyến bay thử để kiểm tra hệ thống.",
+    "why_it_matters": "Sân bay Long Thành sẽ là nguồn tăng năng lực chính của ACV.",
+    "affected_factor": "Doanh thu hàng không và phi hàng không; khấu hao; nợ.",
+    "when": "Phấn đấu khai thác cuối năm 2026.",
+    "confirmed": "Mốc chuyến bay kỹ thuật do công ty báo cáo.",
+    "uncertain": "Thời điểm khai thác thực tế.",
+    "risks": "Chậm tiến độ, chi phí, quản trị."
+   },
+   "status_history": [
+    {
+     "status": "UNDER_CONSTRUCTION",
+     "effective_date": "2025-12",
+     "source_ref": "S1",
+     "note": "chuyến bay kỹ thuật đầu tiên; mục tiêu khai thác cuối năm 2026"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "ACV_AGM2026_BCKD",
+     "page": 2,
+     "quote": "Dự án thành phần 3 các công trình thiết yếu trong cảng hàng không thuộc dự án đầu tư xây dựng Cảng HKQT Long Thành giai đoạn 1: ngày 19/12/2025 đã thực hiện chuyến bay kỹ thuật đầu tiên."
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "ACV_AGM2026_BCKD",
+     "page": 2,
+     "quote": "phấn đấu hoàn thành đưa vào khai thác cuối năm 2026."
+    },
+    {
+     "source_ref": "S3",
+     "document_id": "ACV_AGM2026_HDQT",
+     "page": 8,
+     "quote": "Sự việc được các cơ quan chức năng đánh giá là rất nghiêm trọng"
+    }
+   ]
+  },
+  {
+   "development_id": "ACV-T3-TAN-SON-NHAT-T2-NOI-BAI",
+   "ticker": "ACV",
+   "name": "Nhà ga T3 Tân Sơn Nhất và mở rộng nhà ga T2 Nội Bài",
+   "kind": "infrastructure_project",
+   "location": "TP. Hồ Chí Minh và Hà Nội",
+   "priority": "HIGH",
+   "horizon": "NEAR_TERM",
+   "confirmation": "COMPANY_CONFIRMED",
+   "description_vi": "Nhà ga hành khách T3 Cảng hàng không quốc tế Tân Sơn Nhất được khánh thành và đưa vào khai thác ngày 19/4/2025; dự án mở rộng nhà ga quốc tế T2 Nội Bài nâng công suất từ 10 triệu lên 15 triệu hành khách mỗi năm.",
+   "why_it_matters_vi": "Nhà ga lớn hơn giúp hai sân bay đông nhất nước phục vụ nhiều khách hơn, tăng phí dịch vụ hành khách và doanh thu phi hàng không.",
+   "affected_factors": [
+    "revenue",
+    "capacity",
+    "costs"
+   ],
+   "effect_vi": "Doanh thu có thể tăng theo lượng khách; chi phí khấu hao nhà ga mới cũng tăng.",
+   "investment": null,
+   "capacity": {
+    "value_text": "từ 10 triệu lên 15 triệu hành khách/năm",
+    "source_ref": "S2"
+   },
+   "timeline": {
+    "value_text": "vào ngày 19/4/2025",
+    "source_ref": "S1"
+   },
+   "milestones": [
+    "T3 khai thác ngày 19/4/2025 (S1)"
+   ],
+   "risks_vi": [
+    "Lượng khách thấp hơn công suất",
+    "Chi phí khấu hao tăng"
+   ],
+   "uncertainties_vi": [
+    "Đoạn trích không nêu ngày khai thác của T2 Nội Bài."
+   ],
+   "explanation": {
+    "what_happened": "Nhà ga T3 Tân Sơn Nhất đưa vào khai thác ngày 19/4/2025 và nhà ga T2 Nội Bài được mở rộng.",
+    "meaning": "T2 Nội Bài tăng công suất từ 10 triệu lên 15 triệu hành khách mỗi năm.",
+    "why_it_matters": "Hai sân bay lớn có thêm chỗ đón khách.",
+    "affected_factor": "Doanh thu và chi phí khấu hao.",
+    "when": "Đã đưa vào khai thác.",
+    "confirmed": "Nội dung do ACV nêu trong báo cáo HĐQT.",
+    "uncertain": "Hiệu quả khai thác thực tế.",
+    "risks": "Khách ít hơn kỳ vọng."
+   },
+   "status_history": [
+    {
+     "status": "OPERATIONAL",
+     "effective_date": "2025-04",
+     "source_ref": "S1",
+     "note": "T3 Tân Sơn Nhất khai thác ngày 19/4/2025; T2 Nội Bài cũng đã khánh thành"
+    }
+   ],
+   "sources": [
+    {
+     "source_ref": "S1",
+     "document_id": "ACV_AGM2026_HDQT",
+     "page": 2,
+     "quote": "Khánh thành và đưa vào khai thác Dự án xây dựng nhà ga hành khách T3 - Cảng HKQT Tân Sơn Nhất vào ngày 19/4/2025"
+    },
+    {
+     "source_ref": "S2",
+     "document_id": "ACV_AGM2026_HDQT",
+     "page": 2,
+     "quote": "Khánh thành và đưa vào khai thác Dự án mở rộng Nhà ga quốc tế T2 – Cảng HKQT Nội Bài. Dự án nâng tổng diện tích sàn nhà ga lên hơn 200.000 m², nâng công suất khai thác từ 10 triệu lên 15 triệu hành khách/năm (có thể phục vụ tới 18 triệu khách)"
+    }
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "ticker": "VPL",
+   "outcome": "FOUND",
+   "documents": [
+    "VPL_AR2025"
+   ],
+   "note": "FY2025 annual report searched for projects, openings, expansion plans (pages 7, 18, 25). AGM 2026 documents not searched."
+  },
+  {
+   "ticker": "GEE",
+   "outcome": "FOUND",
+   "documents": [
+    "GEE_AR2025"
+   ],
+   "note": "FY2025 annual report searched: investments (page 43), plans 2026 (pages 54, 61-62). No capacity/factory project with figures found; only M&A and divestments recorded."
+  },
+  {
+   "ticker": "MSR",
+   "outcome": "FOUND",
+   "documents": [
+    "MSR_AR2025_EN"
+   ],
+   "note": "FY2025 English annual report searched (pages 3-4, 6, 10-13, 16). Vietnamese AR and AGM documents not downloaded."
+  },
+  {
+   "ticker": "VGI",
+   "outcome": "FOUND",
+   "documents": [
+    "VGI_AR2025_EN"
+   ],
+   "note": "FY2025 English annual report searched (pages 20-22, 29-30). Original download URL of the file not recorded."
+  },
+  {
+   "ticker": "ACV",
+   "outcome": "FOUND",
+   "documents": [
+    "ACV_AGM2026_BCKD",
+    "ACV_AGM2026_HDQT"
+   ],
+   "note": "Annual report PDF is image-only (no text); the 2026 AGM executive-board and board reports were searched instead (investment results, projects)."
+  }
+ ],
+ "not_completed": [
+  {
+   "ticker": "THD",
+   "reason": "FY2025 annual report found on the hnx.vn disclosure (cafef.vn mirror files 1-3 downloaded) but the downloaded PDFs are image-only scans without a text layer (about 330 characters of text for 11 MB), so quotes cannot be verified."
+  },
+  {
+   "ticker": "KSF",
+   "reason": "FY2025 annual report (posted on hnx.vn 22/04/2026) not obtainable as a file: hnx.vn and sunshinegroup.vn pages expose no document link and searches returned only press coverage."
+  }
+ ]
+}

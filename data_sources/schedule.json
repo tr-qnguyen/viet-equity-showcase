@@ -1,0 +1,49 @@
+{
+  "note": "Jobs run by foundation_scheduler.py run-due (Windows Task Scheduler, current user: hourly + at logon; scripts/foundation_task_install.ps1). Times are ICT. blocked_reason = an owner action is missing: the job never runs and status reports it. VCI has no job (UNAUTHORIZED). No AI job: PENDING news events are classified by Claude Code through export-pending / import-classifications.",
+  "jobs": [
+    {
+      "job_id": "news_vnexpress_business",
+      "kind": "news_rss",
+      "source_id": "vnexpress_kinh_doanh",
+      "every_days": 1,
+      "enabled": true,
+      "cadence_decision": "owner 2026-12-01: collect daily, review weekly (foundation_news.py review-week / import-week). Measured 2026-11-23..25: 20-33 new items a day, one RSS fetch holds 60 (2-3 days), so a weekly fetch lost about 4-5 days a week. Daily stays far below the source's 60-minute minimum. 2026-11-25..12-01: weekly. Stored events are never deleted by the scheduler."
+    },
+    {
+      "job_id": "prices_daily_ssi",
+      "kind": "ingest",
+      "source": "ssi",
+      "dataset": "prices_daily",
+      "universe": "union",
+      "daily_at": "16:30",
+      "weekdays_only": true,
+      "incremental": "trade_date",
+      "initial_days": 3650,
+      "enabled": true,
+      "blocked_reason": "SSI FastConnect Data: owner's SSI_FC_CONSUMER_ID / SSI_FC_CONSUMER_SECRET in .env AND SSI's written confirmation of storage, derived metrics and public display"
+    },
+    {
+      "job_id": "shares_ssi",
+      "kind": "ingest",
+      "source": "ssi",
+      "dataset": "securities_details",
+      "universe": "union",
+      "daily_at": "17:00",
+      "weekdays_only": true,
+      "enabled": true,
+      "blocked_reason": "SSI FastConnect Data: owner's SSI_FC_CONSUMER_ID / SSI_FC_CONSUMER_SECRET in .env AND SSI's written confirmation of storage, derived metrics and public display"
+    },
+    {
+      "job_id": "macro_worldbank",
+      "kind": "worldbank",
+      "every_days": 30,
+      "enabled": true
+    },
+    {
+      "job_id": "coverage_refresh",
+      "kind": "coverage",
+      "daily_at": "18:00",
+      "enabled": true
+    }
+  ]
+}

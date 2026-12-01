@@ -1,0 +1,902 @@
+{
+  "pack_id": "developments_financials_v1",
+  "prepared_at": "2026-11-22",
+  "prepared_by": "research agent financials (owner review pending)",
+  "scope_note": "Securities firms SSI, VND, HCM and insurers BVH, BMI. Searched: SSI FY2025 annual report (EN, document of evidence/official_fy2025.json); VND FY2025 annual report (VI) and the Board of Management report to the 2026 AGM. Statuses are as of each document. Page numbers are PDF page indexes (pdf_tool). Exchange disclosures after the documents' dates were not searched. Also searched: HCM FY2025 annual report (Vietstock mirror of the disclosure), BVH FY2025 integrated report (signed disclosure copy via FireAnt; the company-site PDFs on baoviet.com.vn are 120-145 MB and were not downloaded), BMI FY2025 annual report (signed disclosure copy via BSC). 2026 AGM documents of SSI, HCM, BVH, BMI were not searched.",
+  "documents_from": [
+    "evidence/official_fy2025.json"
+  ],
+  "documents": [
+    {
+      "id": "VND_AR2025",
+      "ticker": "VND",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "VNDIRECT - Báo cáo thường niên 2025",
+      "source_url": "https://www.vndirect.com.vn/cmsupload/beta/BCTN240426-1_21mb.pdf",
+      "source_page_url": "https://www.vndirect.com.vn/",
+      "publication_date": null,
+      "publication_date_basis": "not verified; the file name suggests 24 April 2026 and the server reports Last-Modified 18 May 2026",
+      "file_name": "VND_AR2025.pdf",
+      "sha256": "72d17cf312aabfc04e53d342d597102f54d4a3484fb58ae051480a4b9e86c66f"
+    },
+    {
+      "id": "VND_AGM2026_BOM",
+      "ticker": "VND",
+      "fiscal_year": 2025,
+      "document_type": "agm_document",
+      "language": "vi",
+      "title": "VNDIRECT - Báo cáo của Ban Điều hành tại Đại hội đồng cổ đông thường niên năm 2026",
+      "source_url": "https://www.vndirect.com.vn/cmsupload/beta/4.-Bao-cao-ban-dieu-hanh-VNDIRECT-2026.pdf",
+      "source_page_url": "https://www.vndirect.com.vn/",
+      "publication_date": null,
+      "publication_date_basis": "not verified; the document date is left blank (draft for the 2026 AGM); server Last-Modified 22 April 2026",
+      "file_name": "VND_AGM2026_BOM.pdf",
+      "sha256": "8c30b065bb5e81e4cbdf6f8e9c344e5bf9bbf73bb97b9bdf4a900dd23627b1d9"
+    },
+    {
+      "id": "HCM_AR2025",
+      "ticker": "HCM",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "HSC - Báo cáo thường niên 2025",
+      "source_url": "https://static2.vietstock.vn/vietstock/2026/4/3/20260403___hcm___bao_cao_thuong_nien_nam_2025.pdf",
+      "source_page_url": "https://www.hsc.com.vn/",
+      "publication_date": "2026-04-03",
+      "publication_date_basis": "date in the file path of the Vietstock mirror of the company's disclosure (copy not taken from hsc.com.vn; not compared with the company-site file)",
+      "file_name": "HCM_AR2025.pdf",
+      "sha256": "e4a6eb013764cdf89175611342532a9b7a83977fb70f22746bc622d91b935b3a"
+    },
+    {
+      "id": "BVH_IR2025",
+      "ticker": "BVH",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Tập đoàn Bảo Việt - Báo cáo tích hợp 2025 (Kiến tạo vị thế - Dẫn lối tương lai)",
+      "source_url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1875183",
+      "source_page_url": "https://baoviet.com.vn/",
+      "publication_date": "2026-04-20",
+      "publication_date_basis": "date in the attached file name '20260420 - BVH - Bao cao tich hop 2025 VN signed.pdf' (FireAnt copy of the signed disclosure; not compared with the 145 MB company-site file BVH_IR2025_VN.pdf)",
+      "file_name": "BVH_IR2025.pdf",
+      "sha256": "d1a16801d984a3f547f88f87361ebb1c6007a44f144299f251a0161b83807c92"
+    },
+    {
+      "id": "BMI_AR2025",
+      "ticker": "BMI",
+      "fiscal_year": 2025,
+      "document_type": "annual_report",
+      "language": "vi",
+      "title": "Tổng Công ty cổ phần Bảo Minh - Báo cáo thường niên 2025",
+      "source_url": "https://new.bsc.com.vn/News/NewsAttachedFile/1310064",
+      "source_page_url": "https://www.baominh.com.vn/",
+      "publication_date": "2026-04-20",
+      "publication_date_basis": "date in the attached file name '20260420 - BMI - CBTT v.v Bao cao thuong nien nam 2025 (TV - TA)_da ky.pdf' (BSC copy of the signed disclosure; not taken from baominh.com.vn)",
+      "file_name": "BMI_AR2025.pdf",
+      "sha256": "cef57d134031d7938d274568645a9bb067fe65669399130666ae8444127fd2a1"
+    }
+  ],
+  "developments": [
+    {
+      "development_id": "SSI-PRIVATE-PLACEMENT-2025",
+      "ticker": "SSI",
+      "name": "Phát hành riêng lẻ 104 triệu cổ phiếu năm 2025 (tăng vốn)",
+      "kind": "other",
+      "location": null,
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "SSI hoàn tất phát hành riêng lẻ 104 triệu cổ phiếu với giá 31.300 đồng/cổ phiếu, nâng vốn điều lệ lên 20.779.062.620.000 đồng.",
+      "why_it_matters_vi": "Với công ty chứng khoán, vốn chủ sở hữu quyết định quy mô được phép cho vay ký quỹ và đầu tư. Dư nợ cho vay ký quỹ của SSI cuối năm 2025 tăng khoảng 77% so với cuối năm 2024, nên vốn mới là nền cho mảng cho vay tiếp tục mở rộng.",
+      "affected_factors": [
+        "revenue",
+        "debt",
+        "capacity",
+        "competitive_position"
+      ],
+      "effect_vi": "Vốn lớn hơn cho phép tăng dư nợ cho vay ký quỹ (thu lãi) và danh mục đầu tư; đồng thời số cổ phiếu tăng làm lợi nhuận được chia cho nhiều cổ phiếu hơn.",
+      "investment": {
+        "value_text": "104 million shares at VND 31,300 per share",
+        "source_ref": "S1"
+      },
+      "capacity": null,
+      "timeline": {
+        "value_text": "08/2025: private placement completed",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "Tháng 8/2025: hoàn tất phát hành riêng lẻ (S1)",
+        "Cuối 2025: dư nợ ký quỹ tăng khoảng 77% so với cuối 2024 (S2)"
+      ],
+      "risks_vi": [
+        "Cho vay ký quỹ tăng nhanh làm rủi ro tín dụng tăng khi giá cổ phiếu giảm",
+        "Thanh khoản thị trường giảm làm nhu cầu vay ký quỹ giảm",
+        "Số cổ phiếu tăng làm loãng lợi nhuận trên mỗi cổ phiếu nếu lợi nhuận không tăng tương ứng"
+      ],
+      "uncertainties_vi": [
+        "Trang thông tin chung (tr. 6) ghi vốn điều lệ tại 31/12/2025 là 24.068.975.194.604 đồng, khác với mốc 20.779.062.620.000 đồng sau đợt phát hành riêng lẻ (tr. 7) và số cổ phiếu 2.077.906.262 tại 31/12/2025 (tr. 50, 70): cần đối chiếu với báo cáo tài chính kiểm toán."
+      ],
+      "explanation": {
+        "what_happened": "SSI bán 104 triệu cổ phiếu mới cho một số nhà đầu tư chọn lọc (phát hành riêng lẻ) với giá 31.300 đồng/cổ phiếu.",
+        "meaning": "Công ty thu thêm tiền mặt và vốn chủ sở hữu tăng; vốn điều lệ tăng lên 20.779.062.620.000 đồng.",
+        "why_it_matters": "Luật giới hạn dư nợ cho vay ký quỹ của công ty chứng khoán theo vốn chủ sở hữu; vốn lớn hơn cho phép cho vay nhiều hơn và thu thêm lãi.",
+        "affected_factor": "Quy mô cho vay ký quỹ và thu nhập lãi; số lượng cổ phiếu lưu hành.",
+        "when": "Đợt phát hành hoàn tất trong năm 2025; tác động đến từ năm 2026 khi vốn được dùng cho vay và đầu tư.",
+        "confirmed": "Số cổ phiếu, giá phát hành và vốn điều lệ sau phát hành do SSI công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Báo cáo có hai con số vốn điều lệ cuối năm khác nhau; mức sử dụng vốn mới cho từng mảng không được nêu.",
+        "risks": "Rủi ro tín dụng của cho vay ký quỹ khi thị trường giảm; loãng lợi nhuận trên mỗi cổ phiếu."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-08",
+          "source_ref": "S1",
+          "note": "private placement completed"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "SSI_AR2025_EN",
+          "page": 7,
+          "quote": "08/2025: SSI completed a private placement of 104 million shares at VND 31,300 per share, raising its charter capital to VND 20,779,062,620,000."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "SSI_AR2025_EN",
+          "page": 69,
+          "quote": "SSI’s margin lending outstanding as of the end of 2025 had increased by approximately 77% compared to the end of 2024 and is expected to continue growing in 2026"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "SSI_AR2025_EN",
+          "page": 6,
+          "quote": "Charter Capital (as of 31 December 2025) VND 24,068,975,194,604"
+        }
+      ]
+    },
+    {
+      "development_id": "SSI-MARKET-UPGRADE-FTSE",
+      "ticker": "SSI",
+      "name": "Thị trường chứng khoán Việt Nam được FTSE Russell nâng hạng lên Thị trường Mới nổi Thứ cấp",
+      "kind": "regulatory_milestone",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "FTSE Russell công bố nâng hạng Việt Nam lên Thị trường Mới nổi Thứ cấp; SSI kỳ vọng thị trường có thể chính thức được nâng hạng vào tháng Chín năm 2026. SSI tham gia tích cực vào quá trình chuẩn bị nâng hạng.",
+      "why_it_matters_vi": "SSI có nhiều khách hàng tổ chức nước ngoài; nâng hạng có thể kéo dòng vốn quỹ ngoại vào Việt Nam, làm tăng giá trị giao dịch qua SSI và phí môi giới, lưu ký, tư vấn.",
+      "affected_factors": [
+        "revenue",
+        "competitive_position"
+      ],
+      "effect_vi": "Giá trị giao dịch của khách hàng nước ngoài tăng thì doanh thu phí môi giới tăng; nhu cầu tư vấn phát hành của doanh nghiệp lớn cũng có thể tăng.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "expected official upgrade in September 2026",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "2025: FTSE Russell công bố nâng hạng (S1)",
+        "Tháng 9/2026: thời điểm nâng hạng chính thức được kỳ vọng (S2)"
+      ],
+      "risks_vi": [
+        "Dòng vốn ngoại thực tế có thể thấp hơn kỳ vọng hoặc rút ra khi thị trường toàn cầu biến động",
+        "Cạnh tranh giành khách hàng tổ chức nước ngoài với các công ty chứng khoán khác"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không định lượng tác động của nâng hạng lên doanh thu của SSI.",
+        "Báo cáo dùng chữ 'may be officially upgraded': thời điểm hiệu lực chưa được SSI xác nhận là chắc chắn."
+      ],
+      "explanation": {
+        "what_happened": "FTSE Russell, một tổ chức xếp hạng thị trường chứng khoán, quyết định nâng Việt Nam từ thị trường cận biên lên thị trường mới nổi thứ cấp.",
+        "meaning": "Nhiều quỹ đầu tư nước ngoài chỉ được mua cổ phiếu ở thị trường mới nổi; khi Việt Nam được nâng hạng, các quỹ này có thể bắt đầu mua cổ phiếu Việt Nam.",
+        "why_it_matters": "SSI thu phí trên mỗi giao dịch; nhiều nhà đầu tư nước ngoài giao dịch hơn thì phí môi giới và dịch vụ tăng.",
+        "affected_factor": "Doanh thu phí môi giới và dịch vụ cho khách hàng tổ chức nước ngoài.",
+        "when": "SSI kỳ vọng nâng hạng chính thức vào tháng Chín năm 2026.",
+        "confirmed": "SSI nêu trong báo cáo thường niên 2025 rằng FTSE Russell đã chính thức nâng hạng Việt Nam.",
+        "uncertain": "Quy mô dòng vốn vào và phần SSI giành được.",
+        "risks": "Dòng vốn ngoại thấp hơn kỳ vọng, cạnh tranh giữa các công ty chứng khoán."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "FTSE Russell reclassification announced; effective date expected September 2026 (S2)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "SSI_AR2025_EN",
+          "page": 16,
+          "quote": "FTSE Russell’s official reclassification of Vietnam to Secondary Emerging Market status marked the strongest endorsement yet of the government’s persistent and comprehensive reform efforts. The reclassification serves as a gateway for sizable passive and active capital inflows in upcoming investment cycles."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "SSI_AR2025_EN",
+          "page": 69,
+          "quote": "together with the expectation that the Vietnamese stock market may be officially upgraded in September 2026"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "SSI_AR2025_EN",
+          "page": 21,
+          "quote": "A key highlight in 2025 was SSI’s role in the market upgrade process."
+        }
+      ]
+    },
+    {
+      "development_id": "SSI-SSIAM-FUND-EXPANSION",
+      "ticker": "SSI",
+      "name": "Mở rộng mảng quản lý quỹ SSIAM: SSI Digital Ventures, quỹ Daiwa-SSIAM IV, quỹ Japan Vietnam Capital Fund",
+      "kind": "new_segment",
+      "location": null,
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Công ty con SSIAM ra mắt nền tảng đầu tư SSI Digital Ventures cho các công ty khởi nghiệp công nghệ, ra mắt quỹ DAIWA-SSIAM Vietnam Growth Fund IV với quy mô ban đầu 30.5 triệu USD, và quỹ Japan Vietnam Capital Fund ra mắt ngày 03 tháng Hai năm 2026. Tổng tài sản SSIAM quản lý cuối năm 2025 đạt 24.481 tỷ đồng, tăng 63%.",
+      "why_it_matters_vi": "Phí quản lý quỹ tính theo quy mô tài sản quản lý, ít phụ thuộc vào thanh khoản hằng ngày hơn phí môi giới, nên giúp nguồn thu của SSI đa dạng hơn.",
+      "affected_factors": [
+        "revenue",
+        "competitive_position"
+      ],
+      "effect_vi": "Tài sản quản lý tăng thì phí quản lý tăng; khoản đầu tư vào công ty khởi nghiệp có thể lãi hoặc lỗ tùy kết quả của các công ty này.",
+      "investment": {
+        "value_text": "DAIWA-SSIAM Vietnam Growth Fund IV: initial size USD 30.5 million",
+        "source_ref": "S3"
+      },
+      "capacity": null,
+      "timeline": {
+        "value_text": "Japan Vietnam Capital Fund officially launched on 03 February 2026",
+        "source_ref": "S4"
+      },
+      "milestones": [
+        "2025: ra mắt SSI Digital Ventures (S1)",
+        "2025: ra mắt quỹ Daiwa-SSIAM IV (S3)",
+        "03/02/2026: ra mắt Japan Vietnam Capital Fund (S4)"
+      ],
+      "risks_vi": [
+        "Hiệu quả đầu tư kém làm nhà đầu tư rút vốn khỏi quỹ",
+        "Đầu tư vào công ty khởi nghiệp công nghệ có rủi ro mất vốn cao",
+        "Biến động tỷ giá ảnh hưởng đến khách hàng nước ngoài"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu quy mô vốn của SSI Digital Ventures và của Japan Vietnam Capital Fund."
+      ],
+      "explanation": {
+        "what_happened": "SSIAM, công ty quản lý quỹ của SSI, mở thêm nền tảng đầu tư mạo hiểm và hai quỹ đầu tư mới cùng đối tác Nhật Bản.",
+        "meaning": "SSI không chỉ môi giới mà còn quản lý tiền cho nhà đầu tư và thu phí quản lý.",
+        "why_it_matters": "Phí quản lý quỹ là nguồn thu đều đặn hơn, giúp giảm phụ thuộc vào khối lượng giao dịch của thị trường.",
+        "affected_factor": "Doanh thu phí quản lý quỹ; thu nhập hoặc lỗ từ các khoản đầu tư.",
+        "when": "Các quỹ đã ra mắt trong năm 2025 và đầu năm 2026; phí tăng dần theo quy mô tài sản quản lý.",
+        "confirmed": "Việc ra mắt các quỹ, quy mô ban đầu của quỹ Daiwa-SSIAM IV và tổng tài sản quản lý do SSI công bố.",
+        "uncertain": "Quy mô vốn của các nền tảng, quỹ mới khác và đóng góp vào lợi nhuận.",
+        "risks": "Kết quả đầu tư kém, rủi ro mất vốn ở công ty khởi nghiệp."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "SSI Digital Ventures launched; Daiwa-SSIAM Fund IV launched"
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2026-02-03",
+          "source_ref": "S4",
+          "note": "Japan Vietnam Capital Fund launched"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "SSI_AR2025_EN",
+          "page": 21,
+          "quote": "In asset management, SSI made a strategic leap with the launch of SSI Digital Ventures, an innovation-focused investment platform managed by SSI Asset Management (SSIAM), aimed at supporting technology startups and advancing digital transformation in Vietnam."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "SSI_AR2025_EN",
+          "page": 28,
+          "quote": "Total assets under management as of the end of 2025 reached VND 24,481 billion, up 63% compared to 2024."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "SSI_AR2025_EN",
+          "page": 28,
+          "quote": "For private equity funds, SSIAM launched the DAIWA-SSIAM Vietnam Growth Fund IV with an initial size of USD 30.5 million."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "SSI_AR2025_EN",
+          "page": 28,
+          "quote": "*The Japan Vietnam Capital Fund was officially launched on 03 February 2026"
+        }
+      ]
+    },
+    {
+      "development_id": "VND-VNDNEXT-TRANSFORMATION",
+      "ticker": "VND",
+      "name": "Chiến lược chuyển đổi VNDNEXT và tích hợp hệ sinh thái IPA",
+      "kind": "other",
+      "location": null,
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "VNDIRECT khởi động hành trình chuyển đổi VNDNEXT: từ công ty cung cấp dịch vụ giao dịch sang định chế tài chính trung gian cung cấp giải pháp đầu tư toàn diện, đồng thời tích hợp vào hệ sinh thái IPA living của tập đoàn mẹ IPAG (VNDGO, Anvie, PTI care).",
+      "why_it_matters_vi": "Năm 2025 VNDIRECT bị giảm thị phần môi giới do cạnh tranh; chiến lược mới nhắm tới thu phí tư vấn và giải pháp đầu tư thay vì chỉ cạnh tranh bằng phí giao dịch. Doanh thu môi giới năm 2025 đạt 972 tỷ đồng, doanh thu cho vay đạt 1.394 tỷ đồng.",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu khách hàng dùng nhiều sản phẩm hơn (quỹ, tích sản, bảo hiểm qua hệ sinh thái), doanh thu trên mỗi khách hàng tăng; chi phí công nghệ và đào tạo tăng trong giai đoạn chuyển đổi.",
+      "investment": null,
+      "capacity": null,
+      "timeline": null,
+      "milestones": [
+        "2025: khởi động VNDNEXT, 'cấy nền' trên ba trục mô hình kinh doanh, công nghệ, con người (S1, S2)",
+        "2026: tiếp tục kiên định định hướng chuyển đổi (S1)"
+      ],
+      "risks_vi": [
+        "Chuyển đổi kéo dài làm tiếp tục mất thị phần môi giới",
+        "Chi phí công nghệ, trí tuệ nhân tạo và nhân sự tăng trước khi có doanh thu mới",
+        "Phụ thuộc vào hệ sinh thái của công ty mẹ IPAG"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu mục tiêu định lượng, ngân sách hay mốc thời gian hoàn thành VNDNEXT."
+      ],
+      "explanation": {
+        "what_happened": "VNDIRECT đặt tên cho quá trình tái cấu trúc nội bộ là VNDNEXT và bắt đầu thực hiện trong năm 2025.",
+        "meaning": "Công ty muốn bán giải pháp đầu tư trọn gói cho từng khách hàng thay vì chỉ thu phí khi khách mua bán cổ phiếu.",
+        "why_it_matters": "Phí giao dịch bị cạnh tranh mạnh; thu nhập từ tư vấn và sản phẩm đầu tư có thể ổn định hơn nếu khách hàng gắn bó.",
+        "affected_factor": "Doanh thu môi giới, doanh thu sản phẩm tài chính, chi phí công nghệ và nhân sự.",
+        "when": "Bắt đầu từ 2025, tiếp tục trong chu kỳ tiếp theo; không có mốc hoàn thành.",
+        "confirmed": "Chiến lược và việc tích hợp hệ sinh thái IPA do VNDIRECT công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Hiệu quả thực tế và thời điểm chiến lược mang lại doanh thu.",
+        "risks": "Mất thị phần trong lúc chuyển đổi, chi phí tăng, phụ thuộc vào công ty mẹ."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025",
+          "source_ref": "S5",
+          "note": "transformation started in 2025 per the chairman's letter"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VND_AR2025",
+          "page": 3,
+          "quote": "Chúng tôi gọi hành trình này là VNDNEXT."
+        },
+        {
+          "source_ref": "S5",
+          "document_id": "VND_AR2025",
+          "page": 3,
+          "quote": "Năm 2025, VNDIRECT lựa chọn việc tái tạo tổ chức từ bên trong, sẵn sàng cho một chu kỳ mới dự báo với rất nhiều thách thức từ những thay đổi lớn từ bên ngoài."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VND_AR2025",
+          "page": 3,
+          "quote": "Về mô hình kinh doanh, VNDIRECT từng bước chuyển từ công ty cung cấp dịch vụ giao dịch sang định chế tài chính trung gian, cung cấp các giải pháp đầu tư toàn diện được thiết kế dựa trên sự hiểu biết sâu sắc về từng khách hàng."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VND_AR2025",
+          "page": 3,
+          "quote": "Bên cạnh đó, VNDIRECT cũng được tích hợp trong hệ sinh thái IPA living của IPAG, nơi nếp sống tài chính VNDGO được kết nối tự nhiên với nếp sống sức khỏe thuận tự nhiên Anvie và nếp sống bảo an tương hỗ - PTI care."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "VND_AR2025",
+          "page": 3,
+          "quote": "Trong hoạt động Dịch vụ chứng khoán, mặc dù công ty bị sụt giảm về thị phần do sự cạnh tranh từ thị trường nhưng vẫn duy trì được quy mô doanh thu môi giới chứng khoán đạt 972 tỷ đồng, doanh thu cho vay đạt 1.394 tỷ đồng."
+        }
+      ]
+    },
+    {
+      "development_id": "VND-MARKET-UPGRADE-INSTITUTIONAL",
+      "ticker": "VND",
+      "name": "Nâng hạng thị trường của FTSE Russell và mở rộng mảng khách hàng tổ chức nước ngoài",
+      "kind": "regulatory_milestone",
+      "location": "Việt Nam; mạng lưới Thái Lan, Singapore, Đài Loan",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "VNDIRECT nêu FTSE Russell đã nâng hạng thị trường chứng khoán Việt Nam lên Thị trường Mới nổi Thứ cấp, hiệu lực từ tháng Chín năm 2026, với triển vọng dòng vốn quốc tế ước tính tới 6 tỷ USD. Mảng khách hàng Tổ chức năm 2025 có doanh thu phí môi giới tăng 43%, đạt 123% kế hoạch, và mở rộng tiếp cận nhà đầu tư tại Úc, Ấn Độ, Dubai, Trung Quốc/Hồng Kông.",
+      "why_it_matters_vi": "Dòng vốn quỹ ngoại vào Việt Nam sau nâng hạng làm tăng giá trị giao dịch của khách hàng tổ chức, nguồn phí môi giới mà VNDIRECT đang đầu tư hạ tầng để giành.",
+      "affected_factors": [
+        "revenue",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu giá trị giao dịch của tổ chức nước ngoài qua VNDIRECT tăng, doanh thu phí môi giới tổ chức tăng; chi phí hạ tầng giao dịch kết nối quốc tế tăng trước.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "upgrade effective from 09/2026",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2025: FTSE Russell công bố nâng hạng (S1)",
+        "Tháng 9/2026: hiệu lực nâng hạng (S1)"
+      ],
+      "risks_vi": [
+        "Dòng vốn ngoại thấp hơn ước tính",
+        "Cạnh tranh với các công ty chứng khoán lớn và có vốn nước ngoài",
+        "VNDIRECT đã giảm thị phần môi giới chung năm 2025"
+      ],
+      "uncertainties_vi": [
+        "Ước tính 6 tỷ USD dòng vốn là của thị trường chung, không phải của VNDIRECT.",
+        "Tài liệu là báo cáo trình Đại hội đồng cổ đông 2026 (ngày tháng để trống)."
+      ],
+      "explanation": {
+        "what_happened": "FTSE Russell nâng hạng thị trường Việt Nam; VNDIRECT chuẩn bị hạ tầng giao dịch và mạng lưới để phục vụ nhà đầu tư tổ chức nước ngoài.",
+        "meaning": "Sau khi nâng hạng, các quỹ nước ngoài theo chỉ số FTSE sẽ mua cổ phiếu Việt Nam qua các công ty chứng khoán.",
+        "why_it_matters": "Mỗi giao dịch của quỹ ngoại mang lại phí môi giới; mảng tổ chức của VNDIRECT đã tăng phí môi giới 43% trong năm 2025.",
+        "affected_factor": "Doanh thu phí môi giới khách hàng tổ chức.",
+        "when": "Hiệu lực nâng hạng từ tháng Chín năm 2026.",
+        "confirmed": "Kết quả mảng tổ chức năm 2025 và thời điểm hiệu lực do VNDIRECT nêu trong báo cáo trình Đại hội đồng cổ đông 2026.",
+        "uncertain": "Phần dòng vốn mà VNDIRECT giành được.",
+        "risks": "Dòng vốn thấp hơn kỳ vọng, cạnh tranh mạnh."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "reclassification announced, effective 09/2026"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "VND_AGM2026_BOM",
+          "page": 6,
+          "quote": "Năm 2025 đánh dấu cột mốc lịch sử khi FTSE Russell chính thức nâng hạng thị trường chứng khoán Việt Nam lên Thị trường Mới nổi Thứ cấp (hiệu lực từ tháng 09/2026), mở ra triển vọng thu hút dòng vốn quốc tế ước tính lên tới 6 tỷ USD."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "VND_AR2025",
+          "page": 3,
+          "quote": "Đặc biệt, mảng khách hàng Tổ chức đạt kết quả kinh doanh tốt nhất từ trước đến nay với doanh thu phí môi giới tăng 43% so với cùng kỳ, hoàn thành 123% kế hoạch năm."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "VND_AGM2026_BOM",
+          "page": 6,
+          "quote": "Mở rộng địa lý: Bên cạnh mạng lưới đã thiết lập tại Thái Lan, Singapore và Đài Loan, chủ động tiếp cận nhà đầu tư tại Úc, Ấn Độ, Dubai và Trung Quốc/Hồng Kông."
+        }
+      ]
+    },
+    {
+      "development_id": "HCM-CAPITAL-RAISE-2025",
+      "ticker": "HCM",
+      "name": "Tăng vốn chủ sở hữu thêm 3.600 tỷ đồng năm 2025",
+      "kind": "other",
+      "location": null,
+      "priority": "HIGH",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "HSC hoàn tất đợt tăng vốn chủ sở hữu thêm 3.600 tỷ đồng vào đầu tháng Mười năm 2025, vốn điều lệ tăng lên 10.808 tỷ đồng. Dư nợ cho vay ký quỹ cuối năm đạt hơn 28.000 tỷ đồng, tăng 38% so với cuối năm 2024.",
+      "why_it_matters_vi": "Cho vay ký quỹ là nguồn thu lớn nhất của HSC; vốn chủ sở hữu lớn hơn cho phép công ty cho vay nhiều hơn trong giới hạn pháp luật và vay ngân hàng nhiều hơn.",
+      "affected_factors": [
+        "revenue",
+        "debt",
+        "capacity",
+        "competitive_position"
+      ],
+      "effect_vi": "Vốn mới được dùng để mở rộng cho vay ký quỹ, làm tăng thu nhập lãi; số cổ phiếu tăng nên lợi nhuận chia cho nhiều cổ phiếu hơn.",
+      "investment": {
+        "value_text": "tăng vốn chủ sở hữu thêm 3,600 tỷ đồng",
+        "source_ref": "S1"
+      },
+      "capacity": null,
+      "timeline": {
+        "value_text": "hoàn tất đầu tháng 10/2025",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "Đầu tháng 10/2025: hoàn tất tăng vốn (S2)",
+        "Cuối 2025: vốn điều lệ 10.808 tỷ đồng (S4)"
+      ],
+      "risks_vi": [
+        "Rủi ro tín dụng của cho vay ký quỹ khi giá cổ phiếu giảm mạnh",
+        "Nhu cầu vay giảm nếu thanh khoản thị trường giảm",
+        "Loãng lợi nhuận trên mỗi cổ phiếu nếu lợi nhuận không tăng tương ứng"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu hình thức phát hành (chào bán cho cổ đông hiện hữu hay riêng lẻ), số cổ phiếu và giá phát hành trên các trang đã đọc."
+      ],
+      "explanation": {
+        "what_happened": "HSC huy động thêm 3.600 tỷ đồng vốn chủ sở hữu trong năm 2025.",
+        "meaning": "Công ty có thêm vốn tự có để cho vay ký quỹ và làm cơ sở vay thêm từ ngân hàng.",
+        "why_it_matters": "Thu lãi cho vay ký quỹ chiếm phần lớn doanh thu; quy mô cho vay bị giới hạn theo vốn chủ sở hữu.",
+        "affected_factor": "Dư nợ cho vay ký quỹ, thu nhập lãi, số cổ phiếu lưu hành.",
+        "when": "Hoàn tất đầu tháng Mười năm 2025; tác động thể hiện trong các kỳ sau khi vốn được sử dụng.",
+        "confirmed": "Số vốn tăng thêm, thời điểm hoàn tất và dư nợ ký quỹ cuối năm do HSC công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Tốc độ sử dụng hết vốn mới và chất lượng các khoản cho vay mới.",
+        "risks": "Rủi ro tín dụng khi thị trường giảm, loãng lợi nhuận trên mỗi cổ phiếu."
+      },
+      "status_history": [
+        {
+          "status": "COMPLETED",
+          "effective_date": "2025-10",
+          "source_ref": "S2",
+          "note": "equity raise completed early October 2025"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HCM_AR2025",
+          "page": 13,
+          "quote": "Sau khi hoàn tất đợt tăng vốn chủ sở hữu thêm 3,600 tỷ đồng trong năm, HSC sở hữu nguồn lực tài chính vững mạnh để đáp ứng nhu cầu gia tăng của nhà đầu tư trong bối cảnh thanh khoản thị trường tăng mạnh."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HCM_AR2025",
+          "page": 13,
+          "quote": "Kết quả này đến từ sự chuẩn bị chủ động về nguồn vốn sau khi HSC hoàn tất đợt tăng vốn chủ sở hữu vào đầu tháng 10/2025, qua đó kịp thời đáp ứng nhu cầu gia tăng của nhà đầu tư trong bối cảnh thanh khoản cải thiện."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "HCM_AR2025",
+          "page": 13,
+          "quote": "Tại thời điểm cuối năm, dư nợ cho vay ký quỹ đạt hơn 28,000 tỷ đồng, tăng 38% so với cuối năm 2024 và chiếm khoảng 8% tổng dư nợ cho vay ký quỹ toàn thị trường"
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "HCM_AR2025",
+          "page": 6,
+          "quote": "Tăng vốn điều lệ lên 10,808 VND"
+        }
+      ]
+    },
+    {
+      "development_id": "HCM-MARKET-UPGRADE-PLATFORM",
+      "ticker": "HCM",
+      "name": "Nâng hạng thị trường của FTSE Russell và nâng cấp nền tảng giao dịch cho khách hàng tổ chức (OMS, FIX Gateway)",
+      "kind": "regulatory_milestone",
+      "location": "Việt Nam",
+      "priority": "MEDIUM",
+      "horizon": "NEAR_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "FTSE Russell công bố nâng hạng thị trường chứng khoán Việt Nam lên Thị trường Mới nổi Thứ cấp, dự kiến hiệu lực từ tháng Chín năm 2026. Trong năm 2025, HSC phát triển hệ thống quản lý lệnh OMS và FIX Gateway cho khách hàng tổ chức và nhà đầu tư chuyên nghiệp.",
+      "why_it_matters_vi": "HSC có thế mạnh truyền thống ở khách hàng tổ chức nước ngoài; dòng vốn quỹ ngoại sau nâng hạng có thể làm tăng giá trị giao dịch và phí môi giới tổ chức.",
+      "affected_factors": [
+        "revenue",
+        "capex",
+        "competitive_position"
+      ],
+      "effect_vi": "Giao dịch của tổ chức nước ngoài tăng thì phí môi giới tăng; chi đầu tư công nghệ tăng trước khi có doanh thu.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "dự kiến có hiệu lực từ tháng 9/2026",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "2025: FTSE Russell công bố nâng hạng (S1)",
+        "2025: phát triển OMS và FIX Gateway (S2)",
+        "Tháng 9/2026: dự kiến hiệu lực (S1)"
+      ],
+      "risks_vi": [
+        "Dòng vốn ngoại thấp hơn kỳ vọng",
+        "Cạnh tranh phí với các công ty chứng khoán khác giành khách hàng tổ chức"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không định lượng chi phí đầu tư công nghệ và tác động lên doanh thu."
+      ],
+      "explanation": {
+        "what_happened": "Thị trường Việt Nam được FTSE Russell công bố nâng hạng; HSC nâng cấp hệ thống để nhà đầu tư tổ chức đặt lệnh tự động tốc độ cao.",
+        "meaning": "Các quỹ nước ngoài lớn thường giao dịch qua kết nối FIX; có hệ thống này HSC mới phục vụ được họ.",
+        "why_it_matters": "Nếu dòng vốn ngoại vào nhiều hơn, công ty chứng khoán phục vụ được quỹ ngoại sẽ thu thêm phí môi giới.",
+        "affected_factor": "Doanh thu phí môi giới tổ chức; chi phí công nghệ.",
+        "when": "Nâng hạng dự kiến có hiệu lực từ tháng Chín năm 2026.",
+        "confirmed": "HSC nêu việc FTSE Russell công bố nâng hạng và việc phát triển OMS, FIX Gateway trong báo cáo thường niên 2025.",
+        "uncertain": "Quy mô dòng vốn vào và phần HSC giành được.",
+        "risks": "Dòng vốn thấp hơn kỳ vọng, cạnh tranh mạnh."
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2025",
+          "source_ref": "S1",
+          "note": "reclassification announced, expected effective 9/2026"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "HCM_AR2025",
+          "page": 12,
+          "quote": "Một cột mốc quan trọng trong năm là việc FTSE Russell công bố nâng hạng thị trường chứng khoán Việt Nam lên nhóm Thị trường Mới nổi Thứ cấp, dự kiến có hiệu lực từ tháng 9/2026."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "HCM_AR2025",
+          "page": 14,
+          "quote": "Trong năm 2025, HSC phát triển kiến trúc OMS (Order Management System) và FIX Gateway, cho phép khách hàng tổ chức và nhà đầu tư chuyên nghiệp kết nối giao dịch tốc độ cao và triển khai các chiến lược giao dịch tự động."
+        }
+      ]
+    },
+    {
+      "development_id": "BVH-INSURANCE-LAW-RBC",
+      "ticker": "BVH",
+      "name": "Luật Kinh doanh bảo hiểm sửa đổi có hiệu lực và lộ trình vốn dựa trên rủi ro (RBC)",
+      "kind": "regulatory_milestone",
+      "location": "Việt Nam",
+      "priority": "HIGH",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Luật sửa đổi, bổ sung Luật Kinh doanh bảo hiểm có hiệu lực từ ngày 01/01/2026, cắt giảm 22 điều kiện kinh doanh. Cơ quan quản lý cùng các doanh nghiệp bảo hiểm đang xây dựng mô hình vốn trên cơ sở rủi ro (RBC); Bảo Việt đặt mục tiêu duy trì nguồn vốn đủ mạnh và dần tiếp cận tiêu chuẩn RBC theo Luật Kinh doanh bảo hiểm năm 2022.",
+      "why_it_matters_vi": "Theo RBC, công ty bảo hiểm phải giữ vốn nhiều hơn khi danh mục đầu tư và rủi ro bảo hiểm lớn hơn. Điều này ảnh hưởng đến cách Bảo Việt phân bổ tiền đầu tư (tiền gửi, trái phiếu, cổ phiếu) và khả năng chia cổ tức.",
+      "affected_factors": [
+        "costs",
+        "profit",
+        "competitive_position"
+      ],
+      "effect_vi": "Yêu cầu vốn cao hơn cho tài sản rủi ro có thể khiến công ty giữ nhiều tài sản an toàn, lợi suất thấp hơn; thủ tục đơn giản hơn có thể giảm chi phí tuân thủ.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "Luật sửa đổi có hiệu lực từ ngày 01/01/2026",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "01/01/2026: Luật sửa đổi có hiệu lực (S1)",
+        "Đang xây dựng mô hình vốn RBC cho toàn thị trường (S3)"
+      ],
+      "risks_vi": [
+        "Yêu cầu vốn RBC có thể buộc tăng vốn hoặc giảm tỷ trọng tài sản rủi ro",
+        "Mốc áp dụng RBC bắt buộc chưa được nêu, gây khó lập kế hoạch vốn"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu thời điểm áp dụng bắt buộc RBC và mức vốn Bảo Việt cần thêm (nếu có)."
+      ],
+      "explanation": {
+        "what_happened": "Luật Kinh doanh bảo hiểm sửa đổi bắt đầu có hiệu lực; cơ quan quản lý đang xây dựng cách tính vốn theo rủi ro.",
+        "meaning": "Doanh nghiệp bảo hiểm sẽ phải giữ vốn tương ứng với mức rủi ro của các khoản đầu tư và hợp đồng bảo hiểm, thay vì một mức cố định.",
+        "why_it_matters": "Bảo Việt đầu tư lượng tiền phí lớn; quy định vốn quyết định công ty được đầu tư vào đâu và giữ lại bao nhiêu lợi nhuận.",
+        "affected_factor": "Lợi suất đầu tư, chi phí vốn, khả năng chia cổ tức.",
+        "when": "Luật sửa đổi có hiệu lực từ ngày 01/01/2026; RBC theo lộ trình chưa có mốc trong báo cáo.",
+        "confirmed": "Ngày hiệu lực của luật sửa đổi và định hướng tiếp cận RBC do Bảo Việt nêu trong báo cáo tích hợp năm tài chính vừa qua.",
+        "uncertain": "Thời điểm áp dụng RBC và tác động định lượng lên vốn của Bảo Việt.",
+        "risks": "Phải bổ sung vốn hoặc giảm tài sản rủi ro, làm giảm lợi suất đầu tư."
+      },
+      "status_history": [
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2026-01-01",
+          "source_ref": "S1",
+          "note": "amended insurance business law in force; RBC model still being built (S3)"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "BVH_IR2025",
+          "page": 84,
+          "quote": "Luật sửa đổi, bổ sung Luật Kinh doanh bảo hiểm chính thức có hiệu lực từ ngày 01/01/2026, với việc cắt giảm 22 điều kiện kinh doanh và đơn giản hóa nhiều thủ tục hành chính"
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "BVH_IR2025",
+          "page": 30,
+          "quote": "duy trì nguồn vốn đủ mạnh và dần tiếp cận với tiêu chuẩn vốn dựa trên rủi ro (RBC) theo quy định của Luật Kinh doanh bảo hiểm năm 2022."
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "BVH_IR2025",
+          "page": 85,
+          "quote": "Cục Quản lý, giám sát bảo hiểm tiếp tục phối hợp với Hiệp hội Bảo hiểm Việt Nam và các doanh nghiệp bảo hiểm triển khai xây dựng mô hình vốn trên cơ sở rủi ro (RBC), góp phần nâng cao năng lực quản trị và an toàn tài chính của toàn thị trường."
+        }
+      ]
+    },
+    {
+      "development_id": "BMI-DISTRIBUTION-PARTNERSHIPS-2025",
+      "ticker": "BMI",
+      "name": "Hợp tác phân phối với Bảo hiểm Techcom (TCGI) và liên minh SaigonTel - GIC - NNX",
+      "kind": "long_term_contract",
+      "location": "Việt Nam (khu công nghiệp, doanh nghiệp FDI)",
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 27/05/2025 Bảo Minh ký thỏa thuận hợp tác chiến lược với Bảo hiểm Phi nhân thọ Techcom (TCGI) để cùng phát triển sản phẩm và mở rộng kênh phân phối số. Ngày 19/08/2025 Bảo Minh ký biên bản ghi nhớ với liên minh SaigonTel, GIC JSC và NNX để cung cấp bảo hiểm cho doanh nghiệp trong khu công nghiệp và doanh nghiệp FDI.",
+      "why_it_matters_vi": "Doanh thu phí bảo hiểm phi nhân thọ phụ thuộc vào số kênh bán; kênh số và kênh khu công nghiệp giúp Bảo Minh tiếp cận khách hàng mới mà không phải mở thêm nhiều chi nhánh.",
+      "affected_factors": [
+        "revenue",
+        "costs",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu các kênh mới bán được hợp đồng, doanh thu phí tăng; Bảo Minh phải trả hoa hồng cho đối tác, và chất lượng rủi ro của khách hàng mới ảnh hưởng tỷ lệ bồi thường.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "27/05/2025: ký kết thỏa thuận hợp tác với TCGI",
+        "source_ref": "S1"
+      },
+      "milestones": [
+        "27/05/2025: ký với TCGI (S1)",
+        "19/08/2025: ký biên bản ghi nhớ với SaigonTel, GIC JSC, NNX (S3)"
+      ],
+      "risks_vi": [
+        "Thỏa thuận và biên bản ghi nhớ chưa có cam kết doanh thu",
+        "Hoa hồng phân phối làm tăng chi phí",
+        "Khách hàng mới qua kênh số có thể có tỷ lệ bồi thường cao hơn"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu doanh thu đã đạt được từ các kênh hợp tác này.",
+        "Biên bản ghi nhớ là bước đầu, chưa phải hợp đồng phân phối chi tiết."
+      ],
+      "explanation": {
+        "what_happened": "Bảo Minh ký hai thỏa thuận hợp tác để bán bảo hiểm qua đối tác: một công ty bảo hiểm khác (TCGI) và một liên minh công nghệ, tư vấn bảo hiểm.",
+        "meaning": "Đối tác giới thiệu khách hàng hoặc kết nối nền tảng số, Bảo Minh cung cấp sản phẩm và bồi thường.",
+        "why_it_matters": "Nhiều kênh bán hơn có thể làm tăng doanh thu phí bảo hiểm, đặc biệt ở nhóm doanh nghiệp FDI và khu công nghiệp.",
+        "affected_factor": "Doanh thu phí bảo hiểm, chi phí hoa hồng, tỷ lệ bồi thường.",
+        "when": "Các thỏa thuận ký trong năm 2025; hiệu quả phụ thuộc vào triển khai sau đó.",
+        "confirmed": "Ngày ký và nội dung hợp tác do Bảo Minh công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Doanh thu thực tế từ các kênh này và điều khoản thương mại.",
+        "risks": "Không có cam kết doanh thu, chi phí hoa hồng, chất lượng rủi ro khách hàng mới."
+      },
+      "status_history": [
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025-05-27",
+          "source_ref": "S1",
+          "note": "cooperation agreement with TCGI signed"
+        },
+        {
+          "status": "ANNOUNCED",
+          "effective_date": "2025-08-19",
+          "source_ref": "S3",
+          "note": "MoU with SaigonTel, GIC JSC, NNX signed"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "BMI_AR2025",
+          "page": 7,
+          "quote": "Vào ngày 27/05/2025, Tổng Công ty đã thực hiện ký kết thỏa thuận hợp tác cùng Công ty Cổ phần Bảo hiểm Phi nhân thọ Techcom (TCGI) nhằm thiết lập mối quan hệ đồng hành chiến lược trong lĩnh vực bảo hiểm phi nhân thọ."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "BMI_AR2025",
+          "page": 7,
+          "quote": "Việc hợp tác với TCGI giúp Tổng Công ty mở rộng thêm kênh phân phối trên nền tảng kỹ thuật số và tiếp cận phân khúc khách hàng mới"
+        },
+        {
+          "source_ref": "S3",
+          "document_id": "BMI_AR2025",
+          "page": 9,
+          "quote": "Vào ngày 19/08/2025, Tổng Công ty đã thực hiện ký kết Biên bản ghi nhớ Thỏa thuận Hợp tác chiến lược cùng liên minh bao gồm Công ty Cổ phần Công nghệ Viễn thông Sài Gòn (SaigonTel), Công ty Cổ phần Tư vấn bảo hiểm Toàn Cầu (GIC JSC) và Công ty Cổ phần Công nghệ Ngôi Nhà Xanh (NNX)."
+        },
+        {
+          "source_ref": "S4",
+          "document_id": "BMI_AR2025",
+          "page": 9,
+          "quote": "nhằm khai thác và phát huy thế mạnh của mỗi bên trong việc cung cấp các giải pháp bảo hiểm cho khối doanh nghiệp, đặc biệt là các đơn vị đang hoạt động tại các khu công nghiệp và doanh nghiệp FDI."
+        }
+      ]
+    },
+    {
+      "development_id": "BMI-AXA-STRATEGIC-SUPPORT",
+      "ticker": "BMI",
+      "name": "Cổ đông chiến lược AXA hỗ trợ chuyển đổi số và quản trị",
+      "kind": "other",
+      "location": null,
+      "priority": "MEDIUM",
+      "horizon": "MEDIUM_TERM",
+      "confirmation": "COMPANY_CONFIRMED",
+      "description_vi": "Ngày 14/02/2025, tại buổi làm việc giữa SCIC và Tập đoàn Bảo hiểm AXA (hai cổ đông lớn), AXA bày tỏ sẵn sàng chia sẻ nguồn lực quốc tế và cử chuyên gia hỗ trợ Bảo Minh chuyển đổi số và nâng cao năng lực quản trị.",
+      "why_it_matters_vi": "Công nghệ và quản trị rủi ro tốt hơn giúp công ty bảo hiểm định phí chính xác hơn và xử lý bồi thường nhanh, rẻ hơn, từ đó cải thiện biên lợi nhuận bảo hiểm.",
+      "affected_factors": [
+        "costs",
+        "margin",
+        "competitive_position"
+      ],
+      "effect_vi": "Nếu hỗ trợ được triển khai, chi phí vận hành và tỷ lệ bồi thường có thể giảm; hiện mới là bày tỏ sẵn sàng, chưa có chương trình cụ thể.",
+      "investment": null,
+      "capacity": null,
+      "timeline": {
+        "value_text": "14/02/2025: buổi làm việc SCIC - AXA",
+        "source_ref": "S2"
+      },
+      "milestones": [
+        "14/02/2025: buổi làm việc giữa SCIC và AXA (S2)"
+      ],
+      "risks_vi": [
+        "Chỉ là bày tỏ sẵn sàng, chưa có cam kết hay ngân sách cụ thể",
+        "Định hướng của cổ đông Nhà nước và cổ đông nước ngoài có thể khác nhau"
+      ],
+      "uncertainties_vi": [
+        "Báo cáo không nêu nội dung, thời gian và chi phí của chương trình hỗ trợ."
+      ],
+      "explanation": {
+        "what_happened": "AXA, cổ đông chiến lược nước ngoài của Bảo Minh, nói sẵn sàng cử chuyên gia giúp công ty chuyển đổi số và quản trị.",
+        "meaning": "Bảo Minh có thể học kinh nghiệm của một tập đoàn bảo hiểm quốc tế về công nghệ và quản lý rủi ro.",
+        "why_it_matters": "Hiệu quả vận hành và định phí đúng rủi ro quyết định lợi nhuận từ hoạt động bảo hiểm gốc.",
+        "affected_factor": "Chi phí vận hành, tỷ lệ bồi thường, biên lợi nhuận bảo hiểm.",
+        "when": "Buổi làm việc diễn ra đầu năm 2025; không có mốc triển khai.",
+        "confirmed": "Buổi làm việc và việc AXA bày tỏ sẵn sàng hỗ trợ do Bảo Minh công bố trong báo cáo thường niên 2025.",
+        "uncertain": "Có chương trình hỗ trợ cụ thể hay không.",
+        "risks": "Không có cam kết ràng buộc."
+      },
+      "status_history": [
+        {
+          "status": "PROPOSED",
+          "effective_date": "2025-02-14",
+          "source_ref": "S2",
+          "note": "willingness expressed; no programme announced"
+        }
+      ],
+      "sources": [
+        {
+          "source_ref": "S1",
+          "document_id": "BMI_AR2025",
+          "page": 6,
+          "quote": "Với vai trò là cổ đông chiến lược, Tập đoàn AXA đã bày tỏ sự sẵn sàng trong việc chia sẻ nguồn lực quốc tế và cử chuyên gia hỗ trợ Tổng Công ty thúc đẩy quá trình chuyển đổi số cũng như nâng cao năng lực quản trị doanh nghiệp."
+        },
+        {
+          "source_ref": "S2",
+          "document_id": "BMI_AR2025",
+          "page": 6,
+          "quote": "Trong khuôn khổ tăng cường quan hệ giữa các cổ đông lớn, vào ngày 14/02/2025, đại diện Ban Điều hành Tổng Công ty đã tham dự buổi làm việc giữa Tổng công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC) và Tập đoàn Bảo hiểm AXA."
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "ticker": "SSI",
+      "outcome": "FOUND",
+      "documents": [
+        "SSI_AR2025_EN"
+      ],
+      "note": "FY2025 annual report searched (capital, private placement, digital asset, upgrade, SSIAM, strategy, 2026 plan). 2026 AGM documents not searched."
+    },
+    {
+      "ticker": "VND",
+      "outcome": "FOUND",
+      "documents": [
+        "VND_AR2025",
+        "VND_AGM2026_BOM"
+      ],
+      "note": "FY2025 annual report (chairman letter, company info, capital, M&A terms) and the Board of Management report to the 2026 AGM. No capital raise or M&A found; other 2026 AGM documents (resolutions) not searched."
+    },
+    {
+      "ticker": "HCM",
+      "outcome": "FOUND",
+      "documents": [
+        "HCM_AR2025"
+      ],
+      "note": "FY2025 annual report searched (tăng vốn, chào bán, vốn điều lệ, nâng hạng, tài sản số, công ty con, mua lại, chiến lược). 2026 AGM documents not searched."
+    },
+    {
+      "ticker": "BVH",
+      "outcome": "FOUND",
+      "documents": [
+        "BVH_IR2025"
+      ],
+      "note": "FY2025 integrated report searched (tăng vốn, thoái vốn, công ty con, Ngân hàng Bảo Việt, bancassurance, RBC, Luật Kinh doanh bảo hiểm, 10 dấu ấn 2025). No 2025 capital raise, M&A or divestment found in the report; a divestment / 5-year plan reportedly approved at the 2026 AGM (28 June 2026, secondary sources) was NOT verified: AGM documents not searched."
+    },
+    {
+      "ticker": "BMI",
+      "outcome": "FOUND",
+      "documents": [
+        "BMI_AR2025"
+      ],
+      "note": "FY2025 annual report searched (tăng vốn, phát hành, AXA, SCIC, chiến lược, kênh phân phối, sản phẩm mới, RBC, kế hoạch 2026). Note: press reports a qualified audit opinion on about VND 155.9 billion of missing assets in the FY2025 audited statements; not verified here (audited statements not searched)."
+    }
+  ],
+  "not_completed": []
+}

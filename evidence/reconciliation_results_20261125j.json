@@ -1,0 +1,151 @@
+{
+ "schema": "reconciliation-results-1",
+ "run_date": "2026-11-25",
+ "method": "CTG consolidated FS (pdf pages 8-12, image-only, bank forms B02/B03/B04-TCTD-HN, unit VND million): OCR candidates, each page viewed. Also printed: basic EPS 4.455 / 3.083.",
+ "line_checks": [
+  {
+   "id": "CTG-2025-balance_sheet-total_assets-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 8,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000)"
+  },
+  {
+   "id": "CTG-2024-balance_sheet-total_assets-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 8,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000); prior-year column"
+  },
+  {
+   "id": "CTG-2025-balance_sheet-total_liabilities-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000)"
+  },
+  {
+   "id": "CTG-2024-balance_sheet-total_liabilities-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000); prior-year column"
+  },
+  {
+   "id": "CTG-2025-balance_sheet-owners_equity-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000)"
+  },
+  {
+   "id": "CTG-2024-balance_sheet-owners_equity-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 9,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000); prior-year column"
+  },
+  {
+   "id": "CTG-2025-income_statement-net_profit_loss_after_tax-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000)"
+  },
+  {
+   "id": "CTG-2024-income_statement-net_profit_loss_after_tax-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000); prior-year column"
+  },
+  {
+   "id": "CTG-2025-income_statement-net_interest_income-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_interest_income",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000)"
+  },
+  {
+   "id": "CTG-2024-income_statement-net_interest_income-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_interest_income",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 11,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000); prior-year column"
+  },
+  {
+   "id": "CTG-2025-cash_flow-net_cash_from_operating_activities-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000)"
+  },
+  {
+   "id": "CTG-2024-cash_flow-net_cash_from_operating_activities-ocr-visual",
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "document_id": "CTG_AFS2025_r3",
+   "pdf_page": 12,
+   "status": "MATCH",
+   "checks_file": "reconciliation_results_20261125j.json",
+   "method": "RapidOCR candidate, page image viewed: consolidated (hợp nhất), FY ended 31/12/2025, unit VND million (stored = printed x 1,000,000); prior-year column"
+  }
+ ]
+}

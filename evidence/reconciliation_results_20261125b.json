@@ -1,0 +1,5081 @@
+{
+ "schema": "reconciliation-results-1",
+ "method": "statement_autocheck.py: exact printed number in the right column of a label line of the document text layer (no OCR), then context checks (scope, FY2025 heading, unit, company, competing pages). MATCH = CONFIRMED only; never MISMATCH; not_found and documents without text = NOT_EVALUABLE",
+ "line_checks": [
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 107,
+   "line": "270 TOTAL ASSETS 1,118,622,625 836,603,903",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2025-balance_sheet-total_assets-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 108,
+   "line": "300 C. LIABILITIES 967,133,690 682,769,422",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2025-balance_sheet-liabilities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 108,
+   "line": "400 D. OWNERS' EQUITY 151,488,935 153,834,481",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2025-balance_sheet-owners_equity-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 109,
+   "line": "10 3. Net revenue from sale of goods and rendering of services 30.1 331,837,561 189,068,040",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2025-income_statement-net_sales-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 109,
+   "line": "60 18. Net profit after tax 11,064,814 5,276,058",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2025-income_statement-net_profit_loss_after_tax-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 109,
+   "line": "20 Net cash flows from operating activities 69,244,889 20,846,497",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2025-cash_flow-net_cash_inflows_outflows_from_operating_activities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 107,
+   "line": "270 TOTAL ASSETS 1,118,622,625 836,603,903",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2024-balance_sheet-total_assets-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 108,
+   "line": "300 C. LIABILITIES 967,133,690 682,769,422",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2024-balance_sheet-liabilities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 108,
+   "line": "400 D. OWNERS' EQUITY 151,488,935 153,834,481",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2024-balance_sheet-owners_equity-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 109,
+   "line": "10 3. Net revenue from sale of goods and rendering of services 30.1 331,837,561 189,068,040",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2024-income_statement-net_sales-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 109,
+   "line": "60 18. Net profit after tax 11,064,814 5,276,058",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2024-income_statement-net_profit_loss_after_tax-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VIC",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VIC_AR2025_EN",
+   "pdf_page": 109,
+   "line": "20 Net cash flows from operating activities 69,244,889 20,846,497",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VIC-2024-cash_flow-net_cash_inflows_outflows_from_operating_activities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "CTG_AR2025_EN",
+   "pdf_page": 138,
+   "line": "TOTAL ASSETS 2,767,699,300 2,385,387,732",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "CTG-2025-balance_sheet-total_assets-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "document_id": "CTG_AR2025_EN",
+   "pdf_page": 138,
+   "line": "TOTAL LIABILITIES 2,588,044,295 2,236,883,024",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "CTG-2025-balance_sheet-total_liabilities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "CTG_AR2025_EN",
+   "pdf_page": 139,
+   "line": "XIII Profit after tax 34,871,266 25,482,567",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "CTG-2025-income_statement-net_profit_loss_after_tax-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "document_id": "CTG_AR2025_EN",
+   "pdf_page": 140,
+   "line": "I NET CASH FLOWS FROM OPERATING ACTIVITIES 82,644,000 102,188,686",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "CTG-2025-cash_flow-net_cash_from_operating_activities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "CTG_AR2025_EN",
+   "pdf_page": 138,
+   "line": "TOTAL ASSETS 2,767,699,300 2,385,387,732",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "CTG-2024-balance_sheet-total_assets-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "document_id": "CTG_AR2025_EN",
+   "pdf_page": 138,
+   "line": "TOTAL LIABILITIES 2,588,044,295 2,236,883,024",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "CTG-2024-balance_sheet-total_liabilities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "document_id": "CTG_AR2025_EN",
+   "pdf_page": 139,
+   "line": "XIII Profit after tax 34,871,266 25,482,567",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "CTG-2024-income_statement-net_profit_loss_after_tax-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "document_id": "CTG_AR2025_EN",
+   "pdf_page": 140,
+   "line": "I NET CASH FLOWS FROM OPERATING ACTIVITIES 82,644,000 102,188,686",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "CTG-2024-cash_flow-net_cash_from_operating_activities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "TCB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "document_id": "TCB_AR2025_EN",
+   "pdf_page": 151,
+   "line": "Net cash flows from operating activities 39,923,618 42,376,555",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "TCB-2025-cash_flow-net_cash_from_operating_activities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "TCB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "document_id": "TCB_AR2025_EN",
+   "pdf_page": 151,
+   "line": "Net cash flows from operating activities 39,923,618 42,376,555",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "TCB-2024-cash_flow-net_cash_from_operating_activities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VGI_AR2025_EN",
+   "pdf_page": 51,
+   "line": "TOTAL ASSETS (270=100+200) 270 81,510,550,856,141 63,438,713,441,528",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1
+    ],
+    "matched_scale": 1,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VGI-2025-balance_sheet-total_assets-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VGI_AR2025_EN",
+   "pdf_page": 52,
+   "line": "C. LIABILITIES 300 38,672,356,541,926 27,606,678,855,315",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1
+    ],
+    "matched_scale": 1,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VGI-2025-balance_sheet-liabilities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VGI_AR2025_EN",
+   "pdf_page": 52,
+   "line": "I. Owners' equity 410 27 42,838,194,314,215 35,832,034,586,213",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1
+    ],
+    "matched_scale": 1,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VGI-2025-balance_sheet-owners_equity-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VGI_AR2025_EN",
+   "pdf_page": 54,
+   "line": "Net cash generated by operating activities 20 16,963,695,265,810 16,329,389,625,359",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": false,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1
+    ],
+    "matched_scale": 1,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VGI-2025-cash_flow-net_cash_inflows_outflows_from_operating_activities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "VGI_AR2025_EN",
+   "pdf_page": 51,
+   "line": "TOTAL ASSETS (270=100+200) 270 81,510,550,856,141 63,438,713,441,528",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1
+    ],
+    "matched_scale": 1,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VGI-2024-balance_sheet-total_assets-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "document_id": "VGI_AR2025_EN",
+   "pdf_page": 52,
+   "line": "C. LIABILITIES 300 38,672,356,541,926 27,606,678,855,315",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1
+    ],
+    "matched_scale": 1,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VGI-2024-balance_sheet-liabilities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "VGI_AR2025_EN",
+   "pdf_page": 52,
+   "line": "I. Owners' equity 410 27 42,838,194,314,215 35,832,034,586,213",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1
+    ],
+    "matched_scale": 1,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VGI-2024-balance_sheet-owners_equity-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "document_id": "VGI_AR2025_EN",
+   "pdf_page": 54,
+   "line": "Net cash generated by operating activities 20 16,963,695,265,810 16,329,389,625,359",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": false,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1
+    ],
+    "matched_scale": 1,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "VGI-2024-cash_flow-net_cash_inflows_outflows_from_operating_activities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "NVB_AR2025",
+   "pdf_page": 51,
+   "line": "TOTAL ASSETS 163.614.988 118,498,716",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "NVB-2025-balance_sheet-total_assets-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "document_id": "NVB_AR2025",
+   "pdf_page": 52,
+   "line": "TOTAL LIABILITIES 150,022,064 112,405,870",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "NVB-2025-balance_sheet-total_liabilities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "NVB_AR2025",
+   "pdf_page": 52,
+   "line": "VIII. OWNERS' EQUITY V.18 13,592,924 6,092,846",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "NVB-2025-balance_sheet-owners_equity-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "document_id": "NVB_AR2025",
+   "pdf_page": 51,
+   "line": "TOTAL ASSETS 163.614.988 118,498,716",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "NVB-2024-balance_sheet-total_assets-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "document_id": "NVB_AR2025",
+   "pdf_page": 52,
+   "line": "TOTAL LIABILITIES 150,022,064 112,405,870",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "NVB-2024-balance_sheet-total_liabilities-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "document_id": "NVB_AR2025",
+   "pdf_page": 52,
+   "line": "VIII. OWNERS' EQUITY V.18 13,592,924 6,092,846",
+   "validation": {
+    "status": "CONFIRMED",
+    "audited_wording_nearby": true,
+    "scope": "CONSOLIDATED",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": []
+   },
+   "id": "NVB-2024-balance_sheet-owners_equity-auto",
+   "status": "MATCH",
+   "checks_file": "statement_autocheck.py"
+  }
+ ],
+ "ambiguous": [
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "document_id": "NVB_AR2025_EN_hnx_r4",
+   "pdf_page": 54,
+   "line": "I. NET CASH FLOWS FROM OPERATING ACTIVITIES 1,911,160 1,514,927",
+   "validation": {
+    "status": "AMBIGUOUS",
+    "audited_wording_nearby": true,
+    "scope": "UNKNOWN",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": [
+     "scope not stated in the heading"
+    ]
+   }
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "document_id": "NVB_AR2025_EN_hnx_r4",
+   "pdf_page": 54,
+   "line": "I. NET CASH FLOWS FROM OPERATING ACTIVITIES 1,911,160 1,514,927",
+   "validation": {
+    "status": "AMBIGUOUS",
+    "audited_wording_nearby": true,
+    "scope": "UNKNOWN",
+    "year_in_heading": true,
+    "units_stated": [
+     1000000
+    ],
+    "matched_scale": 1000000,
+    "company_named": true,
+    "reasons": [
+     "scope not stated in the heading"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "not_found": [
+  {
+   "ticker": "BID",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "BID_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "BID_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "BID_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "BID_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "BID_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "BID_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "BID_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "BID_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "BID_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BID",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "BID_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "CTG_AFS2025_en_imageonly_r3.pdf",
+    "CTG_AFS2025_r3.pdf",
+    "CTG_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "CTG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "CTG_AFS2025_en_imageonly_r3.pdf",
+    "CTG_AFS2025_r3.pdf",
+    "CTG_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VGI_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VGI_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VGI_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "VGI",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VGI_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VPB_AFS2025_r3.pdf",
+    "VPB_AR2025.pdf",
+    "VPB_AR2025_EN_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "VPB_AFS2025_r3.pdf",
+    "VPB_AR2025.pdf",
+    "VPB_AR2025_EN_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VPB_AFS2025_r3.pdf",
+    "VPB_AR2025.pdf",
+    "VPB_AR2025_EN_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VPB_AFS2025_r3.pdf",
+    "VPB_AR2025.pdf",
+    "VPB_AR2025_EN_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "VPB_AFS2025_r3.pdf",
+    "VPB_AR2025.pdf",
+    "VPB_AR2025_EN_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VPB_AFS2025_r3.pdf",
+    "VPB_AR2025.pdf",
+    "VPB_AR2025_EN_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "VPB_AFS2025_r3.pdf",
+    "VPB_AR2025.pdf",
+    "VPB_AR2025_EN_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VPB_AFS2025_r3.pdf",
+    "VPB_AR2025.pdf",
+    "VPB_AR2025_EN_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VPB_AFS2025_r3.pdf",
+    "VPB_AR2025.pdf",
+    "VPB_AR2025_EN_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "VPB_AFS2025_r3.pdf",
+    "VPB_AR2025.pdf",
+    "VPB_AR2025_EN_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MBB_CAR_disclosure_20251231_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "MBB_CAR_disclosure_20251231_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MBB_CAR_disclosure_20251231_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MBB_CAR_disclosure_20251231_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "MBB_CAR_disclosure_20251231_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MBB_CAR_disclosure_20251231_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "MBB_CAR_disclosure_20251231_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MBB_CAR_disclosure_20251231_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MBB_CAR_disclosure_20251231_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "MBB_CAR_disclosure_20251231_r2.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "HPG_AR2025_en.pdf",
+    "HPG_CFS2025_audited.pdf",
+    "HPG_FS2025_consolidated_audited_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "GAS_AR2025.pdf",
+    "GAS_AR2025_vi_vietstock.pdf",
+    "GAS_FS2025_consol_audited_r3.pdf",
+    "GAS_governance2025_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MCH",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "MCH_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPL",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VPL_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "ACV",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "ACV_AR2025.pdf",
+    "ACV_FS2025_0.pdf",
+    "ACV_FS2025_1.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BSR",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "BSR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "GVR_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VNM_AR2025.pdf",
+    "VNM_CFS2025_audited.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "MSN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "MWG_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "LPB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "LPB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "LPB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "LPB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "LPB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "LPB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "LPB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "LPB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "LPB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "LPB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "LPB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VJC",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VJC_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "FPT",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "FPT_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "FPT",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "FPT_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "FPT",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "FPT_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "FPT",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "FPT_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "TCX",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "TCX_Q4RESULTS2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MVN",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "MVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "VCK",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VCK_AR2025_en.pdf",
+    "VCK_AR2025_en_r3.pdf",
+    "VCK_AR2025_vi.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "HVN",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "HVN_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "MSR",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "MSR_AR2025_EN.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "KSF",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "KSF_AR2025_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MSB_AR2025_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "MSB_AR2025_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MSB_AR2025_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MSB_AR2025_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "MSB_AR2025_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "MSB_AR2025_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "MSB_AR2025_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "MSB_AR2025_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "MSB_AR2025_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "MSB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "MSB_AR2025_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "SSI_AFS2025_r3.pdf",
+    "SSI_AR2025_en.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VRE",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VRE_AFS2025_r3.pdf",
+    "VRE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "SAB_AFS2025_r3.pdf",
+    "SAB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VIB_AR2025.pdf",
+    "VIB_consolidated_audited_FY2025_r5.pdf",
+    "VIB_FY2025_perf_EN_r2.pdf",
+    "VIB_FY2025perf_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "VIB_AR2025.pdf",
+    "VIB_consolidated_audited_FY2025_r5.pdf",
+    "VIB_FY2025_perf_EN_r2.pdf",
+    "VIB_FY2025perf_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VIB_AR2025.pdf",
+    "VIB_consolidated_audited_FY2025_r5.pdf",
+    "VIB_FY2025_perf_EN_r2.pdf",
+    "VIB_FY2025perf_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VIB_AR2025.pdf",
+    "VIB_consolidated_audited_FY2025_r5.pdf",
+    "VIB_FY2025_perf_EN_r2.pdf",
+    "VIB_FY2025perf_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "VIB_AR2025.pdf",
+    "VIB_consolidated_audited_FY2025_r5.pdf",
+    "VIB_FY2025_perf_EN_r2.pdf",
+    "VIB_FY2025perf_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VIB_AR2025.pdf",
+    "VIB_consolidated_audited_FY2025_r5.pdf",
+    "VIB_FY2025_perf_EN_r2.pdf",
+    "VIB_FY2025perf_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "VIB_AR2025.pdf",
+    "VIB_consolidated_audited_FY2025_r5.pdf",
+    "VIB_FY2025_perf_EN_r2.pdf",
+    "VIB_FY2025perf_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VIB_AR2025.pdf",
+    "VIB_consolidated_audited_FY2025_r5.pdf",
+    "VIB_FY2025_perf_EN_r2.pdf",
+    "VIB_FY2025perf_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VIB_AR2025.pdf",
+    "VIB_consolidated_audited_FY2025_r5.pdf",
+    "VIB_FY2025_perf_EN_r2.pdf",
+    "VIB_FY2025perf_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "VIB_AR2025.pdf",
+    "VIB_consolidated_audited_FY2025_r5.pdf",
+    "VIB_FY2025_perf_EN_r2.pdf",
+    "VIB_FY2025perf_vi_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "SSB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "SSB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "SSB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "SSB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "SSB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "SSB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": [
+    "SSB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "SSB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "SSB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "SSB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": [
+    "SSB_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VEA",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VEA_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "BVH_IR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "BVH_IR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "BVH_IR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "profit_after_tax",
+   "documents_searched": [
+    "BVH_IR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "BVH_IR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "BVH_IR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "BVH_IR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "BVH_IR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "profit_after_tax",
+   "documents_searched": [
+    "BVH_IR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "BVH_IR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "NVB_AR2025.pdf",
+    "NVB_AR2025_EN_hnx_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "NVB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "NVB_AR2025.pdf",
+    "NVB_AR2025_EN_hnx_r4.pdf"
+   ]
+  },
+  {
+   "ticker": "VPX",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VPX_annual_report_2025_r5.pdf",
+    "VPX_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPX",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VPX_annual_report_2025_r5.pdf",
+    "VPX_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPX",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VPX_annual_report_2025_r5.pdf",
+    "VPX_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "VPX_annual_report_2025_r5.pdf",
+    "VPX_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "VPX_annual_report_2025_r5.pdf",
+    "VPX_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "VPX_annual_report_2025_r5.pdf",
+    "VPX_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPX",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "VPX_annual_report_2025_r5.pdf",
+    "VPX_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPX",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "VPX_annual_report_2025_r5.pdf",
+    "VPX_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "VPX",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "VPX_annual_report_2025_r5.pdf",
+    "VPX_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GEE",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "GEE_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": []
+  },
+  {
+   "ticker": "FOX",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": []
+  },
+  {
+   "ticker": "TPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": []
+  },
+  {
+   "ticker": "TPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": []
+  },
+  {
+   "ticker": "TPB",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": []
+  },
+  {
+   "ticker": "TPB",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": []
+  },
+  {
+   "ticker": "TPB",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": []
+  },
+  {
+   "ticker": "TPB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": []
+  },
+  {
+   "ticker": "TPB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_liabilities",
+   "documents_searched": []
+  },
+  {
+   "ticker": "TPB",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": []
+  },
+  {
+   "ticker": "TPB",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": []
+  },
+  {
+   "ticker": "TPB",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_from_operating_activities",
+   "documents_searched": []
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "BCM",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "BCM_AFS2025_r3.pdf",
+    "BCM_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "POW",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "POW_AR2025.pdf",
+    "POW_IR_PR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "THD",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "THD_AR2025_1.pdf",
+    "THD_AR2025_2.pdf",
+    "THD_AR2025_3.pdf",
+    "THD_FS2025_en_r3.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2025,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2025,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2025,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "total_assets",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "liabilities",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2024,
+   "table": "balance_sheet",
+   "item_id": "owners_equity",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_sales",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2024,
+   "table": "income_statement",
+   "item_id": "net_profit_loss_after_tax",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  },
+  {
+   "ticker": "GMD",
+   "fiscal_year": 2024,
+   "table": "cash_flow",
+   "item_id": "net_cash_inflows_outflows_from_operating_activities",
+   "documents_searched": [
+    "GMD_AR2025.pdf"
+   ]
+  }
+ ],
+ "documents_without_text_layer": [
+  "ACV_AR2025.pdf",
+  "CTG_AFS2025_en_imageonly_r3.pdf",
+  "CTG_AFS2025_r3.pdf",
+  "SAB_AFS2025_r3.pdf",
+  "SSI_AFS2025_r3.pdf",
+  "VRE_AFS2025_r3.pdf"
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "schema": "quarterly-sources-1",
+ "agent": "R4",
+ "tickers": {
+  "ACV": {
+   "status": "FOUND",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "language": "vi",
+     "published_date": "2026-11-03",
+     "source_url": "https://owa.hnx.vn/ftp///cims/2026/10_W5/000000016990438_VI_BaoCaoTaiChinhHopNhat_Q3_2026.pdf",
+     "local_file": "data/company_documents/ACV_Q3-2026_vi_r4.pdf",
+     "sha256": "c0ac3cb68532df65e6ffe60cc893b766325694c56e670aa29401b68b2ecdb74d",
+     "pages": 48,
+     "balance_sheet_pages": null,
+     "income_statement_pages": null
+    },
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "language": "en",
+     "published_date": "2026-11-03",
+     "source_url": "https://owa.hnx.vn/ftp///cims/2026/10_W5/000000017002555_EN_ConsoliatedFinancialStataments_Q3_2026.pdf",
+     "local_file": "data/company_documents/ACV_Q3-2026_en_r4.pdf",
+     "sha256": "c250c17d1306a255123691a260955ab2da367a07c709eef86c4c340fa755eb7b",
+     "pages": 48,
+     "balance_sheet_pages": null,
+     "income_statement_pages": null
+    }
+   ],
+   "checked": [
+    "https://hnx.vn/m-upcom/tin-tuc/Bao%20cao%20tai%20chinh%20quy%2032026-640650-1.html (200, date 03/11/2026 09:43)",
+    "owa.hnx.vn attachments (200)",
+    "https://acv.vn/vi/co-dong/bao-cao-tai-chinh (200, Drive links not followed)"
+   ],
+   "blocker": null
+  },
+  "FOX": {
+   "status": "FOUND",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "language": "vi",
+     "published_date": "2026-10-23",
+     "source_url": "https://fpt.vn/vi/ve-fpt-telecom/quan-he-co-dong/bao-cao-tai-chinh/bao-cao-tai-chinh-hop-nhat-quy-03-2026--15648.html?download=true",
+     "local_file": "data/company_documents/FOX_Q3-2026_vi_r4.pdf",
+     "sha256": "4861eb5a94f493826050876a393103a8f95a981a05bb418c309886fd95793a6d",
+     "pages": 36,
+     "balance_sheet_pages": null,
+     "income_statement_pages": null
+    },
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "language": "en",
+     "published_date": "2026-10-23",
+     "source_url": "https://fpt.vn/vi/ve-fpt-telecom/quan-he-co-dong/bao-cao-tai-chinh/bao-cao-tai-chinh-hop-nhat-quy-03-2026-ban-tieng-anh--15647.html?download=true",
+     "local_file": "data/company_documents/FOX_Q3-2026_en_r4.pdf",
+     "sha256": "8ccca39c84306c4a5646a5012c4a373c622ce52640bc73a1f2f48f880f1d9335",
+     "pages": 36,
+     "balance_sheet_pages": null,
+     "income_statement_pages": null
+    }
+   ],
+   "checked": [
+    "https://fpt.vn/vi/ve-fpt-telecom/quan-he-co-dong/bao-cao-tai-chinh/ (200; list shows 23-10-2026 18:06 VI, 18:05 EN)"
+   ],
+   "blocker": null
+  },
+  "GEE": {
+   "status": "FOUND",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "language": "en",
+     "published_date": null,
+     "source_url": "https://gelexindustries.com/wp-content/uploads/2026/10/GEE_Bao_cao_tai_chinh_Hop_nhat_Quy_3.2026_Eng_.pdf",
+     "local_file": "data/company_documents/GEE_Q3-2026_en_r4.pdf",
+     "sha256": "22529b3bbd879c20072e209169159f4fd3a8a0252016347b8e960a898cf3ce84",
+     "pages": 45,
+     "balance_sheet_pages": null,
+     "income_statement_pages": null
+    }
+   ],
+   "checked": [
+    "direct file URL on gelexindustries.com (200); report page not opened, publication date not read (upload folder 2026/10); Vietnamese file not searched"
+   ],
+   "blocker": "only English file obtained"
+  },
+  "KSF": {
+   "status": "FOUND",
+   "documents": [
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "language": "vi",
+     "published_date": null,
+     "source_url": "https://backend-dashboard.ode.vn/uploads/ir/2b87af01-25a1-421c-9922-d46759587892/2026/ir-1793349270737-s5zql6yk24.pdf",
+     "local_file": "data/company_documents/KSF_Q3-2026_vi_r4.pdf",
+     "sha256": "43fec529d0526d26a079f6792ff3ad63a4edfc58dbc4c3dc9883a212546967df",
+     "pages": 55,
+     "balance_sheet_pages": null,
+     "income_statement_pages": null
+    },
+    {
+     "period": "Q3-2026",
+     "scope": "CONSOLIDATED",
+     "audit_status": "UNAUDITED",
+     "language": "en",
+     "published_date": null,
+     "source_url": "https://backend-dashboard.ode.vn/uploads/ir/2b87af01-25a1-421c-9922-d46759587892/2026/ir-1793349357071-9oxen2xxeu5.pdf",
+     "local_file": "data/company_documents/KSF_Q3-2026_en_r4.pdf",
+     "sha256": "40935b391b307ddc425f9ccffdffc111152e8b6a8c812386b8c7b13f87705fda",
+     "pages": 55,
+     "balance_sheet_pages": null,
+     "income_statement_pages": null
+    }
+   ],
+   "checked": [
+    "both file URLs (200); sunshinegroup.vn page not opened, so date and language assignment follow the lead and are unverified"
+   ],
+   "blocker": null
+  }
+ }
+}
