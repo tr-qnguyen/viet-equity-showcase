@@ -4,7 +4,9 @@
 It computes the ratios, explains in plain English what changed and why, flags the warning signs, and shows which
 numbers were checked against the audited annual report.
 
-**[▶ Open the live demo](https://tr-qnguyen.github.io/viet-equity-showcase/)**: runs in the browser, nothing to install (full 2022-2025 data for VNM, FPT, MSN, VIC, POW).
+**[▶ Open the live demo](https://tr-qnguyen.github.io/viet-equity-showcase/)**: runs in the browser, nothing to install.
+The demo shows **5 of the 50 companies** (VNM, FPT, MSN, VIC, POW; 2022-2025). The code handles all 50, but the full
+dataset is not published: the data provider's redistribution terms are not confirmed ([Legal](#legal-and-data)).
 
 ![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-read--only%20API-009688?logo=fastapi&logoColor=white)

@@ -22,7 +22,7 @@ checked against the audited annual report.
 - **Engineering**: Python / SQLite pipeline, read-only FastAPI, React + TypeScript, 1,147 unit tests on temporary
   databases, verified backups and health checks.
 
-**[▶ Live demo](https://tr-qnguyen.github.io/viet-equity-showcase/)** (runs in the browser) · Repository: [viet-equity-showcase](https://github.com/tr-qnguyen/viet-equity-showcase) (code, tests, docs; the working repository with data stays private)
+**[▶ Live demo](https://tr-qnguyen.github.io/viet-equity-showcase/)** (runs in the browser; 5 of the 50 companies) · Repository: [viet-equity-showcase](https://github.com/tr-qnguyen/viet-equity-showcase) (code, tests, docs; the working repository with data stays private)
 
 ## Skills
 
