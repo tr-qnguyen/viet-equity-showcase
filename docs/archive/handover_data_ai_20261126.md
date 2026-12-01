@@ -3,7 +3,7 @@
 This does NOT complete the data task. Numbers below are computed with `data_readiness.build` on the production DB (read-only) after this pass.
 
 ## 1. OCR environment
-- No old OCR environment exists (it lived outside the repo and is gone; no OCR tool on PATH, no pip cache of it). Built a new isolated venv `C:\Users\THINKPAD\ocr_venv_20261126` (outside the repo, `.venv` untouched): Python 3.13, rapidocr-onnxruntime 1.2.3, onnxruntime 1.32.0, pymupdf 2.1, numpy 2.5.5, opencv-python 5.1.0.95. Install: `python -m venv ocr_venv_20261126` then `pip install rapidocr_onnxruntime pymupdf`.
+- No old OCR environment exists (it lived outside the repo and is gone; no OCR tool on PATH, no pip cache of it). Built a new isolated venv `%USERPROFILE%\ocr_venv_20261126` (outside the repo, `.venv` untouched): Python 3.13, rapidocr-onnxruntime 1.2.3, onnxruntime 1.32.0, pymupdf 2.1, numpy 2.5.5, opencv-python 5.1.0.95. Install: `python -m venv ocr_venv_20261126` then `pip install rapidocr_onnxruntime pymupdf`.
 - Test on real pages: VCK annual report pp.90-92 (image-only): Vietnamese statement text and numbers read (e.g. total current assets 47.710.682.737.676 / 29.823.113.449.880), ~9 s per page. FOX Q3 2026 pp.2-8: 36 balance-sheet numbers read; the key ones matched stored values and the page image confirmed them. OCR drops diacritics, so every number still needs the image or an exact stored-value match.
 - Scripts reused: `scratch_work/ocr_statements.py`; new text-layer tool `scratch_work/recon_build.py` (stored value must equal the printed digits, 2025 printed before 2024 and confirmed by the column header, unit and scope read from the page).
 

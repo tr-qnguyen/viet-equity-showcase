@@ -109,7 +109,7 @@ Không có kết quả agent nào chờ ingest hay chờ kiểm chứng tại th
 
 ## 11. Chạy backend
 ```
-cd C:\Users\THINKPAD\Documents\Python_code_projectCV
+cd %USERPROFILE%\Documents\Python_code_projectCV
 .venv\Scripts\python.exe -m pip install -r requirements-api.txt
 set VIET_API_CORS_ORIGINS=http://localhost:5173
 .venv\Scripts\python.exe -m uvicorn viet_api:app --host 127.0.0.1 --port 8000
