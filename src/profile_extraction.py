@@ -2227,7 +2227,7 @@ def _prepare_audit_log(path: Optional[str], use_llm: str) -> Optional[str]:
                        "cannot be replayed or independently checked.")
         return None
     target = Path(path).resolve()
-    project = Path(config.__file__).resolve().parent
+    project = Path(config.__file__).resolve().parent.parent
     if project in target.parents and (project / "logs") not in target.parents:
         logger.warning("Audit log %s is inside the repository but not under logs/ (git-ignored): it could be "
                        "committed by accident.", target)

@@ -27,7 +27,7 @@ def setup(root: Path = ROOT) -> list:
         done.append(f"kept existing {store} (not overwritten)")
     else:
         store.parent.mkdir(parents=True, exist_ok=True)
-        subprocess.run([sys.executable, str(ROOT / "foundation_update.py"), "init", "--db", str(store)],
+        subprocess.run([sys.executable, str(ROOT / "src" / "foundation_update.py"), "init", "--db", str(store)],
                        check=True, cwd=ROOT)
         done.append(f"created an empty foundation store {store}")
     return done

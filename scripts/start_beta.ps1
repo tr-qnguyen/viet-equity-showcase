@@ -38,7 +38,7 @@ $env:VIET_ANALYSIS_DIR = "reports/analysis/draft_v10_20261125"
 $env:PYTHONIOENCODING = "utf-8"
 $env:VIET_WARM_CACHE = "1"
 $api = Start-Process -PassThru -WindowStyle Hidden -FilePath ".venv\Scripts\python.exe" `
-    -ArgumentList "-m", "uvicorn", "viet_api:app", "--host", "127.0.0.1", "--port", "8000" `
+    -ArgumentList "-m", "uvicorn", "--app-dir", "src", "viet_api:app", "--host", "127.0.0.1", "--port", "8000" `
     -RedirectStandardOutput "scratch_work\beta_api.log" -RedirectStandardError "scratch_work\beta_api.err"
 $web = Start-Process -PassThru -WindowStyle Hidden -FilePath "cmd.exe" `
     -ArgumentList "/c", "cd frontend && npm run preview" `

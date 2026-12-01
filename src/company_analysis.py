@@ -37,7 +37,7 @@ import labels_en
 
 SCHEMA = "company-analysis-2"            # 2: English text, keys title / note / evaluation / meaning (were *_vi)
 VERSION = "company_analysis v2 (deterministic rules, no model, English)"
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 PROFILE_PACKS = "evidence/industry_profiles_r1_*.json"
 COMPETITIVE_PACK = "evidence/competitive_risk_fy2025.json"
 TRANSLATIONS = "evidence/translations_en.json"      # English of curated Vietnamese texts (numbers checked by a test)

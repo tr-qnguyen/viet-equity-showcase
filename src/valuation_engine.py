@@ -90,7 +90,7 @@ class ValuationError(ValueError):
 # --- inputs (read-only) -------------------------------------------------------------------------------------------
 
 def _company_kind(ticker: str) -> str:
-    universe = json.loads((Path(__file__).resolve().parent / "data_sources/universe.json").read_text(encoding="utf-8"))
+    universe = json.loads((Path(__file__).resolve().parent.parent / "data_sources/universe.json").read_text(encoding="utf-8"))
     framework = next((s.get("framework") for s in universe["securities"] if s["ticker"] == ticker), None)
     if ticker in config.FINANCIAL_INSTITUTION_TICKERS:
         return {"bank": "bank", "securities": "securities_firm", "insurance": "insurer"}.get(framework, "bank")

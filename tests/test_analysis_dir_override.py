@@ -12,7 +12,7 @@ def analysis_dir(env_value=None) -> str:
     env = {k: v for k, v in os.environ.items() if k != "VIET_ANALYSIS_DIR"}
     if env_value:
         env["VIET_ANALYSIS_DIR"] = env_value
-    out = subprocess.run([sys.executable, "-I", "-c", f"import sys; sys.path.insert(0, {str(ROOT)!r}); import config; print(config.ANALYSIS_DIR)"],
+    out = subprocess.run([sys.executable, "-I", "-c", f"import sys; sys.path.insert(0, {str(ROOT / 'src')!r}); import config; print(config.ANALYSIS_DIR)"],
                          capture_output=True, text=True, env=env, check=True)
     return out.stdout.strip()
 

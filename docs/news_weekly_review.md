@@ -9,7 +9,7 @@ Người dùng chỉ thấy tin đã được **duyệt** (CURATED). Mỗi tuầ
 ## Bước 0 – Kiểm tra máy có thu tin đều không
 
 ```powershell
-.venv\Scripts\python.exe foundation_scheduler.py status --db data\foundation\pilot.db
+.venv\Scripts\python.exe src/foundation_scheduler.py status --db data\foundation\pilot.db
 ```
 
 Xem dòng `news_vnexpress_business`: `last_success_at` phải là hôm nay hoặc hôm qua. Nếu cách quá 2 ngày thì máy đã
@@ -18,7 +18,7 @@ tắt lâu, và tin của những ngày đó bị mất (RSS chỉ giữ khoản
 ## Bước 1 – Cho Claude phân loại tin mới (tùy chọn, khuyên làm)
 
 ```powershell
-.venv\Scripts\python.exe foundation_news.py export-pending --db data\foundation\pilot.db --out logs\news_pending.json
+.venv\Scripts\python.exe src/foundation_news.py export-pending --db data\foundation\pilot.db --out logs\news_pending.json
 ```
 
 Mở Claude Code và nói: *"phân loại tin trong logs/news_pending.json, ghi file trả lời rồi import"*. Claude ghi file trả
@@ -28,7 +28,7 @@ Kết quả: tin quan trọng có độ chắc chắn cao → CURATED, tin khôn
 ## Bước 2 – Xuất phiếu duyệt tuần
 
 ```powershell
-.venv\Scripts\python.exe foundation_news.py review-week --db data\foundation\pilot.db --out logs\news_week.csv
+.venv\Scripts\python.exe src/foundation_news.py review-week --db data\foundation\pilot.db --out logs\news_week.csv
 ```
 
 Mở `logs\news_week.csv` bằng Excel. Mỗi dòng có cột `kind`:
@@ -47,7 +47,7 @@ Lưu lại file dạng CSV (Excel: *File → Save As → CSV UTF-8*).
 ## Bước 3 – Nhập kết quả
 
 ```powershell
-.venv\Scripts\python.exe foundation_news.py import-week --db data\foundation\pilot.db logs\news_week.csv --reviewer owner
+.venv\Scripts\python.exe src/foundation_news.py import-week --db data\foundation\pilot.db logs\news_week.csv --reviewer owner
 ```
 
 - Nếu có một dòng sai (thiếu `note`, giá trị lạ), **không có gì được ghi** và lệnh in ra số dòng bị lỗi. Sửa rồi chạy lại.

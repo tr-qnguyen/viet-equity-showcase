@@ -4,7 +4,7 @@ Tool: `statement_reconcile.py` with `evidence/statement_checks_fy2025.json` (rea
 cited page of the checksummed PDF of `evidence/official_fy2025.json`). Run:
 
 ```
-python statement_reconcile.py evidence/statement_checks_fy2025.json --db data/financial_data.db
+python src/statement_reconcile.py evidence/statement_checks_fy2025.json --db data/financial_data.db
 ```
 
 Result 2026-11-22, on the production database (read-only, SHA-256 unchanged) and on the refreshed candidate:
@@ -47,7 +47,7 @@ non-controlling interests, profit after tax, parent profit, NCI profit) and 2 co
 3. Obtain audited statements for the remaining institutions (and VCB FY2025, which also resolves the 18 VCB lines:
    add VCB checks to the checks file and run the tool).
 
-## D4 implementation (2026-11-23): `parent_metrics.py` (read-only, `python parent_metrics.py [TICKER ...] --db <db>`)
+## D4 implementation (2026-11-23): `parent_metrics.py` (read-only, `python src/parent_metrics.py [TICKER ...] --db <db>`)
 
 Computes, for the 21 financial institutions, parent profit and `roe_parent` = parent profit / average of opening and closing
 parent equity (parent equity = `owners_equity` - balance-sheet non-controlling interest). NCI profit is derived as profit after

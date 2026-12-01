@@ -164,28 +164,28 @@ The CSV columns are: ticker, domain, status, earliest, latest, periods, source, 
 
 ```
 # store
-python foundation_update.py init --db <staging>/foundation.db
-python foundation_update.py load-config --db <staging>/foundation.db
-python foundation_update.py ingest --db ... --source legacy --legacy-db <refreshed copy> --universe union
-python foundation_update.py ingest --db ... --source worldbank --dataset macro_annual
-python foundation_update.py coverage --db ... --legacy-db <refreshed copy> --csv coverage.csv
-python foundation_update.py changes --db ... [--mark-processed]
-python foundation_update.py bundle --db ... HPG
+python src/foundation_update.py init --db <staging>/foundation.db
+python src/foundation_update.py load-config --db <staging>/foundation.db
+python src/foundation_update.py ingest --db ... --source legacy --legacy-db <refreshed copy> --universe union
+python src/foundation_update.py ingest --db ... --source worldbank --dataset macro_annual
+python src/foundation_update.py coverage --db ... --legacy-db <refreshed copy> --csv coverage.csv
+python src/foundation_update.py changes --db ... [--mark-processed]
+python src/foundation_update.py bundle --db ... HPG
 # news
-python foundation_news.py collect --db ... --source vnexpress_kinh_doanh [--classify --audit-log logs/llm_audit/news.jsonl]
-python foundation_news.py ingest-file --db ... headlines.json         (curated disclosures / IR / press: same pipeline)
-python foundation_news.py classify --db ... --limit 10                (local Ollama; events stay PENDING without it)
-python foundation_news.py review --db ... <event_id> HIGH --note "..." --reviewer owner
-python foundation_news.py feed --db ... --ticker HPG
-python foundation_news.py stats --db ...
+python src/foundation_news.py collect --db ... --source vnexpress_kinh_doanh [--classify --audit-log logs/llm_audit/news.jsonl]
+python src/foundation_news.py ingest-file --db ... headlines.json         (curated disclosures / IR / press: same pipeline)
+python src/foundation_news.py classify --db ... --limit 10                (local Ollama; events stay PENDING without it)
+python src/foundation_news.py review --db ... <event_id> HIGH --note "..." --reviewer owner
+python src/foundation_news.py feed --db ... --ticker HPG
+python src/foundation_news.py stats --db ...
 # developments
-python foundation_projects.py load evidence/developments_fy2025.json --db ...   (needs pdftotext on PATH + local PDFs)
-python foundation_projects.py show --db ... HPG
+python src/foundation_projects.py load evidence/developments_fy2025.json --db ...   (needs pdftotext on PATH + local PDFs)
+python src/foundation_projects.py show --db ... HPG
 # scheduler
-python foundation_scheduler.py status --db ...
-python foundation_scheduler.py run-due --db ... [--dry-run]
-python foundation_scheduler.py run prices_daily_ssi --db ...           (manual run of one domain)
-python foundation_scheduler.py task-xml --db <staging>/foundation.db --out task.xml
+python src/foundation_scheduler.py status --db ...
+python src/foundation_scheduler.py run-due --db ... [--dry-run]
+python src/foundation_scheduler.py run prices_daily_ssi --db ...           (manual run of one domain)
+python src/foundation_scheduler.py task-xml --db <staging>/foundation.db --out task.xml
 schtasks /Create /TN "VietEquity Foundation" /XML task.xml             (owner step; not installed by the code)
 ```
 

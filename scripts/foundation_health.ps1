@@ -3,7 +3,7 @@
 param([string]$Db = "data\foundation\pilot.db", [string]$TaskName = "VietEquity Foundation")
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
-& (Join-Path $root ".venv\Scripts\python.exe") -B foundation_scheduler.py status --db (Join-Path $root $Db)
+& (Join-Path $root ".venv\Scripts\python.exe") -B src\foundation_scheduler.py status --db (Join-Path $root $Db)
 $code = $LASTEXITCODE
 schtasks /Query /TN $TaskName /V /FO LIST 2>$null | Select-String "Status|Last Run Time|Last Result|Next Run Time"
 $log = Join-Path $root "logs\foundation\runs.jsonl"

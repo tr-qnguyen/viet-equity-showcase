@@ -17,10 +17,10 @@ against the code on 2026-11-22. Standard library only; no network except the `pi
 ## 1. Backup and restore
 
 ```
-python ops_backup.py backup --db data/financial_data.db --label pre_migration    # -> backups/financial_data_pre_migration_<time>.db
-python ops_backup.py verify backups/<file>.db                                     # exit 1 if not ok
-python ops_backup.py list                                                         # every backup in backups/ with its check
-python ops_backup.py restore backups/<file>.db --to scratch_work/restored.db       # never the production path
+python src/ops_backup.py backup --db data/financial_data.db --label pre_migration    # -> backups/financial_data_pre_migration_<time>.db
+python src/ops_backup.py verify backups/<file>.db                                     # exit 1 if not ok
+python src/ops_backup.py list                                                         # every backup in backups/ with its check
+python src/ops_backup.py restore backups/<file>.db --to scratch_work/restored.db       # never the production path
 ```
 
 - The backup uses SQLite's online backup API from a read-only connection: consistent even while another program has
@@ -34,7 +34,7 @@ python ops_backup.py restore backups/<file>.db --to scratch_work/restored.db    
 ## 2. Health check (monitoring)
 
 ```
-python ops_health.py --db data/financial_data.db       # exit 0 OK, 1 WARN, 2 FAIL; JSON on stdout
+python src/ops_health.py --db data/financial_data.db       # exit 0 OK, 1 WARN, 2 FAIL; JSON on stdout
 ```
 
 | Check | FAIL when | WARN when |
@@ -44,7 +44,7 @@ python ops_health.py --db data/financial_data.db       # exit 0 OK, 1 WARN, 2 FA
 | coverage / ratios | | a tracked ticker without statements / ratios; ratios older than the statements' `fetched_at` |
 | report_store | | a failed report version |
 | published_artifacts | a published public file missing or its SHA-256 differs | |
-| published_freshness | a published report whose input data changed (fix: `python report_store.py mark-stale`) | |
+| published_freshness | a published report whose input data changed (fix: `python src/report_store.py mark-stale`) | |
 | published_index | index lists a file that is missing / altered / outside the store, or a report not published; a published report missing from the index | |
 | job_lock / last_jobs | last run of a job `failed` or `abandoned` | a held lock; last run `partial` or still `running` |
 | backups | newest backup fails verification | no backup, or the newest is older than 7 days |
@@ -54,12 +54,12 @@ Production on 2026-11-22: `WARN` (statement metadata columns missing; everything
 ## 3. Jobs
 
 ```
-python ops_jobs.py run pipeline --db scratch_work/work.db                        # writes --db, calls VCI
-python ops_jobs.py run pipeline --db data/financial_data.db --allow-production-write
-python ops_jobs.py run backup --db data/financial_data.db
-python ops_jobs.py run health --db data/financial_data.db
-python ops_jobs.py history
-python ops_jobs.py unlock <run_id>                                               # only after a hard kill
+python src/ops_jobs.py run pipeline --db scratch_work/work.db                        # writes --db, calls VCI
+python src/ops_jobs.py run pipeline --db data/financial_data.db --allow-production-write
+python src/ops_jobs.py run backup --db data/financial_data.db
+python src/ops_jobs.py run health --db data/financial_data.db
+python src/ops_jobs.py history
+python src/ops_jobs.py unlock <run_id>                                               # only after a hard kill
 ```
 
 - `pipeline` = verified backup → ingest → calculate (only the tickers committed) → screen → company profiles →
@@ -68,7 +68,7 @@ python ops_jobs.py unlock <run_id>                                              
 - One job at a time: `logs/ops/job.lock` is created atomically. A run killed hard leaves the lock and a `running`
   row; `unlock <run_id>` (the id is in the lock file and in `history`) marks the run `abandoned`.
 - Scheduling is not installed. With Windows Task Scheduler the action would be
-  `C:\...\.venv\Scripts\python.exe ops_jobs.py run backup --db data\financial_data.db`, start in the repository root;
+  `C:\...\.venv\Scripts\python.exe src/ops_jobs.py run backup --db data\financial_data.db`, start in the repository root;
   exit code 1 = the run was not `succeeded`. A scheduled `pipeline` on production calls VCI and writes production:
   owner decision.
 
@@ -78,8 +78,8 @@ python ops_jobs.py unlock <run_id>                                              
 database. Every statement-value difference must be accepted explicitly per ticker / year / table:
 
 ```
-python ops_migrate.py --source <refreshed50.db> --out scratch_work/candidate.db --accept VCB:2025:balance_sheet=new
-python ops_migrate.py --source <refreshed50.db> --out scratch_work/candidate_old.db --accept VCB:2025:balance_sheet=restore-old
+python src/ops_migrate.py --source <refreshed50.db> --out scratch_work/candidate.db --accept VCB:2025:balance_sheet=new
+python src/ops_migrate.py --source <refreshed50.db> --out scratch_work/candidate_old.db --accept VCB:2025:balance_sheet=restore-old
 ```
 
 `new` keeps the refreshed values; `restore-old` puts the current values back for that group (period metadata kept,
@@ -92,23 +92,23 @@ tables identical, 50/50 tickers ANNUAL, recalculation reproduces every ratio cel
 (FY2022 ROA, strict average) and 2 VCB cells change with `new` (ROE / ROA), none by more than 1 %.
 
 Swap (owner, when decided; nothing else may use the database meanwhile):
-1. `python ops_jobs.py history` shows no running job; no `logs/ops/job.lock`.
-2. `python ops_backup.py backup --db data/financial_data.db --label pre_replacement`, then `verify` it.
+1. `python src/ops_jobs.py history` shows no running job; no `logs/ops/job.lock`.
+2. `python src/ops_backup.py backup --db data/financial_data.db --label pre_replacement`, then `verify` it.
 3. Check that the production SHA-256 still equals `current_sha256_before` in the candidate's `.migration.json`
    (`Get-FileHash data\financial_data.db`); if not, build the candidate again.
 4. `Rename-Item data\financial_data.db financial_data_replaced_<date>.db`, then
    `Copy-Item scratch_work\candidate.db data\financial_data.db`; check its SHA-256 = `candidate_sha256`.
-5. `python ops_health.py` -> `statement_metadata` OK; if a report store exists, `python report_store.py mark-stale`.
+5. `python src/ops_health.py` -> `statement_metadata` OK; if a report store exists, `python src/report_store.py mark-stale`.
 
 Rollback: rename the replaced file back (or `ops_backup.py restore` the step-2 backup to a new path and rename it).
 
 ## 5. Human Review Ledger
 
 ```
-python review_ledger.py load <HUMAN_REVIEW_PACKET.json>        # 74 items, no verdict
-python review_ledger.py form review_form.csv                    # the reviewer fills `verdict` and `note`
-python review_ledger.py import review_form_filled.csv --reviewer "Name"
-python review_ledger.py status
+python src/review_ledger.py load <HUMAN_REVIEW_PACKET.json>        # 74 items, no verdict
+python src/review_ledger.py form review_form.csv                    # the reviewer fills `verdict` and `note`
+python src/review_ledger.py import review_form_filled.csv --reviewer "Name"
+python src/review_ledger.py status
 ```
 
 - Verdicts: `OK`, `MINOR` (wording, relevance, repetition), `MAJOR` (misleading, note required), `CRITICAL` (wrong
@@ -125,14 +125,14 @@ python review_ledger.py status
 No API, no Ollama: Claude Code reads request files and writes answer files; Python validates (`financial_analysis.py`, validator `fa-v3`).
 
 ```
-python financial_analysis.py TICKER... --db data/financial_data.db --export-requests scratch_work/req     # prompt + schema + answer_file
+python src/financial_analysis.py TICKER... --db data/financial_data.db --export-requests scratch_work/req     # prompt + schema + answer_file
 # Claude Code writes scratch_work/<answers>/<answer_file> = {"items": [...]}  (analysis_answers/20261123/ holds the 50-ticker answers and generator)
-python financial_analysis.py TICKER... --db data/financial_data.db --answers scratch_work/<answers> --out-dir reports/analysis/<run> --packet
-python integrated_report.py TICKER --db data/financial_data.db --foundation data/foundation/pilot.db --analysis <analysis.json> --out reports/integrated/<run>/TICKER.md
+python src/financial_analysis.py TICKER... --db data/financial_data.db --answers scratch_work/<answers> --out-dir reports/analysis/<run> --packet
+python src/integrated_report.py TICKER --db data/financial_data.db --foundation data/foundation/pilot.db --analysis <analysis.json> --out reports/integrated/<run>/TICKER.md
 ```
 
 Output files are write-once: use a new `--out-dir` / `--out` for every run. A rejected item stays in `ai.rejected` with its reason.
-Company profiles: `python company_profile.py TICKER... --db data/financial_data.db --allow-production-write` (VCI, after a verified backup; run from
+Company profiles: `python src/company_profile.py TICKER... --db data/financial_data.db --allow-production-write` (VCI, after a verified backup; run from
 a scratch working directory because importing vnstock writes files into the cwd). Developments packs: `foundation_projects.py validate|load`
 (back up `data/foundation/pilot.db` first). Coverage per ticker: `docs/archive/coverage_matrix_20261123.md`.
 Checkpoint 2026-11-23: production = refreshed 50 / 50 ANNUAL + 50 profiles; rollback files `data/financial_data_replaced_20261123.db` and

@@ -1,6 +1,6 @@
 # Frontend data contract (API v1)
 
-Server: `uvicorn viet_api:app` (FastAPI, read-only). Interactive docs at `/docs`, machine contract `docs/api/openapi.json`, one real sample per endpoint in `docs/api/samples/`. Dependencies pinned in `requirements-api.txt`. CORS: set `VIET_API_CORS_ORIGINS` (comma-separated origins); the default allows none.
+Server: `uvicorn --app-dir src viet_api:app` (FastAPI, read-only). Interactive docs at `/docs`, machine contract `docs/api/openapi.json`, one real sample per endpoint in `docs/api/samples/`. Dependencies pinned in `requirements-api.txt`. CORS: set `VIET_API_CORS_ORIGINS` (comma-separated origins); the default allows none.
 
 ## One envelope for everything
 ```json

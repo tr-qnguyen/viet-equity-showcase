@@ -5,7 +5,7 @@ Mọi module khác import từ đây thay vì hard-code lại đường dẫn/th
 from pathlib import Path
 
 # --- Đường dẫn ---
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 LOG_DIR = BASE_DIR / "logs"
 DATA_DIR.mkdir(exist_ok=True)

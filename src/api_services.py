@@ -31,7 +31,7 @@ import valuation_engine
 import foundation_scope
 import sector_metrics
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 STATEMENTS = ("balance_sheet", "income_statement", "cash_flow")
 PEER_NOTE = ("Peers are grouped by business framework only (data_sources/universe.json). A peer group is a starting "
              "point, not a proof that two companies are comparable: check the business model before comparing.")

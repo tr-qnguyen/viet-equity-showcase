@@ -47,7 +47,7 @@ Official PDFs (annual reports, audited statements)      VCI company descriptions
 
 Run the test suite (temporary databases only, no network, no Ollama):
 ```
-.venv/Scripts/python.exe -B -X utf8 -m unittest discover -s tests
+.venv/Scripts/python.exe -B -X utf8 -m unittest discover -s tests -t .
 ```
 
 Make a scratch copy (every write below goes to such a copy):

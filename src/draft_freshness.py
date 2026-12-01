@@ -27,7 +27,7 @@ import data_readiness
 import fact_context
 import financial_analysis
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 QUERIES = {"interim statements": "SELECT MAX(recorded_at) FROM statement_values WHERE ticker = ? AND fiscal_period != 'FY'",
            "developments": "SELECT MAX(updated_at) FROM developments WHERE ticker = ?",
            "scope verification": "SELECT MAX(recorded_at) FROM scope_verifications WHERE ticker = ?"}

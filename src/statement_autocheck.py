@@ -26,7 +26,7 @@ from typing import Iterable, List, Optional
 import config
 import data_readiness
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "data/company_documents"
 LINES = [  # (table, item ids tried in order, label regex)
     ("balance_sheet", ("total_assets",), r"total assets|tổng cộng tài sản|tổng tài sản"),

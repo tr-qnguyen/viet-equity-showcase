@@ -12,7 +12,7 @@ $pythonw = Join-Path $root ".venv\Scripts\pythonw.exe"
 $python = Join-Path $root ".venv\Scripts\python.exe"
 $xml = Join-Path $root "logs\foundation\task.xml"
 New-Item -ItemType Directory -Force (Split-Path $xml) | Out-Null
-& $python -B foundation_scheduler.py task-xml --db $dbPath --out $xml --user "$env:USERDOMAIN\$env:USERNAME" --python $pythonw
+& $python -B src\foundation_scheduler.py task-xml --db $dbPath --out $xml --user "$env:USERDOMAIN\$env:USERNAME" --python $pythonw
 if ($LASTEXITCODE -ne 0) { throw "task-xml failed" }
 schtasks /Create /TN $TaskName /XML $xml /F
 if ($LASTEXITCODE -ne 0) { throw "schtasks /Create failed" }

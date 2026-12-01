@@ -30,7 +30,7 @@ import company_evidence as ce
 import foundation_news as news
 import foundation_store as store
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DOCUMENTS_DIR = ROOT / "data" / "company_documents"
 SECTION_TITLE = "Các diễn biến quan trọng & động lực tăng trưởng tương lai"   # Important Company Developments & Future Growth Drivers
 

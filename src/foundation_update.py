@@ -38,7 +38,7 @@ import foundation_periods as periods
 import foundation_sources as sources
 import foundation_store as store
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 UNIVERSE_PATH = ROOT / "data_sources" / "universe.json"
 MACRO_PATH = ROOT / "data_sources" / "macro_series.json"
 PROVIDERS_PATH = ROOT / "data_sources" / "providers.json"

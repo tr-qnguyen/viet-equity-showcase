@@ -18,7 +18,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Callable, Dict, List, Optional
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DOCUMENTS_DIR = ROOT / "data/company_documents"
 TYPES = {"factory", "farm", "mine", "refinery", "power_plant", "processing_plant", "port", "depot", "hotel",
          "shopping_mall", "industrial_park", "airport", "branch", "subsidiary", "other"}

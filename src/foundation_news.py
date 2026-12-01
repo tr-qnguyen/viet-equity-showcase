@@ -52,7 +52,7 @@ from urllib.request import Request, urlopen
 import foundation_sources as sources
 import foundation_store as store
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 ENTITIES_PATH = ROOT / "data_sources" / "news_entities.json"
 NEWS_SOURCES_PATH = ROOT / "data_sources" / "news_sources.json"
 

@@ -17,7 +17,7 @@ import data_readiness
 import draft_freshness
 import fact_context
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 
 
 BANK_METRICS = ("npl_ratio", "car", "nim", "casa_ratio")

@@ -35,7 +35,7 @@ class NewsSchedule(unittest.TestCase):
 
     def test_scheduler_and_news_pipeline_never_delete_stored_events(self):
         for name in ("foundation_scheduler.py", "foundation_news.py"):
-            text = (ROOT / name).read_text(encoding="utf-8")
+            text = (ROOT / "src" / name).read_text(encoding="utf-8")
             deletes = re.findall(r"DELETE FROM (\w+)", text)
             self.assertTrue(set(deletes) <= {"news_event_links"}, (name, deletes))   # only AI links of a re-classified event
             self.assertNotRegex(text, r"DROP TABLE|DELETE FROM news_events|DELETE FROM news_candidates")

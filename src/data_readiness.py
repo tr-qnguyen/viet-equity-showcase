@@ -27,7 +27,7 @@ from typing import Dict, List, Optional
 import config
 import foundation_scope
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 STATEMENTS = ("balance_sheet", "income_statement", "cash_flow")
 PROFIT_IDS = ("net_profit_loss_after_tax", "profit_after_tax")
 PARENT_IDS = ("attributable_to_parent_company", "net_profit_attributable_to_shareholders_of_the_group")

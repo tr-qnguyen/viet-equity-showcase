@@ -13,7 +13,7 @@ import draft_freshness
 import financial_analysis
 import foundation_sources
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 FLOW_BASIS = {"Q1": "STANDALONE", "Q2": "STANDALONE", "Q3": "STANDALONE", "Q4": "STANDALONE", "H1": "CUMULATIVE",
               "9M": "CUMULATIVE", "H2": "STANDALONE"}
 

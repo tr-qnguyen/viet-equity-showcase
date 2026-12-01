@@ -23,7 +23,7 @@ from typing import List, Optional
 import config
 import data_readiness
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 CLASS = {"VERIFIED_AUDIT": "verified", "PARTIALLY_RECONCILED": "partially_verified", "UNRECONCILED": "unverified",
          "INVALID": "invalid"}
 

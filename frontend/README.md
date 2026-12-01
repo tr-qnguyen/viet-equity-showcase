@@ -5,7 +5,7 @@ Vite + React + TypeScript. Reads only from the read-only FastAPI (`/api/v1`); it
 Run (two terminals, from the repository root):
 
 ```
-.venv\Scripts\python.exe -m uvicorn viet_api:app --host 127.0.0.1 --port 8000
+.venv\Scripts\python.exe -m uvicorn --app-dir src viet_api:app --host 127.0.0.1 --port 8000
 cd frontend
 npm install        # first time only
 npm run dev        # http://127.0.0.1:5173  (Vite proxies /api to port 8000)

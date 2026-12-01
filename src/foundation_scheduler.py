@@ -34,7 +34,7 @@ import foundation_store as store
 import foundation_update as update
 import ops_jobs
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 SCHEDULE_PATH = ROOT / "data_sources" / "schedule.json"
 LOCK_DIR = ROOT / "logs" / "foundation"
 ICT = timezone(timedelta(hours=7))

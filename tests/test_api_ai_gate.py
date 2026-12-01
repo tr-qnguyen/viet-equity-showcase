@@ -44,7 +44,7 @@ class StructuralGate(unittest.TestCase):
     """A new endpoint (or helper) that reads a draft, or touches the AI block, outside `_gate` fails here."""
 
     def test_only_the_gate_opens_a_draft_and_reads_the_ai_block(self):
-        funcs = functions_of(ROOT / "api_services.py")
+        funcs = functions_of(ROOT / "src" / "api_services.py")
         ai_key = lambda n: ((isinstance(n, ast.Constant) and n.value in ("ai", "accepted", "rejected", "reasoning"))
                             or (isinstance(n, ast.Attribute) and n.attr in ("accepted", "rejected")))
         readers = {name for name, f in funcs.items() if uses(f, ai_key)}
@@ -58,7 +58,7 @@ class StructuralGate(unittest.TestCase):
 
         self.assertEqual(callers("_gate"), {"analysis"})
         self.assertEqual(callers("_draft_path"), {"analysis", "_has_draft"})
-        text = (ROOT / "api_services.py").read_text(encoding="utf-8")
+        text = (ROOT / "src" / "api_services.py").read_text(encoding="utf-8")
         for needle in ("reports/analysis", "draft_v"):
             self.assertNotIn(needle, text)
 
@@ -172,7 +172,7 @@ class StructuralGate(unittest.TestCase):
         self.assertEqual({name for name, f in funcs.items() if uses(f, ai_key)}, {"leak"})
 
     def test_the_http_layer_never_touches_drafts(self):
-        text = (ROOT / "viet_api.py").read_text(encoding="utf-8")
+        text = (ROOT / "src" / "viet_api.py").read_text(encoding="utf-8")
         for needle in ("analysis_dir", "ANALYSIS_DIR", '"ai"', "accepted", "reports/", "glob", "open("):
             self.assertNotIn(needle, text, needle)
 

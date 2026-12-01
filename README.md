@@ -115,7 +115,7 @@ python -m venv .venv
 **3. Start the API** (leave this window open)
 
 ```powershell
-.venv\Scripts\python.exe -m uvicorn viet_api:app --host 127.0.0.1 --port 8000
+.venv\Scripts\python.exe -m uvicorn --app-dir src viet_api:app --host 127.0.0.1 --port 8000
 ```
 
 Check: http://127.0.0.1:8000/api/v1/health answers `"status": "OK"`; the API documentation is at
@@ -139,7 +139,7 @@ commentary (none of it is in the demo database). The pages say so instead of sho
 **Tests** (no network, temporary databases; about 2 minutes without the full databases):
 
 ```powershell
-.venv\Scripts\python.exe -B -m unittest discover -s tests
+.venv\Scripts\python.exe -B -m unittest discover -s tests -t .
 ```
 
 `main.py` fetches data from VCI and writes the database: do not run it to try the project (see Legal).

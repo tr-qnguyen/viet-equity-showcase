@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 from typing import Dict, Optional, Tuple
 
-METADATA = Path(__file__).resolve().parent / "evidence/bank_quality_metadata_20261126.json"
+METADATA = Path(__file__).resolve().parent.parent / "evidence/bank_quality_metadata_20261126.json"
 
 
 def load(path=METADATA) -> Dict[Tuple[str, int, str, str], dict]:
