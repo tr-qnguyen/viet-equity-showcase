@@ -4,6 +4,8 @@
 It computes the ratios, explains in plain English what changed and why, flags the warning signs, and shows which
 numbers were checked against the audited annual report.
 
+**[▶ Open the live demo](https://tr-qnguyen.github.io/viet-equity-showcase/)**: runs in the browser, nothing to install (full data for HPG, VNM, FPT, TCB, ACB).
+
 ![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-read--only%20API-009688?logo=fastapi&logoColor=white)
 ![React 19](https://img.shields.io/badge/React%2019-TypeScript-3178C6?logo=react&logoColor=white)
