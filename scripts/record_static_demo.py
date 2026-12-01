@@ -18,7 +18,7 @@ import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-TICKERS = ["HPG", "VNM", "FPT", "TCB", "ACB"]
+TICKERS = ["VNM", "FPT", "MSN", "TCB", "SSI"]
 TABS = ["overview", "financials", "ratios", "valuation", "peers", "developments", "analysis"]
 PAGES = ["/", "/companies", "/screener", "/compare", "/map", "/help", "/settings"]
 PAGES += [f"/company/{t}?tab={tab}" for t in TICKERS for tab in TABS]

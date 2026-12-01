@@ -4,7 +4,7 @@
 It computes the ratios, explains in plain English what changed and why, flags the warning signs, and shows which
 numbers were checked against the audited annual report.
 
-**[▶ Open the live demo](https://tr-qnguyen.github.io/viet-equity-showcase/)**: runs in the browser, nothing to install (full data for HPG, VNM, FPT, TCB, ACB).
+**[▶ Open the live demo](https://tr-qnguyen.github.io/viet-equity-showcase/)**: runs in the browser, nothing to install (full 2022-2025 data for VNM, FPT, MSN, TCB, SSI).
 
 ![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-read--only%20API-009688?logo=fastapi&logoColor=white)
@@ -40,8 +40,8 @@ A public snapshot of a private working repository: code, tests, documentation, s
 Generated reports, AI answer files and API samples are left out because the data provider's redistribution terms are
 not confirmed ([`docs/public_release_checklist.md`](docs/public_release_checklist.md)).
 
-**Demo data.** [`demo/viet_equity_demo.db`](demo/) (0.7 MB SQLite) holds 17 company-years (ACB, FPT, HPG, TCB, VNM)
-whose **material statement lines matched the audited annual report** (115 checks; the other lines come from the same
+**Demo data.** [`demo/viet_equity_demo.db`](demo/) (1 MB SQLite) holds 20 company-years (FPT, MSN, SSI, TCB, VNM, 2022-2025)
+whose **material statement lines matched the audited annual report** (136 checks; the other lines come from the same
 statements but were not checked one by one). Open it with [DB Browser for SQLite](https://sqlitebrowser.org/) or run
 the web app on it (below).
 
@@ -131,7 +131,7 @@ npm install
 npm run dev
 ```
 
-Open http://127.0.0.1:5173 and pick **HPG**, **VNM**, **FPT**, **TCB** or **ACB** (the five demo companies).
+Open http://127.0.0.1:5173 and pick **VNM**, **FPT**, **MSN**, **TCB** or **SSI** (the five demo companies).
 
 **What works on the demo data:** company pages, financial statements, ratios (ROE, ROA, margins, Altman Z'',
 Piotroski), the rule-based stock analysis, the valuation calculator with Excel export, the screener and compare pages
@@ -181,7 +181,7 @@ errors below, and the limits listed under Status.
 - Financial data comes from VCI through vnstock 4.0.5, whose licence is personal / non-commercial. Rights to the
   underlying data are not covered by that licence; Decree 363/2026 restricts collecting data through APIs without
   permission. This project is for personal research only. The only data published here is the small demo database
-  (5 companies, 17 company-years), kept so the app can be tried; it will be removed if the data owner objects.
+  (5 companies, 20 company-years), kept so the app can be tried; it will be removed if the data owner objects.
 - Nothing here is investment advice.
 - Code: MIT licence ([`LICENSE`](LICENSE)). The licence does not cover data from VCI or other providers, quotes from
   company documents in `evidence/`, the Inter font (SIL OFL, `frontend/public/fonts/`) or the province map

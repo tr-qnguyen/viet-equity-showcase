@@ -36,7 +36,7 @@ class SetupDemo(unittest.TestCase):
             setup_demo.setup(root)
             svc = Services(production_db=root / "data/financial_data.db",
                            foundation_db=root / "data/foundation/pilot.db", analysis_dir=root / "drafts")
-            body = svc.analysis("HPG")
+            body = svc.analysis("FPT")
             self.assertEqual(body["status"], "PARTIAL")
             self.assertTrue(any(d["findings"] for d in body["data"]["dimensions"].values()))
             self.assertEqual((body["data"]["reviewed_items"], body["meta"]["ai_items_total"]), ([], 0))
