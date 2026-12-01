@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Viet Equity</title>
+    <!-- Inter is self-hosted (public/fonts, SIL OFL 1.1): no request to Google, so testers' IP addresses do not reach it -->
+    <link rel="preload" href="/viet-equity-showcase/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      try {
+        var m = localStorage.getItem("ve.motion") || "full";
+        var reduced = m === "reduced" || (m === "system" && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+        document.documentElement.dataset.motion = reduced ? "reduced" : "full";
+        var t = localStorage.getItem("ve.theme");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+        var q = /[?&]theme=(light|dark)/.exec(location.search);
+        if (q) document.documentElement.dataset.theme = q[1];
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/viet-equity-showcase/assets/index-CR_z-giT.js"></script>
+    <link rel="stylesheet" crossorigin href="/viet-equity-showcase/assets/index-7DQ91XO8.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
