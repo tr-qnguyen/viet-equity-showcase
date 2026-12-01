@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useApi } from "../../api";
 import { Async, SignalMark, StatusChip } from "../../ui";
+import { fmtBn, fmtInt, fmtMult, fmtPct, fmtScore } from "../../format";
 import AnalysisSections from "./AnalysisSections";
 
 interface Finding {
@@ -12,6 +13,7 @@ interface Finding {
   inputs: { section: string; year: number; metric: string; value: number }[];
   dimensions?: string[];
 }
+interface Fact { id: string; metric: string; label: string; label_en?: string; year: number | null; value: number; format: string; display: string }
 const SYNTHESIS = new Set(["strengths", "weaknesses", "risks"]);
 interface Dimension {
   status: string;
@@ -22,7 +24,7 @@ interface Dimension {
 interface Analysis {
   dimensions: Record<string, Dimension>;
   fact_sheet: {
-    facts: Record<string, { id: string; label: string; label_en?: string; year: number | null; display: string }>;
+    facts: Record<string, Fact>;
     findings: Record<string, Finding>;
     findings_en?: Record<string, string>;
     gaps: Record<string, { id: string; text: string }>;
@@ -46,6 +48,45 @@ const TITLES: Record<string, string> = {
   risks: "Risks",
 };
 
+// Fact value -> English display (the fact's own `display` is Vietnamese-formatted).
+function fmtFact(f: Fact): string {
+  if (f.format === "amount") return `${fmtBn(f.value)} bn`;
+  if (f.format === "growth") return `${f.value > 0 ? "+" : ""}${fmtPct(f.value)}`;
+  if (f.format === "pct") return fmtPct(f.value);
+  if (f.format === "times") return fmtMult(f.value);
+  if (f.format === "int") return fmtInt(f.value);
+  return fmtScore(f.value);
+}
+
+// Year-by-year table of every fact-sheet metric the topic's findings use; the prose goes below it.
+function YearTable({ facts, metrics }: { facts: Fact[]; metrics: Set<string> }) {
+  const used = facts.filter((f) => f.year !== null && metrics.has(f.metric));
+  if (!used.length) return null;
+  const years = [...new Set(used.map((f) => f.year as number))].sort();
+  const rows = [...new Set(used.map((f) => f.metric))];
+  return (
+    <div style={{ overflowX: "auto", margin: "6px 0 10px" }}>
+      <table className="t" style={{ width: "auto", minWidth: "60%" }}>
+        <thead><tr><th>Metric</th>{years.map((y) => <th key={y} className="r">{y}</th>)}</tr></thead>
+        <tbody>
+          {rows.map((m) => {
+            const cells = used.filter((f) => f.metric === m);
+            return (
+              <tr key={m}>
+                <td>{cells[0].label_en || cells[0].label}</td>
+                {years.map((y) => { const c = cells.find((f) => f.year === y); return <td key={y} className="r num">{c ? fmtFact(c) : "—"}</td>; })}
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+// First sentence only: summaries point back to the full paragraph under its own topic.
+const firstSentence = (t: string) => t.match(/^.*?[.;](?=\s|$)/)?.[0].replace(/;$/, ".") ?? t;
+
 // Keyboard and mouse: a paragraph that opens the rule's inputs.
 const clickable = (open: () => void) => ({
   role: "button", tabIndex: 0, onClick: open,
@@ -61,6 +102,7 @@ export default function Analyst({ ticker }: { ticker: string }) {
       {(d, env) => {
         if (!d) return <div className="callout"><StatusChip value={env.status} /> {env.notes.join(" ")}</div>;
         const meta = env.meta;
+        const facts = Object.values(d.fact_sheet.facts);
         const text = (f: Finding) => d.fact_sheet.findings_en?.[f.id] || f.text;
         // A rule serves several topics (RULE_DIMENSIONS); it is written out under its primary topic (its first one) only.
         // Strengths / weaknesses / risks are summaries and list their own findings. Elsewhere a one-line reference.
@@ -82,14 +124,20 @@ export default function Analyst({ ticker }: { ticker: string }) {
                     {dim.status === "not_applicable" && <StatusChip value="NOT_APPLICABLE" label="not applicable" />}
                   </div>
                   {dim.findings.length === 0 && <p className="para small faint">No rule-based finding.</p>}
+                  {!SYNTHESIS.has(key) && (
+                    <YearTable facts={facts} metrics={new Set(dim.findings.filter((id) => primaryOf(id, key) === key)
+                      .flatMap((id) => d.fact_sheet.findings[id]?.inputs.map((x) => x.metric) ?? []))} />
+                  )}
                   {dim.findings.map((id) => {
                     const f = d.fact_sheet.findings[id];
                     if (!f) return null;
                     const home = primaryOf(id, key);
                     if (home !== key) return null;                                  // written out once, under its primary topic
+                    const own = SYNTHESIS.has(key) && f.dimensions?.[0] !== key ? f.dimensions?.[0] : undefined;   // summary: one line + where the full text is
                     return (
                       <p key={id} className="para link" title="Show the figures this rule used" {...clickable(() => setPick(f))}>
-                        <SignalMark signal={f.signal} /> {text(f)} <span className="micro faint">{id}</span>
+                        <SignalMark signal={f.signal} /> {own ? firstSentence(text(f)) : text(f)}
+                        {own && TITLES[own] && <span className="micro faint"> (see {TITLES[own]})</span>} <span className="micro faint">{id}</span>
                       </p>
                     );
                   })}

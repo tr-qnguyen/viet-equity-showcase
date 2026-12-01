@@ -6,12 +6,13 @@ type Source = Record<string, unknown> & { type: string; tier: string; name?: str
   excerpt?: string; publication_date?: string; verification?: string; statement_type?: string; claim_vi?: string; label?: string; value?: string };
 interface Item { text: string; evidence: string[]; kind?: string; severity?: string; basis?: string }
 type Group = { title: string; status: string; note: string; items: Item[] };
+interface Series { metric: string; label: string; format?: string; pattern: string; cagr?: number | null; text: string; evidence: string[]; anomalies?: { text: string }[] }
 interface Sections {
   signature: string;
   sources: Record<string, Source>;
   sections: {
     risks: { status: string; severity_rule: string; limitations: string[]; categories: Record<string, Group> };
-    trends: { status: string; limitations: string[]; series: { metric: string; label: string; pattern: string; text: string; evidence: string[] }[] };
+    trends: { status: string; limitations: string[]; series: Series[] };
     competitive_position: { status: string; note: string; limitations: string[]; dimensions: Record<string, Group> };
     business: { status: string; missing: string[]; limitations: string[]; business_model: Item | null; products_services: Item[]; revenue_drivers: Item[]; cost_drivers: Item[];
       segments: Item[]; links_to_financials: Item[]; growth_drivers: Item[]; structural_weaknesses: Item[] };
@@ -35,6 +36,70 @@ function Para({ item, open }: { item: Item; open: (id: string) => void }) {
   const tag = item.kind === "observed" ? item.severity : item.kind === "potential" ? "possible" : null;
   const colour = tag === "high" ? "var(--dn)" : tag === "medium" ? "var(--ref)" : undefined;   // theme colours (contrast-tested)
   return <p className="para small">{tag && <span className={colour ? "micro tag" : "micro faint tag"} style={colour ? { color: colour, fontWeight: 600 } : undefined}>{tag}</span>}{item.text}<Refs ids={item.evidence} open={open} /></p>;
+}
+
+// Short trend words for the table; the backend's full sentence stays in the API.
+const TREND: Record<string, string> = { stable: "Flat", consistent_increase: "▲ Rising every year", consistent_decrease: "▼ Falling every year",
+  increase_with_flat_year: "▲ Rising (one flat year)", decrease_with_flat_year: "▼ Falling (one flat year)", recovery_up: "▲ Recovering",
+  recovery_down: "▼ Rose, then fell", volatile: "Volatile", reversal_down: "▼ Turned down in latest year", reversal_up: "▲ Turned up in latest year",
+  mixed: "No clear direction", sign_change: "Negative / zero year", insufficient_history: "Too few years" };
+
+function TrendTable({ series, sources, open }: { series: Series[]; sources: Record<string, Source>; open: (id: string) => void }) {
+  const cell = (id: string) => sources[id];
+  const years = [...new Set(series.flatMap((t) => t.evidence.map((id) => Number(cell(id)?.period)).filter(Boolean)))].sort();
+  const notes = series.flatMap((t) => (t.anomalies ?? []).map((a) => `${t.label}: ${a.text}`));
+  return (
+    <>
+      <div style={{ overflowX: "auto" }}>
+        <table className="t">
+          <thead><tr><th>Metric</th>{years.map((y) => <th key={y} className="r">{y}</th>)}<th className="r">Avg growth / yr</th><th>Trend</th></tr></thead>
+          <tbody>
+            {series.map((t) => (
+              <tr key={t.metric}>
+                <td>{t.label}</td>
+                {years.map((y) => {
+                  const id = t.evidence.find((e) => Number(cell(e)?.period) === y);
+                  const v = id ? String(cell(id)?.value ?? "").replace(/^VND /, "") : "";
+                  return <td key={y} className="r num">{id ? <button className="btn-link num" title={`Source ${id}`} onClick={() => open(id)}>{v}</button> : "—"}</td>;
+                })}
+                <td className="r num">{typeof t.cagr === "number" ? `${t.cagr > 0 ? "+" : ""}${(t.cagr * 100).toFixed(1)}%` : "—"}</td>
+                <td className="small">{TREND[t.pattern] ?? t.pattern}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {notes.map((n, i) => <p key={i} className="para small">{n}</p>)}
+      <p className="micro faint" style={{ marginTop: 6 }}>Amounts in VND bn. A 3-4 year series is too short to call a trend durable. Click a value to see its source.</p>
+    </>
+  );
+}
+
+// Risks as one table: a row per finding; categories with nothing to show collapse into one line.
+function RiskTable({ groups, open }: { groups: Record<string, Group>; open: (id: string) => void }) {
+  const rows = Object.values(groups).flatMap((g) => g.items.map((x) => ({ g, x })));
+  const quiet = Object.values(groups).filter((g) => !g.items.length).map((g) => g.title);
+  const level = (x: Item) => x.kind === "observed" ? x.severity ?? "" : "possible";
+  const colour = (l: string) => l === "high" ? "var(--dn)" : l === "medium" ? "var(--ref)" : undefined;
+  return (
+    <>
+      <table className="t">
+        <thead><tr><th>Area</th><th>Level</th><th>What was found</th><th>Source</th></tr></thead>
+        <tbody>
+          {rows.map(({ g, x }, i) => (
+            <tr key={i}>
+              <td className="small">{g.title}</td>
+              <td className="small" style={{ color: colour(level(x)), fontWeight: colour(level(x)) ? 600 : undefined }}>{level(x)}</td>
+              <td className="small">{x.text.replace(/^The company discloses a risk: /, "")}</td>
+              <td><Refs ids={x.evidence} open={open} /></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {quiet.length > 0 && <p className="para small faint" style={{ marginTop: 8 }}>No warning sign: {quiet.join(", ")}.</p>}
+      <p className="micro faint">Low / medium / high = a warning seen in the figures; possible = a risk the company itself discloses in its report.</p>
+    </>
+  );
 }
 
 function Block({ title, children }: { title: string; status?: string; children: React.ReactNode }) {
@@ -106,11 +171,11 @@ export default function AnalysisSections({ data }: { data: Sections }) {
   return (
     <>
       <Block title="Risk analysis" status={s.risks.status}>
-        <Groups groups={s.risks.categories} open={open} />
+        <RiskTable groups={s.risks.categories} open={open} />
       </Block>
 
       <Block title="Multi-year trends" status={s.trends.status}>
-        {s.trends.series.map((t) => <p key={t.metric} className="para small">{t.text}<Refs ids={t.evidence} open={open} /></p>)}
+        <TrendTable series={s.trends.series} sources={data.sources} open={open} />
       </Block>
 
       <Block title="Competitive position" status={s.competitive_position.status}>
