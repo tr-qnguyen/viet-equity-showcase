@@ -144,7 +144,7 @@ export default function Layout() {
         </header>
         {STATIC && (
           <div className="demobar" role="note">
-            Online demo: a read-only snapshot. Full data for <b>VNM, FPT, MSN, TCB, SSI</b> (2022-2025, every year checked against the audited report); other companies show what the demo data lacks. The valuation calculator needs the local Python API.{" "}
+            Online demo: a read-only snapshot. Full data for <b>VNM, FPT, MSN, VIC, POW</b> (2022-2025, every year checked against the audited report); other companies show what the demo data lacks. The valuation calculator needs the local Python API.{" "}
             <a href="https://github.com/tr-qnguyen/viet-equity-showcase">Source code</a>
           </div>
         )}

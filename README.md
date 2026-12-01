@@ -4,7 +4,7 @@
 It computes the ratios, explains in plain English what changed and why, flags the warning signs, and shows which
 numbers were checked against the audited annual report.
 
-**[▶ Open the live demo](https://tr-qnguyen.github.io/viet-equity-showcase/)**: runs in the browser, nothing to install (full 2022-2025 data for VNM, FPT, MSN, TCB, SSI).
+**[▶ Open the live demo](https://tr-qnguyen.github.io/viet-equity-showcase/)**: runs in the browser, nothing to install (full 2022-2025 data for VNM, FPT, MSN, VIC, POW).
 
 ![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-read--only%20API-009688?logo=fastapi&logoColor=white)
@@ -40,8 +40,8 @@ A public snapshot of a private working repository: code, tests, documentation, s
 Generated reports, AI answer files and API samples are left out because the data provider's redistribution terms are
 not confirmed ([`docs/public_release_checklist.md`](docs/public_release_checklist.md)).
 
-**Demo data.** [`demo/viet_equity_demo.db`](demo/) (1 MB SQLite) holds 20 company-years (FPT, MSN, SSI, TCB, VNM, 2022-2025)
-whose **material statement lines matched the audited annual report** (136 checks; the other lines come from the same
+**Demo data.** [`demo/viet_equity_demo.db`](demo/) (0.8 MB SQLite) holds 20 company-years (FPT, MSN, POW, VIC, VNM, 2022-2025)
+whose **material statement lines matched the audited annual report** (134 checks; the other lines come from the same
 statements but were not checked one by one). Open it with [DB Browser for SQLite](https://sqlitebrowser.org/) or run
 the web app on it (below).
 
@@ -131,7 +131,7 @@ npm install
 npm run dev
 ```
 
-Open http://127.0.0.1:5173 and pick **VNM**, **FPT**, **MSN**, **TCB** or **SSI** (the five demo companies).
+Open http://127.0.0.1:5173 and pick **VNM**, **FPT**, **MSN**, **VIC** or **POW** (the five demo companies).
 
 **What works on the demo data:** company pages, financial statements, ratios (ROE, ROA, margins, Altman Z'',
 Piotroski), the rule-based stock analysis, the valuation calculator with Excel export, the screener and compare pages

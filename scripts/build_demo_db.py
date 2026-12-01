@@ -6,7 +6,7 @@ one). Bank NPL / CAR rows come from official documents (quote verified on the pa
 provider payloads.
 Reads the production and foundation databases read-only; writes only the demo file (replaced each run).
 
-    .venv/Scripts/python.exe scripts/build_demo_db.py [--tickers VNM FPT MSN TCB SSI]
+    .venv/Scripts/python.exe scripts/build_demo_db.py [--tickers VNM FPT MSN VIC POW]
 """
 import argparse
 import json
@@ -24,7 +24,7 @@ import data_readiness    # noqa: E402
 TABLES_BY_YEAR = ("balance_sheet", "income_statement", "cash_flow", "financial_ratios")
 TABLES_BY_TICKER = ("company_profile", "bank_quality_metrics",          # tables the API and the rule-based
                     "company_documents", "company_business_segments")   # analysis read
-DEFAULT_TICKERS = ("VNM", "FPT", "MSN", "TCB", "SSI")    # all four years VERIFIED_AUDIT
+DEFAULT_TICKERS = ("VNM", "FPT", "MSN", "VIC", "POW")    # all four years VERIFIED_AUDIT
 
 
 def build(production_db: Path, foundation_db: Path, out: Path, tickers) -> dict:
