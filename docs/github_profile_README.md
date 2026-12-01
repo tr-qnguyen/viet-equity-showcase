@@ -7,23 +7,20 @@ Finance student building data tools for Vietnamese equities, interested in FinTe
 
 ## Featured project: Viet Equity
 
-A research web app for 50 Vietnamese listed companies: financial statements and ratios, a screener, side-by-side
-comparison, company developments from official reports and a valuation calculator with Excel export. Every number shows
-whether it was checked against the audited annual report.
+A stock-research web app for 50 Vietnamese listed companies that **reads the financial statements for you**:
+it computes the ratios, explains in plain English what changed, flags the warning signs, and shows which numbers were
+checked against the audited annual report.
 
-- **Data pipeline** (Python, SQLite): annual statements with period and scope checks; a year that cannot be proven
-  annual is flagged, never guessed.
-- **Audit reconciliation**: stored values checked line by line against audited annual reports (PDF page + checksum);
-  129 of 200 company-years verified, and two provider errors found and documented (VCB, VHM).
-- **Metrics and screening**: ROE on parent equity, ROA, margins, Altman Z'', Piotroski, bank / broker metrics gated by
-  accounting identities; every value has a status and a reason.
-- **AI with guard rails**: Claude-written commentary must pass a fail-closed validator (every number copied from a cited
-  fact, no advice wording) and a human review before anyone sees it.
-- **Company developments with sources**: projects, contracts and capacity changes taken from official reports,
-  each quote checked on the cited PDF page.
-- **Web app**: read-only FastAPI + React / TypeScript; valuation calculator (FCFF / residual income) with Excel export.
-- **Engineering**: 1,000+ unit tests on temporary databases, verified backups, health checks, migrations built as a new
-  file and swapped manually.
+- **Built-in analyst**: a plain-English report per company (growth, margins, leverage, cash flow, earnings quality);
+  every sentence names the figures it uses.
+- **Warning signs flagged automatically**: profit not backed by cash, negative free cash flow, Altman Z'' grey / distress
+  zone, high leverage, one-off jumps; each with a severity and the rule that fired.
+- **Ratios ready to read**: ROE on parent equity, ROA, margins, Altman Z'', Piotroski, bank / broker metrics, compared
+  with the industry median.
+- **Audit-checked data**: 129 of 200 company-years matched line by line with audited annual reports; two errors in the
+  provider's data found and documented (VCB, VHM).
+- **Engineering**: Python / SQLite pipeline, read-only FastAPI, React + TypeScript, 1,147 unit tests on temporary
+  databases, verified backups and health checks.
 
 Repository: [viet-equity-showcase](https://github.com/tr-qnguyen/viet-equity-showcase) (code, tests, docs; the working repository with data stays private)
 

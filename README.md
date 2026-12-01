@@ -1,25 +1,36 @@
 # Viet Equity
 
-A research web app for 50 Vietnamese listed companies. With it you can:
+**A stock-research web app for 50 Vietnamese listed companies that reads the financial statements for you.**
+It computes the ratios, explains in plain English what changed and why, flags the warning signs, and shows which
+numbers were checked against the audited annual report.
 
-- **Read the financials**: statements, ratios (ROE, ROA, margins, Altman Z'', Piotroski) and bank / broker metrics.
-- **Screen and compare** companies against your own limits.
-- **Follow company developments**: projects, contracts and capacity changes quoted from official annual reports.
-- **Value a company** with an FCFF or residual-income model and export the live Excel model.
+![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-read--only%20API-009688?logo=fastapi&logoColor=white)
+![React 19](https://img.shields.io/badge/React%2019-TypeScript-3178C6?logo=react&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-1%2C147%20passing-2ea44f)
+![Audit checked](https://img.shields.io/badge/audit--checked-129%20of%20200%20company--years-blue)
 
-What makes it different: every number shows whether it was checked against the audited annual report, and a metric
-that cannot be computed reliably says why (`NOT_EVALUABLE` + reason) instead of showing a guess.
-Research material, not investment advice.
+## What makes it different
 
-![Dashboard](docs/images/dashboard.png)
-
-| Company overview | Ratios |
+| | |
 |---|---|
-| ![Company overview](docs/images/company_overview.png) | ![Ratios](docs/images/company_ratios.png) |
-| **Rule-based stock analysis** (every sentence cites its figures) | **Valuation calculator** (FCFF / residual income, Excel export) |
-| ![Stock analysis](docs/images/company_analysis.png) | ![Valuation](docs/images/company_valuation.png) |
-| **Industry map** (verified supplier / customer links) | **Screener** |
-| ![Industry map](docs/images/industry_map.png) | ![Screener](docs/images/screener.png) |
+| **A built-in analyst** | For every company the *Stock analysis* tab writes a plain-English report on growth, margins, leverage, cash flow and earnings quality. Every sentence names the figures it uses, so a beginner can follow it and an expert can check it. Fixed rules, not AI guesses. |
+| **Warning signs flagged automatically** | Profit not backed by cash, free cash flow negative for years, Altman Z'' in the grey or distress zone, leverage above the limit, one-off jumps in a multi-year trend: each is flagged with a severity (low / medium / high) and the rule that fired. |
+| **Ratios ready to read** | ROE on parent equity, ROA, margins, Altman Z'', Piotroski F-score and separate bank / broker metrics (net interest income share, cost-to-income, credit cost), 4 years for all 50 companies, compared with the industry median. |
+| **Numbers you can trust, or see why not** | 129 of 200 company-years matched line by line with the audited annual report; the checks caught two errors in the data provider's numbers ([below](#two-cases-where-the-provider-data-was-wrong)). A metric that cannot be computed reliably says why instead of showing a guess. |
+
+![Risk analysis: warning signs with severity and the rule behind each](docs/images/company_risks.png)
+
+| Stock analysis (every sentence cites its figures) | Company developments (quotes checked on the PDF page) |
+|---|---|
+| ![Stock analysis](docs/images/company_analysis.png) | ![Developments](docs/images/company_developments.png) |
+| **Ratios** | **Valuation calculator** (FCFF / residual income, Excel export) |
+| ![Ratios](docs/images/company_ratios.png) | ![Valuation](docs/images/company_valuation.png) |
+| **Dashboard** | **Screener** |
+| ![Dashboard](docs/images/dashboard.png) | ![Screener](docs/images/screener.png) |
+
+Research material, not investment advice.
 
 ## About this repository
 
@@ -64,8 +75,8 @@ flowchart LR
 
 - 50 tickers, FY2022-2025 annual statements; 21 financial institutions handled separately.
 - Audit reconciliation of 200 company-years: **129 VERIFIED_AUDIT, 21 PARTIAL, 1 INVALID, 49 UNRECONCILED**.
-- Last recorded test run (2026-12-01): 1148 tests OK (4 skipped) with the full local databases; in a fresh clone of this
-  repository with a new virtual environment: 1148 OK (82 skipped: tests that need those databases or the PDFs).
+- Last recorded test run (2026-12-01): 1147 tests OK (4 skipped) with the full local databases; in a checkout of this
+  repository without those databases: 1147 OK (81 skipped: tests that need those databases or the PDFs).
   Python `unittest`, plus frontend type check, build and
   `node --test`. Tests use temporary databases and no network; a few read-only integration tests hash the local
   databases and fail if anything (including the hourly scheduler task) writes them during the run.
