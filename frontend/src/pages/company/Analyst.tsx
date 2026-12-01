@@ -69,11 +69,11 @@ export default function Analyst({ ticker }: { ticker: string }) {
           <>
             <p className="small muted" style={{ margin: "0 0 12px" }}>
               Rule-based findings from the stored statements · click a paragraph to see the figures it uses · not investment advice.{" "}
-              <span className="faint">
-                Generated {meta.generated_at?.slice(0, 10)} · validator {meta.validator} ·{" "}
+              {meta.generated_at && <span className="faint">
+                Generated {meta.generated_at.slice(0, 10)} · validator {meta.validator} ·{" "}
                 {meta.freshness?.fact_sheet_current ? "matches current data" : "differs from current data"}
                 {meta.freshness?.inputs_not_in_fact_sheet?.length ? ` · not yet seen: ${meta.freshness.inputs_not_in_fact_sheet.join(", ")}` : ""}
-              </span>
+              </span>}
             </p>
 
             <section className="card">

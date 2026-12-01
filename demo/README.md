@@ -13,6 +13,9 @@ not checked one by one.
 | `balance_sheet`, `income_statement`, `cash_flow` | 1,858 / 431 / 763 | Statement lines: `item` (Vietnamese label), `item_en`, `item_id`, `year`, `value`, `ticker`, plus `period_type`, `statement_scope`, `public_date`, `source`. |
 | `financial_ratios` | 17 | ROE (parent and total basis), ROA, margins, debt / equity, Altman Z'' (with zone and status), Piotroski F-score; `roe_parent_status` / `roe_parent_reason` say why a value is missing. |
 | `company_profile` | 5 | Exchange, industry (ICB), short description. |
+| `company_documents` | 18 | Official annual reports / financial statements used as evidence: URL, SHA-256, page count (`local_path` = file name only). |
+| `company_business_segments` | 21 | Segment revenue tables read from those documents, with page numbers and verification status. |
+| `bank_quality_metrics` | 1 | Bank NPL / CAR figures quoted from official documents (TCB). |
 | `verification` | 17 | For each company-year: status, which statements were covered, and the evidence (document id, PDF page, matched line). |
 
 Company-years: ACB 2024-2025, FPT 2022-2025, HPG 2023-2025, TCB 2022-2025, VNM 2022-2025.

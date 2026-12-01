@@ -26,6 +26,22 @@ class SetupDemo(unittest.TestCase):
             with closing(sqlite3.connect(root / "data/foundation/pilot.db")) as c:
                 self.assertEqual(c.execute("SELECT COUNT(*) FROM news_events").fetchone()[0], 0)
 
+    def test_demo_serves_rule_based_analysis_without_any_ai_draft(self):
+        from api_services import Services
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "demo").mkdir()
+            (root / "drafts").mkdir()
+            shutil.copyfile(DEMO, root / "demo" / DEMO.name)
+            setup_demo.setup(root)
+            svc = Services(production_db=root / "data/financial_data.db",
+                           foundation_db=root / "data/foundation/pilot.db", analysis_dir=root / "drafts")
+            body = svc.analysis("HPG")
+            self.assertEqual(body["status"], "PARTIAL")
+            self.assertTrue(any(d["findings"] for d in body["data"]["dimensions"].values()))
+            self.assertEqual((body["data"]["reviewed_items"], body["meta"]["ai_items_total"]), ([], 0))
+            self.assertIsNotNone(body["data"]["sections"])
+
     def test_existing_files_are_never_overwritten(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

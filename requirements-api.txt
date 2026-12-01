@@ -1,6 +1,8 @@
+# Runtime of the API and web app, plus what the command-line tools and tests import (installed versions, 2026-12-01)
 fastapi==0.136.1
 uvicorn==0.46.0
 httpx==0.28.1
 pandas==2.3.3
 numpy==2.2.6
 openpyxl==3.1.5
+requests==2.34.2

@@ -585,10 +585,10 @@ class Services:
         owner-approved AI sentences and counts, nothing else."""
         ticker = self.check(ticker)
         path = self._draft_path(ticker)
-        if path is None:
-            return envelope("MISSING", None, {"ticker": ticker}, ["no AI analysis document for this ticker"])
         live = financial_analysis.analyse_ticker(ticker, str(self.production_db))
-        gate = self._gate(ticker, path, live["fact_sheet"])
+        # no draft: the rule-based parts still stand on their own, with no AI sentence at all
+        gate = self._gate(ticker, path, live["fact_sheet"]) if path is not None else {
+            "reviewed": [], "held_back": {}, "total": 0, "generated_at": None, "validator": None, "freshness": None}
         dimensions = {}
         for name, d in live["dimensions"].items():
             shown = [i["item_id"] for i in gate["reviewed"] if i["dimension"] == name]

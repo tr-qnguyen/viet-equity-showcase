@@ -59,7 +59,9 @@ flowchart LR
 
 - 50 tickers, FY2022-2025 annual statements; 21 financial institutions handled separately.
 - Audit reconciliation of 200 company-years: **129 VERIFIED_AUDIT, 21 PARTIAL, 1 INVALID, 49 UNRECONCILED**.
-- Last recorded test run (2026-12-01): 1145 tests OK (4 skipped), Python `unittest`, plus frontend type check, build and
+- Last recorded test run (2026-12-01): 1148 tests OK (4 skipped) with the full local databases; in a fresh clone of this
+  repository with a new virtual environment: 1148 OK (82 skipped: tests that need those databases or the PDFs).
+  Python `unittest`, plus frontend type check, build and
   `node --test`. Tests use temporary databases and no network; a few read-only integration tests hash the local
   databases and fail if anything (including the hourly news job) writes them during the run.
 

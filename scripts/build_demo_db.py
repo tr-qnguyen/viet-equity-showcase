@@ -22,7 +22,8 @@ import config            # noqa: E402
 import data_readiness    # noqa: E402
 
 TABLES_BY_YEAR = ("balance_sheet", "income_statement", "cash_flow", "financial_ratios")
-TABLES_BY_TICKER = ("company_profile", "bank_quality_metrics")     # the API reads both
+TABLES_BY_TICKER = ("company_profile", "bank_quality_metrics",          # tables the API and the rule-based
+                    "company_documents", "company_business_segments")   # analysis read
 DEFAULT_TICKERS = ("HPG", "VNM", "FPT", "TCB", "ACB")
 
 
@@ -55,6 +56,10 @@ def build(production_db: Path, foundation_db: Path, out: Path, tickers) -> dict:
                 dst.execute("INSERT INTO verification VALUES (?, ?, ?, ?, ?)",
                             (r["ticker"], r["year"], r["status"], json.dumps(r["statement_coverage"]),
                              json.dumps(r["evidence"], ensure_ascii=False)))
+        # a local file path names the owner's folders: keep only the file name
+        for (path,) in dst.execute("SELECT DISTINCT local_path FROM company_documents WHERE local_path IS NOT NULL").fetchall():
+            dst.execute("UPDATE company_documents SET local_path = ? WHERE local_path = ?",
+                        (path.replace("\\", "/").rsplit("/", 1)[-1], path))
         dst.commit()
         dst.execute("VACUUM")
     tmp.replace(out)
