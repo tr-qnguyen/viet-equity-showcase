@@ -1,5 +1,8 @@
 # Duyệt tin tức hằng tuần (khoảng 15 phút)
 
+> **Ngừng dùng từ 2026-12-01:** mục News đã bỏ khỏi ứng dụng, job `news_vnexpress_business` đã tắt
+> (`data_sources/schedule.json`). Hướng dẫn giữ lại để bật lại sau này.
+
 Tin được **thu tự động mỗi ngày** (Task Scheduler "VietEquity Foundation", job `news_vnexpress_business`).
 Người dùng chỉ thấy tin đã được **duyệt** (CURATED). Mỗi tuần một lần, bạn làm 4 bước dưới đây.
 

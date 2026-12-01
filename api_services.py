@@ -717,7 +717,7 @@ class Services:
         domains["financial_interim"] = ("PARTIAL" if interim else "MISSING", f"{interim} stored values")
         domains["market_data"] = ("NOT_AVAILABLE", "no licensed price source")
         for name, call in (("company_profile", self.profile), ("industry", self.industry), ("peers", self.peers),
-                           ("relationships", self.relationships), ("news", self.news), ("developments", self.developments),
+                           ("relationships", self.relationships), ("developments", self.developments),
                            ("ai_analysis", self.analysis), ("metrics", self.metrics), ("valuation", self.valuation)):
             result = call(ticker)
             domains[name] = (result["status"], None)
@@ -797,7 +797,6 @@ class Services:
             reviewed = {r[0] for r in fnd.execute("SELECT DISTINCT ticker FROM development_reviews")}
             developed = {r[0] for r in fnd.execute("SELECT DISTINCT ticker FROM developments")}
             peers = {r[0] for r in fnd.execute("SELECT DISTINCT ticker FROM peer_groups")}
-            news = {r[0] for r in fnd.execute("SELECT DISTINCT ticker FROM news_event_links")}
             priced = {r[0] for r in fnd.execute("SELECT DISTINCT ticker FROM prices_daily")}
             scoped = {r[0] for r in fnd.execute("SELECT DISTINCT ticker FROM scope_verifications")}
         for ticker in self.tickers:
@@ -812,7 +811,6 @@ class Services:
                 "peers": "PARTIAL" if ticker in peers else "MISSING",
                 "relationships": ("MISSING" if not pack else "OK" if self.relationships(ticker)["status"] == "OK"
                                   else "PARTIAL"),
-                "news": "PARTIAL" if ticker in news else "MISSING",
                 "developments": ("OK" if ticker in developed else "PARTIAL" if ticker in reviewed else "MISSING"),
                 "ai_analysis": "PARTIAL" if has_analysis else "MISSING",
                 "market_data": "OK" if ticker in priced else "NOT_AVAILABLE"}})

@@ -42,7 +42,7 @@ class ApiTests(unittest.TestCase):
         for ticker in ("HPG", "ACB", "BVH", "VIB"):
             self.assertIn(ticker, tickers)
             for tail in ("", "/profile", "/financials", "/financials?kind=interim", "/metrics", "/prices", "/valuation", "/industry",
-                         "/peers", "/relationships", "/news", "/developments", "/analysis", "/coverage"):
+                         "/peers", "/relationships", "/developments", "/analysis", "/coverage"):
                 body = self.get(f"/api/v1/companies/{ticker}{tail}")
                 self.assertEqual(set(body), ENVELOPE_KEYS, (ticker, tail))
                 self.assertIn(body["status"], STATUSES, (ticker, tail))
@@ -157,9 +157,14 @@ class ApiTests(unittest.TestCase):
             item = next(a for a in document["ai"]["accepted"] if a["item_id"] == entry["item_id"])
             self.assertEqual(hashlib.sha256(item["statement"].encode()).hexdigest(), entry["statement_sha256"], entry)
 
-    def test_news_and_developments_keep_their_review_state(self):
-        news = self.get("/api/v1/companies/HPG/news")
-        self.assertEqual(set(news["data"]), {"company", "industry", "macro", "long_term"})
+    def test_news_and_calendar_routes_are_removed(self):
+        """Owner decision 2026-12-01: News and the corporate calendar left the app; Developments covers company events."""
+        for path in ("/api/v1/companies/HPG/news", "/api/v1/companies/HPG/news/excluded", "/api/v1/calendar",
+                     "/api/v1/companies/HPG/calendar"):
+            self.assertEqual(self.client.get(path).status_code, 404, path)
+        self.assertNotIn("news", self.get("/api/v1/companies/HPG/coverage")["data"])
+
+    def test_developments_keep_their_review_state(self):
         development = self.get("/api/v1/companies/HPG/developments")
         self.assertIn(development["meta"]["review_state"], {"FOUND", "REVIEWED_ZERO_QUALIFYING", "MISSING"})
         for item in development["data"]:
@@ -288,13 +293,6 @@ class ApiTests(unittest.TestCase):
                         self.assertIn(source["publication_date_evidence"]["precision"], {"DAY", "MONTH"})
                         self.assertFalse(source.get("published_at"))
 
-    def test_no_news_source_is_displayable(self):
-        meta = self.get("/api/v1/companies/HPG/news")["meta"]
-        self.assertTrue(set(meta["source_license_status"].values()) <= {"RESEARCH_ONLY", "LICENSE_REVIEW_REQUIRED", "NONPROFIT_BETA_OWNER_ACCEPTED"})
-        for ticker in ("HPG", "VCB", "VNM"):
-            for section in self.get(f"/api/v1/companies/{ticker}/news")["data"].values():
-                self.assertTrue(all(item["display_permitted"] is False for item in section))
-
     def test_a_long_scheduler_write_does_not_fail_a_reader(self):
         """Regression: the databases use a rollback journal; a write lock held longer than the 5 s sqlite default made the API
         answer 500 'database is locked' (reproduced with 12 s). Readers now wait up to READ_TIMEOUT_SECONDS. Copy of pilot only."""
@@ -355,24 +353,12 @@ class ApiTests(unittest.TestCase):
                     seen_partial |= cell["status"] == "partial"
         self.assertTrue(seen_partial)
 
-    def test_every_served_news_item_is_curated_in_the_store(self):
-        """All 50 tickers: an event in NEEDS_REVIEW / PENDING / REJECTED (21 wait for the owner) never reaches the API."""
-        c = sqlite3.connect(f"file:{PILOT.as_posix()}?mode=ro", uri=True)
-        try:
-            status = dict(c.execute("SELECT event_id, status FROM news_events"))
-        finally:
-            c.close()
-        served = [item["event_id"] for t in config.COMPANIES
-                  for section in self.get(f"/api/v1/companies/{t}/news?limit=100")["data"].values() for item in section]
-        self.assertTrue(served)                                               # the check is not vacuous
-        self.assertEqual({status[e] for e in served}, {"CURATED"})
-
-    def test_event_threads_and_news_collection_date(self):
+    def test_event_threads_and_news_exclusions_service(self):
         body = self.get("/api/v1/companies/VNM/event-threads")
         self.assertIn(body["status"], ("OK", "MISSING"))
         self.assertIsInstance(body["data"], list)
-        self.assertIn("last_collected_at", self.get("/api/v1/companies/VNM/news")["meta"])
-        excluded = self.get("/api/v1/companies/VIC/news/excluded")["data"]
+        import api_services
+        excluded = api_services.Services().news_excluded("VIC")["data"]      # service kept (no route) so News can return
         self.assertIsInstance(excluded, list)
         for item in excluded:                                                  # every exclusion says who and why
             self.assertIn(item["decided_by"], ("rule", "ai", "reviewer"))

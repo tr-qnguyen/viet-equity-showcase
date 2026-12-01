@@ -130,7 +130,6 @@ export const DOMAIN_LABELS: Record<string, string> = {
   industry: "Industry",
   peers: "Peers",
   relationships: "Relationships",
-  news: "News",
   developments: "Developments",
   ai_analysis: "Financial insights",
   market_data: "Market data",

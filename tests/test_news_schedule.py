@@ -1,4 +1,4 @@
-"""News cadence (owner decision 2026-12-01: collect daily, review weekly) and the guarantee that the schedule never removes stored news.
+"""News cadence (owner decision 2026-12-01: collect daily, review weekly; later that day News was removed and the job disabled) and the guarantee that the schedule never removes stored news.
 Reads data_sources/schedule.json only; no network, no database."""
 import json
 import re
@@ -15,20 +15,23 @@ class NewsSchedule(unittest.TestCase):
     def setUp(self):
         self.job = next(j for j in scheduler.load_jobs() if j["job_id"] == "news_vnexpress_business")
 
-    def test_vnexpress_news_runs_daily(self):
+    def test_vnexpress_news_is_disabled_and_would_run_daily(self):
+        self.assertFalse(self.job["enabled"])                                # owner 2026-12-01: News removed from the app
+        self.assertEqual(scheduler.due(self.job, {"last_success_at": None, "last_attempt_at": None, "last_status": None,
+                                                  "consecutive_failures": 0}, datetime.now(timezone.utc)), (False, "disabled"))
         self.assertEqual(self.job.get("every_days"), 1)
         self.assertNotIn("every_minutes", self.job)
-        self.assertTrue(self.job["enabled"])
 
     def test_slots_are_one_day_apart_and_a_run_holds_for_the_day(self):
+        job = {**self.job, "enabled": True}                                  # the cadence if the job is switched back on
         now = datetime(2026, 11, 26, 12, tzinfo=timezone.utc)
-        slot = scheduler.latest_slot(self.job, now)
-        self.assertEqual(slot - scheduler.latest_slot(self.job, slot - timedelta(seconds=1)), timedelta(days=1))
+        slot = scheduler.latest_slot(job, now)
+        self.assertEqual(slot - scheduler.latest_slot(job, slot - timedelta(seconds=1)), timedelta(days=1))
         done = {"last_success_at": (slot + timedelta(minutes=5)).isoformat(), "last_attempt_at": None, "last_status": "OK",
                 "consecutive_failures": 0}
         for hours in (1, 12, 23):                                              # hourly task wakes up: nothing to do that day
-            self.assertFalse(scheduler.due(self.job, done, slot + timedelta(hours=hours))[0])
-        self.assertTrue(scheduler.due(self.job, done, slot + timedelta(days=1, minutes=1))[0])
+            self.assertFalse(scheduler.due(job, done, slot + timedelta(hours=hours))[0])
+        self.assertTrue(scheduler.due(job, done, slot + timedelta(days=1, minutes=1))[0])
 
     def test_scheduler_and_news_pipeline_never_delete_stored_events(self):
         for name in ("foundation_scheduler.py", "foundation_news.py"):

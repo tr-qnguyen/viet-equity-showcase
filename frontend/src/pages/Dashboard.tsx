@@ -86,7 +86,7 @@ export default function Dashboard() {
           <Async state={companies} rows={4}>{(l) => <DevFeed companies={l} />}</Async>
         </div>
 
-        <div className="panel span-8">
+        <div className="panel span-12">
           <div className="cardhead"><h3>Industry overview</h3><Link className="small" to="/map">Industry map</Link></div>
           <Async state={companies} rows={4}>
             {(l) => {
@@ -109,38 +109,8 @@ export default function Dashboard() {
           </Async>
         </div>
 
-        <div className="panel span-4">
-          <div className="cardhead"><h3>Upcoming company events</h3><span className="small faint">dividends, meetings, share issues · official notices</span></div>
-          <UpcomingEvents />
-          <div className="small faint" style={{ marginTop: 12 }}>Market prices: not available, no licensed source.</div>
-        </div>
       </div>
     </>
-  );
-}
-
-interface CalEvent { event_id: string; ticker: string; event_date: string; date_status: string; title: string }
-
-function UpcomingEvents() {
-  const state = useApi<CalEvent[]>("/calendar");
-  const today = new Date().toISOString().slice(0, 10);
-  return (
-    <Async state={state} rows={3}>
-      {(d) => {
-        const next = (d ?? []).filter((e) => e.event_date >= today).slice(0, 4);
-        if (next.length === 0) return <div className="empty">No upcoming event recorded. The calendar is filled by hand from official notices, so it is incomplete.</div>;
-        return (
-          <div className="stack" style={{ gap: 0 }}>
-            {next.map((e) => (
-              <Link key={e.event_id} to={`/company/${e.ticker}?tab=news`} style={{ color: "inherit", textDecoration: "none", padding: "10px 0", borderBottom: "1px solid var(--bd)" }}>
-                <div style={{ fontWeight: 500, lineHeight: 1.4 }}><b>{e.ticker}</b> · {e.title}</div>
-                <div className="small faint" style={{ marginTop: 3 }}>{e.event_date}{e.date_status === "expected" ? " (expected)" : ""}</div>
-              </Link>
-            ))}
-          </div>
-        );
-      }}
-    </Async>
   );
 }
 

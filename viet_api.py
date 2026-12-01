@@ -127,21 +127,8 @@ def create_app(services: Optional[Services] = None) -> FastAPI:
     def relationships(ticker: str):
         return svc.relationships(ticker)
 
-    @router.get("/companies/{ticker}/news")
-    def news(ticker: str, limit: int = Query(20, ge=1, le=100)):
-        return svc.news(ticker, limit)
-
-    @router.get("/companies/{ticker}/news/excluded")
-    def news_excluded(ticker: str, limit: int = Query(50, ge=1, le=200)):
-        return svc.news_excluded(ticker, limit)
-
-    @router.get("/calendar")
-    def calendar_all(past_days: int = Query(60, ge=0, le=730), days: int = Query(365, ge=1, le=730)):
-        return svc.calendar(None, past_days, days)
-
-    @router.get("/companies/{ticker}/calendar")
-    def calendar(ticker: str, past_days: int = Query(60, ge=0, le=730), days: int = Query(365, ge=1, le=730)):
-        return svc.calendar(ticker, past_days, days)
+    # News and corporate-calendar routes removed (owner decision 2026-12-01): Developments covers company events.
+    # Services.news / news_excluded / calendar and the stored data are kept, so the routes can be restored.
 
     @router.get("/companies/{ticker}/event-threads")
     def event_threads(ticker: str):

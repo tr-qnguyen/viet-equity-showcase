@@ -4,7 +4,7 @@
 |---|---|
 | [`operations.md`](operations.md) | Backups, health checks, scheduled jobs, migrations: the runbook. |
 | [`data_foundation.md`](data_foundation.md) | The foundation store (raw payloads, versioned statements, periods, news, developments, scheduler) and the data-source legal notes. |
-| [`news_weekly_review.md`](news_weekly_review.md) | How news is collected daily and reviewed weekly; how wrongly excluded news is measured. Weekly summaries: [`news_review/`](news_review/). |
+| [`news_weekly_review.md`](news_weekly_review.md) | (Retired 2026-12-01: News removed from the app.) How news was collected daily and reviewed weekly; how wrongly excluded news is measured. Weekly summaries: [`news_review/`](news_review/). |
 | [`company_profile_operations.md`](company_profile_operations.md) | Company profiles, official-document evidence and the report store. |
 | [`d4_mapping_verification.md`](d4_mapping_verification.md) | Parent-attributable metrics for banks / brokers: how the mappings were checked against audited statements. |
 | [`frontend_data_contract.md`](frontend_data_contract.md) | What the read-only API returns to the web app. API schema and samples: [`api/`](api/). |

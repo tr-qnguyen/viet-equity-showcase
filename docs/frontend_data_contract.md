@@ -29,7 +29,7 @@ Missing data is a **status**, never an HTTP error and never a fake number: `data
 | `/companies/{t}/industry` | framework, ICB levels, business model, products, revenue / cost drivers (curated pack, quotes) |
 | `/companies/{t}/peers` | peer groups (framework groups; see the caveat in `notes`) |
 | `/companies/{t}/relationships` | customers / suppliers / inputs quoted from official documents; `relationships_status` FOUND / NOT_FOUND_IN_REVIEWED_SOURCES / UNKNOWN |
-| `/companies/{t}/news` | curated events in sections company / industry / macro / long_term, each with explanation, channel, materiality, sources, display_permitted |
+| ~~`/companies/{t}/news`~~ (removed 2026-12-01) | curated events in sections company / industry / macro / long_term, each with explanation, channel, materiality, sources, display_permitted |
 | `/companies/{t}/developments` | projects / contracts / capacity with stage history and page-verified sources |
 | `/companies/{t}/analysis` | AI draft by dimension; every item cites fact ids; `meta.publishable` is false and `needs_human_review` true until the owner reviews |
 | `/companies/{t}/coverage` | status of every domain for one company |

@@ -6,7 +6,8 @@
       "kind": "news_rss",
       "source_id": "vnexpress_kinh_doanh",
       "every_days": 1,
-      "enabled": true,
+      "enabled": false,
+      "disabled_reason": "owner 2026-12-01: News removed from the app (API routes and UI); Developments covers company events. Stored events are kept; set enabled true to collect again.",
       "cadence_decision": "owner 2026-12-01: collect daily, review weekly (foundation_news.py review-week / import-week). Measured 2026-11-23..25: 20-33 new items a day, one RSS fetch holds 60 (2-3 days), so a weekly fetch lost about 4-5 days a week. Daily stays far below the source's 60-minute minimum. 2026-11-25..12-01: weekly. Stored events are never deleted by the scheduler."
     },
     {

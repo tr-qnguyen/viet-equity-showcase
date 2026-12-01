@@ -16,7 +16,7 @@ SAMPLES = {
     "financials_interim": "/api/v1/companies/HVN/financials?kind=interim&limit=3", "metrics": "/api/v1/companies/HPG/metrics",
     "valuation_not_available": "/api/v1/companies/HPG/valuation", "industry": "/api/v1/companies/HPG/industry",
     "peers": "/api/v1/companies/ACB/peers", "relationships": "/api/v1/companies/HPG/relationships",
-    "news": "/api/v1/companies/HPG/news", "developments": "/api/v1/companies/HPG/developments",
+    "developments": "/api/v1/companies/HPG/developments",
     "analysis": "/api/v1/companies/HPG/analysis", "coverage": "/api/v1/companies/HPG/coverage",
     "error_not_found": "/api/v1/companies/XXX", "error_invalid": "/api/v1/companies/HPG/financials?statement=x",
 }

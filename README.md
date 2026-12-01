@@ -13,8 +13,8 @@ verified is flagged, never silently used. Screening output is research material,
 | ![Company overview](docs/images/company_overview.png) | ![Ratios](docs/images/company_ratios.png) |
 | **Rule-based stock analysis** (every sentence cites its figures) | **Valuation calculator** (FCFF / residual income, Excel export) |
 | ![Stock analysis](docs/images/company_analysis.png) | ![Valuation](docs/images/company_valuation.png) |
-| **News with a review trail** (excluded items show who excluded them and why) | **Screener** |
-| ![News](docs/images/company_news.png) | ![Screener](docs/images/screener.png) |
+| **Industry map** (verified supplier / customer links) | **Screener** |
+| ![Industry map](docs/images/industry_map.png) | ![Screener](docs/images/screener.png) |
 
 ## About this repository
 
@@ -63,7 +63,7 @@ flowchart LR
   repository with a new virtual environment: 1148 OK (82 skipped: tests that need those databases or the PDFs).
   Python `unittest`, plus frontend type check, build and
   `node --test`. Tests use temporary databases and no network; a few read-only integration tests hash the local
-  databases and fail if anything (including the hourly news job) writes them during the run.
+  databases and fail if anything (including the hourly scheduler task) writes them during the run.
 
 ### Two cases where the provider data was wrong
 
@@ -117,7 +117,7 @@ Open http://127.0.0.1:5173 and pick **HPG**, **VNM**, **FPT**, **TCB** or **ACB*
 
 **What works on the demo data:** company pages, financial statements, ratios (ROE, ROA, margins, Altman Z'',
 Piotroski), the rule-based stock analysis, the valuation calculator with Excel export, the screener and compare pages
-for these five companies. **Empty by design:** news, developments, peers, prices, the other 45 companies and the AI
+for these five companies. **Empty by design:** developments, peers, prices, the other 45 companies and the AI
 commentary (none of it is in the demo database). The pages say so instead of showing made-up content.
 
 **Tests** (no network, temporary databases; about 2 minutes without the full databases):
@@ -154,7 +154,8 @@ errors below, and the limits listed under Status.
 | Read-only API, frontend (company, financials, ratios, screener, compare) | Done |
 | AI commentary | **Not shown to users.** Drafts were written through Claude Code (no API service) and pass a fail-closed validator (`financial_analysis.py`): every number must be copied from a cited fact, no advice / forecast wording. A sentence is shown only after a human review verdict; none exists yet. |
 | Prices / valuation | Not available (no licensed source) |
-| News | Collected daily from one RSS source, filtered by rules, classified by Claude through a fail-closed validator, shown only after a person curates it. Every exclusion is visible with its reason; a weekly review re-checks a random sample of exclusions to measure wrongly excluded news ([guide](docs/news_weekly_review.md)). |
+| Developments | Projects, contracts and capacity changes from official FY2025 reports, every quote checked on the cited PDF page (48 of 50 companies). Updated once a year with the new annual reports. |
+| News, corporate calendar | Removed from the app (2026-12-01): too few reviewed items and no source licensed for display. The collection code and stored data are kept; the daily job is disabled. |
 | Supply-chain map, Vietnam map, quarterly data, multi-user beta gateway | Built partially, not developed further |
 
 ## Legal and data

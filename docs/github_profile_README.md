@@ -18,8 +18,8 @@ A financial-data pipeline and research web app for 50 Vietnamese listed companie
   accounting identities; every value has a status and a reason.
 - **AI with guard rails**: Claude-written commentary must pass a fail-closed validator (every number copied from a cited
   fact, no advice wording) and a human review before anyone sees it.
-- **News with an audit trail**: collected daily, every exclusion recorded with its reason, a weekly random sample
-  re-checked to measure wrongly excluded news.
+- **Company developments with sources**: projects, contracts and capacity changes taken from official reports,
+  each quote checked on the cited PDF page.
 - **Web app**: read-only FastAPI + React / TypeScript; valuation calculator (FCFF / residual income) with Excel export.
 - **Engineering**: 1,000+ unit tests on temporary databases, verified backups, health checks, migrations built as a new
   file and swapped manually.

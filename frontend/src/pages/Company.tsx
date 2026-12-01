@@ -10,7 +10,6 @@ import Analyst from "./company/Analyst";
 import Network from "./company/Network";
 import { StatBand, PerformanceCharts } from "./company/Summary";
 import { Description, Developments, Peers } from "./company/Others";
-import CompanyNews from "./company/CompanyNews";
 import Valuation from "./company/Valuation";
 
 interface Readiness { companies: { ticker: string; invalid_years: number[]; attention: string[] }[] }
@@ -28,7 +27,7 @@ function DataQualityNotice({ ticker }: { ticker: string }) {
   );
 }
 
-const TABS = ["Overview", "Financials", "Ratios", "Valuation", "Peers", "Developments", "News", "Stock analysis"] as const;
+const TABS = ["Overview", "Financials", "Ratios", "Valuation", "Peers", "Developments", "Stock analysis"] as const;
 const slug = (x: string) => (x === "Stock analysis" ? "analysis" : x.toLowerCase());
 type Tab = (typeof TABS)[number];
 
@@ -91,7 +90,6 @@ export default function CompanyPage() {
             {tab === "Valuation" && <Valuation ticker={t} />}
             {tab === "Peers" && <Peers ticker={t} />}
             {tab === "Developments" && <Developments ticker={t} />}
-            {tab === "News" && <CompanyNews ticker={t} />}
             {tab === "Stock analysis" && <Analyst ticker={t} />}
           </div>
         </>
